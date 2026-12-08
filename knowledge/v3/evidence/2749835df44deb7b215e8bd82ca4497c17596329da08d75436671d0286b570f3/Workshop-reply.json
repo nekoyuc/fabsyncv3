@@ -1,0 +1,49 @@
+{
+  "task_id": "ae53d0b694c5411d",
+  "originating_task": "c99f7e786c5442f5",
+  "request_id": "2530437260ec42f1",
+  "operator_feedback": {
+    "event_id": 659,
+    "actor": "workshop",
+    "at": "2026-12-03T06:51:33.247432+00:00",
+    "files": [],
+    "text": "Sorry, your instructions are just too hard to read. For example, the 2D profiles don't match the real prints; they don't show 3D orentation in assembly process; they didn't show how fasteners get in; the assembly only include some parts but not some others. Can you put everything in one pdf, clear and readable?"
+  },
+  "verification": {
+    "four_plate_source_hashes_and_assembly_reference_meshes": "source-hashes.json",
+    "guide_sha256": "fe87d1ca03117b649f9e27982044782d1038ec7f7e704257fef40576427eac87",
+    "rendered_pages_read": 7,
+    "part_counts": {
+      "F01": 4,
+      "H02": 3,
+      "S04": 12,
+      "T03": 5
+    },
+    "limits": "Checked the exported PDF and geometry sources. No physical fit, part condition, staging, or operator acceptance was verified."
+  },
+  "args": {
+    "request_id": "2530437260ec42f1",
+    "submission_id": "booth9-r2-consolidated-bench-guide-ae53d0b6",
+    "message": "Please use this PDF instead of the earlier sheets. It puts the labeled print plates, 3D steps, and fastener paths in one place. It covers the loose bench checks only.",
+    "attachment_paths": [
+      "artifacts/coordination/r2-bench-onepdf-ae53d0b6/R2-Stage-1-Bench-Guide.pdf"
+    ],
+    "required_attachment_paths": [
+      "artifacts/coordination/r2-bench-onepdf-ae53d0b6/R2-Stage-1-Bench-Guide.pdf"
+    ]
+  },
+  "receipt": {
+    "attachments": [
+      {
+        "filename": "R2-Stage-1-Bench-Guide.pdf",
+        "id": "256ed347a6fc4f9a814f493e6f35d4da",
+        "sha256": "fe87d1ca03117b649f9e27982044782d1038ec7f7e704257fef40576427eac87",
+        "size": 150902
+      }
+    ],
+    "event_id": 661,
+    "request_id": "2530437260ec42f1",
+    "status": "needs_information"
+  },
+  "disposition": "Supersedes the previous sheets for the existing loose-kit task; no new print, guarded fit-up, purchase or change to scope/effort. On the next bench reply, check kit usability, the 42 matching staged sets and the FR03 safeguards before any separate guarded fit-up decision. Further printing retains the 2,400 g cap and a separate material evidence gate."
+}

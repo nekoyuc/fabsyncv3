@@ -1,0 +1,21 @@
+{
+  "uploads": [
+    {
+      "page": 3,
+      "reference": "7accd3aabeea4ec8@1",
+      "sha256": "04a285ed007cb48af0e1fd67ac69e8c682adb47853a88a93fc856f2828183002"
+    },
+    {
+      "page": 6,
+      "reference": "bc654f8e176748f1@1",
+      "sha256": "cfcceb393c7997b852e906880953900b56db821d1463056de414a0a797592f12"
+    }
+  ],
+  "receipt": {
+    "id": "pdf-reader-recovery-73355f1b-57f64aac-v1",
+    "task_id": "9b0131e3d22b4ac9",
+    "status": "queued",
+    "accepted_at": "2026-11-13T09:16:02.841351+00:00",
+    "meaning": "Saved for scheduler processing; not proof of model execution."
+  }
+}

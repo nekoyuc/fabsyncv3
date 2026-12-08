@@ -1,0 +1,218 @@
+{
+  "schema_version": "fabsync-sources-3",
+  "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+  "path_base": "knowledge/",
+  "sources": [
+    {
+      "source_id": "MB-S001",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "project_brief",
+      "description": "Bonsai charging/display brief",
+      "versions": [
+        {
+          "version_id": "4c25105523ff144563f771c4ae71b6acb23ee00f96aa93d086d5f4e036f9d388",
+          "sha256": "4c25105523ff144563f771c4ae71b6acb23ee00f96aa93d086d5f4e036f9d388",
+          "byte_size": 4198,
+          "captured_at": "2026-09-18T22:38:02.908898+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/request.txt",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/4c25105523ff144563f771c4ae71b6acb23ee00f96aa93d086d5f4e036f9d388/request.txt"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/request.txt",
+      "latest_observed_sha256": "4c25105523ff144563f771c4ae71b6acb23ee00f96aa93d086d5f4e036f9d388",
+      "last_checked_at": "2026-09-18T22:38:02.909213+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S002",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "human_help_events",
+      "description": "Source retrieval, device uncertainty, and local-only clarification",
+      "versions": [
+        {
+          "version_id": "f8fcd6e6ffefce98d0333ddf0642131c6d4482e16393f2711946e65f07383042",
+          "sha256": "f8fcd6e6ffefce98d0333ddf0642131c6d4482e16393f2711946e65f07383042",
+          "byte_size": 26050,
+          "captured_at": "2026-09-18T22:38:02.914522+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/human-help.jsonl",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/f8fcd6e6ffefce98d0333ddf0642131c6d4482e16393f2711946e65f07383042/human-help.jsonl"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/human-help.jsonl",
+      "latest_observed_sha256": "f8fcd6e6ffefce98d0333ddf0642131c6d4482e16393f2711946e65f07383042",
+      "last_checked_at": "2026-09-18T22:38:02.914777+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S003",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "recorded_human_decision",
+      "description": "Recorded design approval",
+      "versions": [
+        {
+          "version_id": "6081975991d24fdd9fb7f17d615dbb0a0872a1da347906ef27ffdae409d0624a",
+          "sha256": "6081975991d24fdd9fb7f17d615dbb0a0872a1da347906ef27ffdae409d0624a",
+          "byte_size": 149,
+          "captured_at": "2026-09-18T22:38:02.920227+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/client-review-r1.json",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/6081975991d24fdd9fb7f17d615dbb0a0872a1da347906ef27ffdae409d0624a/client-review-r1.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/client-review-r1.json",
+      "latest_observed_sha256": "6081975991d24fdd9fb7f17d615dbb0a0872a1da347906ef27ffdae409d0624a",
+      "last_checked_at": "2026-09-18T22:38:02.920431+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S004",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "workflow_outcome",
+      "description": "Completed simulated workflow; no physical fulfillment",
+      "versions": [
+        {
+          "version_id": "4fec1658c72639502c177ec9c6d01c5bfcb0bfa0d9e4d4ae07c7e0189ddcf6e8",
+          "sha256": "4fec1658c72639502c177ec9c6d01c5bfcb0bfa0d9e4d4ae07c7e0189ddcf6e8",
+          "byte_size": 10474,
+          "captured_at": "2026-09-18T22:38:02.926010+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/run-manifest.json",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/4fec1658c72639502c177ec9c6d01c5bfcb0bfa0d9e4d4ae07c7e0189ddcf6e8/run-manifest.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/run-manifest.json",
+      "latest_observed_sha256": "4fec1658c72639502c177ec9c6d01c5bfcb0bfa0d9e4d4ae07c7e0189ddcf6e8",
+      "last_checked_at": "2026-09-18T22:38:02.926250+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S005",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "documentary_final_review",
+      "description": "Digital checks and remaining physical limits",
+      "versions": [
+        {
+          "version_id": "2aef6a099f0aeefe6a74c940ec9324656284eabb504045361a040f2812db066a",
+          "sha256": "2aef6a099f0aeefe6a74c940ec9324656284eabb504045361a040f2812db066a",
+          "byte_size": 3933,
+          "captured_at": "2026-09-18T22:38:02.931736+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/final-review-cycle-1.json",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/2aef6a099f0aeefe6a74c940ec9324656284eabb504045361a040f2812db066a/final-review-cycle-1.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/final-review-cycle-1.json",
+      "latest_observed_sha256": "2aef6a099f0aeefe6a74c940ec9324656284eabb504045361a040f2812db066a",
+      "last_checked_at": "2026-09-18T22:38:02.931954+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S006",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "digital_tool_output",
+      "description": "CLI reports success with empty plate warning strings",
+      "versions": [
+        {
+          "version_id": "0ac359a4d2429359ece5c5fbf1493e2fc3aea3dec4d0b5ed4eeae5cbf9105f8b",
+          "sha256": "0ac359a4d2429359ece5c5fbf1493e2fc3aea3dec4d0b5ed4eeae5cbf9105f8b",
+          "byte_size": 22756,
+          "captured_at": "2026-09-18T22:38:02.937405+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/slicer/h2d-preview/result.json",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/0ac359a4d2429359ece5c5fbf1493e2fc3aea3dec4d0b5ed4eeae5cbf9105f8b/result.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/slicer/h2d-preview/result.json",
+      "latest_observed_sha256": "0ac359a4d2429359ece5c5fbf1493e2fc3aea3dec4d0b5ed4eeae5cbf9105f8b",
+      "last_checked_at": "2026-09-18T22:38:02.937666+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S007",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "digital_tool_diagnostics",
+      "description": "Detailed slicer log containing unsupported-command and clipping diagnostics",
+      "versions": [
+        {
+          "version_id": "ce7a44219c58bfe4db475f0cd672ef4c9fad01089a8a56a59afbbc687e352e65",
+          "sha256": "ce7a44219c58bfe4db475f0cd672ef4c9fad01089a8a56a59afbbc687e352e65",
+          "byte_size": 6263,
+          "captured_at": "2026-09-18T22:38:02.943151+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/slicer/h2d-preview/slice.log",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/ce7a44219c58bfe4db475f0cd672ef4c9fad01089a8a56a59afbbc687e352e65/slice.log"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/slicer/h2d-preview/slice.log",
+      "latest_observed_sha256": "ce7a44219c58bfe4db475f0cd672ef4c9fad01089a8a56a59afbbc687e352e65",
+      "last_checked_at": "2026-09-18T22:38:02.943387+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S008",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "documentary_toolpath_review",
+      "description": "Actual local slicing estimates, geometry checks and production-release cautions",
+      "versions": [
+        {
+          "version_id": "9daa57a2d1e3e85e7557682b88a4123ea55d96d1868b948c73cf743f1f6e5273",
+          "sha256": "9daa57a2d1e3e85e7557682b88a4123ea55d96d1868b948c73cf743f1f6e5273",
+          "byte_size": 10140,
+          "captured_at": "2026-09-18T22:38:02.948970+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/slicer/h2d-preview/toolpath-review.json",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/9daa57a2d1e3e85e7557682b88a4123ea55d96d1868b948c73cf743f1f6e5273/toolpath-review.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/slicer/h2d-preview/toolpath-review.json",
+      "latest_observed_sha256": "9daa57a2d1e3e85e7557682b88a4123ea55d96d1868b948c73cf743f1f6e5273",
+      "last_checked_at": "2026-09-18T22:38:02.949198+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S009",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "fulfillment_record",
+      "description": "Local-only outcome and no shipment",
+      "versions": [
+        {
+          "version_id": "fbeede68c4a8cf40af3c56c26cec4ea95a4b2008f48f4a1a9200b6ef1e1bd18e",
+          "sha256": "fbeede68c4a8cf40af3c56c26cec4ea95a4b2008f48f4a1a9200b6ef1e1bd18e",
+          "byte_size": 2446,
+          "captured_at": "2026-09-18T22:38:02.954732+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/fulfillment/local-only-outcome.md",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/fbeede68c4a8cf40af3c56c26cec4ea95a4b2008f48f4a1a9200b6ef1e1bd18e/local-only-outcome.md"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/fulfillment/local-only-outcome.md",
+      "latest_observed_sha256": "fbeede68c4a8cf40af3c56c26cec4ea95a4b2008f48f4a1a9200b6ef1e1bd18e",
+      "last_checked_at": "2026-09-18T22:38:02.954957+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "MB-S010",
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "category": "prospective_build_handoff",
+      "description": "Planned physical workflow; no claim of tested machine setup",
+      "versions": [
+        {
+          "version_id": "91c65fa43fed7e6ed278a35c546fe5e9a9a4e1752f2a41bfe9f0b7cc04961e38",
+          "sha256": "91c65fa43fed7e6ed278a35c546fe5e9a9a4e1752f2a41bfe9f0b7cc04961e38",
+          "byte_size": 23999,
+          "captured_at": "2026-09-18T22:38:02.960480+00:00",
+          "path_at_capture": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/manual-handoff.md",
+          "snapshot_path": "evidence/imports/magsafe-bonsai/91c65fa43fed7e6ed278a35c546fe5e9a9a4e1752f2a41bfe9f0b7cc04961e38/manual-handoff.md"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260912-221840-157389-magsafe-bonsai/manual-handoff.md",
+      "latest_observed_sha256": "91c65fa43fed7e6ed278a35c546fe5e9a9a4e1752f2a41bfe9f0b7cc04961e38",
+      "last_checked_at": "2026-09-18T22:38:02.960742+00:00",
+      "availability": "available"
+    }
+  ],
+  "updated_at": "2026-09-18T22:38:02.960746+00:00"
+}

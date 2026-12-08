@@ -1,0 +1,50 @@
+{
+  "schema_version": "fabsync-sources-3",
+  "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+  "path_base": "knowledge/",
+  "sources": [
+    {
+      "source_id": "PQ-S001",
+      "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+      "category": "prototype_execution_log",
+      "description": "Batch painting workflow and reported fulfillment",
+      "versions": [
+        {
+          "version_id": "1dce347394c79946f64d5fafd5a39dc2c741ea83875b478fad2084b4cf4d264f",
+          "sha256": "1dce347394c79946f64d5fafd5a39dc2c741ea83875b478fad2084b4cf4d264f",
+          "byte_size": 8277,
+          "captured_at": "2026-09-18T22:38:02.822538+00:00",
+          "path_at_capture": "logs/batch-20260825-02-painted-q-board.log",
+          "snapshot_path": "evidence/imports/painted-q-board/1dce347394c79946f64d5fafd5a39dc2c741ea83875b478fad2084b4cf4d264f/batch-20260825-02-painted-q-board.log"
+        }
+      ],
+      "origin": "project",
+      "current_path": "logs/batch-20260825-02-painted-q-board.log",
+      "latest_observed_sha256": "1dce347394c79946f64d5fafd5a39dc2c741ea83875b478fad2084b4cf4d264f",
+      "last_checked_at": "2026-09-18T22:38:02.822822+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "PQ-S002",
+      "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+      "category": "prototype_execution_log",
+      "description": "Earlier attempt; separate software attempt, not a physical trial",
+      "versions": [
+        {
+          "version_id": "a7d3ba9d3f052284cad1f19273712fe8b19368d56f079887662aa6a979c6e57c",
+          "sha256": "a7d3ba9d3f052284cad1f19273712fe8b19368d56f079887662aa6a979c6e57c",
+          "byte_size": 6802,
+          "captured_at": "2026-09-18T22:38:02.828152+00:00",
+          "path_at_capture": "logs/20260825-211710-paint-the-letter-q-on-a-two-by-four-and.log",
+          "snapshot_path": "evidence/imports/painted-q-board/a7d3ba9d3f052284cad1f19273712fe8b19368d56f079887662aa6a979c6e57c/20260825-211710-paint-the-letter-q-on-a-two-by-four-and.log"
+        }
+      ],
+      "origin": "project",
+      "current_path": "logs/20260825-211710-paint-the-letter-q-on-a-two-by-four-and.log",
+      "latest_observed_sha256": "a7d3ba9d3f052284cad1f19273712fe8b19368d56f079887662aa6a979c6e57c",
+      "last_checked_at": "2026-09-18T22:38:02.828375+00:00",
+      "availability": "available"
+    }
+  ],
+  "updated_at": "2026-09-18T22:38:02.828379+00:00"
+}

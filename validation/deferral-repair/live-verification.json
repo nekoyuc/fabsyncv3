@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "as_of": "2026-11-02T21:50:27.018736+00:00",
+  "project_id": "312ed434-0f8f-466b-9e3b-4bf2b9b77618",
+  "submission": {
+    "id": "booth9-authorized-digital-resume-20261102",
+    "task_id": "e32e1ea69ae94645",
+    "status": "queued",
+    "accepted_at": "2026-11-02T21:46:01.900279+00:00",
+    "meaning": "Saved for scheduler processing; not proof of model execution."
+  },
+  "coordinator": {
+    "id": "e32e1ea69ae94645",
+    "status": "complete",
+    "started_at": "2026-11-02T21:46:02.001804+00:00",
+    "turn_started_at": "2026-11-02T21:46:03.199414+00:00",
+    "finished_at": "2026-11-02T21:49:57.755926+00:00",
+    "headline": "Correcting the deferral and resuming three focused digital continuations"
+  },
+  "current_disposition": {
+    "state": "working",
+    "reason": "Replace the mistaken generic permission deferral with three same-account digital continuations under standing delegation. Preserve historical reports, accepted scope, consumed effort and exclusions. No additional authority for hardware or remote operations is inferred.",
+    "wake_on": "Meaningful owner reconciliation returns or consequential interface/decision boundaries; each assignment requests orchestrator review.",
+    "wait_for": [],
+    "references": [
+      {
+        "kind": "artifact",
+        "target": "artifacts/coordination/authorized-digital-continuation-v1.md",
+        "label": "Evidence-based assessment and selected independent work"
+      }
+    ],
+    "goal_ids": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "economic_stop": null
+  },
+  "started_owner_jobs": [
+    {
+      "id": "404d40b54d9e4570",
+      "outcome_key": "physical-booth",
+      "status": "running",
+      "session_id": "01a19d8d-0307-7952-a78c-a1e3e1358bae",
+      "effort_account_id": "b40dd683929045b8",
+      "effort_account_revision": 2,
+      "effort_limit_seconds": 2700,
+      "budget_used": 979.374372,
+      "started_at": "2026-11-02T21:49:58.294191+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.669634+00:00",
+      "codex_turn_id": "01a19e3d-998d-7310-9a3c-0a936256b74d",
+      "on_completion": {
+        "action": "orchestrator_review",
+        "reason": "Review the recovered-resource/cost and conditional design checkpoint before subsequent detailing or client capacity decisions.",
+        "boundary": "shared_boundary"
+      }
+    },
+    {
+      "id": "d3971b7559014afa",
+      "outcome_key": "capture-control",
+      "status": "running",
+      "session_id": "01a19d8d-02f3-74c0-abf8-1b69a2750652",
+      "effort_account_id": "21279f667a5e4143",
+      "effort_account_revision": 2,
+      "effort_limit_seconds": 2700,
+      "budget_used": 490.033323,
+      "started_at": "2026-11-02T21:49:58.257391+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.702483+00:00",
+      "codex_turn_id": "01a19e3d-9921-7d12-940b-dc9eb4e254ce",
+      "on_completion": {
+        "action": "orchestrator_review",
+        "reason": "Review the exact updated acquisition/mechanical interface and unresolved fields before dependency acceptance or mount detailing.",
+        "boundary": "shared_boundary"
+      }
+    },
+    {
+      "id": "e52931d64e874dd3",
+      "outcome_key": "image-delivery",
+      "status": "running",
+      "session_id": "01a19d8d-032f-7441-879f-599886fb99af",
+      "effort_account_id": "cdafa340937c4940",
+      "effort_account_revision": 2,
+      "effort_limit_seconds": 2700,
+      "budget_used": 908.690701,
+      "started_at": "2026-11-02T21:49:58.382916+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.735165+00:00",
+      "codex_turn_id": "01a19e3d-99d0-70d2-b750-fbc940609580",
+      "on_completion": {
+        "action": "orchestrator_review",
+        "reason": "Assess the unchanged exploration result for technical handoff and select the next legitimate validation boundary.",
+        "boundary": "outcome_acceptance"
+      }
+    }
+  ],
+  "accepted_goals_and_requirements_preserved": true,
+  "standing_authority_preserved": true,
+  "original_owner_boundaries_and_sessions_preserved": true,
+  "accounts_and_allowances_unchanged": true,
+  "consumed_effort_carried": true,
+  "all_original_jobs_preserved": true,
+  "booth8_unchanged_and_paused": true,
+  "native_execution_route": "FabSync intake and application scheduler only",
+  "booth6_accessed": false,
+  "twin_accessed": false,
+  "existing_mac_suites_run_by_repair": false,
+  "hardware_or_external_authority_added": false
+}

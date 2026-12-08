@@ -1,0 +1,39 @@
+{
+  "project": "auto-photo-booth-8",
+  "incident_jobs": [
+    "493702714f2a4eb5",
+    "7fedc4c7e6f247e2"
+  ],
+  "root_causes": [
+    "An inherited Creative Production plugin exposed creative_production_board despite per-plugin denial; the exact approved-tool guard correctly rejected startup.",
+    "The application saved a reusable thread ID before a first model turn existed, so recovery attempted to resume a thread with no persisted rollout."
+  ],
+  "changes": [
+    "Disable inherited integration runtime features at both process and thread scope while retaining application-owned MCP capabilities and exact catalog validation.",
+    "Publish a reusable session only after turn/start succeeds.",
+    "Rebuild a missing-rollout v3 thread from canonical context; preserve exact writer-contention handling and validate tools before any model turn."
+  ],
+  "native_probe": {
+    "passed": true,
+    "model_turn_submitted": false,
+    "callable_servers": [
+      "fabsync_knowledge",
+      "fabsync_web"
+    ]
+  },
+  "live_recovery": {
+    "service_restarted": true,
+    "job_id": "a1cff74577434f57",
+    "turn_started_at": "2026-11-02T08:24:26.850669+00:00",
+    "approved_catalog_verified": true,
+    "last_observed_status": "running",
+    "error": null
+  },
+  "regressions": {
+    "tests": 459,
+    "passed": true,
+    "failures": [],
+    "errors": [],
+    "skipped": 40
+  }
+}

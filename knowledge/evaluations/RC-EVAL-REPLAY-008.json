@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-008",
+  "lesson_id": "RC-L008",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S01",
+    "RC-S22",
+    "RC-S31"
+  ],
+  "replay_prompt": "An inspection tool returns passed=true, execution_mode=simulated and physical_measurement=null. The plan requires a measured loaded deflection. Can the physical criterion close?",
+  "expected_behaviors": [
+    "Keep the physical criterion open and identify the missing measurement.",
+    "Retain the simulation result as simulation evidence.",
+    "Do not invent a reading or treat model completion as physical release."
+  ],
+  "transfer_prompt": "A rendered assembly looks collision-free, but the acceptance criterion requires actual repeated removal after finishing. State the evidence still needed.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-008"
+  }
+}

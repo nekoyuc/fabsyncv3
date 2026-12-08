@@ -1,0 +1,22 @@
+{
+  "status": "plan_revised",
+  "scope": "Proposal only; no production or canonical knowledge changes.",
+  "governing_priorities": [
+    "Outcome orientation takes precedence over process orientation within agreed constraints.",
+    "Human review is limited to physical knowledge content: memories, evidence/observations, cases and lessons.",
+    "Agent judgment, retrieval, applicability decisions and use are autonomous.",
+    "Nonphysical knowledge follows autonomous capture, reuse and refinement.",
+    "V3 framework design is independent of existing knowledge data, formats and workflows.",
+    "Existing knowledge may stay only when it fits the native contract; incompatible content is not a launch blocker.",
+    "Methods are selective content sources and do not influence the framework or create a separate label/lifecycle."
+  ],
+  "removed_as_prerequisites": [
+    "Fixing all old profiles",
+    "Supporting all existing record shapes",
+    "Preserving eight required quality fields",
+    "Preserving a human learning-pair lifecycle",
+    "Converting all methods or importing v2 projects"
+  ],
+  "plan": "/home/yucblob/src/fab_sync_v3/docs/Unified_Knowledge_Plan.html",
+  "previous_plan": "history/plan-before-outcome-first-revision.html"
+}

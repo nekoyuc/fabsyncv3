@@ -1,0 +1,70 @@
+{
+  "request": {
+    "created_at": "2026-12-05T20:18:57.525552+00:00",
+    "delivery": [
+      {
+        "attempts": 1,
+        "error": null,
+        "receipt": "{\"id\": \"workshop-event-857\", \"status\": \"recorded\", \"request_id\": \"108ae2ce5b114a72\", \"meaning\": \"Saved Workshop evidence; this receipt is not authorization or proof of execution.\"}",
+        "seq": 857
+      }
+    ],
+    "id": "108ae2ce5b114a72",
+    "kind": "inquiry",
+    "messages": [
+      {
+        "actor": "requester",
+        "at": "2026-12-05T20:18:57.525559+00:00",
+        "files": [],
+        "text": "Please ask McMaster-Carr (sales@mcmaster.com) for the unit price, quantity available, and earliest dispatch for four 24125T23 leveling casters: https://www.mcmaster.com/24125T23/. If they would ship separately, please include the dispatch date for the balance. Ask for a free, non-binding quote; don’t order or hold stock."
+      },
+      {
+        "actor": "workshop",
+        "at": "2026-12-05T21:24:36.412179+00:00",
+        "files": [
+          {
+            "filename": "image.png",
+            "id": "76c781d8a744b936665b1326d9848ff8",
+            "mime": "image/png",
+            "path": "/home/yucblob/src/fabsync_physical_workshop/files/76c781d8a744b936665b1326d9848ff8/image.png",
+            "sha256": "376e201146228c1303a55b1f24b99ed4d0737c593af9189617663d4f40234ce0",
+            "size": 276110,
+            "url": "/api/files/76c781d8a744b936665b1326d9848ff8"
+          }
+        ],
+        "text": "Could you explain why you need me to do this? this information is readily available"
+      }
+    ],
+    "origin": {
+      "project_slug": "controller-rack",
+      "task_id": "ed4ba29519bb4c4b"
+    },
+    "project_slug": "controller-rack",
+    "status": "needs_information",
+    "title": "Quote for four McMaster 24125T23 casters",
+    "updated_at": "2026-12-05T21:24:36.412179+00:00"
+  },
+  "attachment": {
+    "document": "233ed492653b4cc9@1",
+    "sha256": "376e201146228c1303a55b1f24b99ed4d0737c593af9189617663d4f40234ce0"
+  },
+  "observed": {
+    "manufacturer": "McMaster-Carr",
+    "part": "24125T23",
+    "displayed_qty": 4,
+    "displayed_each_usd": "45.83",
+    "displayed_delivery": "Delivers Monday",
+    "mounting_fasteners_included": "Yes"
+  },
+  "assessment": {
+    "merchandise_only_usd": "183.32",
+    "frame_plus_displayed_casters_usd": "1577.74",
+    "limits": "Context-specific cart view; destination, dispatch, landed charges, stock commitment, order and payment not established."
+  },
+  "closeout_reply_receipt": {
+    "attachments": [],
+    "event_id": 858,
+    "request_id": "108ae2ce5b114a72",
+    "status": "needs_information"
+  }
+}

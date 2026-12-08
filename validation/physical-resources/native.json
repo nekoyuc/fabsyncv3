@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "native": true,
+  "synthetic_register": true,
+  "started_at": 1793646935.3690722,
+  "jobs": [
+    {
+      "id": "2a73aa1e6c834e11",
+      "status": "complete",
+      "model": "gpt-6.1-sol",
+      "context_stats": {
+        "sent_chars": 21512,
+        "max_chars": 64000,
+        "contract_version": 3
+      },
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "fabsync_knowledge",
+            "tool_count": 2,
+            "tool_names": [
+              "read_knowledge",
+              "search_knowledge"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_resources",
+            "tool_count": 2,
+            "tool_names": [
+              "read_resource",
+              "search_resources"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_web",
+            "tool_count": 2,
+            "tool_names": [
+              "assignment_status",
+              "open_url"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 4
+      },
+      "runtime_release": {
+        "instance_id": "7d5a4ccfaf774ddd",
+        "at": "2026-11-02T19:15:51.293340+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    }
+  ],
+  "capability_events": [
+    {
+      "server": "fabsync_resources",
+      "tool": "search_resources"
+    },
+    {
+      "server": "fabsync_resources",
+      "tool": "read_resource"
+    },
+    {
+      "server": "fabsync_resources",
+      "tool": "read_resource"
+    }
+  ],
+  "actual_lookup": {
+    "quantity_owned": 1,
+    "availability": "unverified",
+    "configuration_status": "not_currently_verified",
+    "stock_url": "https://stock.invalid/source",
+    "download_policy": "do_not_download",
+    "stock_quantities": null
+  },
+  "client_questions": 0,
+  "register_unchanged": true,
+  "finished_at": 1793646951.5507245
+}

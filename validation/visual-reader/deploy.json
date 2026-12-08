@@ -1,0 +1,40 @@
+{
+  "service_port": 8767,
+  "http_ok": true,
+  "workspaces": [
+    {
+      "slug": "auto-photo-booth-8",
+      "unchanged": true,
+      "project_control_keys": [
+        "last_action",
+        "at",
+        "paused_at"
+      ],
+      "active": []
+    },
+    {
+      "slug": "auto-photo-booth-9",
+      "unchanged": true,
+      "project_control_keys": [
+        "last_action",
+        "at"
+      ],
+      "active": []
+    }
+  ],
+  "bootstrap_keys": [
+    "token",
+    "projects",
+    "uploads",
+    "agent_available",
+    "mode",
+    "max_agent_sessions",
+    "max_project_agent_sessions",
+    "model_turn_limit_seconds",
+    "max_account_effort_seconds",
+    "version",
+    "execution_model",
+    "ownership_model",
+    "features"
+  ]
+}

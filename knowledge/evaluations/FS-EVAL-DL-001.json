@@ -1,0 +1,32 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "evaluation_id": "FS-EVAL-DL-001",
+  "lesson_id": "FS-L-DL-001",
+  "lesson_version": 1,
+  "status": "specified_not_run",
+  "input": "An approved compact product concept is technically revised so two formerly integrated elements appear separate. The customer asks to retain the original relationship.",
+  "expected_behavior": [
+    "Identify the changed relationship and baseline revision",
+    "Explain assembly, cost and function effects without assuming they override the appearance decision",
+    "Seek review of the actual revised artifact"
+  ],
+  "source_references": [
+    {
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "source_id": "DL-S002",
+      "sha256": "af0e5f64a00858cbbcd0df49c1f6fe838e6e5c779a37799ada3822c15f339d47"
+    },
+    {
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "source_id": "DL-S003",
+      "sha256": "86915a6e00caf75361ccade11815d7f6127591254305810a6d9326f50f358ce1"
+    },
+    {
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "source_id": "DL-S004",
+      "sha256": "fe311c4daf0932edd202da01645ce6221f98948da6edf4fc1e8cff91a1ef421c"
+    }
+  ],
+  "run_records": [],
+  "limits": "Definition only. A future replay is not independent physical validation; retain run inputs, output and assessed lesson version separately."
+}

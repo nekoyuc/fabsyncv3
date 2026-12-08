@@ -1,0 +1,29 @@
+{
+  "schema_version": "fabsync-sources-3",
+  "project_id": "132c5d5f-9d78-4533-a8c2-b693771c7a9a",
+  "path_base": "knowledge/",
+  "sources": [
+    {
+      "source_id": "CB-S001",
+      "project_id": "132c5d5f-9d78-4533-a8c2-b693771c7a9a",
+      "category": "prototype_execution_log",
+      "description": "Reported work and shipment in the prototype workflow",
+      "versions": [
+        {
+          "version_id": "8d8b1e46dc99c7f73233ac41b62b682304e447b5a4dfa538f41fcec49dcfcf80",
+          "sha256": "8d8b1e46dc99c7f73233ac41b62b682304e447b5a4dfa538f41fcec49dcfcf80",
+          "byte_size": 22574,
+          "captured_at": "2026-09-18T22:38:02.833884+00:00",
+          "path_at_capture": "logs/batch-20260825-04-chickadee-nesting-box.log",
+          "snapshot_path": "evidence/imports/chickadee-nesting-box/8d8b1e46dc99c7f73233ac41b62b682304e447b5a4dfa538f41fcec49dcfcf80/batch-20260825-04-chickadee-nesting-box.log"
+        }
+      ],
+      "origin": "project",
+      "current_path": "logs/batch-20260825-04-chickadee-nesting-box.log",
+      "latest_observed_sha256": "8d8b1e46dc99c7f73233ac41b62b682304e447b5a4dfa538f41fcec49dcfcf80",
+      "last_checked_at": "2026-09-18T22:38:02.834164+00:00",
+      "availability": "available"
+    }
+  ],
+  "updated_at": "2026-09-18T22:38:02.834168+00:00"
+}

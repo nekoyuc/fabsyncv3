@@ -1,0 +1,364 @@
+{
+  "S03_source_and_pinned_screenshot": [
+    {
+      "path": "../empty-frame-f05b4ecc/saddles/R2-Fixed-Seats-S03.3mf",
+      "bytes": 252242,
+      "sha256": "4d19d625391e130afe3b52f0904aefcf3792d4a37e93c14462afdc64281829a3"
+    },
+    {
+      "path": "../empty-frame-f05b4ecc/Empty-R2-FR01-review.zip",
+      "bytes": 649071,
+      "sha256": "321878b0a5eb04542450c0fac610c002e8d0ce53859efb84a768dd3e0a4147f3"
+    },
+    {
+      "path": "../../../uploads/519f0934d1c44618/v1/image.png",
+      "bytes": 2380754,
+      "sha256": "cc8cbe79303f1a68d08c70458e3240315e6f31524ffacdf3441f171a44b7cec7"
+    }
+  ],
+  "original_manifest": {
+    "path": "../empty-frame-f05b4ecc/manifest.json",
+    "bytes": 10948,
+    "sha256": "f924b45ce9d5af303ab1e6cb1e3501304ede72d23c2ec92db377cb7b8b322162"
+  },
+  "S03_saved_audit": {
+    "process_and_equipment": {
+      "print_settings_id": "0.20mm Standard @BBL H2D",
+      "printer_settings_id": "Bambu Lab H2D 0.4 nozzle",
+      "filament_settings_id": [
+        "Bambu PETG Basic @BBL H2D 0.4 nozzle"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "filament_type": [
+        "PETG"
+      ],
+      "nozzle_diameter": [
+        "0.4",
+        "0.4"
+      ],
+      "filament_diameter": [
+        "1.75"
+      ],
+      "filament_density": [
+        "1.25"
+      ],
+      "layer_height": "0.2",
+      "initial_layer_print_height": "0.2",
+      "wall_generator": "classic",
+      "wall_loops": "4",
+      "enable_support": "0",
+      "brim_type": "no_brim",
+      "enable_prime_tower": "0",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "line_width": "0.42",
+      "initial_layer_line_width": "0.5",
+      "outer_wall_line_width": "0.42",
+      "inner_wall_line_width": "0.45",
+      "top_surface_line_width": "0.42",
+      "sparse_infill_line_width": "0.45",
+      "internal_solid_infill_line_width": "0.42",
+      "support_line_width": "0.42",
+      "different_settings_to_system": [
+        "",
+        "",
+        ""
+      ]
+    },
+    "objects": {
+      "K-shoe-A.stl": {
+        "name": "K-shoe-A.stl",
+        "extruder": "1"
+      },
+      "K-shoe-B.stl": {
+        "name": "K-shoe-B.stl",
+        "extruder": "1"
+      },
+      "K-carrier2.stl": {
+        "name": "K-carrier2.stl",
+        "extruder": "1"
+      },
+      "K-carrier1.stl": {
+        "name": "K-carrier1.stl",
+        "extruder": "1"
+      },
+      "P-carrier1.stl": {
+        "name": "P-carrier1.stl",
+        "extruder": "1"
+      },
+      "hood2.stl": {
+        "name": "hood2.stl",
+        "extruder": "1"
+      },
+      "hood1.stl": {
+        "name": "hood1.stl",
+        "extruder": "1"
+      },
+      "P-shoe-A.stl": {
+        "name": "P-shoe-A.stl",
+        "extruder": "1"
+      },
+      "P-shoe-B.stl": {
+        "name": "P-shoe-B.stl",
+        "extruder": "1"
+      },
+      "hood3.stl": {
+        "name": "hood3.stl",
+        "extruder": "1"
+      },
+      "hood4.stl": {
+        "name": "hood4.stl",
+        "extruder": "1"
+      },
+      "P-carrier2.stl": {
+        "name": "P-carrier2.stl",
+        "extruder": "1"
+      }
+    },
+    "normal_model_parts": 12,
+    "plate_metadata": {
+      "plater_id": "1",
+      "plater_name": "",
+      "locked": "false",
+      "filament_map_mode": "Auto For Flush",
+      "gcode_file": ""
+    },
+    "volume_process_overrides": [],
+    "height_range_process_overrides": [],
+    "delta_from_pre_edit_native_base": {
+      "brim_type": [
+        "auto_brim",
+        "no_brim"
+      ],
+      "curr_bed_type": [
+        "Cool Plate",
+        "Textured PEI Plate"
+      ],
+      "enable_prime_tower": [
+        "1",
+        "0"
+      ],
+      "extruder_nozzle_stats": [
+        [],
+        [
+          "Standard#1",
+          "Standard#1"
+        ]
+      ],
+      "extruder_nozzle_stats_new": [
+        null,
+        [
+          "Standard#1",
+          "Standard#1"
+        ]
+      ],
+      "wall_loops": [
+        "2",
+        "4"
+      ]
+    }
+  },
+  "S04_final_editable": {
+    "path": "R2-Fixed-Seats-S04.3mf",
+    "bytes": 258559,
+    "sha256": "2ab52f037e633567e0fe89d31b9ad7adbbc2971ba2667bfa4727d98a91ad61c6"
+  },
+  "semantic_change_S03_to_S04": {
+    "different_settings_to_system": [
+      [
+        "",
+        "",
+        ""
+      ],
+      [
+        "brim_type;enable_prime_tower;wall_loops;wall_generator;sparse_infill_density;enable_support",
+        "",
+        ""
+      ]
+    ]
+  },
+  "S04_native_readback": {
+    "print_settings_id": "0.20mm Standard @BBL H2D",
+    "printer_settings_id": "Bambu Lab H2D 0.4 nozzle",
+    "filament_settings_id": [
+      "Bambu PETG Basic @BBL H2D 0.4 nozzle"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "filament_type": [
+      "PETG"
+    ],
+    "nozzle_diameter": [
+      "0.4",
+      "0.4"
+    ],
+    "filament_diameter": [
+      "1.75"
+    ],
+    "filament_density": [
+      "1.25"
+    ],
+    "layer_height": "0.2",
+    "initial_layer_print_height": "0.2",
+    "wall_generator": "classic",
+    "wall_loops": "4",
+    "enable_support": "0",
+    "brim_type": "no_brim",
+    "enable_prime_tower": "0",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "grid",
+    "line_width": "0.42",
+    "initial_layer_line_width": "0.5",
+    "outer_wall_line_width": "0.42",
+    "inner_wall_line_width": "0.45",
+    "top_surface_line_width": "0.42",
+    "sparse_infill_line_width": "0.45",
+    "internal_solid_infill_line_width": "0.42",
+    "support_line_width": "0.42",
+    "different_settings_to_system": [
+      "brim_type;enable_prime_tower;wall_loops;wall_generator;sparse_infill_density;enable_support",
+      "",
+      ""
+    ]
+  },
+  "unchanged_members_S03_and_S04": {
+    "3D/3dmodel.model": "1563b5eeed6918db4aaf4794e4e91e647281a19cf31c8181b5e4726c187345bf",
+    "3D/_rels/3dmodel.model.rels": "bc59229ba670f14421d1652f80682375cfdcd81cd5902e7cab354ffd1beb6228",
+    "3D/Objects/object_9.model": "58bc4e5f73fc5ab7c5f400ab7abee17dfa52f7a4403f7631ba30ed06c1e080ad",
+    "3D/Objects/object_12.model": "51ce5389661643f33742035b9140bac608bb112b5889b9ffd6d58ba7441822ad",
+    "3D/Objects/object_10.model": "cfb171e72f0227fbed89dbddd974982f016a1411e0b9ea38e32c79dbc3b9389d",
+    "3D/Objects/object_11.model": "9e61386c1641382e5be63fe7aef08560367c0144baa02b13b78c8e1de386465c",
+    "3D/Objects/object_7.model": "ef0b287dd739872243041e6dc168f771da14b0ca8b4f0d6fa79bdc56ee5d8ac9",
+    "3D/Objects/object_5.model": "e64b3535a91df31539e8b4019790641e794aaf70082eef586ca717927a28691f",
+    "3D/Objects/object_6.model": "3881e3c50b49986ed9231a1e19b1dfd472f381589068bcbaf03038b9806766c9",
+    "3D/Objects/object_8.model": "7d9d6908b56fd9dc9291d9cc0f5b4fca6529622edc29be0f3103bb690824502a",
+    "3D/Objects/object_4.model": "23a1fa2e70a399d59da405c6918e3b2a2de1728beb9dc5cf3166658d3a89fed8",
+    "3D/Objects/object_2.model": "abde80743ecb41992b3fcae049d738ed735b8ca393978cea4693e1aa5c58d7ab",
+    "3D/Objects/object_1.model": "4372fe4780ac9c2399ec0c656a7c550df878c672cf2efff9955ff7d1108977c0",
+    "3D/Objects/object_3.model": "06a75a2d5c43f48e7c7c6ae00981914b9f28589362b0e0c31a6508d23cb43fd2",
+    "Metadata/model_settings.config": "4b83b3430ef7392eea6d832f9c72bdd965054caae4c06366fd79c0c3c2f4a7cd"
+  },
+  "experiment": {
+    "S03_control": {
+      "editable": {
+        "path": "../empty-frame-f05b4ecc/saddles/R2-Fixed-Seats-S03.3mf",
+        "bytes": 252242,
+        "sha256": "4d19d625391e130afe3b52f0904aefcf3792d4a37e93c14462afdc64281829a3"
+      },
+      "archive": {
+        "path": "../empty-frame-f05b4ecc/saddles/work/fresh.gcode.3mf",
+        "bytes": 3778879,
+        "sha256": "21ad4bc730a61e0e9cc873538687415410590ded7fa06247533b4bc9f22d9671"
+      },
+      "native_result": {
+        "path": "../empty-frame-f05b4ecc/saddles/evidence/fresh-result.json",
+        "bytes": 8751,
+        "sha256": "f2acfcc2d2a5636b1e17ad6b1e81e7485a46e92fd93bdca993e40acef5f16c1f"
+      },
+      "gcode_sha256": "2372676d41dcfd1ba7ab70c6702dc4017962b5e0a9de46bce16d639bec97e23b",
+      "slice_seconds": 23763.54296875,
+      "mass_g": 238.06381225585938,
+      "extruded_m": 79.18,
+      "layer_count": 245,
+      "object_count": 12,
+      "cached_objects": 0,
+      "plate_warnings": [],
+      "actual_gcode_config": {
+        "wall_loops": "4",
+        "wall_generator": "classic",
+        "sparse_infill_density": "15%",
+        "enable_support": "0",
+        "brim_type": "no_brim",
+        "enable_prime_tower": "0"
+      }
+    },
+    "diagnostic_two_walls_only": {
+      "editable": {
+        "path": "work/diagnostic-only-two-walls.3mf",
+        "bytes": 258509,
+        "sha256": "6c5b906f5909e5983a2c7926ad9c1455129aaa9ecbb31918b49ee6f946e09613"
+      },
+      "archive": {
+        "path": "work/diagslice/diag.gcode.3mf",
+        "bytes": 3149875,
+        "sha256": "a6790d73efc61b491d8dc0c8766191b39812b89be3727520ac770c7e85b6771f"
+      },
+      "native_result": {
+        "path": "work/diagslice/result.json",
+        "bytes": 8755,
+        "sha256": "7b427bf0561b6995ac73904706d29dea21537c22f2ca8abac3ae49c4046b3df7"
+      },
+      "gcode_sha256": "613a0f5b2ce48e5e902bae6240ba6ded4a627061e8fd7cecbd3675461c629564",
+      "slice_seconds": 19760.755859375,
+      "mass_g": 175.89102172851562,
+      "extruded_m": 58.5,
+      "layer_count": 245,
+      "object_count": 12,
+      "cached_objects": 0,
+      "plate_warnings": [],
+      "actual_gcode_config": {
+        "wall_loops": "2",
+        "wall_generator": "classic",
+        "sparse_infill_density": "15%",
+        "enable_support": "0",
+        "brim_type": "no_brim",
+        "enable_prime_tower": "0"
+      }
+    },
+    "S04_corrected": {
+      "editable": {
+        "path": "R2-Fixed-Seats-S04.3mf",
+        "bytes": 258559,
+        "sha256": "2ab52f037e633567e0fe89d31b9ad7adbbc2971ba2667bfa4727d98a91ad61c6"
+      },
+      "archive": {
+        "path": "work/successor/fresh.gcode.3mf",
+        "bytes": 3779671,
+        "sha256": "453ab845b14289937e0a6f54b9903e5bdc38f662bf22239824554519e2f6338d"
+      },
+      "native_result": {
+        "path": "work/successor/result.json",
+        "bytes": 8747,
+        "sha256": "13a89c931cbd98375a5feb9c0b270dddae9283c47b54c7bf5ff10cb35734c679"
+      },
+      "gcode_sha256": "2cd7457ad3b47d2463d0fb529f59d45d307d7194ae8584c16538b6de66e3caab",
+      "slice_seconds": 23781.80859375,
+      "mass_g": 238.0645751953125,
+      "extruded_m": 79.18,
+      "layer_count": 245,
+      "object_count": 12,
+      "cached_objects": 0,
+      "plate_warnings": [],
+      "actual_gcode_config": {
+        "wall_loops": "4",
+        "wall_generator": "classic",
+        "sparse_infill_density": "15%",
+        "enable_support": "0",
+        "brim_type": "no_brim",
+        "enable_prime_tower": "0"
+      }
+    }
+  },
+  "consequential_checks": [
+    {
+      "path": "evidence/wall-section.json",
+      "bytes": 2652,
+      "sha256": "7d19944a3edf280f9f1d22d0721565e2e3e631acf99d66b273b90544e084119c"
+    },
+    {
+      "path": "evidence/roof-detail.png",
+      "bytes": 15638,
+      "sha256": "02144effed668d28e5181de3e57e17f2857eff82d7722bfce1797807bd988679"
+    },
+    {
+      "path": "evidence/layers.png",
+      "bytes": 27026,
+      "sha256": "df69a883ac15c0360fd58c093f4c01e4c73aea4dc87ff444f8925e2264b8a389"
+    },
+    {
+      "path": "evidence/layer-numbers.txt",
+      "bytes": 625,
+      "sha256": "a2f4746451e7148eccedfd704260e69c7686cbd1ca49809cc9d7777cc8305ae9"
+    }
+  ],
+  "limits": "Saved project and native slice evidence only. No recipient S04 GUI opening or physical use observed. S03 GUI strength settings and application version not supplied."
+}

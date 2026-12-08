@@ -1,0 +1,123 @@
+{
+  "passed": true,
+  "as_of": "2026-11-02T19:17:39.576843+00:00",
+  "backend": {
+    "tests": 476,
+    "passed": true,
+    "skipped": 40
+  },
+  "final_focused_tests": {
+    "tests": 32,
+    "passed": true
+  },
+  "native": {
+    "passed": true,
+    "native": true,
+    "synthetic_register": true,
+    "client_questions": 0,
+    "register_unchanged": true,
+    "jobs": [
+      {
+        "id": "2a73aa1e6c834e11",
+        "status": "complete",
+        "model": "gpt-6.1-sol",
+        "context_stats": {
+          "sent_chars": 21512,
+          "max_chars": 64000,
+          "contract_version": 3
+        },
+        "tool_isolation_diagnostic": {
+          "schema": "v2-mcp-inventory-1",
+          "servers": [
+            {
+              "name": "fabsync_knowledge",
+              "tool_count": 2,
+              "tool_names": [
+                "read_knowledge",
+                "search_knowledge"
+              ],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "fabsync_resources",
+              "tool_count": 2,
+              "tool_names": [
+                "read_resource",
+                "search_resources"
+              ],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "fabsync_web",
+              "tool_count": 2,
+              "tool_names": [
+                "assignment_status",
+                "open_url"
+              ],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "node_repl",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            }
+          ],
+          "has_next_cursor": false,
+          "server_count": 4
+        },
+        "runtime_release": {
+          "instance_id": "7d5a4ccfaf774ddd",
+          "at": "2026-11-02T19:15:51.293340+00:00",
+          "process_exit_confirmed": true,
+          "exit_code": 0,
+          "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+        }
+      }
+    ]
+  },
+  "browser": {
+    "passed": true,
+    "blank_project_access": true,
+    "equipment_stock_external": true,
+    "uncertainty_visible": true,
+    "source_policy_visible": true,
+    "no_retired_knowledge_link": true,
+    "no_external_fetch": true,
+    "desktop_mobile": true,
+    "projects_created": 0,
+    "uncaught_errors": []
+  },
+  "live_browser": {
+    "passed": true,
+    "live": true,
+    "register_available": true,
+    "equipment": 1,
+    "stock_sources": 1,
+    "external_sources": 1,
+    "uncaught_errors": [],
+    "writes": []
+  },
+  "deployment": {
+    "at": "2026-11-02T19:17:04.234428+00:00",
+    "projects": {
+      "auto-photo-booth-8": {
+        "state_unchanged": true,
+        "active_jobs": []
+      },
+      "auto-photo-booth-9": {
+        "state_unchanged": true,
+        "active_jobs": []
+      }
+    },
+    "booth8_pause_preserved": true,
+    "project_execution_changed": false,
+    "service": "fabsync-v3-3a81d8705803.service"
+  },
+  "linked_stock_rows_downloaded": false,
+  "existing_project_state_changed": false,
+  "limitations": [
+    "Resource ownership/source records restored with their prior provenance; current hardware readiness and stock quantities not reverified.",
+    "Linked external sources are references; this change does not add authenticated Google source access, stock reservations, purchasing or physical execution."
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "observations": [
+    {
+      "observation_id": "RC-OBS-001",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The R26 markup response records that R25 page review passed broad communication checks, while the user still could not identify some parts, dimension endpoints, section directions and assembly locations. It also records positive feedback on the locally labeled D-110 support view.",
+      "source_references": [
+        "RC-S06"
+      ],
+      "source_locator": "What the markups establish; Review lesson and issue boundary",
+      "limitations": [
+        "The source is a written markup-response record; this seed did not independently re-review the original PDF pixels.",
+        "No measured comprehension improvement or proof of complete R26 client acceptance is available."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C01"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-002",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The saved September 14 estimate identifies an Accuride 3641/3642 candidate with 0.89-inch side space and 2.09-inch body height, while R26 reserves 0.5-inch side space and a 45-mm body height. Nominal length, travel and interlock function did not resolve that conflict.",
+      "source_references": [
+        "RC-S27",
+        "RC-S28"
+      ],
+      "source_locator": "DIY estimate: Details still affecting a purchase decision; drawer_pages.py: d109",
+      "limitations": [
+        "Candidate dimensions are historical documentary evidence, not a newly verified offer or recommendation.",
+        "The conflict does not prove all interlock products are unsuitable or authorize changing R26."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C08"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-003",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The R26 audit identifies a 38.1-mm structural target versus two nominal 18-mm substrate layers totaling 36 mm before other layers. It separately identifies a 36.2-mm core target. The markup response says displayed decimal precision does not establish production tolerance.",
+      "source_references": [
+        "RC-S09",
+        "RC-S27",
+        "RC-S06"
+      ],
+      "source_locator": "Quantity audit: Structural plywood; F01 stable cores; markup response: display conversion",
+      "limitations": [
+        "No qualified closet layup or physical caliper distribution is present in this seed.",
+        "The documented thickness difference does not establish an adhesive thickness or an approved makeup recipe."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C07"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-004",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The audit shows two 24-inch upright widths leave no kerf or trim within a nominal 48-inch sheet; 25-inch base/crown widths also prevent paired placement. It describes conditional stock-format alternatives and states that area totals are not production nests.",
+      "source_references": [
+        "RC-S09"
+      ],
+      "source_locator": "Quantity audit: Structural plywood: why twelve 4 x 8 sheets are plausible",
+      "limitations": [
+        "The closet audit provides conceptual placements, not a released CAM nest or measured yield.",
+        "The twelve-sheet planning allowance is project-specific and must not become a universal default."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C07"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-005",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The audit reports that a 25-usable-square-foot oak entry covered mainly backs and a small strip, while the material specification called for wider case oak appearance. Its roughly 210-usable-square-foot allowance is explicitly conditional and not a finished exposure map or gross purchase layout.",
+      "source_references": [
+        "RC-S09",
+        "RC-S22"
+      ],
+      "source_locator": "Quantity audit: Oak appearance and veneer/backer coverage gap; D-115 materials",
+      "limitations": [
+        "The 210-square-foot value is a project-specific provisional allowance, not a universal ratio or completed purchasing layout.",
+        "A coverage gap does not authorize a cheaper appearance substitution."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C07"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-006",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The audit identifies five production fronts plus two physical trial fronts, already included in the seven-front quantities. It distinguishes a five-front layout review from five extra fabricated fronts and identifies prototype/coupon material already carried in other allowances.",
+      "source_references": [
+        "RC-S09"
+      ],
+      "source_locator": "Quantity audit: Adhesive, samples and double counting; Walnut fields",
+      "limitations": [
+        "An allocation must not be removed when an actual extra sample or failed-trial remake requires more stock.",
+        "No actual consumption, savings or scrap rate has been measured here."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C07"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-007",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The root README still describes Rev A. Its brief uses C01-C02 for sides, whereas the R26 quantity audit uses C01 for base and C02 for crown. R26 remains design intent, and the documented incomplete user markups do not approve every unmarked sheet.",
+      "source_references": [
+        "RC-S01",
+        "RC-S06",
+        "RC-S09",
+        "RC-S25",
+        "RC-S29"
+      ],
+      "source_locator": "Rev A part groups versus R26 quantity audit; R26 review boundaries",
+      "limitations": [
+        "This library does not authorize moving the closet, approving R26 or releasing production.",
+        "R26 is a dated working basis; check for a superseding authorized issue at reuse."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C03",
+        "RC-C06"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-008",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The inspected shop service sets execution_mode to simulated and physical_measurement to null for fixture inspections. R26 separately lists outstanding product, physical-test, load and installation evidence despite completed digital drawing work.",
+      "source_references": [
+        "RC-S01",
+        "RC-S22",
+        "RC-S31"
+      ],
+      "source_locator": "ShopkeeperService._finish/inspection; R26 D-118",
+      "limitations": [
+        "A null measurement does not invalidate a clearly identified digital check, but cannot supply a required physical reading.",
+        "No real physical inspection adapter or released closet is established by this seed."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [
+        "RC-C09"
+      ],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    },
+    {
+      "observation_id": "RC-OBS-009",
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "observed_by": "assistant: source review",
+      "evidence_basis": "local_documents_or_source_code",
+      "physical_work_performed": false,
+      "finding": "The inspected start_thread appends knowledge/timing.md. Architecture says fabrication.md is a repository reference and no general knowledge retrieval service exists. The timing policy explicitly defers collection of timing observations and learned estimates.",
+      "source_references": [
+        "RC-S30",
+        "RC-S32",
+        "RC-S33"
+      ],
+      "source_locator": "start_thread; architecture inventory/knowledge discussion; timing policy",
+      "limitations": [
+        "This seed registers reference material but does not implement automatic retrieval, physical timing collection or model training.",
+        "Reinspect code after application changes; the current loader behavior is not a permanent system property."
+      ],
+      "independent_physical_trials": 0,
+      "related_case_ids": [],
+      "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/"
+}

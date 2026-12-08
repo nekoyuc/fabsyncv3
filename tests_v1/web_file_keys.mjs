@@ -1,0 +1,85 @@
+// Stable human file keys and direct instruction access, using an isolated local project.
+import {createRequire} from 'node:module';
+import {spawn} from 'node:child_process';
+import {mkdir} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url),{chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright');
+const fixture=spawn('python3',['tests/web_fixture.py'],{env:{...process.env,PYTHONPATH:'src',FABSYNC_FILE_KEYS_FIXTURE:'1'},stdio:['ignore','pipe','inherit']});
+let browser;
+try {
+ const url=await new Promise((resolve,reject)=>{let out='';fixture.stdout.on('data',c=>{out+=c;if(out.includes('\n'))resolve(out.split('\n')[0]);});fixture.on('exit',code=>reject(Error('Fixture exited '+code)));});
+ browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH||'/usr/bin/google-chrome'});
+ const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(10000);
+ await page.goto(url+'/?project=studio-lamp#decisions');
+ const snapshot=async()=>(await page.request.get(url+'/api/projects/studio-lamp')).json();
+ const state=await snapshot(),ref=state.decisions[0].references[0],key=ref.file_key,title=key+' — Saved-result viewing guide';
+ assert.match(key,/^DOC-\d{3,}$/);
+ const card=page.locator('.decision-card').first();
+ await card.getByRole('button',{name:'Open instructions '+title,exact:true}).click();
+ await page.getByRole('dialog',{name:title,exact:true}).waitFor();
+ await page.locator('#modal .document-body').getByRole('heading',{name:'Assembly guide',exact:true}).waitFor();
+ assert.equal(await page.locator('#modal').getByText(title,{exact:true}).count(),1,'Canonical title appears once');
+ const details=page.locator('#modal .context-file-meta');
+ assert.equal(await details.evaluate(el=>el.open),false,'File details start collapsed');
+ assert.equal(await page.locator('#modal').getByText('A saved artifact is not by itself proof that a requirement is met.',{exact:true}).count(),0);
+ await details.getByText('File details',{exact:true}).click();
+ await details.getByText(ref.target,{exact:true}).waitFor();
+ await page.locator('#modal').getByRole('button',{name:'Source',exact:true}).click();
+ assert.equal(await details.evaluate(el=>el.open),true,'File details stay open when changing views');
+ assert.ok((await page.locator('#modal .document-source').innerText()).startsWith('# Assembly guide'),'Source is retained without automatic heading edits');
+ await page.locator('#modal').getByRole('button',{name:'Formatted',exact:true}).click();
+ await details.getByText('File details',{exact:true}).click();
+ await page.getByRole('button',{name:'Close dialog',exact:true}).click();
+ assert.equal(await card.locator('.attention-instructions > .context-references button').count(),0,'Primary instructions are not duplicated as related context');
+ assert.equal(await card.locator('.inline-file-reference').count(),1,'Only the attached registered key becomes a link');
+ await card.locator('.inline-file-reference').click();
+ await page.getByRole('dialog',{name:title,exact:true}).waitFor();
+ await page.getByRole('button',{name:'Close dialog',exact:true}).click();
+ await page.reload();
+ await card.getByRole('button',{name:'Open instructions '+title,exact:true}).waitFor();
+ assert.equal((await snapshot()).decisions[0].references[0].file_key,key);
+ await page.locator('.message-body .inline-file-reference').click();
+ await page.getByRole('dialog',{name:title,exact:true}).waitFor();
+ await page.getByRole('button',{name:'Close dialog',exact:true}).click();
+ // A complete key must not also match a longer sequence with the same prefix.
+ await page.route('**/api/projects/studio-lamp/artifacts',async route=>{
+   const response=await route.fetch(),rows=await response.json(),guide=rows.find(r=>r.path===ref.target);
+   await route.fulfill({response,json:[{...guide,file_key:key+'0',path:'artifacts/different.md',canonical_title:'Different file'},...rows]});
+ });
+ await page.reload();
+ await page.getByRole('button',{name:'Find in workspace',exact:false}).click();
+ await page.locator('#search-input').fill(key);
+ assert.equal(await page.locator('#search-results .search-result').count(),1,'Exact keys exclude longer sequences');
+ await page.locator('#search-results').getByRole('button',{name:new RegExp(title)}).click();
+ await page.getByRole('dialog',{name:title,exact:true}).waitFor();
+ await page.getByRole('button',{name:'Close dialog',exact:true}).click();
+ await page.getByRole('button',{name:'Project files',exact:true}).click();
+ await page.getByLabel('Search files',{exact:true}).fill(key);
+ assert.equal(await page.locator('.project-file-list article').count(),1);
+ await page.locator('.project-file-list').getByRole('button',{name:new RegExp(title)}).click();
+ await page.getByRole('dialog',{name:title,exact:true}).waitFor();
+ await page.getByRole('button',{name:'Close dialog',exact:true}).click();
+ await page.unroute('**/api/projects/studio-lamp/artifacts');
+ await page.getByRole('button',{name:'Your attention',exact:true}).click();
+ await mkdir('/tmp/fabsync-web-qa',{recursive:true});
+ await card.scrollIntoViewIfNeeded();
+ await page.screenshot({path:'/tmp/fabsync-web-qa/file-keys-desktop.png',animations:'disabled'});
+ await page.setViewportSize({width:390,height:844});
+ await card.getByRole('button',{name:'Open instructions '+title,exact:true}).click();
+ await page.getByRole('dialog',{name:title,exact:true}).waitFor();
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'No mobile overflow');
+ await page.screenshot({path:'/tmp/fabsync-web-qa/file-keys-mobile.png',animations:'disabled'});
+ // A concrete file-integrity problem remains visible even with details collapsed.
+ const boot=await (await page.request.get(url+'/api/bootstrap')).json();
+ const saved=await page.request.post(url+'/api/projects/studio-lamp/documents',{headers:{'X-FabSync-Token':boot.token},data:{operation:'note',request_id:'notice-fixture',title:'Saved note with a source issue',body:'# Existing note\nReview the saved source.'}});
+ assert.ok(saved.ok());const note=await saved.json();
+ await page.route(`**/api/projects/studio-lamp/documents/${note.id}?version=1`,async route=>{
+   const response=await route.fetch(),info=await response.json();await route.fulfill({response,json:{...info,intact:false}});
+ });
+ await page.goto(url+`/?project=studio-lamp#document/${note.id}@1`);
+ await page.locator('#modal .file-notice').getByText(/changed outside the app/).waitFor();
+ assert.equal(await page.locator('#modal .context-file-meta').evaluate(e=>e.open),false);
+ assert.ok(await page.locator('#modal .file-notice').isVisible());
+ assert.deepEqual(errors,[]);
+ console.log('File-key and popup browser checks passed: one canonical title, collapsed/persistent file details, unchanged source, specific source warnings, direct instructions, inline keys, exact search, file list and desktop/mobile previews.');
+} finally {if(browser)await browser.close();fixture.kill('SIGINT');}

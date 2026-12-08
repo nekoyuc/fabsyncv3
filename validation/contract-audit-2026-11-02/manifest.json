@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-11-02T19:41:20.488724+00:00",
+  "source_sha256": {
+    "src/fab_sync/web/agents.py": "0b185fcf8361789fd18bbdf31987ffe64d80a38ac1903a5cc01c757d08daac6b",
+    "src/fab_sync/web/outcome_runtime.py": "d841c94a871b7e594f453ce68f898552b25fee14a2d120892ac89814e4187eab",
+    "src/fab_sync/web/requests.py": "b00942c1fa549455b0e3a89773c62e6e120f7b496b167d9923b1426fedf3e1ec",
+    "src/fab_sync/web/coordination.py": "95863fe0f8e4ba0d0a6a7d14e902671857cd3a2ca56c864e0c7ca028bc283eaa",
+    "src/fab_sync/web/v3_actions.py": "8c9575df3114296b9f25d51c00337edc6b454d727d3bc5ead97a009bd3a7082b",
+    "src/fab_sync/web/v3_runtime.py": "075f6c8fbc10cbedad873bf2261e54383e48db66b713397c86ee5692c529e055",
+    "src/fab_sync/web/server.py": "8169575ee0cc8e1ed5f985d9b3f10a76ed91fcac5f5d7a63a8df2e0ae1c4492f",
+    "src/fab_sync/web/static/app.js": "06df37b2b7185f9eeaba693864ff45ec19522af30701370d2d5b86686d4f56f9",
+    "src/fab_sync/web/contracts.py": "2e0920d25dad5a3b0bd49ac2674a349f09eb0bc48384c3a83620269e82014b8f",
+    "src/fab_sync/web/v3_protocol.py": "2e1dcf7945618c543db84c57be8100ef83753cfb2bbab0dd71b916210433a22e"
+  },
+  "live_project_mutations": false,
+  "native_model_calls": 0,
+  "application_code_changed": false,
+  "findings_reproduced": 6,
+  "other_thread_answer_repair_excluded": true
+}

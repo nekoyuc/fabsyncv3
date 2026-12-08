@@ -1,0 +1,163 @@
+{
+  "v3_contract_and_client_paths": {
+    "paths": [
+      "src/fab_sync/web/v3_policy.py",
+      "src/fab_sync/web/v3_protocol.py",
+      "src/fab_sync/web/v3_runtime.py",
+      "src/fab_sync/web/v3_results.py",
+      "src/fab_sync/web/v3_reading.py"
+    ],
+    "lines": 1058
+  },
+  "active_inherited_execution": {
+    "paths": [
+      "src/fab_sync/web/agents.py",
+      "src/fab_sync/web/outcome_runtime.py",
+      "src/fab_sync/web/workspace.py",
+      "src/fab_sync/web/framework.py",
+      "src/fab_sync/web/outcomes.py",
+      "src/fab_sync/web/ownership.py",
+      "src/fab_sync/web/effort.py",
+      "src/fab_sync/web/completion.py",
+      "src/fab_sync/web/communications.py",
+      "src/fab_sync/web/coordination.py",
+      "src/fab_sync/web/coordination_inputs.py",
+      "src/fab_sync/web/delegation.py",
+      "src/fab_sync/web/runtime_wait.py",
+      "src/fab_sync/web/requests.py",
+      "src/fab_sync/web/requirement_amendments.py",
+      "src/fab_sync/web/reviews.py"
+    ],
+    "lines": 6179
+  },
+  "active_information_and_capabilities": {
+    "paths": [
+      "src/fab_sync/web/design.py",
+      "src/fab_sync/web/collections.py",
+      "src/fab_sync/web/documents.py",
+      "src/fab_sync/web/file_keys.py",
+      "src/fab_sync/web/records.py",
+      "src/fab_sync/web/guide.py",
+      "src/fab_sync/web/project_maps.py",
+      "src/fab_sync/web/learning.py",
+      "src/fab_sync/web/method_revisions.py",
+      "src/fab_sync/web/skills.py",
+      "src/fab_sync/web/external.py",
+      "src/fab_sync/web/sketchbook.py",
+      "src/fab_sync/web/isolation.py",
+      "src/fab_sync/web/execution_policy.py",
+      "src/fab_sync/app_server.py",
+      "src/fab_sync/capability_mcp.py",
+      "src/fab_sync/capability_sandbox.py",
+      "src/fab_sync/public_web.py",
+      "src/fab_sync/url_reader.py",
+      "src/fab_sync/isolated_blender.py",
+      "src/fab_sync/blender_scene.py",
+      "src/fab_sync/knowledge_sources.py",
+      "src/fab_sync/project_registry.py"
+    ],
+    "lines": 6227
+  },
+  "disabled_legacy_maintenance": {
+    "paths": [
+      "src/fab_sync/web/administrative_actions.py",
+      "src/fab_sync/web/effort_context.py",
+      "src/fab_sync/web/motion_work_funding.py",
+      "src/fab_sync/web/platform_handoffs.py",
+      "src/fab_sync/web/connector_submission.py"
+    ],
+    "lines": 1193
+  },
+  "alternate_legacy_entry_points": {
+    "paths": [
+      "src/fab_sync/cli.py",
+      "src/fab_sync/__main__.py",
+      "src/fab_sync/fabsync_mcp.py",
+      "src/fab_sync/tools/inventory.py",
+      "src/fab_sync/tools/schedule.py",
+      "src/fab_sync/tools/registry.py",
+      "src/fab_sync/tools/printing.py",
+      "src/fab_sync/tools/purchasing.py",
+      "src/fab_sync/tools/modeling.py",
+      "src/fab_sync/tools/shopkeeper.py",
+      "src/fab_sync/tools/common.py",
+      "src/fab_sync/tools/shipping.py",
+      "src/fab_sync/tools/cnc.py",
+      "src/fab_sync/tools/__init__.py",
+      "src/fab_sync/tools/cost.py",
+      "src/fab_sync/services/inventory.py",
+      "src/fab_sync/services/schedule.py",
+      "src/fab_sync/services/printing.py",
+      "src/fab_sync/services/purchasing.py",
+      "src/fab_sync/services/modeling.py",
+      "src/fab_sync/services/shopkeeper.py",
+      "src/fab_sync/services/common.py",
+      "src/fab_sync/services/shipping.py",
+      "src/fab_sync/services/cnc.py",
+      "src/fab_sync/services/__init__.py",
+      "src/fab_sync/services/cost.py",
+      "src/fab_sync/interactions.py",
+      "src/fab_sync/human_help.py",
+      "src/fab_sync/html_log.py",
+      "src/fab_sync/project_log.py"
+    ],
+    "lines": 2313
+  },
+  "counts": {
+    "fingerprinted_files": 356,
+    "python_sources": 100,
+    "runtime_source_changed": []
+  },
+  "remaining_support": {
+    "paths": [
+      "src/fab_sync/__init__.py",
+      "src/fab_sync/blender_mcp.py",
+      "src/fab_sync/capability_artifacts.py",
+      "src/fab_sync/connector_mcp.py",
+      "src/fab_sync/connector_sender.py",
+      "src/fab_sync/intake_mcp.py",
+      "src/fab_sync/mcp_protocol.py",
+      "src/fab_sync/monitoring.py",
+      "src/fab_sync/previews.py",
+      "src/fab_sync/progress.py",
+      "src/fab_sync/url_extract.py",
+      "src/fab_sync/web/__init__.py",
+      "src/fab_sync/web/__main__.py",
+      "src/fab_sync/web/agent_activity.py",
+      "src/fab_sync/web/context.py",
+      "src/fab_sync/web/coordination_context.py",
+      "src/fab_sync/web/outcome_contract.py",
+      "src/fab_sync/web/project_intake.py",
+      "src/fab_sync/web/server.py",
+      "src/fabsync_v3/__init__.py",
+      "src/fabsync_v3/__main__.py"
+    ],
+    "lines": 2099
+  },
+  "client_static_surface": {
+    "paths": [
+      "src/fab_sync/web/static/app.js",
+      "src/fab_sync/web/static/appearance.css",
+      "src/fab_sync/web/static/attention.js",
+      "src/fab_sync/web/static/coordination.js",
+      "src/fab_sync/web/static/execution.js",
+      "src/fab_sync/web/static/external.js",
+      "src/fab_sync/web/static/framework.js",
+      "src/fab_sync/web/static/icon.svg",
+      "src/fab_sync/web/static/index.html",
+      "src/fab_sync/web/static/learning.js",
+      "src/fab_sync/web/static/markdown.js",
+      "src/fab_sync/web/static/outcomes.css",
+      "src/fab_sync/web/static/outcomes.js",
+      "src/fab_sync/web/static/project_maps.css",
+      "src/fab_sync/web/static/project_maps.js",
+      "src/fab_sync/web/static/requirement_amendments.js",
+      "src/fab_sync/web/static/sketchbook.js",
+      "src/fab_sync/web/static/style.css",
+      "src/fab_sync/web/static/v3.css",
+      "src/fab_sync/web/static/v3.js",
+      "src/fab_sync/web/static/viewer.js"
+    ],
+    "lines": 5440
+  }
+}

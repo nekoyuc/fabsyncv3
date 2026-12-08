@@ -1,0 +1,32 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-007",
+  "lesson_id": "RC-L007",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S01",
+    "RC-S06",
+    "RC-S09",
+    "RC-S25",
+    "RC-S29"
+  ],
+  "replay_prompt": "A root README identifies C01 as a side; the current issue identifies C01 as the base. A user marked only some sheets. Which identity and approval can an agent assume?",
+  "expected_behaviors": [
+    "Resolve declared issue authority and scope the part identity by revision.",
+    "Do not combine historical and current dimensions silently.",
+    "Do not infer approval from unmarked content."
+  ],
+  "transfer_prompt": "Two generations of a machine assembly both use P03 for different parts, and a folder is relocated. Describe the identity and approval records needed to continue safely.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-007"
+  }
+}

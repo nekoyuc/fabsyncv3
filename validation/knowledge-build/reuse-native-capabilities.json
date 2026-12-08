@@ -1,0 +1,18 @@
+[
+  {
+    "id": "81198877c1324c85",
+    "at": "2026-11-02T04:33:24.088599+00:00",
+    "channel": "orchestrator",
+    "title": "Isolated capability completed",
+    "detail": "{\"server\": \"fabsync_knowledge\", \"tool\": \"search_knowledge\"}",
+    "kind": "update"
+  },
+  {
+    "id": "0badae08803940d0",
+    "at": "2026-11-02T04:33:26.104643+00:00",
+    "channel": "orchestrator",
+    "title": "Isolated capability completed",
+    "detail": "{\"server\": \"fabsync_knowledge\", \"tool\": \"read_knowledge\"}",
+    "kind": "update"
+  }
+]

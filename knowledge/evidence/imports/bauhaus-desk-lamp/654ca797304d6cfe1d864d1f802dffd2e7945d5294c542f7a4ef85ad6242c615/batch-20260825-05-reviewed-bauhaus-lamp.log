@@ -1,0 +1,13 @@
+FabSync execution
+Request: Produce a working Bauhaus-style desk lamp that is approximately 18 inches tall with an 8-inch shade, using a warm-white dimmable low-voltage LED light source, and ship it to Resident, 505 Review Loop Lane, Demo City, CA 00000 (fictional shipping address).
+
+Log file: /Users/racarr/src/fab_sync/logs/batch-20260825-05-reviewed-bauhaus-lamp.log
+
+Run artifacts: /Users/racarr/src/fab_sync/artifacts/runs/20260825-221042-263735-produce-a-working-bauhaus-style-desk-lamp-that-i
+
+=== MAKER PLAN — REVISION 1 ===
+
+MAKER PLAN — REVISION 1 result
+Stage status: failed
+
+FabSync failed: FabSync turn did not complete: {'message': '{\n  "type": "error",\n  "error": {\n    "type": "invalid_request_error",\n    "code": "invalid_json_schema",\n    "message": "Invalid schema for response_format \'codex_output_schema\': In context=(), \'additionalProperties\' is required to be supplied and to be false.",\n    "param": "text.format.schema"\n  },\n  "status": 400\n}', 'codexErrorInfo': 'other', 'additionalDetails': None}

@@ -1,0 +1,76 @@
+{
+  "scope": "Read-only current SQLite snapshots of four v2 project workspaces; catalog-field matches omitted, catalog printouts may still appear in activity excerpts. Text absence is not proof of non-use.",
+  "projects": [
+    {
+      "project": "auto-phone-booth-6",
+      "jobs": 423,
+      "matching_strings_excluding_catalog_fields": 4,
+      "hits": [
+        {
+          "skill": "explore-design-options",
+          "path": "activity.609.detail",
+          "excerpt": "inery', 'source_path': '/home/yucblob/src/fab_sync_v2/skills/design-interlocking-joinery/SKILL.md'} {'name': 'explore-design-options', 'source_path': '/home/yucblob/src/fab_sync_v2/skills/explore-design-options/SKILL.md'} {'name': 'fill-3mf-order-data', 'source_path': '/home/yucblob/.codex/skills/fill-3mf-order-data/SKILL.md'} {'name': 'hatch-pet',"
+        },
+        {
+          "skill": "prepare-customer-order",
+          "path": "activity.609.detail",
+          "excerpt": "ect-timelapses', 'source_path': '/home/yucblob/.codex/skills/organize-project-timelapses/SKILL.md'} {'name': 'prepare-customer-order', 'source_path': '/home/yucblob/.codex/skills/prepare-customer-order/SKILL.md'} {'name': 'review-agent', 'source_path': '/home/yucblob/.codex/skills/review-agent/SKILL.md'} available_models {} {} {} {} {} {} {} {} /ho"
+        },
+        {
+          "skill": "explore-design-options",
+          "path": "activity.986.detail",
+          "excerpt": "ry for wood, CNC-routed or milled p /home/yucblob/src/fab_sync_v2/skills/design-interlocking-joinery/SKILL.md explore-design-options Orchestrate broad visual design exploration from a requirements brief by producing 20 distinct ideas with 20 s /home/yucblob/src/fab_sync_v2/skills/explore-design-options/SKILL.md fill-3mf-order-data Analyze Bambu Stu"
+        },
+        {
+          "skill": "prepare-customer-order",
+          "path": "activity.986.detail",
+          "excerpt": "e the originals into those folders, and crea /home/yucblob/.codex/skills/organize-project-timelapses/SKILL.md prepare-customer-order Coordinate customer 3D print orders from source image and model downloads through Hunyuan generation in Chrome /home/yucblob/.codex/skills/prepare-customer-order/SKILL.md review-agent Perform a read-only, defect-first"
+        }
+      ]
+    },
+    {
+      "project": "auto-photo-booth-5",
+      "jobs": 29,
+      "matching_strings_excluding_catalog_fields": 5,
+      "hits": [
+        {
+          "skill": "explore-design-options",
+          "path": "activity.32.detail",
+          "excerpt": "/bin/bash -lc \"sed -n '1,220p' /home/yucblob/src/fab_sync_v2/skills/explore-design-options/SKILL.md\""
+        },
+        {
+          "skill": "explore-design-options",
+          "path": "activity.33.detail",
+          "excerpt": "--- name: explore-design-options description: Orchestrate broad visual design exploration from a requirements brief by producing 20 distinct ideas with 20 separate workers, then assigning three additional independent workers to create a rendered desi"
+        },
+        {
+          "skill": "explore-design-options",
+          "path": "activity.39.detail",
+          "excerpt": "n not required; if needed stop for reviewed registered tool and concrete scenario.'],'skill_selection':'Broad explore-design-options source inspected and not selected; 20/60 native-render workflow would exceed bounded functional feasibility scope. No claim that diagrams satisfy it.'} with (o/'dispatch-intent.json').open('x') as f:json.dump(manifest"
+        },
+        {
+          "skill": "explore-design-options",
+          "path": "activity.464.detail",
+          "excerpt": "iture-shop-drawings', 'create-invoices-and-receipts', 'create-model-preview', 'design-interlocking-joinery', 'explore-design-options', 'fill-3mf-order-data', 'hatch-pet', 'iterate-3d-model-feedback', 'manage-landing-page-evaluations', 'manage-simplified-landing-page-evaluations', 'model-blender-plate-armor', 'organize-project-photos', 'organize-pro"
+        },
+        {
+          "skill": "prepare-customer-order",
+          "path": "activity.464.detail",
+          "excerpt": "ng-page-evaluations', 'model-blender-plate-armor', 'organize-project-photos', 'organize-project-timelapses', 'prepare-customer-order', 'review-agent'] project_documents ['296d866a23b1432c'] chats shape dict IMG-005 {\"kind\": \"artifact\", \"target\": \"artifacts/outcomes/booth-presentation/booth-diagram.png\", \"label\": \"Proposed booth operation diagram\", "
+        }
+      ]
+    },
+    {
+      "project": "auto-photo-booth-7",
+      "jobs": 245,
+      "matching_strings_excluding_catalog_fields": 0,
+      "hits": []
+    },
+    {
+      "project": "example-reading-light",
+      "jobs": 0,
+      "matching_strings_excluding_catalog_fields": 0,
+      "hits": []
+    }
+  ]
+}

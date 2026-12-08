@@ -1,0 +1,22 @@
+test_action_contract_rejects_code_bulk_data_and_invalid_values (test_interactive_reader.InteractiveOptionTests.test_action_contract_rejects_code_bulk_data_and_invalid_values) ... ok
+test_schema_describes_sessions_and_does_not_claim_http_side_effects_impossible (test_interactive_reader.InteractiveOptionTests.test_schema_describes_sessions_and_does_not_claim_http_side_effects_impossible) ... ok
+test_idle_expiry_reclaims_worker_and_browser (test_interactive_reader.InteractiveWorkerTests.test_idle_expiry_reclaims_worker_and_browser) ... ok
+test_old_node_reference_fails_and_current_page_is_returned_for_recovery (test_interactive_reader.InteractiveWorkerTests.test_old_node_reference_fails_and_current_page_is_returned_for_recovery) ... ok
+test_post_search_preserves_form_state_and_anonymous_cookie_across_calls (test_interactive_reader.InteractiveWorkerTests.test_post_search_preserves_form_state_and_anonymous_cookie_across_calls) ... ok
+test_reading_state_is_not_shared_and_nonretention_writes_no_files (test_interactive_reader.InteractiveWorkerTests.test_reading_state_is_not_shared_and_nonretention_writes_no_files) ... ok
+test_tabs_select_and_explicit_close (test_interactive_reader.InteractiveWorkerTests.test_tabs_select_and_explicit_close) ... ok
+test_worker_post_loading_and_embedded_frame_are_observed (test_interactive_reader.InteractiveWorkerTests.test_worker_post_loading_and_embedded_frame_are_observed) ... ok
+test_javascript_rendering_screenshot_and_read_only_network_policy (test_capability_workers.CapabilityWorkerTests.test_javascript_rendering_screenshot_and_read_only_network_policy) ... FAIL
+
+======================================================================
+FAIL: test_javascript_rendering_screenshot_and_read_only_network_policy (test_capability_workers.CapabilityWorkerTests.test_javascript_rendering_screenshot_and_read_only_network_policy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yucblob/src/fab_sync_v3/tests/test_capability_workers.py", line 71, in test_javascript_rendering_screenshot_and_read_only_network_policy
+    self.assertTrue(any('192.168.0.42' in r.get('url','') and 'blocked' in r['reason'] for r in result['blocked_requests']))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 9 tests in 11.556s
+
+FAILED (failures=1)

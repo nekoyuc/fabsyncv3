@@ -1,0 +1,50 @@
+{
+  "plate_sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+  "drawing_sha256": "eaf094e4fd4df2bde9c58d2cc912e4b46a2c7e3783c9a6489d104317f4e90696",
+  "orientation": "Nominal assembled plane at square (3.60 mm) setting; +Z screw head side",
+  "mesh_source": "STLs in model/Mesh-binding.json verified against the exact plate by matched triangles.",
+  "sections": {
+    "A-A": {
+      "y_mm": 1.801,
+      "extents_xz": {
+        "F1": [
+          -6.6,
+          0.0,
+          6.6,
+          3.0
+        ],
+        "F2": [
+          -3.0,
+          2.0,
+          3.0,
+          4.7
+        ],
+        "F4": [
+          -3.0,
+          4.7,
+          19.0,
+          5.7
+        ]
+      }
+    },
+    "B-B": {
+      "y_mm": 13.001,
+      "extents_xz": {
+        "F1": [
+          -6.6,
+          0.0,
+          6.6,
+          3.0
+        ],
+        "F2": [
+          -4.0,
+          2.0,
+          4.0,
+          4.1
+        ]
+      }
+    }
+  },
+  "checks": "Contours closed; extents checked independently against nominal stack, outer rails and dummy bounds.",
+  "limit": "Only printed parts are sliced mesh geometry. Commercial fastener outlines are diagrammatic; measure and check the actual stack at setup."
+}

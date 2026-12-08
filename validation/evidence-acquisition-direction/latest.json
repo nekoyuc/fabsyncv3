@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-11-03T17:59:52.125346+00:00",
+  "coordinator": {
+    "id": "88907e350a154dc4",
+    "status": "complete",
+    "started_at": "2026-11-03T17:52:16.659807+00:00",
+    "turn_started_at": "2026-11-03T17:52:19.008340+00:00",
+    "last_activity": "2026-11-03T17:59:09.954417+00:00",
+    "finished_at": "2026-11-03T17:59:10.503489+00:00",
+    "headline": "Active evidence acquisition replaces passive deferral",
+    "error": null
+  },
+  "new_owner_jobs": [
+    {
+      "id": "19a0032a65a643eb",
+      "outcome_key": "capture-control",
+      "status": "running",
+      "started_at": "2026-11-03T17:59:12.572682+00:00",
+      "turn_started_at": "2026-11-03T17:59:16.353947+00:00"
+    },
+    {
+      "id": "0dbd36eb2d624da7",
+      "outcome_key": "physical-booth",
+      "status": "running",
+      "started_at": "2026-11-03T17:59:12.381670+00:00",
+      "turn_started_at": "2026-11-03T17:59:15.509464+00:00"
+    }
+  ],
+  "pending_requests": [
+    {
+      "id": "bb936b62f9884d7b",
+      "headline": "Available camera weight and mounting facts",
+      "summary": "Could you share any available facts about the existing camera: (1) a weight in grams or existing weight record, stating whether the lead, holder or other parts are included; (2) whether any holder, enclosure, adapter or fasteners are attached but absent from the six saved camera photos; and (3) any existing measurement or close view showing otherwise undocumented rear-component or connector stand-off clearance relative to the PCB? A short description, existing record/photo, partial reply or \u201cnot available\u201d is useful. Please do not disconnect, dismantle, reposition, power or balance the camera for this request; no new capture or measurement procedure is needed. We are researching published mounting dimensions ourselves\u2014you do not need to design or certify the mount.",
+      "request_kind": "observation",
+      "authority_area": null,
+      "request_state": "needs_input"
+    }
+  ]
+}

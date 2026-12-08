@@ -1,0 +1,16 @@
+[
+  [
+    35,
+    "{\"at\": \"2026-11-06T23:47:49.424598+00:00\", \"files\": [{\"filename\": \"IMG_8185.JPG\", \"id\": \"32b4e38bf823dc1e6606d75d2d601d6d\", \"mime\": \"image/jpeg\", \"path\": \"/home/yucblob/src/fabsync_physical_workshop/files/32b4e38bf823dc1e6606d75d2d601d6d/IMG_8185.JPG\", \"sha256\": \"8034d496f256f2495dd8649d0c518d193e07e228280e5214cf693ae0b5963a9e\", \"size\": 6499439, \"url\": \"/api/files/32b4e38bf823dc1e6606d75d2d601d6d\"}], \"kind\": \"workshop_reply\", \"message\": \"parts have been all successfully printed\", \"origin\": {\"project_slug\": \"auto-photo-booth-9\", \"task_id\": \"360ed276057f4a1b\"}, \"project_slug\": \"auto-photo-booth-9\", \"request_id\": \"6ccf0ecf20d740f5\", \"seq\": 35, \"status\": \"needs_information\", \"title\": \"Auto Photo Booth 9 \u2014 print and inspect one 15-piece PETG Basic joint set\"}",
+    1,
+    null,
+    "{\"id\": \"workshop-event-35\", \"task_id\": \"cf630d3b61f14539\", \"status\": \"queued\", \"accepted_at\": \"2026-11-06T23:47:50.698916+00:00\", \"meaning\": \"Saved for scheduler processing; not proof of model execution.\"}"
+  ],
+  [
+    36,
+    "{\"at\": \"2026-11-06T23:48:13.347613+00:00\", \"files\": [], \"kind\": \"workshop_reply\", \"message\": \"parts have been all successfully printed\", \"origin\": {\"project_slug\": \"auto-photo-booth-9\", \"task_id\": \"360ed276057f4a1b\"}, \"project_slug\": \"auto-photo-booth-9\", \"request_id\": \"6ccf0ecf20d740f5\", \"seq\": 36, \"status\": \"completed\", \"title\": \"Auto Photo Booth 9 \u2014 print and inspect one 15-piece PETG Basic joint set\"}",
+    1,
+    null,
+    "{\"id\": \"workshop-event-36\", \"task_id\": \"9e2ad59643b74cb6\", \"status\": \"queued\", \"accepted_at\": \"2026-11-06T23:48:15.925362+00:00\", \"meaning\": \"Saved for scheduler processing; not proof of model execution.\"}"
+  ]
+]

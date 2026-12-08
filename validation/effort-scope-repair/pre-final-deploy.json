@@ -1,0 +1,17 @@
+{
+  "auto-photo-booth-8": {
+    "sha256": "331caa004fa639ae3ba2ab3d34aa16f7701c9a558af8f78f2094ceea51525851",
+    "control": {
+      "last_action": "pause",
+      "at": "2026-11-02T09:07:42.788973+00:00",
+      "paused_at": "2026-11-02T09:09:13.676981+00:00"
+    }
+  },
+  "auto-photo-booth-9": {
+    "sha256": "e255639a36297e310067f17d3c9a1af9ae8986778e06c5e68dce78e534a0b601",
+    "control": {
+      "last_action": "message",
+      "at": "2026-11-02T20:42:38.507007+00:00"
+    }
+  }
+}

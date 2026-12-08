@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "tests": 5,
+  "scope": "Real unnested isolated public-web and Blender worker checks after owner routing changes",
+  "log": "worker-tests.log"
+}

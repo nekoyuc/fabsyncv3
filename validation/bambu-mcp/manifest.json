@@ -1,0 +1,18 @@
+{
+  "editing_engine_repository": "https://github.com/subhashdasyam/bambustudio-mcp",
+  "editing_engine_commit": "13a138a20ec3f449471f23d5d5bab99a0d31306d",
+  "studio_version": "02.08.04.57",
+  "source_sha256": {
+    "src/fab_sync/bambu_tools.py": "fc9a75b4f5f16f22d93b80772cfc28fb3076de12d3a88021d22b312b0a6f1a84",
+    "src/fab_sync/bambu_launcher.py": "272e986d53a0bc714ee35c6a1191be91b2ae782d257b3e698a3e2dc7e38c1084",
+    "src/fab_sync/bambu_mcp.py": "3c5d413e376619c2782d10549206f9b838ec628483b1b95d62bf3549ce9ef556",
+    "src/fab_sync/capability_sandbox.py": "61b167e62ebb864354eae58b4c84483f83e5737e6f16b3cb0afcdec29a6fb9df",
+    "src/fab_sync/web/isolation.py": "c11ed4b584b53dd3868e620089d1c6ec54d9ec017fefcddfe7951532780c4cb8",
+    "src/fab_sync/web/v3_protocol.py": "03c631dba21f750f17ddca0f532e15a857e2604b4353eeb02b2dcbe7b4c157d7",
+    "src/fab_sync/web/agents.py": "d0f7cfd9ebb3d3a4161ba3e20d4b6d0716b1af48cc81130bba8f2445c7e9b0a6",
+    "scripts/setup_bambu.py": "2026c6146458bc3c409d17b59981e59dcd44776b1f816cc819c2b164d78fa381",
+    "scripts/native_bambu_smoke.py": "b21a295a29e36590a7ce002541823211bb9e856cdb96989bf743d31375421087",
+    "tests/test_bambu_mcp.py": "426180660d87c5ce5c69b26f1a1a9adc07c08f37276aef1305019743c1e56696",
+    "runtime/bambustudio-mcp/uv.lock": "4afd971c67279e80890d3986dacdbb9f0a7b8ab53ac102c508a0a0d2b8b28f2c"
+  }
+}

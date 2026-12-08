@@ -1,0 +1,17 @@
+{
+  "production_code_and_inspected_knowledge_unchanged": true,
+  "inspected_paths": 19,
+  "plan_path": "/home/yucblob/src/fab_sync_v3/docs/Unified_Knowledge_Plan.html",
+  "plan_sha256": "7aa0d21bfd0471cad7d91dff63f37fb9ec903c54ee51b7930518889c50bba7b2",
+  "artifacts": [
+    "inventory.json",
+    "findings.json",
+    "method-records.json",
+    "library-integrity.json",
+    "portability-probe.json"
+  ],
+  "limits": "Investigation and proposed work only. Six actual-data review failures and one obsolete test fixture are reported; no corrective production edits have been applied.",
+  "findings": 12,
+  "plan_revision": "Outcome-first framework; physical-content-only human review; legacy data is optional content only.",
+  "design_priorities": "design-priorities.json"
+}

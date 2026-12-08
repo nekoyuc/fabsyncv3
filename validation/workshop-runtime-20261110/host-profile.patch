@@ -1,0 +1,14 @@
+--- before-apparmor-profile
++++ codex-local-userns-1000
+@@ -1,8 +1,8 @@
+-# Local Codex namespace exception. Installed by FabSync's host repair script.
+-# Codex still enforces its configured filesystem and network sandbox.
++# Local Codex namespace exception. Scope: this user's installed Codex binaries.
++# The attachment covers release upgrades; Codex still enforces its filesystem/network sandbox.
+ abi <abi/4.0>,
+ include <tunables/global>
+ 
+-profile codex-local-userns-1000 "/home/yucblob/.codex/packages/standalone/releases/{0.165.0-x86_64-unknown-linux-musl,0.166.0-x86_64-unknown-linux-musl}/bin/codex" flags=(unconfined) {
++profile codex-local-userns-1000 "/home/yucblob/.codex/packages/standalone/releases/*-x86_64-unknown-linux-musl/bin/codex" flags=(unconfined) {
+   userns,
+ }

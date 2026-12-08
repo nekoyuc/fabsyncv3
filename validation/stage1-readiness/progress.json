@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "at": "2026-11-02T00:31:02.704133+00:00",
+  "packages": {
+    "authority_and_recovery": "implemented_and_qualified",
+    "scope_and_effort": "implemented_and_qualified",
+    "actions_and_context": "implemented_and_qualified",
+    "result_versions_and_ui": "implemented_and_qualified",
+    "visual_reading": "implemented_and_qualified",
+    "historical_sources": "implemented_and_qualified",
+    "qualification_and_deployment": "implemented_and_qualified"
+  },
+  "backend": {
+    "total": 443,
+    "passed": 403,
+    "skipped": 40
+  },
+  "real_workers": {
+    "tests": 5,
+    "passed": true,
+    "details": "/tmp/fabsync-readiness-workers.log"
+  },
+  "native": {
+    "passed": true,
+    "fresh_project": true,
+    "initial_outcome_questions": 1,
+    "execution_questions": 0,
+    "visual_reading_verified": true
+  },
+  "browser": {
+    "passed": true,
+    "checks": [
+      "desktop and mobile UI",
+      "exact evidence preview",
+      "feedback retry idempotency after lost response",
+      "feedback respects pause",
+      "Guide reading leaves execution unchanged",
+      "captured image survives source change",
+      "client authority control",
+      "department-free owner creation with no tags",
+      "live service blank startup",
+      "published exact document version opens in viewer",
+      "published native STL opens interactive model viewer",
+      "changed original keeps older published bytes available",
+      "stale result status refreshes without project-state mutation",
+      "stale feedback defaults to comment and rejects acceptance"
+    ],
+    "uncaught_errors": []
+  },
+  "knowledge_validation": "pass",
+  "deployment": {
+    "service": "fabsync-v3-3a81d8705803.service",
+    "url": "http://127.0.0.1:8767",
+    "restarted": true,
+    "projects_before": 0,
+    "projects_after": 0,
+    "v2_still_serving": true,
+    "v2_project_count": 4
+  },
+  "method_investigation": "Separate recommendation and historical inventory; no method promoted and no v2 project imported.",
+  "limits": [
+    "Stage 2 must measure design quality, creativity, coordination and economic outcomes on a real project.",
+    "Billed cost and child usage remain unknown.",
+    "Stage 1 retains the current digital-work capability scope."
+  ]
+}

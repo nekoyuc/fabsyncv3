@@ -1,0 +1,210 @@
+{
+  "provenance": {
+    "captured": "2026-10-31",
+    "source": "Frozen FabSync v3 investigation snapshots; no live project files are bound.",
+    "sha256": {
+      "auto-photo-booth-7.json": "d516d8f1ee14257a2eff53e7081ff58c75849b90537c3ebf239b82c0d138197c",
+      "auto-photo-booth-5.json": "20fe7513a8b27611af2e5eadf79329825bf3da961e067f611323ba6f5f2cb044"
+    }
+  },
+  "conditional_wait": {
+    "project": "auto-photo-booth-7",
+    "historical_task_count": 245,
+    "historical_response_count": 188,
+    "request": {
+      "id": "b34dede1f81a4d43",
+      "headline": "Await remaining Mac account and permission facts",
+      "summary": "At the next substantive operator update, provide the Mac-account absolute path and existing permission evidence, or identify unavailable facts. The folder is reported not yet created; do not create it to answer.",
+      "detail": "Keep ~/Documents/AutoPhotoBooth7 as the selected folder. Report its absolute expansion under the intended Mac capture account and any already available evidence of permission to create/write there. Resolve ~ on the Mac, not Linux.\n\nThe reported Mac-to-ubuntu-codex SSH direction is sufficient for provisional push planning; do not investigate reverse SSH for this request. Receiving-account facts and operational release remain separate prerequisites.\n\nDo not repeat the folder choice or non-creation status, run probes, connect, create folders, poll or resume endpoint work automatically. The external agent must relay substantive evidence through its actual Work pipeline with exact card revision and run provenance.",
+      "status": "pending",
+      "request_revision": 189,
+      "answer": "New operator information received: the user reports that the Mac can initiate SSH to ubuntu-codex and that ~/Documents/AutoPhotoBooth7 has not yet been created. The folder choice is settled. Its absolute expansion under the intended Mac capture account and write access remain unavailable; no independent connection or filesystem test is established. Reverse SSH, the receiving account and remote permissions also remain unknown. Reassess the delivery plan using Mac-initiated transfer as a reversible planning assumption, not verified connectivity. Keep endpoint implementation and testing held pending their remaining prerequisites and separate authorization; do not create folders, connect, poll or resume automatically. Retain the existing operator request for the remaining facts without repeating the folder-choice question. Independent authorized digital work can continue.\n\nExternal management agent submission under the user\u2019s delegated APB7 mandate. Actual AI Twin Work run run-47335e0023ee; model gpt-6.1-sol; judgment guide mode. [Run provenance](artifacts/management/pipeline-runs/monitor-card-5cc6898c9d94cc7ffee04454/provenance.json). These are delegated agent decisions, not invented personal observations or physical test results. Exact card revision: 188.",
+      "answered_at": "2026-10-27T01:53:55.113089+00:00",
+      "options": [],
+      "component": "orchestrator",
+      "action_type": "input"
+    },
+    "last_response": {
+      "id": "6ed99b559b73423d",
+      "at": "2026-10-27T01:53:55.113089+00:00",
+      "answer": "New operator information received: the user reports that the Mac can initiate SSH to ubuntu-codex and that ~/Documents/AutoPhotoBooth7 has not yet been created. The folder choice is settled. Its absolute expansion under the intended Mac capture account and write access remain unavailable; no independent connection or filesystem test is established. Reverse SSH, the receiving account and remote permissions also remain unknown. Reassess the delivery plan using Mac-initiated transfer as a reversible planning assumption, not verified connectivity. Keep endpoint implementation and testing held pending their remaining prerequisites and separate authorization; do not create folders, connect, poll or resume automatically. Retain the existing operator request for the remaining facts without repeating the folder-choice question. Independent authorized digital work can continue.\n\nExternal management agent submission under the user\u2019s delegated APB7 mandate. Actual AI Twin Work run run-47335e0023ee; model gpt-6.1-sol; judgment guide mode. [Run provenance](artifacts/management/pipeline-runs/monitor-card-5cc6898c9d94cc7ffee04454/provenance.json). These are delegated agent decisions, not invented personal observations or physical test results. Exact card revision: 188.",
+      "source": null
+    }
+  },
+  "finished_result": {
+    "project": "auto-photo-booth-5",
+    "client_reported_complete": true,
+    "client_evaluation": "Positive quick overview; detailed result evaluation pending.",
+    "historical_task_count": 29,
+    "deliverables": [
+      {
+        "key": "component-control-feasibility",
+        "title": "Resolve component and control feasibility",
+        "exists": "The component gap register remains saved at `artifacts/outcomes/component-control-feasibility/component-control-gap-register.md`.",
+        "uncertainties": [
+          "No new research, physical inspection, or host testing was performed for this correction.",
+          "Actual component identity, delivery, controls, fit, host compatibility, and physical performance remain unverified."
+        ],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/component-control-feasibility/component-control-gap-register.md",
+            "label": "APB5 component and control feasibility gap register"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/management/reference.json",
+            "label": "FILE-002 \u2014 Reference"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/coordination/round-001/review.md",
+            "label": "DOC-002 \u2014 Coordination review and scope boundaries"
+          }
+        ],
+        "goal_attainment": null
+      },
+      {
+        "key": "minimum-trial-architecture",
+        "title": "Compare viable architectures and define a minimum trial",
+        "exists": "A comparable three-route report, inspected SVG/PNG and minimum capture-to-verified-project trial proposal are saved.",
+        "uncertainties": [
+          "Actual camera variant, delivery, focus and host compatibility.",
+          "Turntable/box suitability and commanded control interfaces.",
+          "Physical light-position search feasibility and preset-specific evaluation.",
+          "Complete installed cost, effort, performance targets and physical authorization."
+        ],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/minimum-trial-architecture/report.md",
+            "label": "Architecture comparison and minimum trial"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/minimum-trial-architecture/architecture.png",
+            "label": "Inspected conceptual diagram"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/minimum-trial-architecture/materials-register.json",
+            "label": "Local material registration for management commitment"
+          }
+        ],
+        "goal_attainment": null
+      },
+      {
+        "key": "working-scope-baseline",
+        "title": "Establish the human-reviewed working scope",
+        "exists": "",
+        "uncertainties": [],
+        "references": [],
+        "goal_attainment": null
+      },
+      {
+        "key": "installed-cost-comparison",
+        "title": "Compare installed cost and effort of the two leading routes",
+        "exists": "The conditional cost comparison, sources, assumptions and calculated subtotals remain saved.",
+        "uncertainties": [
+          "Final link and registered-input validation remain incomplete.",
+          "Full installed costs, route ranking, actual reuse suitability and physical feasibility remain unknown."
+        ],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/installed-cost-comparison/report.md",
+            "label": "DOC-044 \u2014 Conditional installed cost and effort comparison"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/installed-cost-comparison/validation-correction-failure.json",
+            "label": "One-shot validation failure"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/installed-cost-comparison/audit-readiness-current.json",
+            "label": "Fresh point-in-time audit scan"
+          }
+        ],
+        "goal_attainment": null
+      },
+      {
+        "key": "reuse-records-readiness",
+        "title": "Reconcile actual-unit and host identity evidence",
+        "exists": "",
+        "uncertainties": [],
+        "references": [],
+        "goal_attainment": null
+      },
+      {
+        "key": "booth-presentation",
+        "title": "Show how the proposed booth works",
+        "exists": "An annotated PNG/editable SVG, animated GIF, self-contained HTML step-through and linked evidence report are saved.",
+        "uncertainties": [
+          "Physical capture, light search, compatibility, real-media transfer, image quality, useful coverage and cycle time remain unverified.",
+          "HTML navigation/autoplay was not browser-tested.",
+          "No MP4 or portable 3D model was produced."
+        ],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/booth-presentation/booth-diagram.png",
+            "label": "View the annotated booth diagram"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/booth-presentation/walkthrough.gif",
+            "label": "Play the animated walkthrough"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/booth-presentation/report.md",
+            "label": "Read the evidence and inspection report"
+          }
+        ],
+        "goal_attainment": null
+      },
+      {
+        "key": "booth-blender-source-preparation",
+        "title": "Prepare an unexecuted Blender presentation source plan",
+        "exists": "",
+        "uncertainties": [],
+        "references": [],
+        "goal_attainment": null
+      },
+      {
+        "key": "booth-blender-native-export",
+        "title": "Produce the Blender-native booth walkthrough",
+        "exists": "A new editable keyed Blender scene, revision source/object map, inspected overview, matching legend and estimate table, and 32-second native MP4 are saved.",
+        "uncertainties": [
+          "Complete installed cost, conditional reuse, unresolved adders and component-level assembly effort remain unknown.",
+          "Browser/player interaction and seek behavior were not tested.",
+          "Physical hardware, fit, control, light search, capture, transfer and performance remain unverified; R2/R3 selection and conditional overhead remain open."
+        ],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/booth-blender-native-export/blender/8a3558b9f6a8424cbcf26cf12d32a092/apb5-keyed-walkthrough-r1.mp4",
+            "label": "Revised keyed native animation"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/booth-blender-native-export/blender/d8d9b5d87164415280dbc71e6a0547a4/keyed-overview-preview-000019.png",
+            "label": "Inspected keyed overview"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/booth-blender-native-export/keyed-r1/legend-and-estimates.md",
+            "label": "Matching legend and saved estimate table"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/booth-blender-native-export/keyed-r1/report.md",
+            "label": "Revision evidence and limitations"
+          }
+        ],
+        "goal_attainment": null
+      }
+    ]
+  }
+}

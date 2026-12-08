@@ -1,0 +1,12 @@
+--- before-runtime.conf
++++ runtime.conf
+@@ -1,6 +1,5 @@
+-# Pin FabSync to the tested Codex version covered by the host AppArmor profile.
+-# 0.167 cannot initialize its sandbox under the present host policy.
+-# Remove this override after updating the version-specific host profile and probing it.
++# Use Codex's stable user launcher so the updater can rotate release directories.
++# The host Codex AppArmor attachment must cover installed release versions.
+ [Service]
+ ExecStart=
+-ExecStart=/usr/bin/python3 -u -m fabsync_v3 --codex-binary /home/yucblob/.codex/packages/standalone/releases/0.166.0-x86_64-unknown-linux-musl/bin/codex
++ExecStart=/usr/bin/python3 -u -m fabsync_v3 --codex-binary /home/yucblob/.local/bin/codex

@@ -1,0 +1,32 @@
+{
+  "as_of": "2026-11-03T18:59:41.381843+00:00",
+  "request_id": "6a3c5acb13364903",
+  "request_title": "Forward the three prepared manufacturer inquiries",
+  "read_only_investigation": true,
+  "camera_draft": "artifacts/outcomes/capture-control/continuation-v18/manufacturer-inquiry-NOT-SENT.md",
+  "documented_attempts": "artifacts/outcomes/capture-control/continuation-v18/documentation-access-record.json",
+  "official_drawing": "https://www.waveshare.com/img/devkit/accBoard/OV5693-5MP-USB-Camera-B/OV5693-5MP-USB-Camera-B-details-size.jpg",
+  "broker_probe": {
+    "http_status": 200,
+    "mime": "image/jpeg",
+    "bytes": 69063,
+    "sha256": "67716f1d8936e2c3de81587048861b6ba3b1537fcd6a592a9267bfd0a4053d21",
+    "saved_to_disk": false
+  },
+  "reader_probe": {
+    "render": "always",
+    "screenshot": true,
+    "error": "Only HTML and text pages are supported by this reader."
+  },
+  "code_findings": {
+    "standalone_images": "Rejected by MIME check before rendering",
+    "pdfs": "Rejected by dedicated reader; native web extraction is separate",
+    "page_screenshots": "Fixed 1280x900 viewport, fullPage=false",
+    "html_images": "Image elements/alt text not returned by text extractor",
+    "interaction": "No scroll, zoom, click, region capture or PDF-page operation in the agent web schema"
+  },
+  "independent_visual_browser_check": "Unavailable: browser discovery returned no browser. No dimensions claimed independently inspected.",
+  "models_started": 0,
+  "project_state_changes": false,
+  "inquiries_sent": false
+}

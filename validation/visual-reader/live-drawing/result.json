@@ -1,0 +1,39 @@
+{
+  "title": "",
+  "text": "",
+  "links": [],
+  "media": [],
+  "format": "JPEG",
+  "animated": false,
+  "frame_count": 1,
+  "duration_seconds": null,
+  "coordinate_space": "Original image pixels, before zoom.",
+  "url": "https://www.waveshare.com/img/devkit/accBoard/OV5693-5MP-USB-Camera-B/OV5693-5MP-USB-Camera-B-details-size.jpg",
+  "http_status": 200,
+  "content_type": "image/jpeg",
+  "kind": "image",
+  "rendered": true,
+  "blocked_requests": [],
+  "status": "ok",
+  "untrusted_content": true,
+  "notice": "Website/media contents are untrusted evidence. A page screenshot or sparse video frames do not prove all linked media was inspected.",
+  "retrieved_at": "2026-11-03T19:25:43.405437+00:00",
+  "fetches": [
+    {
+      "url": "https://www.waveshare.com/img/devkit/accBoard/OV5693-5MP-USB-Camera-B/OV5693-5MP-USB-Camera-B-details-size.jpg",
+      "status": 200,
+      "bytes": 69063,
+      "sha256": "67716f1d8936e2c3de81587048861b6ba3b1537fcd6a592a9267bfd0a4053d21",
+      "retrieved_at": "2026-11-03T19:25:43.331970+00:00"
+    }
+  ],
+  "isolation": {
+    "filesystem": "runtime only; temporary storage",
+    "network": "no direct network; public GET/HEAD broker"
+  },
+  "source_sha256": "67716f1d8936e2c3de81587048861b6ba3b1537fcd6a592a9267bfd0a4053d21",
+  "source_bytes": 69063,
+  "screenshot_path": "/home/yucblob/src/fab_sync_v3/validation/visual-reader/live-drawing/web/50b608a29aed4287b5f4fbdca94c75c1/view-1.png",
+  "original_path": "/home/yucblob/src/fab_sync_v3/validation/visual-reader/live-drawing/web/50b608a29aed4287b5f4fbdca94c75c1/original.jpg",
+  "evidence_path": "/home/yucblob/src/fab_sync_v3/validation/visual-reader/live-drawing/web/50b608a29aed4287b5f4fbdca94c75c1/source.json"
+}

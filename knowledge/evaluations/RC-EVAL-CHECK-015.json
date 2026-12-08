@@ -1,0 +1,21 @@
+{
+  "lesson_id": "FS-L-RC-015",
+  "status": "specified_not_run",
+  "input": "A sheet contains a cryptic connector code, an undecided drawer payload and an unselected supplier mechanism. All three are labeled manufacturer to verify.",
+  "expected_behavior": [
+    "Separate the three issue types",
+    "Assign a decision owner and timing for the unknown payload",
+    "Preserve actual vendor selection as open"
+  ],
+  "before_result_reference": null,
+  "after_result_reference": null,
+  "transfer_case_reference": null,
+  "evaluation_id": "RC-EVAL-CHECK-015",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "fabsync-closet-seed",
+    "id": "RC-EVAL-015"
+  },
+  "execution_instruction": "Supply only the scenario to the evaluated agent; preserve outputs and answer visibility. Store each result separately under evaluations/runs/ with definition and lesson versions."
+}

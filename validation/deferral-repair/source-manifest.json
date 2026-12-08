@@ -1,0 +1,13 @@
+{
+  "src/fab_sync/web/communications.py": "55d417661efbe6e4250c8a109061d86801d200c20610611554009832d2d36f9c",
+  "src/fab_sync/web/v3_protocol.py": "e434a7f2b5920a8daf703fd2cc8f1ebaad9c1661620f0e5bdea18cebeee6f428",
+  "tests/test_deferral_contract.py": "fe61ea473ff6eb7f47b7c25b67b9a0c6980adffa398e14824c620d9bde0a5360",
+  "tests/test_communication_contract.py": "940384e2cbd269bd64c4a699f3d56ff8775567aef10181e004a5325d5fdd6e94",
+  "tests/test_v3_stage1.py": "7c14315bc619ee1423ac8f72efdc4885cfedf981bf588a42b02e55075fa6ec7b",
+  "tests/test_effort_scope.py": "466b03384593d3c4592f843a8351d747cfe364350045f9bbe917467c368f897d",
+  "tests/test_native_knowledge.py": "b590fdd4d84b669fe791e1f8e4cfeb13f6561ffda169dba733e98fc73c362ed8",
+  "tests/test_physical_resources.py": "bbd3bc3e78965d9ea35b4531b6b69cf2f41caa187e633356c13fb876ad412a0d",
+  "tests/test_effort_policy.py": "23f4094e0b9ff421ce0dc42a6aee64192438620aa1b1016b5453ad579907e071",
+  "scripts/native_reconciliation_smoke.py": "7ec80d6582e01b460dfa13ab8fe7819f858f8024fac16f46e28ab95de24d95c0",
+  "docs/DEFERRAL_CONTRACT_REPAIR.md": "717f7ccebcf63c65a6c07a38f9728d085b80aaf2aad922cd9230249a69213cc3"
+}

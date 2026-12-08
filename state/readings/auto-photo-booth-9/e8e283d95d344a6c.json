@@ -1,0 +1,979 @@
+{
+  "snapshot": {
+    "project": "Auto Photo Booth 9",
+    "slug": "auto-photo-booth-9",
+    "as_of": "2026-12-01T19:07:42.900044+00:00",
+    "project_version": 48142,
+    "project_fingerprint": "7675c45fb8e392f429f22d10e3e0e0e5db09b3bc90eca82a2b3d7deddbc0b7df",
+    "question": "I realized that I don't know what B04 is. Can you prepare a document that labels all the parts (in 3D), identify which are still pending purchase / fabrication, which are finished, which are waiting for design to finish? Sorry, can you please render the parts in 3D instead of describing them in text?",
+    "sources": {
+      "framework": {
+        "id": "framework",
+        "kind": "framework",
+        "target": "current",
+        "label": "Project intent",
+        "record": {
+          "revision": 2,
+          "aligned": true,
+          "purpose": "Reduce manual effort in producing publishing-quality photographs of the client's 3D prints.",
+          "scope": "A freestanding, unanchored photo booth that automatically photographs prints from different angles, adjusts built-in lighting, and uses lightweight collapsible shields against external light. Photos go first to the portable macOS laptop for automated processing and assessment. Inadequate batches trigger supplemental photography; publishing-quality results then transfer to the desktop hosting this app. Reuse purchased camera, lighting and wiring where compatible, and exploit in-house printing, filament and suitable PETG mechanical parts. Product capacity, publishing-quality benchmarks and delivery formats remain to be established from evidence and client outcome/preferences decisions. Proposed limited extension: after explicit client acceptance, permit fabrication preparation and fabrication/assembly of one small supported joint-learning set—two short PETG segments, backer/key, one shared bogie/keepers and suitable simple fixture—and controlled unpowered manual joint-passage observations. Use existing suitable resources only, with no purchases or external commitments. Limit PETG consumption to 0.50kg including at most one local revision. The client is the responsible on-site operator unless another person is identified before operation; that operator must confirm actual printer/material/hardware readiness and a suitable guarded, positively supported bench fixture with clear hand access outside contacts. Keep the guide plane horizontal, retain manual control and use no added ballast or intentional release. Stop for binding, cracking, loosening or inadequate support. This extension does not authorize end-region/drop experiments, dummy-load release, elevated/overhead camera or valuable-product use, motor energizing, powered motion, full-track/booth fabrication, new camera capture/transfer, supplier communication, purchases or social-platform posting. Existing unrelated delegation is unchanged. No physical activity is authorized until this proposal is accepted.",
+          "priorities": "Finish quickly and inexpensively; favor existing equipment, stock and simple maintainable mechanisms. A few hundred dollars including existing purchases is a soft planning preference, not a hard cap or spending authorization."
+        },
+        "reference": null
+      },
+      "goal:G1": {
+        "id": "goal:G1",
+        "kind": "goal",
+        "target": "G1",
+        "label": "Freestanding adjustable-light multi-angle booth",
+        "record": {
+          "id": "G1",
+          "title": "Freestanding adjustable-light multi-angle booth",
+          "outcome": "Photograph the agreed representative prints automatically from different angles using adjustable lighting and lightweight collapsible external-light shields, without anchors.",
+          "validation": "Review design evidence, then actual representative-object trials covering fit, stability, angle coverage, lighting adjustment and shielding. Capacity and test conditions must be established explicitly; renders alone are insufficient.",
+          "requirement_ids": []
+        },
+        "reference": null
+      },
+      "goal:G2": {
+        "id": "goal:G2",
+        "kind": "goal",
+        "target": "G2",
+        "label": "Quality-driven local photography workflow",
+        "record": {
+          "id": "G2",
+          "title": "Quality-driven local photography workflow",
+          "outcome": "Process photographs on macOS, identify inadequate batches, acquire supplemental views, and produce publishing-quality results.",
+          "validation": "Demonstrate real capture-to-processing batches and an inadequate-batch supplemental cycle against agreed technical and visual benchmarks. Separate automated checks from client aesthetic evaluation.",
+          "requirement_ids": []
+        },
+        "reference": null
+      },
+      "goal:G3": {
+        "id": "goal:G3",
+        "kind": "goal",
+        "target": "G3",
+        "label": "Reliable desktop delivery and economical implementation",
+        "record": {
+          "id": "G3",
+          "title": "Reliable desktop delivery and economical implementation",
+          "outcome": "Deliver qualifying results from macOS to the desktop while maximizing suitable existing resources and tracking total project cost.",
+          "validation": "Verify received files and transfer recovery with actual endpoints; reconcile evidenced existing spend and proposed additions, retaining unknown costs explicitly.",
+          "requirement_ids": []
+        },
+        "reference": null
+      },
+      "result:5f6c621c143d4a66": {
+        "id": "result:5f6c621c143d4a66",
+        "kind": "result",
+        "target": "5f6c621c143d4a66",
+        "label": "D-B1 desktop booth concept for whole-design review",
+        "record": {
+          "title": "D-B1 desktop booth concept for whole-design review",
+          "summary": "A close-shielded desktop design following the client's sketch, with automatic azimuth and camera elevation through true overhead. Proposed size990×620×920mm depends on an unverified native-mode optical field. Estimated mass7.6–14.2kg and incremental allowances$284–727 remain assumptions, not measured performance or quotes.",
+          "at": "2026-11-13T23:49:29.239034+00:00",
+          "limitations": [
+            "The proposed size is conditional, not a guaranteed desktop envelope or accepted product capacity.",
+            "Prepared curves, rack/catch manufacture, alignment and retention remain significant unresolved work.",
+            "The indexed catch is not a qualified brake or demonstrated stopping-distance limit.",
+            "Rigid arches and base remain full-size when shields are removed or gathered.",
+            "No purchase, fabrication, printing, device operation or new capture/transfer is authorized."
+          ]
+        },
+        "reference": null
+      },
+      "result:2b5d7ce82e1a4f41": {
+        "id": "result:2b5d7ce82e1a4f41",
+        "kind": "result",
+        "target": "2b5d7ce82e1a4f41",
+        "label": "Desktop booth: few-module pack-down proposal",
+        "record": {
+          "title": "Desktop booth: few-module pack-down proposal",
+          "summary": "Keep the favored desktop arrangement while removing three intact rigid assemblies rather than splitting the running guides. Proposed storage is 1000 × 980 × 390 mm: approximately 33% less allocated volume but 58% greater depth. Four transfers, a soft bundle and a separate temporary supported rest remain significant tradeoffs.",
+          "at": "2026-11-14T07:19:54.040323+00:00",
+          "limitations": [
+            "This is a conditional digital concept, not fabrication or operation approval.",
+            "Storage height decreases, but depth and handling-space requirements increase; actual support availability is unknown.",
+            "Estimated 8.5–16.3 kg and $326–857 incremental cost are assumptions, not measurements or quotes. Including recorded paid spend gives approximately $456–987 before unresolved additions.",
+            "The 550 mm optical distance remains provisional. No new camera setup or capture is requested."
+          ]
+        },
+        "reference": null
+      },
+      "result:c67775bd7d274712": {
+        "id": "result:c67775bd7d274712",
+        "kind": "result",
+        "target": "c67775bd7d274712",
+        "label": "Single-hood proposal with keyed exploded component views",
+        "record": {
+          "title": "Single-hood proposal with keyed exploded component views",
+          "summary": "The 14-page review shows the revised handling sequence, exploded overview and keyed component details. Four rigid transfers become one larger hood transfer; nominal fastening motions reduce from 18 to 12. The cost-reduction preference remains unmet.",
+          "at": "2026-11-14T09:15:15.104110+00:00",
+          "limitations": [
+            "Proposed storage is 1000 × 920 × 700 mm, larger-volume than the previous low stack. One transfer means a larger awkward assembly, not an effortless action.",
+            "Estimated mass is 8.3–15.9 kg. Paid-plus-incremental illustration is approximately $464–1,016 before unresolved additions; these are assumptions, not measurements or quotes.",
+            "The 550 mm optical distance remains conditional. No fabrication, purchase, powered motion, physical packing test or new camera activity is released."
+          ]
+        },
+        "reference": null
+      },
+      "result:9a117dcf7058449b": {
+        "id": "result:9a117dcf7058449b",
+        "kind": "result",
+        "target": "9a117dcf7058449b",
+        "label": "Segmented-print and hybrid-structure feasibility",
+        "record": {
+          "title": "Segmented-print and hybrid-structure feasibility",
+          "summary": "Bed-sized pieces and representative joining concepts are supported digitally. A complete printable booth, qualified hybrid base and cost reduction are not established. R3 remains the baseline while actual hybrid interfaces are investigated.",
+          "at": "2026-11-14T10:57:12.396016+00:00",
+          "limitations": [
+            "Independent challenge was an owner-supervised contribution, not a separate FabSync acceptance task.",
+            "Native slicing was unavailable; no fresh sliced consumption, print-time or support result exists.",
+            "No physical printing, testing or complete-booth qualification occurred.",
+            "Publication does not establish client acceptance or authorize fabrication."
+          ]
+        },
+        "reference": null
+      },
+      "result:1709b6430c3e4ef3": {
+        "id": "result:1709b6430c3e4ef3",
+        "kind": "result",
+        "target": "1709b6430c3e4ef3",
+        "label": "Provisional stationary wheel and loose-cap observation",
+        "record": {
+          "title": "Provisional stationary wheel and loose-cap observation",
+          "summary": "Workshop reports a seated bearing flat with the rim and aligned cap openings; retained photographs corroborate stationary placement. This is not running-idler qualification.",
+          "at": "2026-11-17T05:34:39.488567+00:00",
+          "limitations": [
+            "Subsequent owner integration timed out without a saved result.",
+            "Actual material consumption and dimensional clearances remain unknown.",
+            "No whole-booth attainment or additional physical authority is established."
+          ]
+        },
+        "reference": null
+      },
+      "result:96cec52d7b814a2a": {
+        "id": "result:96cec52d7b814a2a",
+        "kind": "result",
+        "target": "96cec52d7b814a2a",
+        "label": "Photo Booth 9: editable whole-booth digital build",
+        "record": {
+          "title": "Photo Booth 9: editable whole-booth digital build",
+          "summary": "The editable scene shows one owned camera in two configurations: attended fixed SIDE and direct TOP first, then a proposed automatic elevation guide and indexed platter. The R2 upright is shared between them. The fixed build is the practical first milestone; the modeled automatic configuration is estimated at roughly $702–1,158 cumulatively, including the documented paid subset, before unpriced items. The proposed next step is one unloaded R2 side, not the full frame or drive.",
+          "at": "2026-11-29T07:49:32.910170+00:00",
+          "limitations": [
+            "Digital design milestone only. Nominal and sampled clearances do not prove physical fit, safe operation or continuous collision clearance.",
+            "Cost estimates are planning allowances, not delivered prices or spending authority."
+          ]
+        },
+        "reference": null
+      },
+      "outcome:physical-booth": {
+        "id": "outcome:physical-booth",
+        "kind": "outcome",
+        "target": "physical-booth",
+        "label": "Freestanding booth hardware",
+        "record": {
+          "key": "physical-booth",
+          "title": "Freestanding booth hardware",
+          "purpose": "Resolve the mechanical, optical and resource tradeoffs without assuming purchased-part specifications or print sizes.",
+          "success_criteria": "Source-backed comparative feasibility and a coherent design direction covering multi-angle access, adjustable-light placement, collapsible shielding, unanchored stability, fabrication resources, cost and measurable physical test needs. Assumptions and unverified performance remain explicit.",
+          "goal_ids": [],
+          "requirement_ids": [],
+          "status": "active",
+          "exists": "A source-linked recommendation for one cut yard of Phifer 7500R R55 Midnight, alongside the retained FR03 handoff and fastener contingency.",
+          "changed": "Phifer is the preferred screen material on the strength of its exact-variant transmission data. Cotton Passion Black remains a lower-cost alternative, not a verified optical equivalent or a confirmed current delivery.",
+          "uncertainties": [
+            "R55 destination freight and arrival are unquoted.",
+            "Actual clean usable dimensions, inward glare, overlap leakage and installed handling remain unverified."
+          ],
+          "next_step": "Review the H02 pre-start check, completed plates and actual PETG use on b64fe644c08c43f4. If H02 settings or first-layer brim contact differ, keep it stopped and compare the effective settings with the checked package before changing anything. Verify the 42 compatible free sets, B04 receipt and fit, and four measured wing pins on their existing routes. A print receipt alone does not clear fit-up or either later header run.",
+          "goal_attainment": "progress",
+          "workflow": {
+            "revision": 4,
+            "activities": [
+              {
+                "key": "r2-stage1-handoff",
+                "title": "Prepare and verify the local Stage 1 handoff",
+                "status": "complete",
+                "depends_on": [],
+                "waiting_for": "",
+                "references": [
+                  {
+                    "kind": "artifact",
+                    "target": "artifacts/outcomes/physical-booth/r2-stage1-handoff-05f4302f/Stage-1-Workshop-handoff.md",
+                    "label": "Saved handoff with verified identities"
+                  }
+                ]
+              },
+              {
+                "key": "r2-fastener-contingency",
+                "title": "Reconcile fastener allocations and identify a zero-spend fallback",
+                "status": "complete",
+                "depends_on": [],
+                "waiting_for": "",
+                "references": [
+                  {
+                    "kind": "artifact",
+                    "target": "artifacts/outcomes/physical-booth/r2-fastener-contingency-493c62c6/Disposition.md",
+                    "label": "Saved reconciliation"
+                  }
+                ]
+              },
+              {
+                "key": "r2-empty-frame-fabrication-release",
+                "title": "Review Stage 1 fabrication readiness",
+                "status": "blocked",
+                "depends_on": [
+                  "r2-stage1-handoff"
+                ],
+                "waiting_for": "Receiving evidence for 42 compatible, unallocated M5 × 0.8 × 16 fully threaded socket-head screws, excluding installed hardware. S04 and the nut/washer stock report have been accepted.",
+                "references": [
+                  {
+                    "kind": "artifact",
+                    "target": "artifacts/coordination/r2-nut-washer-return-88bf5d1d/assessment.json",
+                    "label": "Accepted stock report and remaining screw gate"
+                  }
+                ]
+              },
+              {
+                "key": "r2-screen-material-comparison",
+                "title": "Compare exact one-yard screen materials",
+                "status": "complete",
+                "depends_on": [],
+                "waiting_for": "",
+                "references": [
+                  {
+                    "kind": "artifact",
+                    "target": "artifacts/outcomes/physical-booth/screen-material-choice-0b6f1098/Recommendation.md",
+                    "label": "Retained material comparison and Phifer fallback evidence"
+                  }
+                ]
+              },
+              {
+                "key": "fixed-side-backdrop-alternative",
+                "title": "Check a reversible one-yard SIDE backdrop",
+                "status": "complete",
+                "depends_on": [],
+                "waiting_for": "",
+                "references": [
+                  {
+                    "kind": "artifact",
+                    "target": "artifacts/outcomes/physical-booth/side-backdrop-bc204b60/Decision.md",
+                    "label": "Completed layout and readiness-gap assessment"
+                  }
+                ]
+              },
+              {
+                "key": "r2-screen-full-cut-procurement",
+                "title": "Review exact full-cut availability and delivered terms",
+                "status": "blocked",
+                "depends_on": [
+                  "r2-screen-material-comparison"
+                ],
+                "waiting_for": "Current availability, delivered total and destination delivery estimate for the exact Amazon Black one-yard precut before a separate procurement decision. Retain Phifer as fallback without repeating its quote.",
+                "references": [
+                  {
+                    "kind": "artifact",
+                    "target": "artifacts/coordination/screen-variant-return-39d467e4/receipt.json",
+                    "label": "Exact selected Black one-yard variant; historical commercial evidence only"
+                  },
+                  {
+                    "kind": "artifact",
+                    "target": "artifacts/outcomes/physical-booth/side-backdrop-bc204b60/Decision.md",
+                    "label": "Conditional dual-use arrangement and pre-cut checks"
+                  }
+                ]
+              }
+            ],
+            "independent_work": "The backdrop assessment is complete. Its unresolved support and foreground checks affect SIDE setup only; Stage 1 screw receiving, wing pins and B04 remain separate.",
+            "job_id": "bc204b60fb2b4113",
+            "at": "2026-12-01T06:52:10.687940+00:00"
+          }
+        },
+        "reference": null
+      },
+      "outcome:capture-control": {
+        "id": "outcome:capture-control",
+        "kind": "outcome",
+        "target": "capture-control",
+        "label": "Automatic capture and supplemental acquisition",
+        "record": {
+          "key": "capture-control",
+          "title": "Automatic capture and supplemental acquisition",
+          "purpose": "Own camera, lighting and angle-control feasibility plus macOS operator coordination as one coherent acquisition result.",
+          "success_criteria": "Saved acquisition manifest and adapter contract, bounded supplemental-capture behavior demonstrated offline, equipment compatibility evidence where available, and a precise operator/hardware validation path with unknowns preserved.",
+          "goal_ids": [],
+          "requirement_ids": [],
+          "status": "deferred",
+          "exists": "A local review-only tool, a usage note, one annotated retained example, and reproducible checks.",
+          "changed": "Added an optional manual diagnostic. Accepted processing, recapture, attempt accounting, and fixed SIDE readiness gates are unchanged.",
+          "uncertainties": [
+            "The example verifies the annotation and pixel readout only; it does not establish sensor clipping, image acceptance, or readiness for the first SIDE session."
+          ],
+          "next_step": "Use artifacts/outcomes/capture-control/r2-framing-handoff-f864a05c/Framing-interface-v1.md for the R2 layout. Resume fixed-side integration when Physical Booth returns passing B04 empty-fixture and supported host-disconnected fit evidence on b04-fit-for-fixed-side. Revisit sightlines only if the selected body-mounted backdrop changes the geometry. Keep camera support, lead, lighting, privacy, native-mode and attempt-ledger checks; assess actual coverage, crop and focus in the first eligible integrated SIDE capture.",
+          "goal_attainment": "progress"
+        },
+        "reference": null
+      },
+      "outcome:engineering-presentation": {
+        "id": "outcome:engineering-presentation",
+        "kind": "outcome",
+        "target": "engineering-presentation",
+        "label": "Current-design engineering presentation",
+        "record": {
+          "key": "engineering-presentation",
+          "title": "Current-design engineering presentation",
+          "purpose": "Deliver the client's requested integrated engineering explanation without changing the underlying design or physical authority.",
+          "success_criteria": "Approximately10–12 technically referenced slides explaining goals, intended operating sequence, architecture and major tradeoffs with emphasis on mechanical construction and electronic integration; clear labeled3D assembly and exploded/cutaway views plus power/control block diagram; dated evidence classifications and unresolved items; editable PPTX, matching PDF, editable diagram/render sources, reproducible source index and readable delivery package. Existing-owner consultation and independent technical review findings are integrated; actual exports are visually inspected.",
+          "goal_ids": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "requirement_ids": [],
+          "status": "deferred",
+          "exists": "",
+          "changed": "",
+          "uncertainties": [],
+          "next_step": "Administratively superseded initial dispatch record, retained as history without claiming goal attainment. It never acquired an executing owner, session, production account or deck files. Do not dispatch it or change its stable requirement_ids. The same Engineering presentation owner now delivers the unchanged result through engineering-presentation-bound, which links accepted requirement e67b703b8f898afb at creation. Reconsider this historical record only if the replacement arrangement needs a consequential correction; do not create parallel production."
+        },
+        "reference": null
+      },
+      "outcome:engineering-presentation-bound": {
+        "id": "outcome:engineering-presentation-bound",
+        "kind": "outcome",
+        "target": "engineering-presentation-bound",
+        "label": "Current-design engineering presentation",
+        "record": {
+          "key": "engineering-presentation-bound",
+          "title": "Current-design engineering presentation",
+          "purpose": "Deliver the client's requested integrated engineering explanation without changing the underlying design or physical authority.",
+          "success_criteria": "Approximately10–12 technically referenced slides explaining goals, intended operating sequence, architecture and major tradeoffs with emphasis on mechanical construction and electronic integration; clear labeled3D assembly and exploded/cutaway views plus power/control block diagram; dated evidence classifications and unresolved items; editable PPTX, matching PDF, editable diagram/render sources, reproducible source index and readable delivery package. Existing-owner consultation and independent technical review findings are integrated; actual exports are visually inspected.",
+          "goal_ids": [
+            "G1",
+            "G2",
+            "G3"
+          ],
+          "requirement_ids": [
+            "e67b703b8f898afb"
+          ],
+          "status": "complete",
+          "exists": "Complete 12-slide presentation and supporting package under artifacts/outcomes/engineering-presentation-bound/snapshot-20261107/.",
+          "changed": "Produced editable PPTX and matching PDF; reused both accepted consultations and achieved delivery evidence without replaying investigations. Integrated all six independent findings. Inspected all twelve exported pages and rechecked affected pages. Verified native structure, fonts, source identities, text correspondence and archive integrity.",
+          "uncertainties": [
+            "Documentation does not establish physical fit, strength, stability, installed electrical operation, photographic quality or whole-booth completion.",
+            "Interactive Microsoft PowerPoint/Keynote rendering was not tested; native PPTX structure and LibreOffice-exported PDF pages were inspected."
+          ],
+          "next_step": "Orchestrator assesses the exact final package against accepted requirement e67b703b8f898afb before client delivery. Client acceptance remains separate; physical testing does not gate this documentation.",
+          "goal_attainment": "achieved"
+        },
+        "reference": null
+      },
+      "outcome:image-delivery": {
+        "id": "outcome:image-delivery",
+        "kind": "outcome",
+        "target": "image-delivery",
+        "label": "Publishing-quality processing and desktop delivery",
+        "record": {
+          "key": "image-delivery",
+          "title": "Publishing-quality processing and desktop delivery",
+          "purpose": "Keep processing, batch assessment and reliable delivery under the owner responsible for usable output photographs.",
+          "success_criteria": "Reproducible offline evidence for preserved originals, separate derivatives, explicit quality/coverage outcomes, bounded supplemental requests, and integrity-checked retryable desktop delivery; live and aesthetic verification limits are stated.",
+          "goal_ids": [],
+          "requirement_ids": [],
+          "status": "complete",
+          "exists": "The accepted offline result is preserved. The authorized synthetic endpoint trial now has a separate bounded technical acceptance covering all eight case observations.",
+          "changed": "Matched nine sender batches to receiver inventory changes, reconciled 48 reported events plus the earlier preparation record, interpreted all nine intentional exit-2 outcomes, and independently hashed retained case files. Three completed bundles remain intact; sacrificial corruption and unlisted staging remain preserved. Complete-case accounting is 6155 payload bytes plus a 767-byte descriptor.",
+          "uncertainties": [
+            "Mac pre/post preservation and the SFTP/authentication mechanism are operator-reported and corroborated by receiver evidence, not independently audited on the Mac or network.",
+            "Mid-file resume, real network disconnects, power-loss durability, hostile concurrency and throughput remain unverified.",
+            "Automatic operator activation is not established; this completed contribution used manual activation.",
+            "Real photographs, publishing quality, production readiness and client aesthetics remain unverified; bounded trial acceptance does not establish full G2/G3 attainment."
+          ],
+          "next_step": "Orchestrator reviews and may publish this exact bounded technical result with its provenance limits. Retain all evidence and false historical helper flags; do not repeat cases or clean sacrificial artifacts. Later real-photo evaluation remains separate and reuses the existing benchmark.",
+          "goal_attainment": "achieved"
+        },
+        "reference": null
+      },
+      "requirement:e67b703b8f898afb": {
+        "id": "requirement:e67b703b8f898afb",
+        "kind": "requirement",
+        "target": "e67b703b8f898afb",
+        "label": "Provide an engineering presentation documenting Photo Booth9’s current design from a dated snapshot of project evidence, with one owner accountable fo",
+        "record": {
+          "id": "e67b703b8f898afb",
+          "text": "Provide an engineering presentation documenting Photo Booth9’s current design from a dated snapshot of project evidence, with one owner accountable for the complete presentation, consultation with relevant existing owners and an independent technical review. Target approximately10–12 slides explaining goals, operating sequence, architecture and major design tradeoffs, emphasizing mechanical construction and electronic integration. Include a clear labeled3D assembly view, an exploded or cutaway view and a power/control block diagram. Distinguish verified results, design intent, assumptions and unresolved items; identify proposed engineering changes separately. Deliver an editable deck, PDF and source files for diagrams and renders, with technical references in notes or an appendix.",
+          "verification": "Review the delivered editable deck, matching PDF and diagram/render sources. Inspect actual exported slides for the requested content, legible labeled views and block diagram, approximate slide count, dated source traceability and evidence classifications. Check the existing-owner consultation records and independent technical review, including disposition of consequential findings. Documentation verification does not establish physical booth performance or authorize engineering changes or operation.",
+          "status": "accepted",
+          "content_revision": 2
+        },
+        "reference": {
+          "kind": "requirement",
+          "target": "e67b703b8f898afb",
+          "label": "Provide an engineering presentation documenting Photo Booth9’s current design from a dated snapshot of project evidence, with one owner accountable fo"
+        }
+      },
+      "decision:482ecb69800542ef": {
+        "id": "decision:482ecb69800542ef",
+        "kind": "decision",
+        "target": "482ecb69800542ef",
+        "label": "Workshop-agent route—not more spool photos",
+        "record": {
+          "id": "482ecb69800542ef",
+          "headline": "Workshop-agent route—not more spool photos",
+          "summary": "Please connect or identify the workshop agent’s inbox, interface or handoff path so I can route the prepared readiness job.",
+          "detail": "You are right about ownership. Photos are optional evidence, not a prerequisite for all progress; material identification and current print readiness belong with the workshop. We already have the geometry and provisional non-HF slices. Published nominal capacity also supports stock planning: Bambu’s PETG Basic specification lists1kg net per roll, although that does not identify this Gray formulation or measure a partly used roll. [Manufacturer specification](https://store.bblcdn.com/s1/default/cb94589bf7994fdcbfa833badefae9cd/Bambu_PETG_Basic_Technical_Data_Sheet.pdf).\n\nI checked the resource register, external-owner records and available tools. They expose the H2D and inventory, but no callable workshop-agent route. This is not evidence that the agent does not exist. If you mean the physical-booth outcome owner, its current interface is digital CAD/slicing, not demonstrated workshop control.\n\nThe readiness job is prepared at artifacts/coordination/workshop-readiness-job-v1.md, but has not been transmitted. Please provide/connect the actual agent inbox/interface/handoff path, or point to its existing routing record. No more spool photographs, drying history, nozzle/plate answers, execution-plan approval or funding approval are requested.",
+          "status": "answered",
+          "answer": "The workshop is now running at http://127.0.0.1:8778. FabSync v3 has been restarted with the approved workshop MCP for the orchestrator and all outcome owners. Use workshop.send_message for the prepared readiness inquiry, with a readable title and requested results; attach the existing workshop-readiness-job-v1.md and only needed supporting project files through attachment_paths. Use list_capabilities if needed. Text/image/video replies return automatically through ordinary project intake and retain the originating task. The client has clarified the operating model: FabSync owners/orchestrator have full authority to send requests, and the workshop human or agent representative has full authority to execute or reject them. There is no additional approval step to route this request. Keep this handoff to the prepared readiness inquiry; preserve its provisional-file limits and do not repeat completed geometry/slicing or request more client spool photographs. The workshop operator handles the physical observations."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "482ecb69800542ef",
+          "label": "Workshop-agent route—not more spool photos"
+        }
+      },
+      "decision:ca42f5928ef9453b": {
+        "id": "decision:ca42f5928ef9453b",
+        "kind": "decision",
+        "target": "ca42f5928ef9453b",
+        "label": "Camera setup and two named-product records",
+        "record": {
+          "id": "ca42f5928ef9453b",
+          "headline": "Camera setup and two named-product records",
+          "summary": "Please supply available existing facts or records; unknown/unavailable is a useful answer. (1) Without connecting, powering, installing or changing anything: is the Waveshare camera already connected to the Mac, through which existing cable/adapter; has the Adafruit order arrived; and is a candidate 12V supply label available showing voltage, current, polarity and connector? (2) For camera mounting: any readable manufacturer drawing or existing unpowered measurement record showing hole centres/diameters and datum, front/rear/connector clearances and cable service needs; bare camera/harness mass and documented support/fastener restrictions if already known. The six existing photographs are retained—do not resend them. (3) For provisional planning candidates Blue Orange Botanical Wall Art, Didiga ID a4f397da-a3db-4e51-8e9c-ed66bc1f9492, and Cool Kid, ID 57448335-2135-4887-92b6-8d5f9a4eed8b: can you point to existing product/model/slicer or specimen records identifying the exact variant, print scale, W/D/H axis order and any included base/support? Include specimen mass/contact information only if already recorded. If those variants are unavailable, say so. We found published numbers, but their axis order and actual print applicability remain unknown; no broad catalog measurement exercise is requested. No camera trials, wiring, electrical measurements, disassembly, new fabrication or hardware changes are requested. These current-state/private-record facts are absent from the inspected project evidence.",
+          "detail": "",
+          "status": "answered",
+          "answer": "(1) Please coordinate with the Mac operator on this. The Adafruit products have not arrived, I will notify you when they arrive. See attached photos of charger heads. (2) Re:camera attachment, please try internet search to find information. (3) I don't know why you need anymore information besides the website's product pages. The pages have sizes and images of final products, they are the best final examples of what will be put into the photo booth for photo taking."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "ca42f5928ef9453b",
+          "label": "Camera setup and two named-product records"
+        }
+      },
+      "decision:aeed566d47724438": {
+        "id": "decision:aeed566d47724438",
+        "kind": "decision",
+        "target": "aeed566d47724438",
+        "label": "First-stage files ready—remaining setup and record facts",
+        "record": {
+          "id": "aeed566d47724438",
+          "headline": "First-stage files ready—remaining setup and record facts",
+          "summary": "The seven-part digital handoff is ready for review. Please provide current setup facts and compare only the named hardware needs; do not print these provisional files yet.",
+          "detail": "Your bounded-stage authorization remains recorded. The existing proposal still needs its Framework-panel approval record; if that control is unavailable or fails, report the obstacle rather than repeat authorization. The linked handoff and manifest now provide the exact first-stage selection and fixture interfaces. Please report current H2D nozzle configuration, usable PETG readiness through the live canonical source, and available supported bench/fixture context. Compare the manifest's H01–H07 needs with existing supplies, especially four 625 bearings, eight inner-ring sleeves and four keeper standoffs; name missing or unknown item IDs. Do not recount the whole screw kit or design a new fixture. Actual fit, free rotation and friction remain later learning observations, not certifications requested now. No purchases or substitutions are authorized. We will prepare a matching slice and cumulative material tally after the applicable facts exist. Do not print, assemble or traverse yet; the 500g total includes supports, purge, waste and at most one local revision—not a guaranteed second set. All motors, ballast, releases, drop tests and broader fabrication remain excluded.",
+          "status": "answered",
+          "answer": "Approved framework revision 2."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "aeed566d47724438",
+          "label": "First-stage files ready—remaining setup and record facts"
+        }
+      },
+      "decision:ebbff378489c4bfc": {
+        "id": "decision:ebbff378489c4bfc",
+        "kind": "decision",
+        "target": "ebbff378489c4bfc",
+        "label": "Add a perpendicular scale to the existing setup",
+        "record": {
+          "id": "ebbff378489c4bfc",
+          "headline": "Add a perpendicular scale to the existing setup",
+          "summary": "Leave the camera where it is. If you have another marked scale handy, tape it across the first at a right angle near the center of the view. A flat reference of known width and height also works. If neither is available, just let us know.",
+          "detail": "Was the roughly 550 mm measured from the front of the lens or from the camera body? No need to remeasure. Please confirm that the camera and reference are steady, the view contains nothing private, and the setup can stay in place for the Mac operator. You don't need to take a photo.",
+          "status": "answered",
+          "answer": "As I have said, a measure has been taped in front of the visible view of the camera. The measure crosses the view from left to right. You can use the measure's ruler marks to measure any distance in the camera view. The 550mm was measured from the front lens of the camera, not from the main board of the camera. View contains nothing private, setup will stay in place for the mac operator."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "ebbff378489c4bfc",
+          "label": "Add a perpendicular scale to the existing setup"
+        }
+      },
+      "decision:72928f3a65874983": {
+        "id": "decision:72928f3a65874983",
+        "kind": "decision",
+        "target": "72928f3a65874983",
+        "label": "Send the host-check prompt to the independent agent",
+        "record": {
+          "id": "72928f3a65874983",
+          "headline": "Send the host-check prompt to the independent agent",
+          "summary": "Please forward the linked prompt to the independent agent on the Linux desktop that hosts FabSync, then paste its results here.",
+          "detail": "The prompt asks the agent to report which exact paths are clear, in use, or inconclusive, with the UTC check time, process visibility, and AppImage checksum. It does not ask the agent to delete anything.",
+          "status": "answered",
+          "answer": "UTC check time: 2026-11-30 04:42:09 UTC. FabSync workspace rechecked at 04:42:51 UTC.\n\nHost process visibility: Yes, on the Linux desktop. The scan found no cache references in readable open files, mapped libraries, executables, working directories, command lines, or relevant environment variables. The desktop account could not inspect open files, mappings, executables, or working directories for 64 host processes, including 3 owned by that account. Elevated access required a password.\n#\tExtraction cache location\tResult\n1\tjoint-stage-slice-v1/runtime/tmp/\tInconclusive — no references in readable process data. Restricted processes could still hold the cache.\n2\tjoint-stage-plain-petg-v1/runtime/tmp/\tInconclusive — no references in readable process data. Restricted processes could still hold the cache.\n3\tjoint-stage-support-review-v1/successor/runtime/tmp/\tInconclusive — no references in readable process data. Restricted processes could still hold the cache.\n\n\nAll three exact appimage_extracted_fcd2a34715da0abaeaaad264d7716e2d children were real directories at their expected canonical paths. None was a symlink. The host mount table showed no mount at or beneath any child.\n\nFabSync had zero live jobs and showed no active or resumable slicer job referencing the caches. A failed cache-maintenance job and a pending request for the host-check report referenced all three.\n\nRecovery AppImage: /home/yucblob/Applications/BambuStudio.AppImage was readable. Its observed SHA-256 matched the expected value: d501b103fac5424513ec0e8d6bc145fb30719de2c7d94d7320d723740c81a7fd."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "72928f3a65874983",
+          "label": "Send the host-check prompt to the independent agent"
+        }
+      },
+      "file:0f4153a4864bc982": {
+        "id": "file:0f4153a4864bc982",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/c9eb4a9780f9d4e83c708b94ddba122382d0da33be5a107972ca320f60032a24/desktop-booth-review.pdf",
+        "label": "Start here: eight-page desktop review",
+        "record": {
+          "path": "artifacts/webui/published/c9eb4a9780f9d4e83c708b94ddba122382d0da33be5a107972ca320f60032a24/desktop-booth-review.pdf"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/c9eb4a9780f9d4e83c708b94ddba122382d0da33be5a107972ca320f60032a24/desktop-booth-review.pdf",
+          "label": "Start here: eight-page desktop review"
+        },
+        "file": {
+          "path": "artifacts/webui/published/c9eb4a9780f9d4e83c708b94ddba122382d0da33be5a107972ca320f60032a24/desktop-booth-review.pdf",
+          "bytes": 25855946,
+          "mtime_ns": 1794613769093339854,
+          "sha256": null,
+          "state": "metadata_only"
+        }
+      },
+      "file:024068534b992aa2": {
+        "id": "file:024068534b992aa2",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/c798003d8deb9ebb893ad272fd150d40d5afb5664d1688a787658047c0e494d8/operation-preview.mp4",
+        "label": "20-second operating illustration",
+        "record": {
+          "path": "artifacts/webui/published/c798003d8deb9ebb893ad272fd150d40d5afb5664d1688a787658047c0e494d8/operation-preview.mp4"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/c798003d8deb9ebb893ad272fd150d40d5afb5664d1688a787658047c0e494d8/operation-preview.mp4",
+          "label": "20-second operating illustration"
+        },
+        "file": {
+          "path": "artifacts/webui/published/c798003d8deb9ebb893ad272fd150d40d5afb5664d1688a787658047c0e494d8/operation-preview.mp4",
+          "bytes": 1434774,
+          "mtime_ns": 1794613769133340651,
+          "sha256": "c798003d8deb9ebb893ad272fd150d40d5afb5664d1688a787658047c0e494d8",
+          "state": "fingerprinted"
+        }
+      },
+      "file:176bb5c17e835246": {
+        "id": "file:176bb5c17e835246",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/21375116911408bc6a99ed245eb9b6ba03373047158f8ebada1ce140f2223ba1/desktop-booth-D-B1.blend",
+        "label": "Editable Blender scene",
+        "record": {
+          "path": "artifacts/webui/published/21375116911408bc6a99ed245eb9b6ba03373047158f8ebada1ce140f2223ba1/desktop-booth-D-B1.blend"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/21375116911408bc6a99ed245eb9b6ba03373047158f8ebada1ce140f2223ba1/desktop-booth-D-B1.blend",
+          "label": "Editable Blender scene"
+        },
+        "file": {
+          "path": "artifacts/webui/published/21375116911408bc6a99ed245eb9b6ba03373047158f8ebada1ce140f2223ba1/desktop-booth-D-B1.blend",
+          "bytes": 5795996,
+          "mtime_ns": 1794613769166341308,
+          "sha256": "21375116911408bc6a99ed245eb9b6ba03373047158f8ebada1ce140f2223ba1",
+          "state": "fingerprinted"
+        }
+      },
+      "file:0d9aa1dc1706c76b": {
+        "id": "file:0d9aa1dc1706c76b",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/ca7d7e3def7ecf62b5733c5a67c47e563a7fdb5e7dfa0d1b7dab65cba0c0576a/human-review-guide.md",
+        "label": "Opening, navigation and review guide",
+        "record": {
+          "path": "artifacts/webui/published/ca7d7e3def7ecf62b5733c5a67c47e563a7fdb5e7dfa0d1b7dab65cba0c0576a/human-review-guide.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/ca7d7e3def7ecf62b5733c5a67c47e563a7fdb5e7dfa0d1b7dab65cba0c0576a/human-review-guide.md",
+          "label": "Opening, navigation and review guide"
+        },
+        "file": {
+          "path": "artifacts/webui/published/ca7d7e3def7ecf62b5733c5a67c47e563a7fdb5e7dfa0d1b7dab65cba0c0576a/human-review-guide.md",
+          "bytes": 7408,
+          "mtime_ns": 1794613769180341587,
+          "sha256": "ca7d7e3def7ecf62b5733c5a67c47e563a7fdb5e7dfa0d1b7dab65cba0c0576a",
+          "state": "fingerprinted"
+        }
+      },
+      "file:2fac37c4a88b964d": {
+        "id": "file:2fac37c4a88b964d",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/d00c12bbed516c19113c589c94d7a2fb5db2ea08eedcce34a95f485e796730ce/build_final_scene.py",
+        "label": "Reconstruction source",
+        "record": {
+          "path": "artifacts/webui/published/d00c12bbed516c19113c589c94d7a2fb5db2ea08eedcce34a95f485e796730ce/build_final_scene.py"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/d00c12bbed516c19113c589c94d7a2fb5db2ea08eedcce34a95f485e796730ce/build_final_scene.py",
+          "label": "Reconstruction source"
+        },
+        "file": {
+          "path": "artifacts/webui/published/d00c12bbed516c19113c589c94d7a2fb5db2ea08eedcce34a95f485e796730ce/build_final_scene.py",
+          "bytes": 35833,
+          "mtime_ns": 1794613769187341726,
+          "sha256": "d00c12bbed516c19113c589c94d7a2fb5db2ea08eedcce34a95f485e796730ce",
+          "state": "fingerprinted"
+        }
+      },
+      "file:9030871932f5af2f": {
+        "id": "file:9030871932f5af2f",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/b5cabc73647a10bca9385f50cfd559ce1ea0ee33c3084f9e55c6188df1b04a1b/optical-decision.md",
+        "label": "Critical optical condition and size sensitivity",
+        "record": {
+          "path": "artifacts/webui/published/b5cabc73647a10bca9385f50cfd559ce1ea0ee33c3084f9e55c6188df1b04a1b/optical-decision.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/b5cabc73647a10bca9385f50cfd559ce1ea0ee33c3084f9e55c6188df1b04a1b/optical-decision.md",
+          "label": "Critical optical condition and size sensitivity"
+        },
+        "file": {
+          "path": "artifacts/webui/published/b5cabc73647a10bca9385f50cfd559ce1ea0ee33c3084f9e55c6188df1b04a1b/optical-decision.md",
+          "bytes": 8633,
+          "mtime_ns": 1794613769196341906,
+          "sha256": "b5cabc73647a10bca9385f50cfd559ce1ea0ee33c3084f9e55c6188df1b04a1b",
+          "state": "fingerprinted"
+        }
+      },
+      "file:23212e143f311e86": {
+        "id": "file:23212e143f311e86",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/49f75cbd74aaa0501876b00f379dbc79c1006918a4f69626e9e0440e29ea2111/review.md",
+        "label": "Integrated independent challenge",
+        "record": {
+          "path": "artifacts/webui/published/49f75cbd74aaa0501876b00f379dbc79c1006918a4f69626e9e0440e29ea2111/review.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/49f75cbd74aaa0501876b00f379dbc79c1006918a4f69626e9e0440e29ea2111/review.md",
+          "label": "Integrated independent challenge"
+        },
+        "file": {
+          "path": "artifacts/webui/published/49f75cbd74aaa0501876b00f379dbc79c1006918a4f69626e9e0440e29ea2111/review.md",
+          "bytes": 13361,
+          "mtime_ns": 1794613769202342026,
+          "sha256": "49f75cbd74aaa0501876b00f379dbc79c1006918a4f69626e9e0440e29ea2111",
+          "state": "fingerprinted"
+        }
+      },
+      "file:1679076c7461eafe": {
+        "id": "file:1679076c7461eafe",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/b2a62a2c224d924f2efa3386f9c703e73715e687a24728b1648dd27d8387acb2/packdown-review.pdf",
+        "label": "Start here: three-page illustrated review",
+        "record": {
+          "path": "artifacts/webui/published/b2a62a2c224d924f2efa3386f9c703e73715e687a24728b1648dd27d8387acb2/packdown-review.pdf"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/b2a62a2c224d924f2efa3386f9c703e73715e687a24728b1648dd27d8387acb2/packdown-review.pdf",
+          "label": "Start here: three-page illustrated review"
+        },
+        "file": {
+          "path": "artifacts/webui/published/b2a62a2c224d924f2efa3386f9c703e73715e687a24728b1648dd27d8387acb2/packdown-review.pdf",
+          "bytes": 10491828,
+          "mtime_ns": 1794640793967600614,
+          "sha256": "b2a62a2c224d924f2efa3386f9c703e73715e687a24728b1648dd27d8387acb2",
+          "state": "fingerprinted"
+        }
+      },
+      "file:40bdc20ef6074fa2": {
+        "id": "file:40bdc20ef6074fa2",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/c60c9c2ffbf9fa874a994da69803d5cab541dee25ffcfa9e4cba50c111a126c5/desktop-packdown-D-B1-P.blend",
+        "label": "Editable current Blender model",
+        "record": {
+          "path": "artifacts/webui/published/c60c9c2ffbf9fa874a994da69803d5cab541dee25ffcfa9e4cba50c111a126c5/desktop-packdown-D-B1-P.blend"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/c60c9c2ffbf9fa874a994da69803d5cab541dee25ffcfa9e4cba50c111a126c5/desktop-packdown-D-B1-P.blend",
+          "label": "Editable current Blender model"
+        },
+        "file": {
+          "path": "artifacts/webui/published/c60c9c2ffbf9fa874a994da69803d5cab541dee25ffcfa9e4cba50c111a126c5/desktop-packdown-D-B1-P.blend",
+          "bytes": 15106504,
+          "mtime_ns": 1794640793992601091,
+          "sha256": "c60c9c2ffbf9fa874a994da69803d5cab541dee25ffcfa9e4cba50c111a126c5",
+          "state": "fingerprinted"
+        }
+      },
+      "file:967c90ac3cf65712": {
+        "id": "file:967c90ac3cf65712",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/5a5495a38619b2a32cd0895e451f4a8c0b2cf1cc2f16e0070759ecc35fc8bc14/pack-unpack-sequence.md",
+        "label": "Ordered pack/unpack storyboard",
+        "record": {
+          "path": "artifacts/webui/published/5a5495a38619b2a32cd0895e451f4a8c0b2cf1cc2f16e0070759ecc35fc8bc14/pack-unpack-sequence.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/5a5495a38619b2a32cd0895e451f4a8c0b2cf1cc2f16e0070759ecc35fc8bc14/pack-unpack-sequence.md",
+          "label": "Ordered pack/unpack storyboard"
+        },
+        "file": {
+          "path": "artifacts/webui/published/5a5495a38619b2a32cd0895e451f4a8c0b2cf1cc2f16e0070759ecc35fc8bc14/pack-unpack-sequence.md",
+          "bytes": 5023,
+          "mtime_ns": 1794640794008601397,
+          "sha256": "5a5495a38619b2a32cd0895e451f4a8c0b2cf1cc2f16e0070759ecc35fc8bc14",
+          "state": "fingerprinted"
+        }
+      },
+      "file:023d3b4a1d50d94d": {
+        "id": "file:023d3b4a1d50d94d",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/70ee9f99329e0d17fc5250a6964137890f49ece33bbd2bb2e0b7185c423c6c92/printed-track-answer.md",
+        "label": "Why the arch differs from printed RR2",
+        "record": {
+          "path": "artifacts/webui/published/70ee9f99329e0d17fc5250a6964137890f49ece33bbd2bb2e0b7185c423c6c92/printed-track-answer.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/70ee9f99329e0d17fc5250a6964137890f49ece33bbd2bb2e0b7185c423c6c92/printed-track-answer.md",
+          "label": "Why the arch differs from printed RR2"
+        },
+        "file": {
+          "path": "artifacts/webui/published/70ee9f99329e0d17fc5250a6964137890f49ece33bbd2bb2e0b7185c423c6c92/printed-track-answer.md",
+          "bytes": 3812,
+          "mtime_ns": 1794640794013601492,
+          "sha256": "70ee9f99329e0d17fc5250a6964137890f49ece33bbd2bb2e0b7185c423c6c92",
+          "state": "fingerprinted"
+        }
+      },
+      "file:4824b1489db47d90": {
+        "id": "file:4824b1489db47d90",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/9e6ee023777deacbf0a7439e5250ff7996a0f6e31cef982be881189f5c14da90/package-addendum.md",
+        "label": "Independent review and limitations",
+        "record": {
+          "path": "artifacts/webui/published/9e6ee023777deacbf0a7439e5250ff7996a0f6e31cef982be881189f5c14da90/package-addendum.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/9e6ee023777deacbf0a7439e5250ff7996a0f6e31cef982be881189f5c14da90/package-addendum.md",
+          "label": "Independent review and limitations"
+        },
+        "file": {
+          "path": "artifacts/webui/published/9e6ee023777deacbf0a7439e5250ff7996a0f6e31cef982be881189f5c14da90/package-addendum.md",
+          "bytes": 6391,
+          "mtime_ns": 1794640794018601588,
+          "sha256": "9e6ee023777deacbf0a7439e5250ff7996a0f6e31cef982be881189f5c14da90",
+          "state": "fingerprinted"
+        }
+      },
+      "file:0ede05f9a13e5fb3": {
+        "id": "file:0ede05f9a13e5fb3",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/d54f7ec0d9e5a4119c4bcc7e4599576c6185b1539ef4a0797ac68b0d4aea3e89/desktop-simplification-review.pdf",
+        "label": "Illustrated review; exploded views begin on page 4",
+        "record": {
+          "path": "artifacts/webui/published/d54f7ec0d9e5a4119c4bcc7e4599576c6185b1539ef4a0797ac68b0d4aea3e89/desktop-simplification-review.pdf"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/d54f7ec0d9e5a4119c4bcc7e4599576c6185b1539ef4a0797ac68b0d4aea3e89/desktop-simplification-review.pdf",
+          "label": "Illustrated review; exploded views begin on page 4"
+        },
+        "file": {
+          "path": "artifacts/webui/published/d54f7ec0d9e5a4119c4bcc7e4599576c6185b1539ef4a0797ac68b0d4aea3e89/desktop-simplification-review.pdf",
+          "bytes": 24927719,
+          "mtime_ns": 1794647714745572434,
+          "sha256": null,
+          "state": "metadata_only"
+        }
+      }
+    },
+    "recorded_relations": [
+      {
+        "from": "goal:G1",
+        "to": "outcome:engineering-presentation",
+        "label": "advanced by"
+      },
+      {
+        "from": "goal:G2",
+        "to": "outcome:engineering-presentation",
+        "label": "advanced by"
+      },
+      {
+        "from": "goal:G3",
+        "to": "outcome:engineering-presentation",
+        "label": "advanced by"
+      },
+      {
+        "from": "goal:G1",
+        "to": "outcome:engineering-presentation-bound",
+        "label": "advanced by"
+      },
+      {
+        "from": "goal:G2",
+        "to": "outcome:engineering-presentation-bound",
+        "label": "advanced by"
+      },
+      {
+        "from": "goal:G3",
+        "to": "outcome:engineering-presentation-bound",
+        "label": "advanced by"
+      },
+      {
+        "from": "outcome:engineering-presentation-bound",
+        "to": "requirement:e67b703b8f898afb",
+        "label": "requires"
+      },
+      {
+        "from": "result:5f6c621c143d4a66",
+        "to": "file:0f4153a4864bc982",
+        "label": "supported by"
+      },
+      {
+        "from": "result:5f6c621c143d4a66",
+        "to": "file:024068534b992aa2",
+        "label": "supported by"
+      },
+      {
+        "from": "result:5f6c621c143d4a66",
+        "to": "file:176bb5c17e835246",
+        "label": "supported by"
+      },
+      {
+        "from": "result:5f6c621c143d4a66",
+        "to": "file:0d9aa1dc1706c76b",
+        "label": "supported by"
+      },
+      {
+        "from": "result:5f6c621c143d4a66",
+        "to": "file:2fac37c4a88b964d",
+        "label": "supported by"
+      },
+      {
+        "from": "result:5f6c621c143d4a66",
+        "to": "file:9030871932f5af2f",
+        "label": "supported by"
+      },
+      {
+        "from": "result:5f6c621c143d4a66",
+        "to": "file:23212e143f311e86",
+        "label": "supported by"
+      },
+      {
+        "from": "result:2b5d7ce82e1a4f41",
+        "to": "file:1679076c7461eafe",
+        "label": "supported by"
+      },
+      {
+        "from": "result:2b5d7ce82e1a4f41",
+        "to": "file:40bdc20ef6074fa2",
+        "label": "supported by"
+      },
+      {
+        "from": "result:2b5d7ce82e1a4f41",
+        "to": "file:967c90ac3cf65712",
+        "label": "supported by"
+      },
+      {
+        "from": "result:2b5d7ce82e1a4f41",
+        "to": "file:023d3b4a1d50d94d",
+        "label": "supported by"
+      },
+      {
+        "from": "result:2b5d7ce82e1a4f41",
+        "to": "file:4824b1489db47d90",
+        "label": "supported by"
+      },
+      {
+        "from": "result:c67775bd7d274712",
+        "to": "file:0ede05f9a13e5fb3",
+        "label": "supported by"
+      }
+    ],
+    "omitted_records": 47,
+    "selection": "Selected current records; absence is not evidence of missing work."
+  },
+  "document": {
+    "title": "Photo Booth 9 — B04 and parts status",
+    "summary": "Snapshot: 2026-12-01T19:07:42.900044+00:00. B04 is a tracked fit-up item for the fixed SIDE setup, but the selected records do not name it or show its shape. No captured 3D images were supplied, so this guide points to existing visual references and separates physical status from digital completion.",
+    "blocks": [
+      {
+        "kind": "text",
+        "heading": "What is B04?",
+        "body": "The records identify B04 by its role, not by a part name. Physical Booth is tracking its receipt and fit, and Capture Control is waiting for passing empty-fixture and supported, host-disconnected fit evidence before resuming fixed SIDE integration. The snapshot does not establish what B04 looks like, whether it was ordered, or whether it has arrived. I can’t reliably point to it in a 3D view from the supplied evidence.",
+        "source_ids": [
+          "outcome:physical-booth",
+          "outcome:capture-control"
+        ]
+      },
+      {
+        "kind": "table",
+        "heading": "What’s finished, pending, or still in design?",
+        "columns": [
+          "Part or assembly",
+          "Status in this snapshot",
+          "What the record supports"
+        ],
+        "rows": [
+          [
+            "B04",
+            "Receipt and fit unconfirmed",
+            "Passing fit evidence is still awaited. Purchase status and physical identity are not shown."
+          ],
+          [
+            "Stage 1 M5 screws",
+            "Receiving evidence pending",
+            "The empty-frame fabrication review is blocked on evidence for 42 compatible, unallocated M5 × 0.8 × 16 fully threaded socket-head screws, excluding installed hardware. That is not proof a new purchase is needed."
+          ],
+          [
+            "S04 and nut/washer stock",
+            "Evidence accepted",
+            "S04 and the nut/washer stock report were accepted. That does not establish a finished assembly."
+          ],
+          [
+            "Four wing pins",
+            "Measurement verification pending",
+            "The snapshot calls for verification of four measured pins; it does not confirm their fit or fabrication status."
+          ],
+          [
+            "H02 print package",
+            "Fabrication completion unconfirmed",
+            "The record calls for review of the pre-start check, completed plates and actual PETG use. It does not supply those results."
+          ],
+          [
+            "Black one-yard screen / SIDE backdrop",
+            "Procurement decision pending; installed setup unresolved",
+            "The layout assessment is complete. Current availability, delivered total and destination delivery estimate are still awaited for the selected Black precut. Phifer R55 Midnight is retained as a fallback; installed handling and optical performance are unverified."
+          ],
+          [
+            "Wheel, bearing and loose cap",
+            "Stationary placement corroborated",
+            "Retained photographs corroborated the workshop’s stationary placement report. Running-idler qualification and dimensional clearances remain unverified."
+          ],
+          [
+            "Owned camera and shared R2 upright",
+            "Camera owned; upright modeled",
+            "The digital build shows the same camera in attended fixed SIDE and direct TOP configurations. It does not establish physical upright completion or camera fit."
+          ],
+          [
+            "Automatic elevation guide and indexed platter",
+            "Proposed design; physical build unconfirmed",
+            "Both appear in the digital build, but the record does not establish a fabrication-ready release, physical fit or safe operation."
+          ]
+        ],
+        "source_ids": [
+          "outcome:physical-booth",
+          "outcome:capture-control",
+          "result:1709b6430c3e4ef3",
+          "result:96cec52d7b814a2a"
+        ]
+      },
+      {
+        "kind": "text",
+        "heading": "Where the existing 3D views are",
+        "body": "The best starting point for the current layout is the newer editable whole-booth digital build, which shows the fixed and proposed automatic configurations. The earlier single-hood illustrated review is indexed as having keyed exploded views starting on page 4. Those views are useful for that revision, but the supplied records don’t verify a B04 match or provide a complete current parts list. The finished engineering presentation is also documentation, not evidence that the hardware is finished. No new renders were made; a complete current 3D parts atlas would require a separate explicit work request.",
+        "source_ids": [
+          "result:96cec52d7b814a2a",
+          "result:c67775bd7d274712",
+          "file:0ede05f9a13e5fb3",
+          "outcome:engineering-presentation-bound"
+        ]
+      }
+    ]
+  }
+}

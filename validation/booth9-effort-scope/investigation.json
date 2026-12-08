@@ -1,0 +1,48 @@
+{
+  "as_of": "2026-11-02T20:29:55.104567+00:00",
+  "project": "auto-photo-booth-9",
+  "framework_revision": 1,
+  "accounts": [
+    {
+      "id": "b40dd683929045b8",
+      "outcome_key": "physical-booth",
+      "account_framework_revision": 0,
+      "scope_check_error": "An affected project boundary or goal changed; reassess that scope before continuing.",
+      "outcome_scope_revision_unchanged": true,
+      "assigned_owner_boundary_unchanged": true,
+      "affected_project_binding_changed": true,
+      "selected_goal_binding_changed": false,
+      "authorized_total_seconds": 2700,
+      "account_revision": 1
+    },
+    {
+      "id": "21279f667a5e4143",
+      "outcome_key": "capture-control",
+      "account_framework_revision": 0,
+      "scope_check_error": "An affected project boundary or goal changed; reassess that scope before continuing.",
+      "outcome_scope_revision_unchanged": true,
+      "assigned_owner_boundary_unchanged": true,
+      "affected_project_binding_changed": true,
+      "selected_goal_binding_changed": false,
+      "authorized_total_seconds": 2700,
+      "account_revision": 1
+    },
+    {
+      "id": "cdafa340937c4940",
+      "outcome_key": "image-delivery",
+      "account_framework_revision": 0,
+      "scope_check_error": "An affected project boundary or goal changed; reassess that scope before continuing.",
+      "outcome_scope_revision_unchanged": true,
+      "assigned_owner_boundary_unchanged": true,
+      "affected_project_binding_changed": true,
+      "selected_goal_binding_changed": false,
+      "authorized_total_seconds": 2700,
+      "account_revision": 1
+    }
+  ],
+  "live_project_changed": false,
+  "effort_actions": [
+    "revise_effort",
+    "dispose_effort"
+  ]
+}

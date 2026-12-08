@@ -1,0 +1,40 @@
+{
+  "task_id": "e1fde9b9169f48b9",
+  "request_id": "fe39a6e094ae4768",
+  "decision": "a591db44d0a2449a",
+  "client_response": "c8e4d72ddf1b4ceb",
+  "workshop_question": {
+    "event_id": 687,
+    "actor": "workshop",
+    "at": "2026-12-03T19:12:04.094989+00:00",
+    "files": [],
+    "text": "Please send us diagrams. Texts-only docs are hard to read."
+  },
+  "superseded_card": "artifacts/coordination/b2-survey-b5ddced9/R2-Base-Measurements.pdf",
+  "extent": "Same one guarded measurement-only survey; the illustrated card changes presentation and clarifies measurement datums, not authority.",
+  "args": {
+    "request_id": "fe39a6e094ae4768",
+    "submission_id": "booth9-r2-survey-illustrated-e1fde9b9",
+    "message": "Please use this illustrated card in place of the earlier sheet. The lettered arrows show where to measure each point.",
+    "attachment_paths": [
+      "artifacts/coordination/r2-survey-visual-e1fde9b9/R2-Base-Measurements-Illustrated.pdf"
+    ],
+    "required_attachment_paths": [
+      "artifacts/coordination/r2-survey-visual-e1fde9b9/R2-Base-Measurements-Illustrated.pdf"
+    ]
+  },
+  "receipt": {
+    "attachments": [
+      {
+        "filename": "R2-Base-Measurements-Illustrated.pdf",
+        "id": "b888f95978b97924fbf29a82eda4bbb6",
+        "sha256": "05ac617478f4ea863b38773f7f285201acfb9b29e244b7fa52c2f2e800e16015",
+        "size": 5932
+      }
+    ],
+    "event_id": 688,
+    "request_id": "fe39a6e094ae4768",
+    "status": "needs_information"
+  },
+  "receipt_check": "The single illustrated attachment's SHA-256 matches the locally rendered and inspected PDF. Message receipt is not measurement, execution, or operator acceptance."
+}

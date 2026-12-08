@@ -1,0 +1,23 @@
+test_discussion_is_private_and_starts_with_only_the_orchestrator_even_when_paused (test_discussion.DiscussionTests.test_discussion_is_private_and_starts_with_only_the_orchestrator_even_when_paused) ... ok
+test_draft_edit_export_and_exactly_once_explicit_delivery_with_lost_ack (test_discussion.DiscussionTests.test_draft_edit_export_and_exactly_once_explicit_delivery_with_lost_ack) ... ok
+test_explicit_revision_uses_saved_draft_and_instructions_without_conversational_editing (test_discussion.DiscussionTests.test_explicit_revision_uses_saved_draft_and_instructions_without_conversational_editing) ... ok
+test_http_guard_project_binding_and_private_image_source (test_discussion.DiscussionTests.test_http_guard_project_binding_and_private_image_source) ... 127.0.0.1 - - [03/Nov/2026 16:31:53] "POST /api/projects/lamp/discussions HTTP/1.1" 403 -
+127.0.0.1 - - [03/Nov/2026 16:31:53] "POST /api/projects/lamp/discussions HTTP/1.1" 201 -
+127.0.0.1 - - [03/Nov/2026 16:31:53] "GET /api/projects/other/discussions/a4ec465a257208f2 HTTP/1.1" 404 -
+127.0.0.1 - - [03/Nov/2026 16:31:53] "POST /api/projects/lamp/discussions/a4ec465a257208f2/messages HTTP/1.1" 202 -
+127.0.0.1 - - [03/Nov/2026 16:31:53] "POST /api/projects/lamp/discussions/a4ec465a257208f2/reports/draft HTTP/1.1" 202 -
+127.0.0.1 - - [03/Nov/2026 16:31:53] "POST /api/projects/lamp/discussions/a4ec465a257208f2/reports/revise HTTP/1.1" 202 -
+ok
+test_owners_join_in_parallel_then_the_host_synthesizes_in_the_same_discussion (test_discussion.DiscussionTests.test_owners_join_in_parallel_then_the_host_synthesizes_in_the_same_discussion) ... ok
+test_project_actions_are_rejected_and_read_only_catalog_excludes_status_and_modeling (test_discussion.DiscussionTests.test_project_actions_are_rejected_and_read_only_catalog_excludes_status_and_modeling) ... ok
+test_public_reader_previews_survive_private_temporary_context_cleanup (test_discussion.DiscussionTests.test_public_reader_previews_survive_private_temporary_context_cleanup) ... ok
+test_queue_order_future_messages_do_not_leak_and_cancel_frees_capacity (test_discussion.DiscussionTests.test_queue_order_future_messages_do_not_leak_and_cancel_frees_capacity) ... ok
+test_restart_interrupts_only_discussion_records_and_owner_failure_is_visible_to_host (test_discussion.DiscussionTests.test_restart_interrupts_only_discussion_records_and_owner_failure_is_visible_to_host) ... ok
+test_revising_a_sent_report_creates_a_private_draft_without_reusing_delivery_metadata (test_discussion.DiscussionTests.test_revising_a_sent_report_creates_a_private_draft_without_reusing_delivery_metadata) ... ok
+test_revision_conflict_preserves_manual_edit_and_proposed_revision (test_discussion.DiscussionTests.test_revision_conflict_preserves_manual_edit_and_proposed_revision) ... ok
+test_three_reserved_discussion_slots_do_not_consume_execution_or_guide_slots (test_discussion.DiscussionTests.test_three_reserved_discussion_slots_do_not_consume_execution_or_guide_slots) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.048s
+
+OK

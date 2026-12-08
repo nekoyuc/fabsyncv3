@@ -1,0 +1,67 @@
+{
+  "implemented_knowledge_steps": [
+    1,
+    2
+  ],
+  "deferred_knowledge_steps": [
+    3,
+    4
+  ],
+  "framework": "fabsync-knowledge-v3-1",
+  "legacy_content_imported": false,
+  "tests": {
+    "run": 457,
+    "passed": 417,
+    "skipped": 40,
+    "successful": true,
+    "final_focused_native_knowledge_tests": 14,
+    "final_focused_successful": true
+  },
+  "native_project_regression": true,
+  "native_cross_project": {
+    "passed": true,
+    "fresh_projects": 2,
+    "client_questions": 0,
+    "verified_native_capability_events": [
+      {
+        "server": "fabsync_knowledge",
+        "tool": "search_knowledge",
+        "at": "2026-11-02T04:33:24.088599+00:00"
+      },
+      {
+        "server": "fabsync_knowledge",
+        "tool": "read_knowledge",
+        "at": "2026-11-02T04:33:26.104643+00:00"
+      }
+    ]
+  },
+  "browser": {
+    "passed": true,
+    "blank_library": true,
+    "receipt_retry": true,
+    "quality_preserved": true,
+    "physical_content_review": true,
+    "software_revision_preserves_review": true,
+    "physical_revision_resets_review": true,
+    "stale_review_rejected": true,
+    "immutable_evidence": true,
+    "execution_unchanged": true,
+    "desktop_mobile": true,
+    "uncaught_errors": []
+  },
+  "live": {
+    "passed": true,
+    "url": "http://127.0.0.1:8767/#resources/knowledge",
+    "projects": 0,
+    "native_records": 0,
+    "old_learning_status": 400,
+    "native_store_created": false,
+    "v2_project_count": 4,
+    "uncaught_errors": []
+  },
+  "limits": [
+    "Synthetic probes verify integration, not representative economic benefit or physical performance.",
+    "Retrieval uses lexical search and exact condition values; applicability remains agent judgment.",
+    "No historical knowledge conversion or Methods extraction was performed."
+  ]
+}

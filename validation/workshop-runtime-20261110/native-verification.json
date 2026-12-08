@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "binary": "/home/yucblob/.local/bin/codex",
+  "resolved_binary": "/home/yucblob/.codex/packages/standalone/releases/0.167.1-x86_64-unknown-linux-musl/bin/codex",
+  "model_turns_started": 0,
+  "access": "Read/write access verified: /home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/coordination",
+  "boundary": "Shared project context readable; writes outside the owner directory denied.",
+  "catalog": {
+    "schema": "v2-mcp-inventory-1",
+    "servers": [
+      {
+        "name": "fabsync_knowledge",
+        "tool_count": 2,
+        "tool_names": [
+          "read_knowledge",
+          "search_knowledge"
+        ],
+        "tool_shape": "dict"
+      },
+      {
+        "name": "fabsync_resources",
+        "tool_count": 2,
+        "tool_names": [
+          "read_resource",
+          "search_resources"
+        ],
+        "tool_shape": "dict"
+      },
+      {
+        "name": "fabsync_web",
+        "tool_count": 2,
+        "tool_names": [
+          "assignment_status",
+          "open_url"
+        ],
+        "tool_shape": "dict"
+      },
+      {
+        "name": "node_repl",
+        "tool_count": 0,
+        "tool_names": [],
+        "tool_shape": "dict"
+      },
+      {
+        "name": "workshop",
+        "tool_count": 10,
+        "tool_names": [
+          "get_request",
+          "get_updates",
+          "list_capabilities",
+          "read_workshop_state",
+          "request_tool_search",
+          "search_resources",
+          "send_message",
+          "submit_assembly_request",
+          "submit_print_request",
+          "submit_purchase_request"
+        ],
+        "tool_shape": "dict"
+      }
+    ],
+    "has_next_cursor": false,
+    "server_count": 5
+  }
+}

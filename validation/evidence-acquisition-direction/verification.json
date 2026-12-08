@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "as_of": "2026-11-03T18:01:29.218040+00:00",
+  "coordinator_task_id": "88907e350a154dc4",
+  "project_state": "working",
+  "owner_tasks": [
+    {
+      "id": "19a0032a65a643eb",
+      "outcome_key": "capture-control",
+      "status": "running",
+      "started_at": "2026-11-03T17:59:12.572682+00:00",
+      "turn_started_at": "2026-11-03T17:59:16.353947+00:00",
+      "effort_account_id": "21279f667a5e4143",
+      "budget_used": 4329.166963,
+      "on_completion": {
+        "action": "orchestrator_review",
+        "reason": "New mounting/load evidence or an exact residual observation changes the shared mechanical interface.",
+        "boundary": "shared_boundary"
+      }
+    },
+    {
+      "id": "0dbd36eb2d624da7",
+      "outcome_key": "physical-booth",
+      "status": "running",
+      "started_at": "2026-11-03T17:59:12.381670+00:00",
+      "turn_started_at": "2026-11-03T17:59:15.509464+00:00",
+      "effort_account_id": "b40dd683929045b8",
+      "budget_used": 6368.200768000001,
+      "on_completion": {
+        "action": "orchestrator_review",
+        "reason": "Retention applicability, complete-cost findings or an exact manufacturer inquiry affect the shared design direction and acquisition responsibilities.",
+        "boundary": "shared_boundary"
+      }
+    }
+  ],
+  "observation_requests": [
+    {
+      "id": "bb936b62f9884d7b",
+      "headline": "Available camera weight and mounting facts",
+      "request_kind": "observation",
+      "authority_area": null,
+      "request_state": "needs_input"
+    }
+  ],
+  "goals_authority_boundaries_sessions_preserved": true,
+  "existing_account_identity_and_consumption_preserved": true,
+  "image_delivery_not_reopened": true,
+  "booth8_unchanged_and_paused": true,
+  "focused_tests": 7,
+  "source_patch": "guidance.patch",
+  "receipt": "receipt.json"
+}

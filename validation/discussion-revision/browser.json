@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "desktop_mobile": true,
+  "orchestrator_default": true,
+  "owner_participation": true,
+  "images": true,
+  "read_only_until_explicit_send": true,
+  "pause_preserved": true,
+  "lost_message_ack_idempotent": true,
+  "lost_send_ack_idempotent": true,
+  "explicit_draft_revision": true,
+  "optional_revision_instructions": true,
+  "editable_versioned_report": true,
+  "reload_preserved": true,
+  "uncaught_errors": []
+}

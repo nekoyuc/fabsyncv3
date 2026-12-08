@@ -1,0 +1,601 @@
+{
+    "error_string": "Success.",
+    "export_time": 4241,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 2609,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 58.68887710571289,
+                "Bridge": 27.966482162475586,
+                "Brim": 141.02920532226563,
+                "Custom": 293.27471923828125,
+                "Flush": 26.0,
+                "Gap infill": 1194.7562255859375,
+                "Inner wall": 3922.79833984375,
+                "Internal solid infill": 425.2743835449219,
+                "Outer wall": 7384.4970703125,
+                "Overhang wall": 322.9842224121094,
+                "Sparse infill": 263.100830078125,
+                "Top surface": 121.07543182373047,
+                "Travel": 3224.818603515625,
+                "Undefined": 3223.24951171875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 2,
+                    "main_used_g": 141.07476806640625,
+                    "total_used_g": 141.07476806640625
+                }
+            ],
+            "generate_support_material_time": 634,
+            "id": 1,
+            "infill_time": 563,
+            "layer_filament_change": 0,
+            "main_predication": 17064.27734375,
+            "make_perimeters_time": 1305,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 102.94828796386719,
+                        "height": 242.59178161621094,
+                        "width": 177.70355224609375,
+                        "x": 88.18402099609375,
+                        "y": 104.65245819091797,
+                        "z": 0.0
+                    },
+                    "id": 9,
+                    "name": "Tree.stl",
+                    "triangle_count": 404558
+                }
+            ],
+            "sliced_time": 5536,
+            "sliced_time_with_cache": 2838,
+            "total_predication": 17407.982421875,
+            "triangle_count": 404558,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 422.8155212402344,
+                "Bridge": 1260.59765625,
+                "Custom": 298.7380065917969,
+                "Flush": 26.0,
+                "Gap infill": 149.8109588623047,
+                "Inner wall": 2777.069580078125,
+                "Internal solid infill": 4994.36279296875,
+                "Outer wall": 4091.99755859375,
+                "Overhang wall": 240.10548400878906,
+                "Sparse infill": 3585.177490234375,
+                "Support": 1138.333251953125,
+                "Support interface": 136.3794708251953,
+                "Support transition": 106.5840072631836,
+                "Top surface": 394.6488037109375,
+                "Travel": 4025.009765625,
+                "Undefined": 4018.013916015625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 1,
+                    "main_used_g": 194.9130859375,
+                    "total_used_g": 194.91310119628906
+                }
+            ],
+            "generate_support_material_time": 1548,
+            "id": 2,
+            "infill_time": 5140,
+            "layer_filament_change": 0,
+            "main_predication": 23298.791015625,
+            "make_perimeters_time": 2205,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 71.20677947998047,
+                        "height": 33.97210693359375,
+                        "width": 105.58963012695313,
+                        "x": 607.2052001953125,
+                        "y": 61.396610260009766,
+                        "z": 0.0
+                    },
+                    "id": 69,
+                    "name": "Leaves v9_Leaves v9_Leaves_03.stl",
+                    "triangle_count": 434378
+                },
+                {
+                    "bbox": {
+                        "depth": 68.04118347167969,
+                        "height": 49.477455139160156,
+                        "width": 116.61542510986328,
+                        "x": 477.6922912597656,
+                        "y": 62.979408264160156,
+                        "z": 0.0
+                    },
+                    "id": 77,
+                    "name": "Leaves_Watch.stl",
+                    "triangle_count": 602590
+                },
+                {
+                    "bbox": {
+                        "depth": 104.21563720703125,
+                        "height": 59.42515563964844,
+                        "width": 209.13397216796875,
+                        "x": 490.4330139160156,
+                        "y": 159.89218139648438,
+                        "z": 0.0
+                    },
+                    "id": 81,
+                    "name": "Leaves_MS_Top_25W.stl",
+                    "triangle_count": 777946
+                }
+            ],
+            "sliced_time": 13264,
+            "sliced_time_with_cache": 3681,
+            "total_predication": 23642.533203125,
+            "triangle_count": 1814914,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 337.74951171875,
+                "Bridge": 171.46315002441406,
+                "Custom": 299.541748046875,
+                "Flush": 26.0,
+                "Gap infill": 23.8011531829834,
+                "Inner wall": 1257.02783203125,
+                "Internal solid infill": 1022.2537231445313,
+                "Outer wall": 4913.13525390625,
+                "Overhang wall": 39.630950927734375,
+                "Sparse infill": 3598.0224609375,
+                "Support": 764.970458984375,
+                "Support interface": 66.74789428710938,
+                "Top surface": 41.088138580322266,
+                "Travel": 1434.63623046875,
+                "Undefined": 1426.8203125
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 4,
+                    "main_used_g": 131.58432006835938,
+                    "total_used_g": 131.58432006835938
+                }
+            ],
+            "generate_support_material_time": 611,
+            "id": 3,
+            "infill_time": 108,
+            "layer_filament_change": 0,
+            "main_predication": 13643.763671875,
+            "make_perimeters_time": 116,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 190.0,
+                        "height": 43.0,
+                        "width": 249.99998474121094,
+                        "x": 890.0,
+                        "y": 64.99996948242188,
+                        "z": 0.0
+                    },
+                    "id": 65,
+                    "name": "Pot_Top.stl",
+                    "triangle_count": 11416
+                }
+            ],
+            "sliced_time": 1912,
+            "sliced_time_with_cache": 1040,
+            "total_predication": 13987.4892578125,
+            "triangle_count": 11416,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 702.2426147460938,
+                "Bridge": 709.4070434570313,
+                "Custom": 300.03875732421875,
+                "Flush": 26.0,
+                "Gap infill": 113.90276336669922,
+                "Inner wall": 882.4815673828125,
+                "Internal solid infill": 1617.5650634765625,
+                "Outer wall": 3035.754638671875,
+                "Overhang wall": 18.06338119506836,
+                "Sparse infill": 2362.975830078125,
+                "Top surface": 256.98211669921875,
+                "Travel": 669.0612182617188,
+                "Undefined": 660.645263671875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 4,
+                    "main_used_g": 118.12347412109375,
+                    "total_used_g": 118.12347412109375
+                }
+            ],
+            "generate_support_material_time": 50,
+            "id": 4,
+            "infill_time": 342,
+            "layer_filament_change": 0,
+            "main_predication": 10341.787109375,
+            "make_perimeters_time": 180,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 176.00001525878906,
+                        "height": 30.96742820739746,
+                        "width": 236.0,
+                        "x": 56.999961853027344,
+                        "y": -277.6799011230469,
+                        "z": 0.0
+                    },
+                    "id": 29,
+                    "name": "Pot_Bottom",
+                    "triangle_count": 32380
+                },
+                {
+                    "bbox": {
+                        "depth": 76.68168640136719,
+                        "height": 8.0,
+                        "width": 76.67903900146484,
+                        "x": 136.66354370117188,
+                        "y": -350.843505859375,
+                        "z": 0.0
+                    },
+                    "id": 45,
+                    "name": "Large Bonsai_Unbenannt v32_Pot_1_Lid_1_Lid.stl",
+                    "triangle_count": 24420
+                }
+            ],
+            "sliced_time": 1567,
+            "sliced_time_with_cache": 872,
+            "total_predication": 10685.41015625,
+            "triangle_count": 56800,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 837.5753173828125,
+                "Bridge": 1330.4698486328125,
+                "Custom": 300.65625,
+                "Flush": 26.0,
+                "Gap infill": 109.25479125976563,
+                "Inner wall": 799.1559448242188,
+                "Internal solid infill": 4056.32177734375,
+                "Outer wall": 1020.822998046875,
+                "Sparse infill": 2914.15380859375,
+                "Top surface": 639.195556640625,
+                "Travel": 1221.9232177734375,
+                "Undefined": 1212.9326171875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 6,
+                    "main_used_g": 171.99444580078125,
+                    "total_used_g": 171.99444580078125
+                }
+            ],
+            "generate_support_material_time": 126,
+            "id": 5,
+            "infill_time": 1569,
+            "layer_filament_change": 0,
+            "main_predication": 12900.0234375,
+            "make_perimeters_time": 457,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 169.60000610351563,
+                        "height": 19.5,
+                        "width": 229.59999084472656,
+                        "x": 480.0,
+                        "y": -309.0,
+                        "z": 0.0
+                    },
+                    "id": 17,
+                    "name": "ZenGarden.stl",
+                    "triangle_count": 159980
+                }
+            ],
+            "sliced_time": 3028,
+            "sliced_time_with_cache": 765,
+            "total_predication": 13243.689453125,
+            "triangle_count": 159980,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 126.52210998535156,
+                "Bridge": 88.85673522949219,
+                "Brim": 15.281571388244629,
+                "Custom": 299.3673095703125,
+                "Flush": 26.0,
+                "Gap infill": 19.189727783203125,
+                "Inner wall": 376.8241271972656,
+                "Internal solid infill": 651.3279418945313,
+                "Outer wall": 1203.3929443359375,
+                "Overhang wall": 34.297725677490234,
+                "Sparse infill": 417.435302734375,
+                "Support": 302.4687194824219,
+                "Support interface": 11.43283462524414,
+                "Top surface": 82.29229736328125,
+                "Travel": 893.056884765625,
+                "Undefined": 885.4109497070313
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 3,
+                    "main_used_g": 27.010345458984375,
+                    "total_used_g": 27.01034927368164
+                }
+            ],
+            "generate_support_material_time": 274,
+            "id": 6,
+            "infill_time": 311,
+            "layer_filament_change": 0,
+            "main_predication": 4196.63525390625,
+            "make_perimeters_time": 177,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 46.55812454223633,
+                        "height": 46.39919662475586,
+                        "width": 46.55808639526367,
+                        "x": 1044.3685302734375,
+                        "y": -188.7937469482422,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "Lantern_Bottom.stl",
+                    "triangle_count": 76518
+                },
+                {
+                    "bbox": {
+                        "depth": 25.985092163085938,
+                        "height": 45.28950500488281,
+                        "width": 42.179073333740234,
+                        "x": 1043.8641357421875,
+                        "y": -224.00732421875,
+                        "z": 0.0
+                    },
+                    "id": 13,
+                    "name": "Large Bonsai_Unbenannt v32_Soil_1_Tori-Gate_1_Tori_Bottom.stl",
+                    "triangle_count": 3460
+                },
+                {
+                    "bbox": {
+                        "depth": 50.40510940551758,
+                        "height": 15.70645523071289,
+                        "width": 50.40671157836914,
+                        "x": 974.2699584960938,
+                        "y": -194.5052947998047,
+                        "z": 0.0
+                    },
+                    "id": 21,
+                    "name": "Lantern_Top.stl",
+                    "triangle_count": 57430
+                },
+                {
+                    "bbox": {
+                        "depth": 41.0277099609375,
+                        "height": 15.12127685546875,
+                        "width": 41.57861328125,
+                        "x": 1047.06640625,
+                        "y": -273.8123779296875,
+                        "z": 0.0
+                    },
+                    "id": 25,
+                    "name": "Pebble.stl",
+                    "triangle_count": 41466
+                },
+                {
+                    "bbox": {
+                        "depth": 49.86415100097656,
+                        "height": 4.888271331787109,
+                        "width": 31.688507080078125,
+                        "x": 933.6762084960938,
+                        "y": -196.6818084716797,
+                        "z": 0.0
+                    },
+                    "id": 33,
+                    "name": "Large Bonsai_Unbenannt v32_Soil_1_Tori-Gate_1_Tori_Top.stl",
+                    "triangle_count": 1212
+                },
+                {
+                    "bbox": {
+                        "depth": 19.96718978881836,
+                        "height": 4.5,
+                        "width": 21.578115463256836,
+                        "x": 1065.5928955078125,
+                        "y": -303.35736083984375,
+                        "z": 0.0
+                    },
+                    "id": 37,
+                    "name": "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+                    "triangle_count": 5258
+                },
+                {
+                    "bbox": {
+                        "depth": 19.96718978881836,
+                        "height": 4.5,
+                        "width": 21.5781307220459,
+                        "x": 1023.7730102539063,
+                        "y": -303.35736083984375,
+                        "z": 0.0
+                    },
+                    "id": 41,
+                    "name": "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+                    "triangle_count": 5258
+                },
+                {
+                    "bbox": {
+                        "depth": 19.96718978881836,
+                        "height": 4.5,
+                        "width": 21.57810401916504,
+                        "x": 981.9531860351563,
+                        "y": -303.35736083984375,
+                        "z": 0.0
+                    },
+                    "id": 49,
+                    "name": "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+                    "triangle_count": 5258
+                },
+                {
+                    "bbox": {
+                        "depth": 19.967164993286133,
+                        "height": 4.5,
+                        "width": 21.57810401916504,
+                        "x": 981.9531860351563,
+                        "y": -267.6294250488281,
+                        "z": 0.0
+                    },
+                    "id": 53,
+                    "name": "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+                    "triangle_count": 5258
+                },
+                {
+                    "bbox": {
+                        "depth": 21.578105926513672,
+                        "height": 4.5,
+                        "width": 19.967161178588867,
+                        "x": 1004.0907592773438,
+                        "y": -234.94552612304688,
+                        "z": 0.0
+                    },
+                    "id": 61,
+                    "name": "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+                    "triangle_count": 5258
+                }
+            ],
+            "sliced_time": 2277,
+            "sliced_time_with_cache": 1251,
+            "total_predication": 4540.3564453125,
+            "triangle_count": 206376,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 925.166748046875,
+                "Bridge": 1602.8466796875,
+                "Custom": 301.4554138183594,
+                "Flush": 26.0,
+                "Gap infill": 8.862897872924805,
+                "Inner wall": 72.10558319091797,
+                "Internal solid infill": 2959.1396484375,
+                "Outer wall": 95.45557403564453,
+                "Sparse infill": 251.98385620117188,
+                "Top surface": 551.9608764648438,
+                "Travel": 135.84278869628906,
+                "Undefined": 126.0268325805664
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 5,
+                    "main_used_g": 108.0666732788086,
+                    "total_used_g": 108.0666732788086
+                }
+            ],
+            "generate_support_material_time": 3,
+            "id": 7,
+            "infill_time": 104,
+            "layer_filament_change": 0,
+            "main_predication": 6576.876953125,
+            "make_perimeters_time": 8,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 169.5999755859375,
+                        "height": 3.0,
+                        "width": 229.60000610351563,
+                        "x": 60.5999870300293,
+                        "y": -694.9038696289063,
+                        "z": 0.0
+                    },
+                    "id": 73,
+                    "name": "Reflector_Top.stl",
+                    "triangle_count": 2670
+                }
+            ],
+            "sliced_time": 194,
+            "sliced_time_with_cache": 63,
+            "total_predication": 6920.5166015625,
+            "triangle_count": 2670,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 830.640869140625,
+                "Bridge": 1690.8258056640625,
+                "Custom": 301.248046875,
+                "Flush": 26.0,
+                "Gap infill": 8.68545150756836,
+                "Inner wall": 247.14553833007813,
+                "Internal solid infill": 2351.986328125,
+                "Outer wall": 446.7937316894531,
+                "Sparse infill": 1547.07177734375,
+                "Top surface": 829.7318725585938,
+                "Travel": 625.3954467773438,
+                "Undefined": 615.8695068359375
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA01",
+                    "id": 5,
+                    "main_used_g": 123.94293212890625,
+                    "total_used_g": 123.94293212890625
+                }
+            ],
+            "generate_support_material_time": 12,
+            "id": 8,
+            "infill_time": 460,
+            "layer_filament_change": 0,
+            "main_predication": 8549.65234375,
+            "make_perimeters_time": 33,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 165.59999084472656,
+                        "height": 8.788726806640625,
+                        "width": 225.60000610351563,
+                        "x": 482.199951171875,
+                        "y": -690.5999755859375,
+                        "z": 0.0
+                    },
+                    "id": 57,
+                    "name": "Reflector_Bottom.stl",
+                    "triangle_count": 4242
+                }
+            ],
+            "sliced_time": 780,
+            "sliced_time_with_cache": 255,
+            "total_predication": 8893.3740234375,
+            "triangle_count": 4242,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "upward_compatible_machine": [
+        "Bambu Lab H2D Pro 0.4 nozzle"
+    ],
+    "wall_loops": 2
+}

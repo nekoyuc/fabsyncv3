@@ -1,0 +1,4 @@
+interface:
+  display_name: "Iterate 3D Model Feedback"
+  short_description: "Refine model geometry with fresh independent reviews"
+  default_prompt: "Use $iterate-3d-model-feedback to revise this 3D model from the reference images and feedback, with an editor and a fresh evaluator for every round."

@@ -1,0 +1,100 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "record_status": "blank_template",
+  "observation_id": null,
+  "project_id": null,
+  "design_basis": null,
+  "manufacturing_revision": null,
+  "run_id": null,
+  "work_order_id": null,
+  "operation_id": null,
+  "attempt_id": null,
+  "event_ids": [],
+  "setup_id_and_version": null,
+  "actual_setup_deviations": [],
+  "part_instance_ids": [],
+  "requirement_ids": [],
+  "source_references": [],
+  "observed_at": null,
+  "recorded_at": null,
+  "observed_by": null,
+  "evidence_basis": null,
+  "physical_work_performed": null,
+  "conditions": {
+    "stock_product_and_lot": null,
+    "actual_stock_dimensions_with_units": [],
+    "grain_orientation": null,
+    "moisture_percent": null,
+    "moisture_method": null,
+    "relative_humidity_percent": null,
+    "temperature_c": null,
+    "machine_id": null,
+    "tool_id_and_condition": null,
+    "settings_and_workholding_reference": null,
+    "toolpath_revision": null,
+    "finish_layup_and_cure_state": null
+  },
+  "prediction": {
+    "recorded_before_operation_at": null,
+    "predicted_by": null,
+    "source_reference": null,
+    "prediction_basis": null,
+    "uncertainty_description": null,
+    "builder_expectation_reference": null,
+    "metric": null,
+    "value": null,
+    "unit": null,
+    "assumptions": []
+  },
+  "acceptance": {
+    "criterion_reference": null,
+    "approved_by": null,
+    "approved_at": null,
+    "minimum": null,
+    "maximum": null,
+    "unit": null,
+    "qualitative_criterion": null
+  },
+  "actual": {
+    "readings": [],
+    "unit": null,
+    "measurement_locations": [],
+    "instrument_and_resolution": null,
+    "method_reference": null,
+    "qualitative_observation": null,
+    "verdict": "not_evaluated"
+  },
+  "resources": {
+    "people_count": null,
+    "active_labor_person_minutes": null,
+    "setup_elapsed_minutes": null,
+    "machine_elapsed_minutes": null,
+    "cure_elapsed_minutes": null,
+    "queue_elapsed_minutes": null,
+    "transport_elapsed_minutes": null,
+    "total_elapsed_minutes": null,
+    "overlap_and_interruption_notes": null,
+    "material_movements_with_units": [],
+    "actual_cost_lines_with_currency": []
+  },
+  "issue": {
+    "observed_symptom": null,
+    "suspected_cause": null,
+    "corrective_action_reference": null,
+    "retest_observation_ids": []
+  },
+  "evidence_files": [],
+  "review": {
+    "status": "unreviewed",
+    "reviewer": null,
+    "reviewed_at": null,
+    "limitations": []
+  },
+  "supersedes_observation_id": null,
+  "source_reference_format": {
+    "project_id": "registered project UUID",
+    "source_id": "ID within that project source register",
+    "sha256": "exact registered source version",
+    "locator": "field, page, line or artifact region, when useful"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "gcode_sha256": "a9e62cd9ab6b61593351bf63276dcf6af13acdf63fd4245ee78a7d5dc3986b1d",
+  "rows": [
+    {
+      "x_machine": 150,
+      "wall_center_y": 100.4,
+      "brim_center_y": 99.671,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": 0.229
+    },
+    {
+      "x_machine": 150,
+      "wall_center_y": 102.6,
+      "brim_center_y": 103.329,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": 0.229
+    },
+    {
+      "x_machine": 165,
+      "wall_center_y": 100.4,
+      "brim_center_y": 99.671,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": 0.229
+    },
+    {
+      "x_machine": 165,
+      "wall_center_y": 102.6,
+      "brim_center_y": 103.329,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": 0.229
+    },
+    {
+      "x_machine": 175,
+      "wall_center_y": 100.4,
+      "brim_center_y": 99.671,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": 0.229
+    },
+    {
+      "x_machine": 175,
+      "wall_center_y": 102.6,
+      "brim_center_y": 103.329,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": 0.229
+    }
+  ]
+}

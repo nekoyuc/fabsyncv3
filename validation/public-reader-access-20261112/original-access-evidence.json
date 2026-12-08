@@ -1,0 +1,72 @@
+[
+  {
+    "path": "/home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/outcomes/capture-control/web/4eb9ade00a544b7aadcd63abbdc4b8ac/source.json",
+    "at": "2026-11-13T06:24:22.832113+00:00",
+    "url": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST25A12-P1J/7703648",
+    "status": "http_error",
+    "http_status": 403,
+    "text_excerpt": "www.digikey.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a59bb158795b5e56\nPerformance and Security by Cloudflare\nPrivacy\n[Embedded frame frame-1]\n\n[Embedded ",
+    "fetches": [
+      {
+        "url": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST25A12-P1J/7703648",
+        "status": 403
+      }
+    ]
+  },
+  {
+    "path": "/home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/outcomes/capture-control/web/5a2ef44f13b04a8ebcf63c74326a7ccc/source.json",
+    "at": "2026-11-13T06:23:32.050304+00:00",
+    "url": "https://www.homedepot.com/p/340451538",
+    "status": "http_error",
+    "http_status": 403,
+    "text_excerpt": "#1 Home Improvement Retailer\nOops!! Something went wrong. Please refresh page\nRefresh\nHow doers get more done\u2122\nNeed Help? Visit our Customer Service Center",
+    "fetches": [
+      {
+        "url": "https://www.homedepot.com/p/340451538",
+        "status": 403
+      }
+    ]
+  },
+  {
+    "path": "/home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/outcomes/capture-control/web/9215cd841e2342e58fc92cca1f0ca00b/source.json",
+    "at": "2026-11-13T06:24:49.719500+00:00",
+    "url": "https://www.lowes.com/pd/Hillman-0-125-ft-x-0-75-in-Aluminum-Solid/3024799",
+    "status": "http_error",
+    "http_status": 403,
+    "text_excerpt": "Access Denied\nYou don't have permission to access \"http://www.lowes.com/pd/Hillman-0-125-ft-x-0-75-in-Aluminum-Solid/3024799\" on this server.\n\nReference #18.861c1602.1794551088.4ac7fe66\n\nhttps://errors.edgesuite.net/18.861c1602.1794551088.4ac7fe66",
+    "fetches": [
+      {
+        "url": "https://www.lowes.com/pd/Hillman-0-125-ft-x-0-75-in-Aluminum-Solid/3024799",
+        "status": 403
+      }
+    ]
+  },
+  {
+    "path": "/home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/outcomes/capture-control/web/d163cb21e0624fb88568abb5297e675d/source.json",
+    "at": "2026-11-13T06:24:26.365244+00:00",
+    "url": "https://www.digikey.com/en/products/detail/wago-corporation/221-415/13549457",
+    "status": "http_error",
+    "http_status": 403,
+    "text_excerpt": "www.digikey.com\nPerforming security verification\n\nThis website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.\n\nRay ID: a59bb16fc8c50a83\nPerformance and Security by Cloudflare\nPrivacy\n[Embedded frame frame-1]\n\n[Embedded ",
+    "fetches": [
+      {
+        "url": "https://www.digikey.com/en/products/detail/wago-corporation/221-415/13549457",
+        "status": 403
+      }
+    ]
+  },
+  {
+    "path": "/home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/outcomes/capture-control/web/4f3c77703bf941bf8553a1f520be5928/source.json",
+    "at": "2026-11-13T06:24:45.850113+00:00",
+    "url": "https://hemptique.com/collections/waxed-polyester-threads/products/0-8mm-braided-flat-waxed-thread",
+    "status": "http_error",
+    "http_status": 429,
+    "text_excerpt": "local_rate_limited",
+    "fetches": [
+      {
+        "url": "https://hemptique.com/collections/waxed-polyester-threads/products/0-8mm-braided-flat-waxed-thread",
+        "status": 429
+      }
+    ]
+  }
+]

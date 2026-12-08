@@ -1,0 +1,15 @@
+..127.0.0.1 - - [02/Nov/2026 11:58:44] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 11:58:44] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+........127.0.0.1 - - [02/Nov/2026 11:58:46] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 11:58:46] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+...........................127.0.0.1 - - [02/Nov/2026 11:58:55] "POST /api/projects/lamp/intake/messages HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 11:58:55] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 11:58:55] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 11:58:55] "POST /api/projects/lamp/intake/messages HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 11:58:55] "POST /api/projects/lamp/intake/answers HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 11:58:55] "POST /api/projects/lamp/intake/answers HTTP/1.1" 202 -
+.........
+----------------------------------------------------------------------
+Ran 46 tests in 14.459s
+
+OK

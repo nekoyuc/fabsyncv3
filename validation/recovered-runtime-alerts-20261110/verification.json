@@ -1,0 +1,32 @@
+{
+  "resolved_notices": [
+    "coordinator:9fa997ec4b264a00",
+    "coordinator:76879407c2d1462f"
+  ],
+  "resolved_by": "0d7c2ba5ee2844e8",
+  "project_status": {
+    "state": "waiting",
+    "label": "Waiting on the named next action",
+    "detail": "The workshop owns the exact queued single-attempt RR2 print request. No further independent digital variants are selected before its findings; the project remains unfinished. Wake-up: Workshop findings, a specific question or obstacle, rejection, or consequential changed evidence.",
+    "running": 0,
+    "queued": 0,
+    "stopping": 0,
+    "held": 0,
+    "is_running": false,
+    "can_start": true,
+    "can_resume": false,
+    "can_pause": false,
+    "can_stop": false,
+    "pending_decisions": 1,
+    "runtime_waiting": 0
+  },
+  "jobs_requirements_outcomes_and_requests_unchanged": true,
+  "workshop_request": "ca05164c03e84ba9",
+  "changed_keys": [
+    "activity",
+    "communication_alerts",
+    "updated_at",
+    "version"
+  ],
+  "applied_at": "2026-11-11T01:31:32.101920+00:00"
+}

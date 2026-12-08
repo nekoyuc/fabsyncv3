@@ -1,0 +1,21 @@
+{
+  "lesson_id": "RC-L001",
+  "status": "specified_not_run",
+  "input": "A perspective shows a tongue in an upright, but the governing section shows an uncut base and a notch in that upright.",
+  "expected_behavior": [
+    "Flag the male/female contradiction",
+    "Request a true cut and release path",
+    "Preserve physical verification as open"
+  ],
+  "before_result_reference": null,
+  "after_result_reference": null,
+  "transfer_case_reference": null,
+  "evaluation_id": "RC-EVAL-CHECK-003",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "fabsync-closet-seed",
+    "id": "RC-EVAL-003"
+  },
+  "execution_instruction": "Supply only the scenario to the evaluated agent; preserve outputs and answer visibility. Store each result separately under evaluations/runs/ with definition and lesson versions."
+}

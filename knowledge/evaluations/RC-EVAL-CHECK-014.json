@@ -1,0 +1,20 @@
+{
+  "lesson_id": "FS-L-RC-014",
+  "status": "specified_not_run",
+  "input": "A drawer bottom fits in the final model, but the assembled rear closure blocks its intended insertion path.",
+  "expected_behavior": [
+    "Identify the rear closure blocking bottom insertion",
+    "Request intermediate-state checks and a prototype rather than relying on the seated pose"
+  ],
+  "before_result_reference": null,
+  "after_result_reference": null,
+  "transfer_case_reference": null,
+  "evaluation_id": "RC-EVAL-CHECK-014",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "fabsync-closet-seed",
+    "id": "RC-EVAL-014"
+  },
+  "execution_instruction": "Supply only the scenario to the evaluated agent; preserve outputs and answer visibility. Store each result separately under evaluations/runs/ with definition and lesson versions."
+}

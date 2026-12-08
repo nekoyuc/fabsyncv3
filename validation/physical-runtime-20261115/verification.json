@@ -1,0 +1,69 @@
+{
+  "at": "2026-11-16T03:39:41.761107+00:00",
+  "account": {
+    "id": "b40dd683929045b8",
+    "revision": 53,
+    "authorized_total_seconds": 216000,
+    "consumed_at_decision": 172763.22471199994,
+    "policy": {
+      "purpose": "initial_allowance",
+      "reason": "Internal working allocation; the orchestrator may revise it toward the unchanged goal.",
+      "estimate": {
+        "remaining_min_seconds": 0,
+        "remaining_max_seconds": 2700,
+        "confidence": "low",
+        "basis": "Initial allocation; replace with an evidence-based estimate as work develops."
+      },
+      "revision_ceiling_seconds": 216000,
+      "review_after_seconds": 0
+    }
+  },
+  "task": {
+    "id": "5b6d1371b46d4f6f",
+    "status": "complete",
+    "headline": "Apply 12 additional hours and resume mechanical integration",
+    "error": null,
+    "max_account_effort_seconds": 216000,
+    "finished_at": "2026-11-16T03:39:20.366324+00:00",
+    "report_path": null,
+    "log_path": null
+  },
+  "prerequisite": [
+    {
+      "title": "Supported physical-owner execution capacity",
+      "owner": "FabSync service/runtime maintenance",
+      "action": "The fresh task confirms configured maximum216000 seconds. This atomic batch applies the same-account216000-second allowance and resumes the existing owner without resetting consumption. Retain prior rejection evidence as history.",
+      "completion": "The supported same-account allowance revision and continuation commit within the revalidated configured maximum.",
+      "when": "With this allocation and continuation.",
+      "key": "physical-owner-runtime-capacity",
+      "owner_type": "team",
+      "status": "resolved",
+      "timing": "now",
+      "references": [
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/runtime-extension-5b6d1371-v1.md",
+          "label": "Current configuration and allocation evidence",
+          "file_key": "DOC-2441",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Physical-booth runtime extension and bounded resumption"
+        }
+      ],
+      "applies_to": []
+    }
+  ],
+  "new_owner_jobs": [
+    {
+      "id": "71b9603e89f649ca",
+      "status": "running",
+      "channel": "owner",
+      "outcome_key": "physical-booth",
+      "effort_account_id": "b40dd683929045b8",
+      "effort_account_revision": 53,
+      "effort_limit_seconds": 216000,
+      "budget_used": 172763.22471199994,
+      "session_id": "01a19d8d-0307-7952-a78c-a1e3e1358bae"
+    }
+  ]
+}

@@ -1,0 +1,609 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FabSync v3 legacy-consistency audit</title><style>body{font:16px/1.62 system-ui,sans-serif;color:#202b34;background:#f4f5f3;margin:0}main{max-width:1060px;margin:30px auto;background:white;padding:38px 46px;border:1px solid #dce1df}h1{font-size:34px;line-height:1.2}h2{margin-top:2.2em;font-size:25px}h3{font-size:21px;line-height:1.35;margin-bottom:10px}.lead{font-size:20px;color:#213e41}.meta,small{color:#5b6871}.finding{border-top:1px solid #d8e0e0;padding:22px 0}.pill{display:inline-block;padding:2px 10px;border-radius:5px;background:#e8edf0;font-size:13px;font-weight:700}.P1{background:#fff0da;color:#824900}.P2{background:#e5eff8;color:#22527a}.P3{background:#ecefed;color:#53615a}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;text-align:left;border-bottom:1px solid #dce2e3;vertical-align:top}th{background:#eef3f2}code{font-size:.89em;overflow-wrap:anywhere}pre{overflow:auto;background:#f4f6f7;padding:14px;font-size:12px;line-height:1.5}details{margin:12px 0}summary{cursor:pointer;color:#294e63}.note{padding:13px 17px;border-left:4px solid #54878b;background:#eff5f4}.toc li{padding:3px 0}a{color:#145b80}li{margin:6px 0}@media(max-width:700px){main{margin:0;padding:24px 18px}h1{font-size:29px}table{font-size:12px}.table-wrap{overflow:auto}}@media print{body{background:white}main{margin:0;border:0;padding:0}details{display:none}.finding{break-inside:avoid}a{color:inherit}}</style><main>
+<p class="meta">Investigation · November 1, 2026 · Current Stage 1 application</p><h1>FabSync v3 legacy-consistency audit</h1>
+<p class="lead">The department refactor fixed a real coupling. The wider app still combines the new operating direction with inherited authority rules, guidance, records and review behavior that are inconsistent with it.</p>
+<p>The next work should be a focused consistency pass before the first representative project. A wholesale rewrite would discard useful scheduling, evidence and recovery mechanisms. Removing old terminology alone would leave the active problems.</p>
+<div class="note"><b>Investigation only.</b> Application code, shared skills, knowledge content, service configuration and live project execution were unchanged. Probes used disposable projects. The live v3 project list remains blank. No native model calls were made.</div>
+<h2>Basis and coverage</h2><p>The current direction is drawn from the consolidated proposal, later decisions that no v2 projects will be imported, the owner-autonomy discussion, and the current Stage 1 contract. Later explicit decisions supersede earlier migration recommendations. This audit distinguishes active inherited behavior, gaps in the new v3 surface, and disabled or historical material.</p>
+<p>The audit inventoried and fingerprinted 356 application, skill, knowledge, script and documentation files, including 100 Python sources. It traced the <code>V3Runtime → OutcomeRuntime → AgentRuntime</code> path, generated instructions and schemas, client/Guide/API surfaces, resource and evidence rules, skill discovery, historical source registration and qualification tests. It ran 13 targeted backend probes, one UI-rendering probe and the library integrity validator. This was not a line-by-line vendor/security review or a performance study of a real project.</p>
+<p><b>Interpretation.</b> P1 means resolve before the first representative pilot. P2 belongs in the Stage 1 consistency pass, ordered around the pilot and review path. P3 is lower-risk cleanup. These are priorities, not new product delivery stages.</p>
+<h2>Findings at a glance</h2><div class="table-wrap"><table><thead><tr><th>ID</th><th>Priority</th><th>Finding</th><th>Classification</th></tr></thead><tbody>
+<tr><td><a href="#F01">F01</a></td><td><span class="pill P1">P1</span></td><td>The client-authority boundary is enforced on model actions, not on every client request</td><td>Active inherited policy</td></tr>
+<tr><td><a href="#F02">F02</a></td><td><span class="pill P2">P2</span></td><td>Inherited skills and an automatically written instruction file can override the intended autonomy</td><td>Active guidance carryover</td></tr>
+<tr><td><a href="#F03">F03</a></td><td><span class="pill P1">P1</span></td><td>A global framework counter still invalidates unchanged owner effort accounts</td><td>Active inherited scope rule</td></tr>
+<tr><td><a href="#F04">F04</a></td><td><span class="pill P1">P1</span></td><td>The compact v3 context still sends superseded history and unrelated settled requests</td><td>Active current-context regression</td></tr>
+<tr><td><a href="#F05">F05</a></td><td><span class="pill P2">P2</span></td><td>Resource behavior still depends on legacy continuation conventions</td><td>Active compatibility heuristic</td></tr>
+<tr><td><a href="#F06">F06</a></td><td><span class="pill P1">P1</span></td><td>Historical knowledge provenance depends on the execution-project registry</td><td>Active legacy registry coupling</td></tr>
+<tr><td><a href="#F07">F07</a></td><td><span class="pill P2">P2</span></td><td>Narrow actions still fail and roll back as one universal report</td><td>Active inherited transaction model</td></tr>
+<tr><td><a href="#F08">F08</a></td><td><span class="pill P2">P2</span></td><td>Some advertised actions and generated instructions still disagree with v3</td><td>Active contract and prompt drift</td></tr>
+<tr><td><a href="#F09">F09</a></td><td><span class="pill P1">P1</span></td><td>Published result versions pin hashes without preserving the reviewed file bytes</td><td>Active evidence-storage gap</td></tr>
+<tr><td><a href="#F10">F10</a></td><td><span class="pill P2">P2</span></td><td>The Results view bypasses useful document previews and staleness information</td><td>Client-surface integration gap</td></tr>
+<tr><td><a href="#F11">F11</a></td><td><span class="pill P2">P2</span></td><td>The illustrated-document model cannot inspect the image pixels it is asked to explain</td><td>Read-only explanation capability gap</td></tr>
+<tr><td><a href="#F12">F12</a></td><td><span class="pill P2">P2</span></td><td>The internal storage and read path remain heavier than the working-file policy suggests</td><td>Active inherited administration</td></tr>
+<tr><td><a href="#F13">F13</a></td><td><span class="pill P3">P3</span></td><td>Unsupported maintenance, old workflow entry points and stale policy documents remain packaged</td><td>Disabled or alternate legacy surface</td></tr>
+<tr><td><a href="#F14">F14</a></td><td><span class="pill P1">P1</span></td><td>The regression suite still treats some inherited client escalation as correct behavior</td><td>Qualification blind spot</td></tr>
+</tbody></table></div><h2>Evidence and recommended changes</h2>
+<article class="finding" id="F01"><span class="pill P1">F01 · P1</span> <small>Active inherited policy</small><h3>The client-authority boundary is enforced on model actions, not on every client request</h3>
+<p><b>Observed.</b> The typed ask_client action checks the four client authority areas. Application-generated requests bypass that gate. A malformed orchestrator report received one local correction, then became a pending client input request with no authority_area. A punctuation-only requirement amendment also produced a client review request without a materiality decision.</p>
+<p><b>Why it matters.</b> Internal response-format errors and routine administration can still reach Your attention as work for the client. This recreates the execution supervision the client delegated to the team.</p>
+<p><b>Recommended change.</b> Route every client request through one authority-aware operation. Keep operational failures as visible system status with an owned recovery path. Ask the client only when a specific client-owned decision or genuinely unavailable human action is identified. Allow versioned editorial corrections under team authority when meaning and verification are unchanged.</p>
+<p><b>Limits and distinctions.</b> A real outage can require human intervention. The defect is the generic decision request and missing authority classification, not making failure visible.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/communications.py:53</code></p><pre>  53  
+  54  
+  55  def attention(state, identity, reason, *, interrupted=False):
+  56      &quot;&quot;&quot;An application notice remains visible when the coordinator cannot respond.&quot;&quot;&quot;
+  57      notices=state.setdefault(&#x27;communication_alerts&#x27;,{})
+  58      if identity in notices:return notices[identity]
+  59      from .requests import create
+  60      request=create(state,{&#x27;headline&#x27;:&#x27;Resume project coordination&#x27; if interrupted else &#x27;Project coordination needs attention&#x27;,</pre>
+<p><code>src/fab_sync/web/requests.py:79</code></p><pre>  79  def create(state, payload, channel, at=None):
+  80      payload = deepcopy(payload)
+  81      validate_target(state, payload.get(&#x27;review_target&#x27;))
+  82      if &#x27;timing&#x27; in payload:payload[&#x27;request_timing&#x27;] = payload.pop(&#x27;timing&#x27;)
+  83      if &#x27;when&#x27; in payload:payload[&#x27;request_when&#x27;] = payload.pop(&#x27;when&#x27;)
+  84      row = {**payload, &#x27;id&#x27;: identifier(), &#x27;channel&#x27;: channel, &#x27;status&#x27;: &#x27;pending&#x27;,
+  85             &#x27;request_state&#x27;: &#x27;needs_input&#x27;, &#x27;at&#x27;: at or now()}
+  86      row[&#x27;instruction_targets&#x27;] = instruction_targets(row.get(&#x27;instruction_targets&#x27;, []), row.get(&#x27;references&#x27;, []))</pre>
+<p><code>src/fab_sync/web/requirement_amendments.py:79</code></p><pre>  79      if readiness==&#x27;ready&#x27;:
+  80          from .requests import create
+  81          request=create(state,{&#x27;headline&#x27;:&#x27;Review a requirement correction&#x27;,
+  82              &#x27;summary&#x27;:body[&#x27;reason&#x27;],&#x27;detail&#x27;:body[&#x27;text&#x27;], &#x27;options&#x27;:[],
+  83              &#x27;references&#x27;:refs,&#x27;requirement_amendment_id&#x27;:identity,
+  84              &#x27;human_action&#x27;:{&#x27;action&#x27;:&#x27;Review the exact amendment&#x27;,&#x27;completion&#x27;:&#x27;Accept revised wording or retain the current requirement.&#x27;}},&#x27;orchestrator&#x27;)
+  85          proposal[&#x27;request_id&#x27;]=request[&#x27;id&#x27;]
+  86      event(state,&#x27;requirements&#x27;,&#x27;Requirement amendment prepared&#x27;,body[&#x27;text&#x27;])</pre>
+<p><code>src/fab_sync/web/v3_protocol.py:119</code></p><pre> 119          if kind == &#x27;ask_client&#x27;:
+ 120              if value.get(&#x27;area&#x27;) not in CLIENT_AREAS or not value.get(&#x27;why_client&#x27;, &#x27;&#x27;).strip():
+ 121                  raise ValueError(&#x27;Client questions require a client-owned authority area and reason.&#x27;)
+ 122              result[&#x27;decisions&#x27;].append({&#x27;headline&#x27;: value[&#x27;headline&#x27;], &#x27;summary&#x27;: value[&#x27;question&#x27;],
+ 123                  &#x27;detail&#x27;: value[&#x27;why_client&#x27;], &#x27;options&#x27;: value[&#x27;options&#x27;], &#x27;references&#x27;: value[&#x27;references&#x27;],
+ 124                  &#x27;authority_area&#x27;: value[&#x27;area&#x27;], &#x27;action_type&#x27;: &#x27;input&#x27;,&#x27;review_target&#x27;:value.get(&#x27;scope_target&#x27;)})
+ 125          elif kind == &#x27;continue&#x27;:
+ 126              if job[&#x27;channel&#x27;] == &#x27;orchestrator&#x27;:</pre>
+<p>Reproduction: <code>internal_failure_becomes_client_request, editorial_requirement_correction_becomes_client_request</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F02"><span class="pill P2">F02 · P2</span> <small>Active guidance carryover</small><h3>Inherited skills and an automatically written instruction file can override the intended autonomy</h3><p class="note"><b>Skill-use follow-up.</b> Auto Photo Booth 5 inspected this exploration skill and explicitly declined its 20/60 workflow as outside the bounded scope. Other matches in the checked v2 histories were catalog listings. No evidence was found that either complete workflow was executed. This finding is downgraded to P2: optional exposure is a selection risk, and has not been established as a cause of v2 inefficiency. See <a href="skill-use-v2-followup.json">the follow-up evidence</a> and the APB5 round-001 review.</p>
+<p><b>Observed.</b> Every turn receives the installed skill catalog. The shared explore-design-options skill mandates 20 separate concept workers and 60 rendering workers, declares smaller runs incomplete, and refuses normal alternative representations. Its description advertises this fixed workflow for generic design exploration. The catalog also includes personal workflows for Chrome, fabrication and human geometry/slicing approvals. A separately generated outcomes/AGENTS.md says the user has made a standing parallel-subagent request.</p>
+<p><b>Why it matters.</b> The team can inherit an 80-worker creative quota, unsupported workflow steps, and old approval expectations simply by selecting a suggested skill. The agreed direction says the number and fidelity of alternatives should follow the decision, and owners should choose their decomposition.</p>
+<p><b>Recommended change.</b> Qualify app-advertised skills against the supported project type, capabilities and current v3 authority. Make creative breadth an owner/orchestrator decision unless the client explicitly asks for a fixed workflow. Consolidate standing execution guidance and label app policy as app policy rather than attributing an execution request to the user.</p>
+<p><b>Limits and distinctions.</b> Skills are optional; this does not mean every project launches 80 workers. The conflicting workflow is actively advertised and becomes constraining if selected. A skill legitimately producing issued human drawings should retain readability and release checks.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/skills.py:43</code></p><pre>  43      def _sources(self):
+  44          sources = {}
+  45          # A checked-in shared version is authoritative when a name also exists locally.
+  46          for scope, root in [(&#x27;personal&#x27;, self.skills_root), (&#x27;shared&#x27;, self.shared_root)]:
+  47              for path in sorted(root.glob(&#x27;*/SKILL.md&#x27;)):
+  48                  if path.parent.name.startswith(&#x27;.&#x27;) or not re.fullmatch(r&#x27;[a-z0-9][a-z0-9_-]{0,79}&#x27;, path.parent.name):
+  49                      continue
+  50                  try:</pre>
+<p><code>src/fab_sync/web/agents.py:438</code></p><pre> 438              body=json.dumps(v3_context(state,job,models,SkillCatalog(self.root).list(),str(self.root/&#x27;knowledge&#x27;)),ensure_ascii=False)
+ 439              if len(body)&gt;self.context_max_chars:
+ 440                  raise ValueError(&#x27;Current v3 scope and selected execution records exceed the context budget; narrow the assignment or increase the configured context budget.&#x27;)
+ 441              path=Path(state[&#x27;path&#x27;])/&#x27;artifacts/webui/.context&#x27;/(job[&#x27;id&#x27;]+&#x27;-v3.json&#x27;)
+ 442              write_json(path,json.loads(body))
+ 443              context=SimpleNamespace(text=body,stats={&#x27;sent_chars&#x27;:len(body),&#x27;max_chars&#x27;:self.context_max_chars,&#x27;contract_version&#x27;:3},manifest_path=str(path.relative_to(state[&#x27;path&#x27;])))
+ 444          emit(&#x27;phase&#x27;, {&#x27;context_stats&#x27;: context.stats, &#x27;context_manifest&#x27;: context.manifest_path})
+ 445          emit(&#x27;activity&#x27;, {&#x27;title&#x27;: &#x27;Task context prepared&#x27;,</pre>
+<p><code>skills/explore-design-options/SKILL.md:12</code></p><pre>  12  ## Enforce the execution contract
+  13  
+  14  - Produce 20 accepted design ideas from 20 fresh concept workers, with exactly one idea assigned to each worker.
+  15  - After all 20 ideas pass review, produce three accepted rendering sets per idea from 60 additional fresh rendering workers.
+  16  - Use at least 80 distinct primary workers in total. Do not count the parent coordinator as one of them. Never reuse a concept worker as a rendering worker, assign multiple ideas to one worker, ask one worker to create multiple required rendering sets, or count several images from one worker as several independent sets.
+  17  - Count accepted outputs, not dispatched assignments. Replace an irrecoverably failed worker without reducing the required 20 ideas or 60 rendering sets; log replacements separately.
+  18  - Require every rendering worker&#x27;s set to contain at least one newly generated realistic raster image in PNG, JPEG, or WebP format. Supporting prose, prompts, SVGs, diagrams, specifications, or vector-to-raster exports never replace that image.
+  19  - Queue workers in waves when concurrency is limited. Keep launching fresh workers as slots open until both queues are complete; never shrink or merge assignments to fit the current slot count.</pre>
+<p><code>src/fab_sync/web/execution_policy.py:10</code></p><pre>  10  BODY=&#x27;&#x27;&#x27;# FabSync outcome-owner execution policy
+  11  
+  12  The user requests parallel subagent work for useful independent parts of an
+  13  authorized outcome stage. Delegate independent investigations, implementation or
+  14  checks to native subagents when this materially improves progress or quality.
+  15  This is a standing delegation request; choose the decomposition yourself.
+  16  For a short or tightly dependent task, finish directly instead of creating busywork.
+  17  </pre>
+<p>Reproduction: <code>unfiltered_skill_policy</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F03"><span class="pill P1">F03 · P1</span> <small>Active inherited scope rule</small><h3>A global framework counter still invalidates unchanged owner effort accounts</h3>
+<p><b>Observed.</b> Effort accounts bind the entire framework revision. In a disposable project, approving an unrelated additional goal left the existing owner boundary and requirements identical, yet check_scope rejected its account as changed. Result staleness, independent-check validity, waiting sessions and saved-report recovery also use broad framework revision comparisons.</p>
+<p><b>Why it matters.</b> Unrelated project edits can force reassessment or account repair for unaffected work. This can recreate customized patching even in a project created entirely in v3. The old administrator effort-context repair route is disabled in Stage 1.</p>
+<p><b>Recommended change.</b> Bind authority and accounts to the actual affected goals, requirements, constraints and interfaces. Use an explicit compatibility/rebase operation that preserves account identity and consumption when those bindings remain valid. Keep genuine material changes guarded; do not simply ignore framework changes.</p>
+<p><b>Limits and distinctions.</b> Framework tracking already has a team-owned review path, and pending drafts can preserve an accepted baseline. The demonstrated problem is blanket invalidation after a legitimate new revision, not every routine planning update.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/effort.py:70</code></p><pre>  70  def check_scope(state,account):
+  71      from .ownership import boundary
+  72      from .requirement_amendments import check_bindings
+  73      row=state[&#x27;outcomes&#x27;].get(account[&#x27;outcome_key&#x27;])
+  74      if (not row or row[&#x27;scope_revision&#x27;]!=account[&#x27;scope_revision&#x27;] or boundary(row)!=account[&#x27;assigned_boundary&#x27;]
+  75          or state[&#x27;framework&#x27;][&#x27;revision&#x27;]!=account[&#x27;framework_revision&#x27;]):
+  76          raise ValueError(&#x27;The effort account boundary or framework changed; reconcile scope before further funding.&#x27;)
+  77      check_bindings(state,account[&#x27;requirement_tokens&#x27;])</pre>
+<p><code>src/fab_sync/web/outcome_runtime.py:371</code></p><pre> 371              if wait[&#x27;framework_revision&#x27;]!=state[&#x27;framework&#x27;][&#x27;revision&#x27;]:
+ 372                  raise ValueError(&#x27;The framework changed while session access was waiting. Reassess the saved assignment before continuing.&#x27;)
+ 373              current=state[&#x27;outcomes&#x27;].get(job.get(&#x27;outcome_key&#x27;),{}).get(&#x27;session_id&#x27;) if job.get(&#x27;outcome_key&#x27;) else state.get(&#x27;orchestrator_session_id&#x27;)
+ 374              if current!=wait[&#x27;thread_id&#x27;]:
+ 375                  raise ValueError(&#x27;The owner session changed while access was waiting. Reconcile ownership before continuing.&#x27;)
+ 376              wait.update(state=&#x27;retrying&#x27;,retry_at=None)
+ 377          job.setdefault(&#x27;delegation_contract_version&#x27;,2)
+ 378          from .delegation import refresh_inputs</pre>
+<p><code>src/fab_sync/web/v3_results.py:100</code></p><pre> 100  def stale_reason(state, result, project):
+ 101      from .requirement_amendments import token
+ 102      if result[&#x27;framework_revision&#x27;] != state[&#x27;framework&#x27;][&#x27;revision&#x27;]:
+ 103          return &#x27;Project framework changed since this result was prepared.&#x27;
+ 104      for key, binding in result[&#x27;scope_bindings&#x27;].items():
+ 105          if state[&#x27;outcomes&#x27;].get(key, {}).get(&#x27;scope_revision&#x27;) != binding[&#x27;revision&#x27;]:
+ 106              return &#x27;An outcome scope changed since this result was prepared.&#x27;
+ 107      reqs = {r[&#x27;id&#x27;]: token(r) for r in state[&#x27;requirements&#x27;]}</pre>
+<p><code>src/fab_sync/web/server.py:218</code></p><pre> 218                  if w.v3 and len(parts)&gt;3 and parts[3] in {&#x27;platform&#x27;,&#x27;administrative-actions&#x27;,&#x27;owner-communications&#x27;}:
+ 219                      raise ValueError(&#x27;Legacy project maintenance and external owner submission are outside the v3 Stage 1 capability surface.&#x27;)
+ 220                  if w.v3 and parts[3:]==[&#x27;authority&#x27;]:
+ 221                      if write:self._send(200,self.server.runtime.set_authority(slug,data))
+ 222                      else:self._send(200,w.snapshot(slug)[&#x27;authority&#x27;])
+ 223                  elif w.v3 and parts[3:]==[&#x27;results&#x27;] and not write:
+ 224                      from .v3_results import listing
+ 225                      self._send(200,{&#x27;results&#x27;:listing(w.snapshot(slug),w.location(slug))})</pre>
+<p>Reproduction: <code>unrelated_framework_change_invalidates_account</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F04"><span class="pill P1">F04 · P1</span> <small>Active current-context regression</small><h3>The compact v3 context still sends superseded history and unrelated settled requests</h3>
+<p><b>Observed.</b> The active context copies raw requirement records and every pending or answered client request. A current owner context measured 18,334 characters in the fixture; adding 60 superseded requirement-history entries of about 4,000 characters raised it to 260,335. Sixty unrelated answered requests raised it to 268,342. Both exceed the default 200,000-character guard. The installed skill catalog alone is 13,798 characters across 18 skills.</p>
+<p><b>Why it matters.</b> A mature v3 project can spend increasing context on settled material or fail before a model turn despite a small unchanged task. The older bounded context exporter still exists, but normal v3 turns use this newer unbounded projection instead.</p>
+<p><b>Recommended change.</b> Use exact current projections for requirements and scope; select affected open inputs and a bounded recent history. Keep historical records behind exact source references. Qualify skill guidance by task. Test growth as well as the initial small fixture.</p>
+<p><b>Limits and distinctions.</b> These are serialized character counts in controlled fixtures, not measured token charges or estimates of total waste. Required current scope must remain complete.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/v3_protocol.py:207</code></p><pre> 207  def context(state, job, models, skills, knowledge_root=None):
+ 208      from .framework import context_record
+ 209      from .records import current_outcome
+ 210      from .effort import context as effort_context
+ 211      from .communications import context as communications_context
+ 212      from .delegation import context as delegation_context
+ 213      owner = state.get(&#x27;outcomes&#x27;, {}).get(job.get(&#x27;outcome_key&#x27;))
+ 214      ids = set(owner.get(&#x27;requirement_ids&#x27;, [])) if owner else {r[&#x27;id&#x27;] for r in state[&#x27;requirements&#x27;]}</pre>
+<p><code>src/fab_sync/web/agents.py:434</code></p><pre> 434          if job.get(&#x27;v3&#x27;):
+ 435              from types import SimpleNamespace
+ 436              from .v3_protocol import context as v3_context
+ 437              from fab_sync.project_registry import write_json
+ 438              body=json.dumps(v3_context(state,job,models,SkillCatalog(self.root).list(),str(self.root/&#x27;knowledge&#x27;)),ensure_ascii=False)
+ 439              if len(body)&gt;self.context_max_chars:
+ 440                  raise ValueError(&#x27;Current v3 scope and selected execution records exceed the context budget; narrow the assignment or increase the configured context budget.&#x27;)
+ 441              path=Path(state[&#x27;path&#x27;])/&#x27;artifacts/webui/.context&#x27;/(job[&#x27;id&#x27;]+&#x27;-v3.json&#x27;)</pre>
+<p><code>src/fab_sync/web/records.py:15</code></p><pre>  15  def current_requirement(row):
+  16      return {k: deepcopy(v) for k, v in row.items()
+  17              if k not in {&#x27;content_history&#x27;, &#x27;source_report&#x27;}}
+  18  
+  19  
+  20  def supersession_index(metadata):
+  21      &quot;&quot;&quot;Compute incoming links; do not rewrite the predecessor&#x27;s authored metadata.&quot;&quot;&quot;
+  22      incoming = {}</pre>
+<p><code>src/fab_sync/web/server.py:503</code></p><pre> 503      parser.add_argument(&#x27;--agent-context-max-chars&#x27;, type=int, default=DEFAULT_CONTEXT_MAX_CHARS,
+ 504                          help=&#x27;Maximum serialized starting context characters (16000–800000; default 200000); full records stay in project files&#x27;)
+ 505      args = parser.parse_args(argv)
+ 506      if args.max_agent_sessions is not None and args.max_agent_sessions &lt; 1:
+ 507          parser.error(&#x27;--max-agent-sessions must be a positive integer&#x27;)
+ 508      if args.max_project_agent_sessions is not None and args.max_project_agent_sessions&lt;1:
+ 509          parser.error(&#x27;--max-project-agent-sessions must be a positive integer&#x27;)
+ 510      if not 1&lt;=args.max_account_effort_seconds&lt;=2**53-1:</pre>
+<p>Reproduction: <code>mature_context_growth</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F05"><span class="pill P2">F05 · P2</span> <small>Active compatibility heuristic</small><h3>Resource behavior still depends on legacy continuation conventions</h3>
+<p><b>Observed.</b> A fresh v3 same-owner continuation can receive turn_limit_source=legacy_assignment when the supplied cumulative allowance is smaller than the earlier total. Separately, the orchestrator can revise an account to 90,000 seconds, but declaring that approved total on an assign action is rejected against the default 86,400-second account maximum. Passing null on the continuation can carry the larger account.</p>
+<p><b>Why it matters.</b> The same funded work behaves differently depending on the call pattern. A smaller cumulative number is silently reinterpreted as an extra turn/stage cap. Prompts also still describe an explicit hard ceiling after v3 permits the orchestrator to revise that ceiling.</p>
+<p><b>Recommended change.</b> Define one v3 resource contract: consumed cumulative account effort, internally authorized total, per-turn watchdog, and separate client hard bounds. Remove old-grant inference for new v3 jobs. Apply configured limits consistently or explicitly classify them as platform configuration rather than client authority.</p>
+<p><b>Limits and distinctions.</b> The 24-hour setting is not an absolute demonstrated cap on all continuations: the null-allowance path can carry a larger account. This is a contract inconsistency, not proof that all such work stops at 24 hours.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/outcome_runtime.py:276</code></p><pre> 276                  if budget_from_task_id:
+ 277                      prior=next((j for j in s[&#x27;jobs&#x27;] if j[&#x27;id&#x27;]==budget_from_task_id),None)
+ 278                      if not prior or prior.get(&#x27;outcome_key&#x27;)!=outcome_key or prior[&#x27;status&#x27;] in communications.LIVE:
+ 279                          raise ValueError(&#x27;Continue an ended assignment of this same owner, without competing execution.&#x27;)
+ 280                      if not prior.get(&#x27;effort_limit_seconds&#x27;):
+ 281                          raise ValueError(&#x27;The earlier allowance was not structured. Reconcile the actual remaining authorization explicitly.&#x27;)
+ 282                      from .ownership import boundary
+ 283                      if prior.get(&#x27;outcome_scope_revision&#x27;)!=row[&#x27;scope_revision&#x27;] or prior.get(&#x27;assigned_boundary&#x27;)!=boundary(row):</pre>
+<p><code>src/fab_sync/web/outcome_runtime.py:806</code></p><pre> 806          for assignment in result[&#x27;assignments&#x27;]:
+ 807              completion.policy(assignment.get(&#x27;on_completion&#x27;))
+ 808              limit=assignment.get(&#x27;turn_limit_seconds&#x27;)
+ 809              if limit is not None and (type(limit) is not int or not 1&lt;=limit&lt;=getattr(self.provider,&#x27;timeout&#x27;,10800)):
+ 810                  raise ValueError(&#x27;Declare a positive turn limit within the configured model-turn limit.&#x27;)
+ 811              limit=assignment.get(&#x27;effort_limit_seconds&#x27;)
+ 812              from .effort import account_maximum
+ 813              if limit is not None and (type(limit) is not int or not 1&lt;=limit&lt;=account_maximum(self.provider)):</pre>
+<p><code>src/fab_sync/web/effort.py:149</code></p><pre> 149          if state.get(&#x27;app_version&#x27;)==3 and type(total) is int and total&gt;account[&#x27;policy&#x27;][&#x27;revision_ceiling_seconds&#x27;]:
+ 150              account.setdefault(&#x27;internal_ceiling_history&#x27;,[]).append({&#x27;at&#x27;:now(),&#x27;from&#x27;:account[&#x27;policy&#x27;][&#x27;revision_ceiling_seconds&#x27;],&#x27;to&#x27;:total,&#x27;by&#x27;:job[&#x27;id&#x27;]})
+ 151              account[&#x27;policy&#x27;][&#x27;revision_ceiling_seconds&#x27;]=total
+ 152          spent=original.get(&#x27;budget_used&#x27;,0)+elapsed(original)
+ 153          if (type(total) is not int or not account[&#x27;authorized_total_seconds&#x27;]&lt;total&lt;=account[&#x27;policy&#x27;][&#x27;revision_ceiling_seconds&#x27;]
+ 154              or total&lt;=spent):
+ 155              raise ValueError(&#x27;The revised total must exceed consumed effort and stay inside the explicit revision ceiling.&#x27;)
+ 156          evidence(state,revision.get(&#x27;references&#x27;,[]),project)</pre>
+<p><code>src/fab_sync/web/effort.py:175</code></p><pre> 175  def context(state,job=None):
+ 176      account=state.get(&#x27;effort_accounts&#x27;,{}).get((job or {}).get(&#x27;effort_account_id&#x27;))
+ 177      return {&#x27;account&#x27;:{k:deepcopy(v) for k,v in account.items() if k!=&#x27;history&#x27;} if account else None,
+ 178              &#x27;pending_requests&#x27;:[deepcopy(r) for r in state.get(&#x27;effort_requests&#x27;,{}).values() if r[&#x27;status&#x27;]==&#x27;pending&#x27;
+ 179                                  and (not (job or {}).get(&#x27;outcome_key&#x27;) or r[&#x27;outcome_key&#x27;]==job[&#x27;outcome_key&#x27;])][-20:],
+ 180              &#x27;accounts&#x27;:[{k:deepcopy(a.get(k)) for k in (&#x27;id&#x27;,&#x27;outcome_key&#x27;,&#x27;revision&#x27;,&#x27;authorized_total_seconds&#x27;,&#x27;policy&#x27;,&#x27;consumed_at_decision&#x27;)}
+ 181                          for a in state.get(&#x27;effort_accounts&#x27;,{}).values()] if not (job or {}).get(&#x27;outcome_key&#x27;) else [],
+ 182              &#x27;policy&#x27;:&#x27;Initial funding is not a completion promise. Estimates do not grant authority. Revisions preserve consumed effort, stable goals and the explicit hard ceiling. Running limits and historical grants are unchanged.&#x27;}</pre>
+<p>Reproduction: <code>legacy_continuation_cap_on_fresh_v3, inconsistent_resource_limits</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F06"><span class="pill P1">F06 · P1</span> <small>Active legacy registry coupling</small><h3>Historical knowledge provenance depends on the execution-project registry</h3>
+<p><b>Observed.</b> The library validator currently fails with 74 unresolved qualified source references, representing 23 distinct source identities from six historical projects. It reports zero registered projects and checks zero source snapshots through that registry. Seven source-register files still exist. The execution list is correctly empty, but historical source discovery uses that same list.</p>
+<p><b>Why it matters.</b> Reusable lessons remain visible while their exact evidence cannot be resolved or qualified through the library mechanism. Keeping old projects out of v3 execution should not break historical knowledge provenance.</p>
+<p><b>Recommended change.</b> Separate historical source/evidence registrations from executable project registrations and machine-local live bindings. Resolve preserved evidence by immutable source identity and hash. Keep the project list blank and do not import or resume v2 execution.</p>
+<p><b>Limits and distinctions.</b> This establishes broken source registration in the current library, not that the historical lessons are false. The audit validator report is saved separately and intentionally reports failure.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>knowledge/validate.py:90</code></p><pre>  90      projects = load_registry(ROOT.parent)[&#x27;projects&#x27;]
+  91      qualified_sources = {}
+  92      for project in projects:
+  93          if not (ROOT / project[&#x27;source_register&#x27;]).is_file():
+  94              continue
+  95          register = load(ROOT / project[&#x27;source_register&#x27;])
+  96          for source in register[&#x27;sources&#x27;]:
+  97              qualified_sources[(project[&#x27;project_id&#x27;], source[&#x27;source_id&#x27;])] = source</pre>
+<p><code>src/fab_sync/knowledge_sources.py:74</code></p><pre>  74  def check_sources(root: Path, *, project: str | None = None, refresh: bool = False) -&gt; dict:
+  75      report = {&#x27;checked_at&#x27;: now(), &#x27;scope&#x27;: &#x27;source identity, availability and byte integrity&#x27;,
+  76                &#x27;errors&#x27;: [], &#x27;findings&#x27;: [], &#x27;snapshots_checked&#x27;: 0, &#x27;sources_checked&#x27;: 0}
+  77      entries = [find_project(root, project)] if project else load_registry(root)[&#x27;projects&#x27;]
+  78      for entry in entries:
+  79          register_path = root / &#x27;knowledge&#x27; / entry[&#x27;source_register&#x27;]
+  80          registry = read_json(register_path)
+  81          try:</pre>
+<p><code>knowledge/PROJECT_SOURCES.md:16</code></p><pre>  16  | --- | --- |
+  17  | Project&#x27;s `.fabsync-project.json` | Persistent UUID, name and optional historical path prefixes. Keep it when moving or cloning the same project. A genuinely new project needs a new identity. |
+  18  | `knowledge/projects.json` | Shared UUID/name registration and source-register location. No absolute workstation paths. |
+  19  | `state/project-locations.json` | Ignored machine-local UUID-to-directory bindings and optional `default_projects_root`. Recreate by registering folders on each machine. |
+  20  | `knowledge/sources/&lt;project&gt;.json` | Source IDs, categories, descriptions, relative original paths and append-only content versions. Source hashes and sizes belong here. |
+  21  | `knowledge/evidence/imports/&lt;project&gt;/&lt;sha256&gt;/&lt;filename&gt;` | Selected immutable bytes, preserved even if the external original disappears. Large project assets and tool installations can stay external. |
+  22  | Lesson, memory, observation or case record | Its own knowledge revision and exact source references. Knowledge versions change when interpretation changes, even if the source bytes do not. |
+  23  </pre>
+<p><code>knowledge/projects.json:1</code></p><pre>   1  {
+   2    &quot;schema_version&quot;: &quot;fabsync-projects-1&quot;,
+   3    &quot;projects&quot;: [],
+   4    &quot;updated_at&quot;: &quot;2026-11-01T20:59:44.472293+00:00&quot;
+   5  }</pre>
+</details></article>
+<article class="finding" id="F07"><span class="pill P2">F07 · P2</span> <small>Active inherited transaction model</small><h3>Narrow actions still fail and roll back as one universal report</h3>
+<p><b>Observed.</b> V3 actions are normalized back into the inherited wide result structure and committed in a whole-workspace transaction. A report containing a valid independent proposed requirement and a stale effort revision failed after one provider call; the requirement was rolled back. The adapted report was retained, and the failure created a client request. A response that fails format normalization earlier has no application report artifact at all; native thread history may still exist. Semantic preflight covers selected plan/owner operations rather than every action.</p>
+<p><b>Why it matters.</b> An unrelated stale action can discard valid record updates and cause extra coordination or report generation. This falls short of the agreed distinction between truly dependent atomic updates and independent actions.</p>
+<p><b>Recommended change.</b> Give actions exact version bindings and application receipts. Commit dependent groups together; preserve or apply independent valid intentions with explicit conflict results. Extend correction/recovery to commit-time conflicts without sending ordinary repair work to the client.</p>
+<p><b>Limits and distinctions.</b> For the commit-time conflict, files and the adapted report are preserved; the reproduced loss is of committed application-record updates. Format-invalid responses take a different path and are not saved by that report mechanism. Atomicity remains appropriate for genuinely dependent actions.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/v3_protocol.py:99</code></p><pre>  99  def normalize(raw, job):
+ 100      if not isinstance(raw, dict) or set(raw) != {&#x27;status&#x27;, &#x27;headline&#x27;, &#x27;summary&#x27;, &#x27;actions&#x27;}:
+ 101          raise ValueError(&#x27;V3 responses contain status, headline, summary and actions only.&#x27;)
+ 102      if not isinstance(raw[&#x27;actions&#x27;], list) or len(raw[&#x27;actions&#x27;]) &gt; 32:
+ 103          raise ValueError(&#x27;Return at most 32 purposeful actions.&#x27;)
+ 104      old = record_schema(job[&#x27;channel&#x27;])[&#x27;properties&#x27;]
+ 105      result = {k: [] for k, v in old.items() if v.get(&#x27;type&#x27;) == &#x27;array&#x27;}
+ 106      result.update({k: None for k, v in old.items() if v.get(&#x27;anyOf&#x27;)})</pre>
+<p><code>src/fab_sync/web/agents.py:1276</code></p><pre>1276              def finish(s):
+1277                  nonlocal needs_dependency_review, review_delivery_blocked
+1278                  self._check_result_context(s,job)
+1279                  from .documents import resolve
+1280                  from .external import apply_record
+1281                  from .framework import review as review_framework, deliver_review
+1282                  for update in result.get(&#x27;external_updates&#x27;, []):
+1283                      apply_record(s,update,self.workspace.location(slug),actor=f&#x27;{c} manager&#x27; if c!=&#x27;orchestrator&#x27; else &#x27;Orchestrator&#x27;,job_id=job[&#x27;id&#x27;])</pre>
+<p><code>src/fab_sync/web/workspace.py:242</code></p><pre> 242      def mutate(self, slug, operation):
+ 243          db, project = self._connect(slug)
+ 244          try:
+ 245              with db:
+ 246                  db.execute(&#x27;BEGIN IMMEDIATE&#x27;)
+ 247                  row = db.execute(&#x27;SELECT body FROM workspace WHERE id=1&#x27;).fetchone()
+ 248                  state = json.loads(row[0]) if row else self._initial(slug, project)
+ 249                  if row and state.get(&#x27;owner_model_version&#x27;)!=1:</pre>
+<p><code>src/fab_sync/web/v3_runtime.py:163</code></p><pre> 163      def _validate_semantics(self, state, result, job):
+ 164          &quot;&quot;&quot;Read-only preflight lets the same agent correct ordinary delivery mistakes.&quot;&quot;&quot;
+ 165          from .coordination import expand_patch, validate as validate_plan
+ 166          candidate=deepcopy(state)
+ 167          if result.get(&#x27;coordination_plans&#x27;) and result.get(&#x27;coordination_patches&#x27;):
+ 168              raise ValueError(&#x27;Use plan for an initial complete plan, or patch_plan for changed entries in an existing plan, never both.&#x27;)
+ 169          plans=list(result.get(&#x27;coordination_plans&#x27;,[]))
+ 170          plans += [expand_patch(candidate,p) for p in result.get(&#x27;coordination_patches&#x27;,[])]</pre>
+<p>Reproduction: <code>whole_report_failure_rolls_back_independent_action</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F08"><span class="pill P2">F08 · P2</span> <small>Active contract and prompt drift</small><h3>Some advertised actions and generated instructions still disagree with v3</h3>
+<p><b>Observed.</b> The public orchestrator schema advertises continue, while normalize always rejects that action for orchestrators. Inherited document notifications and requirement-review prompts still tell the agent to use external_updates or requirement_reviews, names from the old wide report; the v3 actions are record_exchange and review_requirement. Some resume/recovery instructions still refer to framework_reviews.held_tasks.</p>
+<p><b>Why it matters.</b> The model receives conflicting systematic instructions, task prompts and schemas. These mismatches can create avoidable format corrections, failed deliveries and further coordination.</p>
+<p><b>Recommended change.</b> Generate schemas, task prompts, validation and recovery instructions from the same v3 action definitions. Remove unsupported role actions from the schema. Keep old record field names private to storage if they remain useful internally.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/v3_protocol.py:91</code></p><pre>  91      for kind, payload in {&#x27;ask_client&#x27;: CLIENT_REQUEST, &#x27;continue&#x27;: obj({&#x27;prompt&#x27;: STRING}),
+  92                            **({&#x27;publish_result&#x27;: RESULT, &#x27;reopen_outcome&#x27;:REOPEN} if role == &#x27;orchestrator&#x27; else {})}.items():
+  93          choices.append(obj({&#x27;kind&#x27;: {&#x27;type&#x27;: &#x27;string&#x27;, &#x27;enum&#x27;: [kind]}, &#x27;value&#x27;: payload}))
+  94      return obj({&#x27;status&#x27;: {&#x27;type&#x27;: &#x27;string&#x27;, &#x27;enum&#x27;: [&#x27;active&#x27;, &#x27;complete&#x27;, &#x27;needs_input&#x27;, &#x27;blocked&#x27;]},
+  95          &#x27;headline&#x27;: STRING, &#x27;summary&#x27;: STRING,
+  96          &#x27;actions&#x27;: {&#x27;type&#x27;: &#x27;array&#x27;, &#x27;items&#x27;: {&#x27;anyOf&#x27;: choices}, &#x27;maxItems&#x27;: 32}})
+  97  
+  98  </pre>
+<p><code>src/fab_sync/web/v3_protocol.py:125</code></p><pre> 125          elif kind == &#x27;continue&#x27;:
+ 126              if job[&#x27;channel&#x27;] == &#x27;orchestrator&#x27;:
+ 127                  raise ValueError(&#x27;Orchestrators wait for causal inputs or assign owners; they cannot schedule idle self-continuations.&#x27;)
+ 128              result.update(continue_work=True, continuation_prompt=value[&#x27;prompt&#x27;])
+ 129          elif kind == &#x27;publish_result&#x27; and job[&#x27;channel&#x27;] == &#x27;orchestrator&#x27;:
+ 130              result[&#x27;v3_results&#x27;].append(value)
+ 131          elif kind == &#x27;reopen_outcome&#x27; and job[&#x27;channel&#x27;] == &#x27;orchestrator&#x27;:
+ 132              result[&#x27;v3_reopens&#x27;].append(value)</pre>
+<p><code>src/fab_sync/web/agents.py:854</code></p><pre> 854                  prompt=(&#x27;Review these externally added docs (UI uploads or human notes) and their related purchases or design context. &#x27;
+ 855                          &#x27;Read the exact saved versions. Coordinate useful follow-up without interrupting or duplicating &#x27;
+ 856                          &#x27;active manager work. Preserve originals and cite source versions. Register external exchanges &#x27;
+ 857                          &#x27;and reconcile existing records through external_updates, including payment facts already &#x27;
+ 858                          &#x27;confirmed by the human or evidence. Upload alone proves neither payment nor scope acceptance.\n\n&#x27;+
+ 859                          &#x27;\n\n&#x27;.join(f&#x27;{d[&quot;title&quot;]} · externally added doc {d[&quot;id&quot;]}@{v[&quot;version&quot;]}\n{v[&quot;path&quot;]}\n{d[&quot;summary&quot;]}&#x27; for d,v in documents))
+ 860                  job={&#x27;id&#x27;:identifier(),&#x27;channel&#x27;:&#x27;orchestrator&#x27;,&#x27;role&#x27;:&#x27;orchestrator&#x27;,&#x27;depth&#x27;:0,&#x27;parent&#x27;:None,
+ 861                       &#x27;trigger&#x27;:&#x27;project_documents&#x27;,&#x27;prompt&#x27;:prompt,&#x27;status&#x27;:&#x27;held&#x27; if paused else &#x27;queued&#x27;,</pre>
+<p><code>src/fab_sync/web/agents.py:978</code></p><pre> 978                  prompt = (f&quot;Requirement {row[&#x27;id&#x27;]}: {row[&#x27;text&#x27;]}\n{action}\nHuman note: {note or &#x27;(none)&#x27;}\n\n&quot;
+ 979                            &#x27;Review newer human decisions and saved work. Coordinate affected managers after their current &#x27;
+ 980                            &#x27;tasks finish; do not interrupt or duplicate active work. Use requirement_reviews to explain &#x27;
+ 981                            &#x27;readiness. If a scope change needs a new question, explain its effect and supporting evidence.&#x27;)
+ 982                  job = {&#x27;id&#x27;: identifier(), &#x27;channel&#x27;: &#x27;orchestrator&#x27;, &#x27;prompt&#x27;: prompt,
+ 983                         &#x27;status&#x27;: &#x27;held&#x27; if paused else &#x27;queued&#x27;, &#x27;created_at&#x27;: now(), &#x27;model&#x27;: &#x27;&#x27;, &#x27;model_reason&#x27;: &#x27;&#x27;,
+ 984                         &#x27;role&#x27;: &#x27;orchestrator&#x27;, &#x27;depth&#x27;: 0, &#x27;parent&#x27;: None, &#x27;trigger&#x27;: &#x27;requirement_review&#x27;,
+ 985                         &#x27;requirement_request_id&#x27;: request_id, &#x27;submitted_review&#x27;: submitted}</pre>
+<p><code>src/fab_sync/web/outcome_runtime.py:744</code></p><pre> 744              return self.submit(slug,&#x27;orchestrator&#x27;,&#x27;Resume coordination after interruption. Inspect preserved outputs and exact external-owner receipts. &#x27;
+ 745                  &#x27;Review restart-held queued tasks through framework_reviews.held_tasks; release only still-useful, authorized work. &#x27;
+ 746                  &#x27;Do not replay interrupted or completed operations. Choose and record the next project action.&#x27;,trigger=&#x27;project_start&#x27;)
+ 747          return super().start_project(slug)
+ 748  
+ 749      def stop_project(self,slug):
+ 750          with self.lock:
+ 751              ids=super().stop_project(slug)</pre>
+<p>Reproduction: <code>orchestrator_schema_runtime_disagreement</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F09"><span class="pill P1">F09 · P1</span> <small>Active evidence-storage gap</small><h3>Published result versions pin hashes without preserving the reviewed file bytes</h3>
+<p><b>Observed.</b> A result package stores the artifact path and hash. After an owner overwrites that working file for a revision, its earlier result link returns HTTP 400. In the probe, the original bytes were no longer present anywhere in the disposable project. The earlier result record and hash survive.</p>
+<p><b>Why it matters.</b> The client cannot reliably revisit or compare earlier delivered versions after feedback, and future process explanations cannot recover the old visual evidence from a hash alone.</p>
+<p><b>Recommended change.</b> Promote selected result evidence into immutable, version-addressed storage at publication, or require a new published file version while keeping working paths free to change. Preserve only evidence actually used for meaningful publication, not every scratch file.</p>
+<p><b>Limits and distinctions.</b> The stale-hash rejection is correct and prevents evaluating changed bytes as an earlier result. The missing piece is an accessible preserved earlier version. Owners using new filenames can already avoid the failure manually.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/v3_results.py:9</code></p><pre>   9  def evidence(state, references, project):
+  10      if not references:return []
+  11      from .ownership import evidence as check
+  12      from .documents import file_sha256, resolve
+  13      check(state, references, project)
+  14      pinned = []
+  15      for ref in references:
+  16          record = deepcopy(ref)</pre>
+<p><code>src/fab_sync/web/v3_results.py:81</code></p><pre>  81      scopes = {k: {&#x27;revision&#x27;: state[&#x27;outcomes&#x27;][k][&#x27;scope_revision&#x27;],
+  82          &#x27;success_criteria&#x27;: state[&#x27;outcomes&#x27;][k][&#x27;success_criteria&#x27;],
+  83          &#x27;requirement_ids&#x27;: state[&#x27;outcomes&#x27;][k][&#x27;requirement_ids&#x27;]} for k in keys}
+  84      from .requirement_amendments import token
+  85      reqs = {r[&#x27;id&#x27;]: token(r) for r in state[&#x27;requirements&#x27;] if any(r[&#x27;id&#x27;] in scopes[k][&#x27;requirement_ids&#x27;] for k in keys)}
+  86      body = {&#x27;title&#x27;: title, &#x27;summary&#x27;: summary, &#x27;outcome_keys&#x27;: keys, &#x27;criteria&#x27;: criteria,
+  87          &#x27;references&#x27;: refs, &#x27;pinned_evidence&#x27;: pinned, &#x27;independent_check_task_ids&#x27;: checks,
+  88          &#x27;limitations&#x27;: limitations, &#x27;scope_bindings&#x27;: scopes, &#x27;requirement_tokens&#x27;: reqs,</pre>
+<p><code>src/fab_sync/web/server.py:378</code></p><pre> 378                      if query.get(&#x27;sha256&#x27;):
+ 379                          from .documents import file_sha256
+ 380                          if file_sha256(path)!=query[&#x27;sha256&#x27;][0]:raise ValueError(&#x27;The evidence file changed. This result refers to its earlier hash.&#x27;)
+ 381                      if path.suffix.lower() not in ARTIFACT_EXTENSIONS:
+ 382                          raise ValueError(&#x27;Unsupported file type&#x27;)
+ 383                      mime = mimetypes.guess_type(path.name)[0] or &#x27;application/octet-stream&#x27;
+ 384                      download = query.get(&#x27;download&#x27;)==[&#x27;1&#x27;] or path.suffix.lower() in {&#x27;.blend&#x27;, &#x27;.3mf&#x27;, &#x27;.zip&#x27;, &#x27;.obj&#x27;, &#x27;.glb&#x27;, &#x27;.docx&#x27;, &#x27;.xlsx&#x27;, &#x27;.pptx&#x27;, &#x27;.heic&#x27;, &#x27;.tif&#x27;, &#x27;.tiff&#x27;, &#x27;.step&#x27;, &#x27;.stp&#x27;, &#x27;.bin&#x27;, &#x27;.mov&#x27;}
+ 385                      if path.suffix.lower() in {&#x27;.json&#x27;, &#x27;.md&#x27;, &#x27;.txt&#x27;, &#x27;.py&#x27;, &#x27;.sh&#x27;, &#x27;.js&#x27;, &#x27;.csv&#x27;}:</pre>
+<p><code>src/fab_sync/web/static/v3.js:25</code></p><pre>  25        const url = endpoint(`file?path=${encodeURIComponent(ref.target)}&amp;sha256=${encodeURIComponent(ref.sha256)}`);
+  26        return `&lt;li&gt;&lt;a href=&quot;${url}&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;${esc(ref.label || ref.target)}&lt;/a&gt;&lt;small&gt;SHA-256 ${esc(ref.sha256.slice(0,16))}…&lt;/small&gt;${/\.(png|jpe?g|webp)$/i.test(ref.target) ? `&lt;img class=&quot;v3-result-image&quot; src=&quot;${url}&quot; alt=&quot;${esc(ref.label)} — evidence is unavailable if the original file has changed&quot;&gt;` : &#x27;&#x27;}&lt;/li&gt;`;
+  27      }).join(&#x27;&#x27;);
+  28    }
+  29    function results() {
+  30      const packages = Object.values(s().result_packages || {}).reverse();
+  31      return `&lt;div class=&quot;v3-intro&quot;&gt;&lt;span class=&quot;v3-tag&quot;&gt;CLIENT WORKSPACE&lt;/span&gt;&lt;h2&gt;Evaluate what the team made.&lt;/h2&gt;&lt;p&gt;Review the evidence, describe what works, and request changes. The team owns the execution details.&lt;/p&gt;&lt;/div&gt;${packages.length ? packages.map(r =&gt; {
+  32        const feedback = Object.values(s().result_feedback || {}).filter(f =&gt; f.result_id===r.id);</pre>
+<p>Reproduction: <code>result_evidence_not_version_preserved</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F10"><span class="pill P2">F10 · P2</span> <small>Client-surface integration gap</small><h3>The Results view bypasses useful document previews and staleness information</h3>
+<p><b>Observed.</b> A document reference is rendered as plain text instead of an open link. A rendering probe produced a visible document ID with zero document links. The component also ignored an explicitly supplied stale_reason and still presented the accept option. The normal project snapshot does not supply the result-list endpoint&#x27;s computed staleness either. Image embedding covers PNG/JPEG/WebP; the existing richer project-file preview system is not reused here.</p>
+<p><b>Why it matters.</b> The client can receive a nominally inspectable package that is awkward or impossible to open from the main review surface, or learn that it is stale only after submitting feedback. This encourages returning to technical file administration.</p>
+<p><b>Recommended change.</b> Use the existing exact-reference/file-viewer mechanisms for documents and media. Feed current/stale result projections into the Results view, retain read access to historical evidence, and explain unavailable evidence before submission. Keep comments on older results available.</p>
+<p><b>Limits and distinctions.</b> The backend rejects stale acceptance and requested changes; the probe did not demonstrate silent acceptance of stale evidence. Richer visual annotation is a further product improvement, not a proven legacy bug.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/static/v3.js:21</code></p><pre>  21    function refs(result) {
+  22      const seen=new Set(), evidence=[...result.pinned_evidence,...result.criteria.flatMap(c=&gt;c.pinned_evidence || [])].filter(r=&gt;{const k=r.kind+&#x27;:&#x27;+r.target;if(seen.has(k))return false;seen.add(k);return true;});
+  23      return evidence.map(ref =&gt; {
+  24        if (ref.kind !== &#x27;artifact&#x27;) return `&lt;li&gt;${esc(ref.label || ref.target)} &lt;small&gt;${esc(ref.kind)} · ${esc(ref.target)}&lt;/small&gt;&lt;/li&gt;`;
+  25        const url = endpoint(`file?path=${encodeURIComponent(ref.target)}&amp;sha256=${encodeURIComponent(ref.sha256)}`);
+  26        return `&lt;li&gt;&lt;a href=&quot;${url}&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;${esc(ref.label || ref.target)}&lt;/a&gt;&lt;small&gt;SHA-256 ${esc(ref.sha256.slice(0,16))}…&lt;/small&gt;${/\.(png|jpe?g|webp)$/i.test(ref.target) ? `&lt;img class=&quot;v3-result-image&quot; src=&quot;${url}&quot; alt=&quot;${esc(ref.label)} — evidence is unavailable if the original file has changed&quot;&gt;` : &#x27;&#x27;}&lt;/li&gt;`;
+  27      }).join(&#x27;&#x27;);
+  28    }</pre>
+<p><code>src/fab_sync/web/v3_results.py:160</code></p><pre> 160  def listing(state, project):
+ 161      return [{**deepcopy(r), &#x27;stale_reason&#x27;: stale_reason(state, r, project),
+ 162          &#x27;feedback&#x27;: [deepcopy(f) for f in state.get(&#x27;result_feedback&#x27;, {}).values() if f[&#x27;result_id&#x27;] == r[&#x27;id&#x27;]]}
+ 163          for r in reversed(list(state.get(&#x27;result_packages&#x27;, {}).values()))]</pre>
+<p><code>src/fab_sync/web/server.py:238</code></p><pre> 238                  elif len(parts) == 3 and not write:
+ 239                      snapshot=w.snapshot(slug)
+ 240                      if w.v3:snapshot[&#x27;work_pool&#x27;]=self.server.runtime.work_pool()
+ 241                      self._send(200,snapshot)
+ 242                  elif parts[3:]==[&#x27;intake&#x27;] and not write:
+ 243                      if not w.v3:raise ValueError(&#x27;Project intake requires v3.&#x27;)
+ 244                      from .project_intake import status
+ 245                      self._send(200,status(w.snapshot(slug),self.server.runtime.work_pool()))</pre>
+</details></article>
+<article class="finding" id="F11"><span class="pill P2">F11 · P2</span> <small>Read-only explanation capability gap</small><h3>The illustrated-document model cannot inspect the image pixels it is asked to explain</h3>
+<p><b>Observed.</b> The reading path captures and preserves image bytes for the final document, then removes the image payload before building the model snapshot. The native Guide turn receives text only and its reading instructions prohibit live tool inspection. The probe captured one image, sent one available-image flag and sent zero pixel payloads.</p>
+<p><b>Why it matters.</b> Guide can place an existing illustration but must base visual explanation on pre-existing labels and descriptions. This weakens on-demand interpretation of agents&#x27; unpolished visual working files and can push explanation work back to owners.</p>
+<p><b>Recommended change.</b> Provide a bounded set of the captured images as read-only visual inputs, alongside exact source identities. Retain the current private storage, citation and no-execution rules. State clearly when a source cannot be visually interpreted.</p>
+<p><b>Limits and distinctions.</b> The current path does produce readable text-and-figure documents. The limitation concerns visual inspection, not whether the output HTML can display an image.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/v3_reading.py:65</code></p><pre>  65      snap = bind_files(capture(state, project, question), project)
+  66      budget = 8 * 1024 * 1024
+  67      count = 0
+  68      for source in snap[&#x27;sources&#x27;].values():
+  69          f = source.get(&#x27;file&#x27;, {})
+  70          path = f.get(&#x27;path&#x27;, &#x27;&#x27;)
+  71          if f.get(&#x27;state&#x27;) != &#x27;fingerprinted&#x27; or path.lower().rsplit(&#x27;.&#x27;, 1)[-1] not in {&#x27;png&#x27;, &#x27;jpg&#x27;, &#x27;jpeg&#x27;, &#x27;webp&#x27;}:
+  72              continue</pre>
+<p><code>src/fab_sync/web/v3_reading.py:90</code></p><pre>  90  def model_snapshot(snap):
+  91      value = deepcopy(snap)
+  92      for source in value[&#x27;sources&#x27;].values():
+  93          source.pop(&#x27;image&#x27;, None)
+  94      return value
+  95  
+  96  
+  97  def validate(result, snap):</pre>
+<p><code>src/fab_sync/web/guide.py:154</code></p><pre> 154      turn = client.request(&#x27;turn/start&#x27;, {&#x27;threadId&#x27;: thread_id, &#x27;cwd&#x27;: state[&#x27;path&#x27;], &#x27;approvalPolicy&#x27;: &#x27;never&#x27;,
+ 155          &#x27;sandboxPolicy&#x27;: {&#x27;type&#x27;: &#x27;readOnly&#x27;}, &#x27;input&#x27;: [{&#x27;type&#x27;: &#x27;text&#x27;, &#x27;text&#x27;: body}],
+ 156          &#x27;outputSchema&#x27;: READING_SCHEMA if reading_job else MAP_SCHEMA if map_job else ANSWER_SCHEMA}, deadline=min(deadline, time.monotonic() + 60), on_event=early.append)
+ 157      return provider._await_turn(client, thread_id, turn[&#x27;turn&#x27;][&#x27;id&#x27;], early, deadline, emit, stop,
+ 158                                  time_limit=min(provider.timeout, 180))
+ 159  
+ 160  
+ 161  class GuideRuntime:</pre>
+<p>Reproduction: <code>reading_model_does_not_see_images</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F12"><span class="pill P2">F12 · P2</span> <small>Active inherited administration</small><h3>The internal storage and read path remain heavier than the working-file policy suggests</h3>
+<p><b>Observed.</b> Every mutation loads and rewrites the full workspace JSON, including accumulated histories and conversations. Provider activity events use that path. A snapshot read also opens a BEGIN IMMEDIATE transaction for the readable-file registry. Browsing artifacts enrolls all visible working files in that registry: 120 new scratch files produced 122 readable identities in the fixture despite zero manual descriptions. The UI polls project snapshots every three seconds.</p>
+<p><b>Why it matters.</b> Removing prose requirements does not remove this automatic indexing, serialization and lock traffic. It can become coordination latency and state growth as projects mature, including when the client merely reads status.</p>
+<p><b>Recommended change.</b> Separate operational append events and current projections, batch high-frequency writes, and make unchanged reads avoid write transactions. Index working-file bundles lazily and promote selected published evidence deliberately. Preserve automatic discoverability without per-file narrative duties.</p>
+<p><b>Limits and distinctions.</b> Automatic readable IDs do not force an owner to polish a file. The probe counts work and transactions; it does not establish real-project latency or a percentage of wasted cost.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/workspace.py:242</code></p><pre> 242      def mutate(self, slug, operation):
+ 243          db, project = self._connect(slug)
+ 244          try:
+ 245              with db:
+ 246                  db.execute(&#x27;BEGIN IMMEDIATE&#x27;)
+ 247                  row = db.execute(&#x27;SELECT body FROM workspace WHERE id=1&#x27;).fetchone()
+ 248                  state = json.loads(row[0]) if row else self._initial(slug, project)
+ 249                  if row and state.get(&#x27;owner_model_version&#x27;)!=1:</pre>
+<p><code>src/fab_sync/web/file_keys.py:49</code></p><pre>  49  def register(workspace, slug, state, files=()):
+  50      &quot;&quot;&quot;Register known/referenced files; a catalog call also enrolls its visible files.
+  51  
+  52      Allocation and path aliases use one SQLite transaction and never modify source files,
+  53      workflow state, instruction revisions or artifact-description revisions.
+  54      &quot;&quot;&quot;
+  55      project=workspace.location(slug);metadata=state.get(&#x27;artifact_metadata&#x27;,{})
+  56      docs=state.get(&#x27;documents&#x27;,{})</pre>
+<p><code>src/fab_sync/web/design.py:98</code></p><pre>  98      dates = workspace.artifact_dates(slug, [f[&#x27;path&#x27;] for f in files])
+  99      from .file_keys import register
+ 100      readable_keys = register(workspace, slug, state, files)
+ 101      known_paths = {f[&#x27;path&#x27;] for f in files}
+ 102      for row in files:
+ 103          row.update(organization_for(row[&#x27;path&#x27;], organization, metadata.get(row[&#x27;path&#x27;], {}),
+ 104                                      ({&#x27;role&#x27;:&#x27;working&#x27;} if workspace.v3 else {}) | history_defaults(row[&#x27;path&#x27;], known_paths)))
+ 105          row.update({**dates[row[&#x27;path&#x27;]], **managed.get(row[&#x27;path&#x27;], {})})</pre>
+<p><code>src/fab_sync/web/agents.py:1239</code></p><pre>1239              with self.lock:
+1240                  if not stop.is_set():
+1241                      self.workspace.mutate(slug, write)
+1242          try:
+1243              if stop.is_set():
+1244                  return
+1245              def start(s):
+1246                  from .framework import aligned</pre>
+<p><code>src/fab_sync/web/static/app.js:1319</code></p><pre>1319      setInterval(()=&gt;refresh(),3000);
+1320      setInterval(async()=&gt;{
+1321        if(route!==&#x27;resources&#x27; || $(&#x27;#modal&#x27;).open) return;
+1322        try { const next=await api(&#x27;/api/resources&#x27;); if(JSON.stringify(next)!==JSON.stringify(resources)) { resources=next; render(); } } catch { /* The connection indicator handles temporary outages. */ }
+1323      },15000);
+1324    } catch(error) { $(&#x27;#app&#x27;).innerHTML=`&lt;main class=&quot;welcome&quot;&gt;&lt;h1&gt;Couldn’t open the workspace.&lt;/h1&gt;&lt;p&gt;${esc(error.message)}&lt;/p&gt;&lt;p&gt;Check that the local FabSync server is running, then reload this page.&lt;/p&gt;&lt;/main&gt;`; }
+1325  }
+1326  // Design evidence and reusable methods share the app&#x27;s project/context navigation.</pre>
+<p>Reproduction: <code>read_and_working_file_administration</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F13"><span class="pill P3">F13 · P3</span> <small>Disabled or alternate legacy surface</small><h3>Unsupported maintenance, old workflow entry points and stale policy documents remain packaged</h3>
+<p><b>Observed.</b> Five old maintenance/connector modules account for 1,193 lines and remain referenced from the shared kernel. The v3 HTTP guard correctly blocks their routes. Alternate python -m fab_sync and fabsync_mcp entry points still contain the older design/tool approval and broad service workflows. Some active resource documentation still says its register belongs to v2, and the frozen comprehensive proposal retains migration recommendations superseded by the later no-import decision.</p>
+<p><b>Why it matters.</b> This is primarily maintenance complexity and ambiguity for developers, agents and readers. It should not be mistaken for proof that a fresh web project runs those old workflows.</p>
+<p><b>Recommended change.</b> Remove or isolate unsupported v1/v2 entry points and project-specific adapters from the shipped v3 runtime. Retain reusable low-level capabilities and historical evidence with clear labels. Name one current operating contract and mark the older proposal&#x27;s superseded choices. Keep version handling for future v3 upgrades.</p>
+<p><b>Limits and distinctions.</b> The tested platform, administrator and external-owner HTTP routes all returned 400. Archived examples, historical records and harmless old labels are not active autonomy restrictions.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>src/fab_sync/web/server.py:218</code></p><pre> 218                  if w.v3 and len(parts)&gt;3 and parts[3] in {&#x27;platform&#x27;,&#x27;administrative-actions&#x27;,&#x27;owner-communications&#x27;}:
+ 219                      raise ValueError(&#x27;Legacy project maintenance and external owner submission are outside the v3 Stage 1 capability surface.&#x27;)
+ 220                  if w.v3 and parts[3:]==[&#x27;authority&#x27;]:
+ 221                      if write:self._send(200,self.server.runtime.set_authority(slug,data))
+ 222                      else:self._send(200,w.snapshot(slug)[&#x27;authority&#x27;])
+ 223                  elif w.v3 and parts[3:]==[&#x27;results&#x27;] and not write:
+ 224                      from .v3_results import listing
+ 225                      self._send(200,{&#x27;results&#x27;:listing(w.snapshot(slug),w.location(slug))})</pre>
+<p><code>src/fab_sync/web/effort.py:81</code></p><pre>  81  def carry(state,job,prior):
+  82      legacy=state.get(&#x27;legacy_estimate_funding&#x27;,{}).get(prior[&#x27;id&#x27;],{})
+  83      account=state.get(&#x27;effort_accounts&#x27;,{}).get(prior.get(&#x27;effort_account_id&#x27;) or legacy.get(&#x27;account_id&#x27;))
+  84      if not account:return False  # Historical grants keep their original hard-cap semantics.
+  85      check_scope(state,account)
+  86      if latest(state,account)[&#x27;id&#x27;]!=prior[&#x27;id&#x27;] or prior.get(&#x27;execution_unsettled&#x27;):
+  87          raise ValueError(&#x27;Continue the latest settled task in this effort account, never an older branch.&#x27;)
+  88      from .connector_submission import carry_reservation</pre>
+<p><code>src/fab_sync/__main__.py:1</code></p><pre>   1  from .cli import main
+   2  
+   3  
+   4  if __name__ == &quot;__main__&quot;:
+   5      main()
+   6  </pre>
+<p><code>src/fab_sync/cli.py:140</code></p><pre> 140  def main(argv: list[str] | None = None) -&gt; None:
+ 141      args = build_parser().parse_args(argv)
+ 142      prompt = &quot; &quot;.join(args.prompt).strip()
+ 143      try:
+ 144          run(
+ 145              prompt,
+ 146              project_root=args.project_root,
+ 147              project=args.project,</pre>
+<p><code>knowledge/resources.md:6</code></p><pre>   6  
+   7  This register and the resources recorded in it belong to v2. The earlier v1
+   8  register was used once to recover the filament-source reference; v2 does not
+   9  read it at runtime. V2&#x27;s knowledge and team skills are independent local copies.
+  10  
+  11  Resources are internal or external according to who provides them, independently
+  12  of where their records are hosted. Owned equipment and owned filament stock are
+  13  internal resources, including stock tracked in an online spreadsheet.</pre>
+<p><code>docs/agreed-proposal.json:1</code></p><pre>   1  {
+   2    &quot;title&quot;: &quot;FabSync v3 comprehensive proposal&quot;,
+   3    &quot;date&quot;: &quot;2026-10-31&quot;,
+   4    &quot;status&quot;: &quot;Consolidated proposal; mechanisms recommended unless explicitly identified as agreed direction&quot;,
+   5    &quot;sections&quot;: [
+   6      {
+   7        &quot;key&quot;: &quot;overview&quot;,
+   8        &quot;title&quot;: &quot;FabSync v3 comprehensive proposal&quot;,</pre>
+<p>Reproduction: <code>legacy_http_routes_disabled</code> in <a href="probe-results.json">probe-results.json</a>.</p>
+</details></article>
+<article class="finding" id="F14"><span class="pill P1">F14 · P1</span> <small>Qualification blind spot</small><h3>The regression suite still treats some inherited client escalation as correct behavior</h3>
+<p><b>Observed.</b> The suite explicitly expects a summary-only coordinator to produce a human notice after one repair. Other tests preserve coordinator-failure attention behavior. The native smoke starts with a prepared accepted framework and requirement baseline. That is a useful integration check but does not qualify first-project intake or every application-generated question against the client-authority rule. The 429-test passing build therefore did not establish complete v3 policy consistency.</p>
+<p><b>Why it matters.</b> Further cleanup can remain apparently green while reintroducing execution micromanagement or breaking mature context and result review. Broad test counts obscure which product principles are actually covered.</p>
+<p><b>Recommended change.</b> Add behavior-level qualification for every request-creation path, unseeded project intake, nonmaterial corrections, unrelated scope changes, larger effort revisions, mature context growth, immutable result review, document opening and visually grounded Guide explanations. Retain useful scheduling, evidence, pause/stop and durable-delivery regressions; retire expectations that encode superseded policy.</p>
+<p><b>Limits and distinctions.</b> The existing tests prove useful application behavior. This finding concerns their policy coverage and obsolete expectations; no claim is made that all inherited tests are invalid.</p>
+<details><summary>Exact source locations and excerpts</summary>
+<p><code>tests/test_communication_contract.py:66</code></p><pre>  66      def test_summary_only_coordinator_gets_one_repair_then_human_notice(self):
+  67          r=self.runtime(lambda *a:report(coordination_disposition=None))
+  68          r.submit(&#x27;lamp&#x27;,&#x27;orchestrator&#x27;,&#x27;Move the unfinished project forward.&#x27;)
+  69          s=self.wait_for(lambda s:len(s[&#x27;jobs&#x27;])==2 and self.done(s))
+  70          self.assertEqual(s[&#x27;jobs&#x27;][1][&#x27;trigger&#x27;],&#x27;communication_repair&#x27;)
+  71          self.assertEqual(len(s[&#x27;communication_alerts&#x27;]),1);self.assertTrue(s[&#x27;decisions&#x27;])
+  72          self.workspace.mutate(&#x27;lamp&#x27;,comm.reconcile);r._deliver_outcome_followups(&#x27;lamp&#x27;)
+  73          self.assertEqual(len(self.workspace.snapshot(&#x27;lamp&#x27;)[&#x27;jobs&#x27;]),2)</pre>
+<p><code>scripts/native_smoke.py:24</code></p><pre>  24          w=Workspace(app)
+  25          w.create(&#x27;native-probe&#x27;,&#x27;Developer smoke test: deliver a tiny inspectable UTF-8 text output proving that the native v3 agent action path works. No physical work or outside commitments.&#x27;)
+  26          def mandate(s):
+  27              s[&#x27;requirements&#x27;]=[{&#x27;id&#x27;:&#x27;R1&#x27;,&#x27;text&#x27;:&#x27;The saved output contains exactly STAGE1_NATIVE_OK followed by a newline.&#x27;,
+  28                  &#x27;verification&#x27;:&#x27;Read the exact saved UTF-8 file and report the observed contents.&#x27;,&#x27;status&#x27;:&#x27;accepted&#x27;,&#x27;source&#x27;:&#x27;Developer smoke-test mandate&#x27;}]
+  29              f=initial(s[&#x27;brief&#x27;]);f.update(revision=1,aligned_revision=1,needs_coordination_review=False,aligned_by=&#x27;Developer smoke-test mandate&#x27;)
+  30              f[&#x27;content&#x27;].update(purpose=&#x27;Verify the application integration.&#x27;,scope=&#x27;One tiny digital output and an inspectable result package.&#x27;,
+  31                  priorities=&#x27;A short, direct integration check.&#x27;,resources=&#x27;No client time or dollar limit. The test harness has its own technical watchdog.&#x27;,</pre>
+<p><code>scripts/check.py:11</code></p><pre>  11  for p in sorted((root/&#x27;tests&#x27;).glob(&#x27;test_*.py&#x27;)):
+  12      if p.name==&#x27;test_motion_work_funding.py&#x27;:
+  13          continue  # Requires an external Booth 6 snapshot; legacy maintenance isn&#x27;t a v3 capability.
+  14      suite.addTests(loader.loadTestsFromName(p.stem))
+  15  result=unittest.TextTestRunner(verbosity=1).run(suite)
+  16  (root/&#x27;validation&#x27;).mkdir(exist_ok=True)
+  17  (root/&#x27;validation/backend-tests.json&#x27;).write_text(json.dumps({&#x27;tests&#x27;:result.testsRun,&#x27;passed&#x27;:result.wasSuccessful(),
+  18      &#x27;failures&#x27;:[str(t) for t,_ in result.failures],&#x27;errors&#x27;:[str(t) for t,_ in result.errors],</pre>
+<p><code>tests/test_v3_stage1.py:245</code></p><pre> 245      def test_protocol_role_and_client_authority_guards(self):
+ 246          with self.assertRaises(ValueError):normalize(report(assign(&#x27;design&#x27;)),{&#x27;channel&#x27;:&#x27;owner&#x27;})
+ 247          with self.assertRaises(ValueError):normalize(report(action(&#x27;ask_client&#x27;,area=&#x27;execution_plan&#x27;,why_client=&#x27;Approve my plan.&#x27;,headline=&#x27;Plan?&#x27;,question=&#x27;Approve?&#x27;,options=[],references=[])),{&#x27;channel&#x27;:&#x27;orchestrator&#x27;})
+ 248          with self.assertRaises(ValueError):normalize(report(action(&#x27;continue&#x27;,prompt=&#x27;Check again without a changed input.&#x27;)),{&#x27;channel&#x27;:&#x27;orchestrator&#x27;})
+ 249          self.assertEqual(set(schema(&#x27;designing&#x27;)[&#x27;properties&#x27;]),{&#x27;status&#x27;,&#x27;headline&#x27;,&#x27;summary&#x27;,&#x27;actions&#x27;})
+ 250  
+ 251      def test_causal_admission_is_idempotent_and_conflicting_reuse_rejects(self):
+ 252          def save(s):</pre>
+</details></article>
+<h2>What should remain</h2><p>Reuse is not itself the problem. Preserve the following foundations while removing the inconsistent policies around them.</p><ul>
+<li>Fresh projects have no fixed departments; assignments and plans reject departmental routing fields.</li>
+<li>Optional tags are outside protected scope and resource identity; scheduling is by outcome key.</li>
+<li>The live project list is empty, the example is archived, and no V2 execution import is needed.</li>
+<li>Working files default to working and do not require blanket readable descriptions.</li>
+<li>Client hard bounds, pause/stop, exact evidence checks, causal receipts and saved commit-time reports remain valuable.</li>
+<li>Guide has a separate queue and private derived documents; requesting explanations does not itself authorize project work.</li>
+<li>Resource accounting explicitly preserves unknown dollar/child usage rather than inventing cost data.</li>
+<li>Disabled legacy HTTP routes are actually blocked; their mere presence is not a fresh-project behavior.</li>
+<li>The default boot route is already Results; do not misdiagnose the retained overview variable or old icons as mandatory departments.</li>
+</ul><h2>Recommended implementation order</h2>
+<h3>A — authority and instruction coherence</h3><p><b>F01, F02, F08, F14.</b> Every client interruption has a genuine client-owned reason, and every active instruction agrees with the schema and owner autonomy.</p>
+<h3>B — current records and durable execution</h3><p><b>F03, F04, F05, F06, F07, F12.</b> Unaffected work, account identity, useful independent actions and historical evidence survive ordinary project growth and changes.</p>
+<h3>C — result evaluation and explanations</h3><p><b>F09, F10, F11.</b> The client can open, compare and evaluate exact delivered versions and request visually grounded explanations.</p>
+<h3>Alongside these changes — remove superseded runtime branches</h3><p><b>F13.</b> A single v3 operating contract remains; useful kernels and provenance are preserved.</p>
+<p>These batches are a cleanup sequence within Stage 1, not replacements for the agreed three product stages. Stage 2 remains the representative real project; Stage 3 remains expansion from demonstrated needs.</p><p>Use a separate qualification case for each changed rule. Then exercise one unseeded client mandate through delivery, explicit feedback, an unaffected parallel change, a recoverable technical fault and an illustrated Guide request. The important assertion is behavior under the current delegation, not merely that the process returns a valid report.</p>
+<h2>Additional design choices</h2>
+<p><b>Verification proportionality.</b> v3_results.py:73 requires a completed separate outcome owner before a criterion may be called verified. Provisional results are allowed, so this does not force every result through a checker. Consider separating deterministic verification, owner inspection and independent review so a separate owner does not become a ritual for every small fact.</p>
+<p><b>Broader tools and real economics.</b>  Do not count absent purchasing/device execution, dollar billing integration or an extensive annotation UI as legacy defects. The supported Stage 1 digital path and explicit unknown telemetry are deliberate limits; Stage 2 supplies the evidence for further investment.</p>
+<h2>Reproduction and saved evidence</h2><ul><li><a href="probe-results.json">13 backend probe observations</a> · <a href="probes.py">reproducible Python probes</a> · <a href="probe-log.txt">run log</a></li><li><a href="ui-probe-results.json">Result UI rendering observation</a> · <a href="ui-probes.mjs">rendering probe</a></li><li><a href="library-integrity.json">Library validation: 74 unresolved references</a> · <a href="library-integrity.log">validator output</a></li><li><a href="surface-inventory.json">Application surface inventory</a> · <a href="start-manifest.json">source fingerprints at audit start</a> · <a href="findings.json">structured findings</a></li></ul><pre>python validation/legacy-audit-2026-11-01/probes.py
+node validation/legacy-audit-2026-11-01/ui-probes.mjs
+PYTHONPATH=src python knowledge/validate.py --output /tmp/fabsync-v3-library-audit.json</pre><p class="meta">Character counts are not tokens. Probe failures are reproduced application behavior, not evidence of measured portfolio waste. With no live v3 projects, this audit does not estimate how often these paths have occurred in real work.</p></main></html>

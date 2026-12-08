@@ -1,0 +1,656 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "prepared_at": "2026-09-15T20:36:48.525839+00:00",
+  "status": "complete",
+  "authorization_source_id": "RC-S36",
+  "records": {
+    "fab_sync/knowledge/README.md": {
+      "original_sha256": "d47951022157f4ea0fc23abc3bc2942b4cfb4486a965775361d57112e3ad99e1",
+      "destinations": [
+        "fab_sync/knowledge/README.md"
+      ],
+      "action": "Preserved file-family guide and updated library navigation/ownership."
+    },
+    "fab_sync/knowledge/closet_learning.md": {
+      "original_sha256": "33281c072927cde2219757017cb5247947c822d54ff2910f60c1571c14275b8b",
+      "destinations": [
+        "fab_sync/knowledge/index.json",
+        "fab_sync/knowledge/aliases.json"
+      ],
+      "action": "Replaced competing collections/navigation with canonical indexed records; revisions retained in history where substantive."
+    },
+    "fab_sync/knowledge/evaluations/rob-closet.json": {
+      "original_sha256": "ab87e843ac40facdb82061f5fe34d8729cab52e2b0a8df453adecdd2d1983396",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-001.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-002.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-003.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-004.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-005.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-006.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-007.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-008.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-009.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-010.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-011.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-012.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-013.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-014.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-015.json",
+        "fab_sync/knowledge/evaluations/RC-EVAL-CHECK-016.json"
+      ],
+      "action": "Replaced competing collections/navigation with canonical indexed records; revisions retained in history where substantive.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/knowledge/fabrication.md": {
+      "original_sha256": "c69f506c558a982bbb0600b18eea83c76e9cc2d4f97fa41cf61c56027111639e",
+      "destinations": [
+        "fab_sync/knowledge/fabrication.md"
+      ],
+      "action": "Preserved general guidance and consolidated the redundant learning pointer into the existing knowledge entry."
+    },
+    "fab_sync/knowledge/index.json": {
+      "original_sha256": "569f7dce13fbe3e0412d028c2247c162e80553b0deeb723a1bef6d7e1046eacd",
+      "destinations": [
+        "fab_sync/knowledge/index.json",
+        "fab_sync/knowledge/aliases.json"
+      ],
+      "action": "Replaced competing collections/navigation with canonical indexed records; revisions retained in history where substantive.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/knowledge/lessons/rob-closet.json": {
+      "original_sha256": "75c1eca118339f5f6bc871c406b076d623a94281be8ad3c4149186e111c60eb0",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L001.json",
+        "fab_sync/knowledge/lessons/RC-L002.json",
+        "fab_sync/knowledge/lessons/RC-L003.json",
+        "fab_sync/knowledge/lessons/RC-L004.json",
+        "fab_sync/knowledge/lessons/RC-L005.json",
+        "fab_sync/knowledge/lessons/RC-L006.json",
+        "fab_sync/knowledge/lessons/RC-L007.json",
+        "fab_sync/knowledge/lessons/RC-L008.json",
+        "fab_sync/knowledge/lessons/RC-L009.json",
+        "fab_sync/knowledge/lessons/FS-L-RC-006.json",
+        "fab_sync/knowledge/lessons/FS-L-RC-012.json",
+        "fab_sync/knowledge/lessons/FS-L-RC-013.json",
+        "fab_sync/knowledge/lessons/FS-L-RC-014.json",
+        "fab_sync/knowledge/lessons/FS-L-RC-015.json",
+        "fab_sync/knowledge/lessons/FS-L-RC-016.json"
+      ],
+      "action": "Replaced competing collections/navigation with canonical indexed records; revisions retained in history where substantive.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/knowledge/lessons/rob-closet.md": {
+      "original_sha256": "b928d068815beca8ae6f3c7436f56330322fab0501e7c5bc71c15c20c1e45cf0",
+      "destinations": [
+        "fab_sync/knowledge/lessons/rob-closet.md"
+      ],
+      "action": "Regenerated view of canonical merged lessons."
+    },
+    "fab_sync/knowledge/memories/rob-closet.json": {
+      "original_sha256": "5bb4d272941b9166e525abd62153c617ddb25460c2d5d8070f9a066fda53af97",
+      "destinations": [
+        "fab_sync/knowledge/memories/rob-closet.json",
+        "fab_sync/knowledge/memories/fabsync.json"
+      ],
+      "action": "Merged scoped context and superseded placement direction.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/knowledge/related-libraries.json": {
+      "original_sha256": "16e1235976264aa8b8143f5cde94f28d3cf6e456292ed1185671d22a5e1e2fa6",
+      "destinations": [
+        "fab_sync/knowledge/index.json",
+        "fab_sync/knowledge/aliases.json"
+      ],
+      "action": "Replaced competing collections/navigation with canonical indexed records; revisions retained in history where substantive.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/knowledge/timing.md": {
+      "original_sha256": "e2912c75af90fe15fd7e40e224131d97c5efb4ae52a52c493f417e91b1f46586",
+      "destinations": [
+        "fab_sync/knowledge/timing.md"
+      ],
+      "action": "Preserved existing guidance unchanged."
+    },
+    "fab_sync/projects/rob-closet/BUILD_AND_LEARNING_PLAN.md": {
+      "original_sha256": "23e6063f83e6e7ba2e674b12a4c10529a01763d1050bc571bd224b037133152c",
+      "destinations": [
+        "rob_closet/BUILD_PLAN.md",
+        "fab_sync/knowledge/LEARNING_WORKFLOW.md",
+        "fab_sync/knowledge/evaluations/rob-closet-transfer-backlog.json"
+      ],
+      "action": "Split project build guidance from reusable learning guidance; original plan preserved as registered evidence."
+    },
+    "fab_sync/projects/rob-closet/PROJECT.md": {
+      "original_sha256": "e0cd2884a469b6e027ab1c190017ff2f55563857fe29de4d271774bf32046915",
+      "destinations": [
+        "rob_closet/BUILD_PLAN.md",
+        "fab_sync/knowledge/memories/rob-closet.json"
+      ],
+      "action": "Integrated project entry information into build plan and dated case context."
+    },
+    "fab_sync/projects/rob-closet/learning/CORE_SESSION_PREPARATION.md": {
+      "original_sha256": "c691d9f7baf15d6d5adf54d7e943daddf1891cfdaa874850082d553784153aa7",
+      "destinations": [
+        "fab_sync/knowledge/learning/sessions/rob-closet-initial-preparation.md"
+      ],
+      "action": "Moved prepared agenda and repaired references without claiming a meeting occurred."
+    },
+    "fab_sync/projects/rob-closet/learning/cases.json": {
+      "original_sha256": "1edde21200d3798fe5c4bf4f955e9d5f00f591b41e28d2455935659508323efc",
+      "destinations": [
+        "fab_sync/knowledge/cases/rob-closet.json"
+      ],
+      "action": "Moved documentary cases and linked related observations.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/derived/RC-S19-markups-pdftotext.txt": {
+      "original_sha256": "59ceed1764d38291874f6eb1a17d2a4b625c4683e3a49839e4af3e88e83771bd",
+      "destinations": [
+        "fab_sync/knowledge/evidence/derived/RC-S19-markups-pdftotext.txt"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S01-README.md": {
+      "original_sha256": "71289fd157b121b9a227f55054ee090745604ee2ef1336124538beac10fba708",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S01-README.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S02-design.json": {
+      "original_sha256": "26c595c58ae1182a44619ecf6e6dbc158a1427275f0d54d44c3a69b1fdb72fdd",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S02-design.json"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S03-BRIEF.md": {
+      "original_sha256": "7531ff64084afde67b48e2c1771b9b1779b839ed00c92319cb0444f9e8f3f919",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S03-BRIEF.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S04-README.md": {
+      "original_sha256": "a564f6f0f619181435435aa4a31729e6709d8ea5ac60ab2ee2348215f1ac207d",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S04-README.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S05-INDEPENDENT_PAGE_QA.md": {
+      "original_sha256": "886f5207601115735ad1846f058546bfb1b5538bfb39a5b12041592a0c46f66f",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S05-INDEPENDENT_PAGE_QA.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S06-MARKUP_RESPONSE.md": {
+      "original_sha256": "8702424388a451f6b65ccb61ab95cd4f7d8b35f3e012b64a311d6d4f372aad4c",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S06-MARKUP_RESPONSE.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S07-QA.md": {
+      "original_sha256": "51bda5c7102b7a2822dbc38478a7d44f56a28f65febd19094533f0edf423b8ee",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S07-QA.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S08-README.md": {
+      "original_sha256": "f0bdba4613958c85d7f4508ce62548c254744c9d4bf732fbed8ede84a5a66ef7",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S08-README.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S09-COST_QUANTITY_AUDIT.md": {
+      "original_sha256": "2d7791bc495d701fc582fbe968092ba1e9b17c743b5a3a9815ec304cd3531868",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S09-COST_QUANTITY_AUDIT.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S10-COST_HARDWARE_RESEARCH.md": {
+      "original_sha256": "fa0b760d564cfa5378eeb5cff0abcf346c20b581de1a2f0fef1d80ec7eb1a528",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S10-COST_HARDWARE_RESEARCH.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S11-ITERATION_RECORD_R10.md": {
+      "original_sha256": "91681ef5a0c8fb9c2af7dd6dfee1e4e910ec204e6d2356f0669e5b634a9f1bd1",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S11-ITERATION_RECORD_R10.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S12-round10_zero_collision_sweep_audit.json": {
+      "original_sha256": "bf9574b05d9c75a9eca8437e4dffb41b3f575c0fbf6e7a2f22013a97791246b6",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S12-round10_zero_collision_sweep_audit.json"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S13-round16_independent_evaluation_strict_fail.md": {
+      "original_sha256": "445c00de94d8baad2a5b3be8b6a0e4f8e719cfc14851c39dfe8861f0d5d91bf2",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S13-round16_independent_evaluation_strict_fail.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S14-AESTHETIC_PREFLIGHT_R14.md": {
+      "original_sha256": "06687954e6b588864a6e4792c01d695e7b58759d6bc545ab12946b09576d83c2",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S14-AESTHETIC_PREFLIGHT_R14.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S15-CONCEPT_STUDY_RECORD_R14.md": {
+      "original_sha256": "e5b05c7c4de6a926e1e395e8428a7edae3c47c44c1d5e72d006d9dd935ad627c",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S15-CONCEPT_STUDY_RECORD_R14.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S16-round1_critique.md": {
+      "original_sha256": "7c8d41ea8c29afc174ba7d158edb4c6330789387c542f3203854fc0983356c35",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S16-round1_critique.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S17-round3_critique.md": {
+      "original_sha256": "1b7e47cc9e37050f4fca916461437dbaacee09b83e1f8f9594cc8784269e0c3c",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S17-round3_critique.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S18-Wardrobe_R25_Design_Intent_markups.pdf": {
+      "original_sha256": "085d8c248f6f738d0138765e873846cb8a83d92a23ca5c6cc0910e8d46896f57",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S18-Wardrobe_R25_Design_Intent_markups.pdf"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S20-LEARNING_WORKFLOW.md": {
+      "original_sha256": "0d8e33294d9510754e67b4feceea57c55e7e28322faf0cc52bac7f6903d5d8bd",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S20-LEARNING_WORKFLOW.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S21-lesson.json": {
+      "original_sha256": "71d9c7d0bfc98aa147a6c7ebe837d2d562f0416da27a972e52e87f91e7ac012d",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S21-lesson.json"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S22-schedule_pages.py": {
+      "original_sha256": "783d9c1dd95f1ee2196c015a632308c3aca7c2a3295e58b03e73f1857ace7255",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S22-schedule_pages.py"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S23-WALNUT_MOVEMENT_REFERENCE.md": {
+      "original_sha256": "eb8a57c7f63bbd52b2206e6881d629f657c746ed8e70419e57ae5d15e91a52dc",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S23-WALNUT_MOVEMENT_REFERENCE.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S24-conversation-context.md": {
+      "original_sha256": "fe7cc8a1dc603912ee11a0722d2b45d1a76e7625ad7d0d3e4b301746393533b5",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S24-conversation-context.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/evidence/sources/RC-S25-README.md": {
+      "original_sha256": "e3b10338184998ac3028c666dc056c5b2e8126c0730a62b67b780c717e6d9485",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S25-README.md"
+      ],
+      "action": "Preserved byte-for-byte as source evidence."
+    },
+    "fab_sync/projects/rob-closet/learning/physical-and-transfer-backlog.json": {
+      "original_sha256": "36ca3167457bb34f38295abcc7f6a9ac1a00c160a83916060a76950adc42e70c",
+      "destinations": [
+        "rob_closet/build/open-questions.json",
+        "fab_sync/knowledge/evaluations/rob-closet-transfer-backlog.json"
+      ],
+      "action": "Separated active build questions from transfer questions; preserved IDs and relationships.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/projects/rob-closet/learning/seed-validation.json": {
+      "original_sha256": "2cd8a6f99c7ed4724fbfe635a9fcb8644acc76478686a03dc30be3279b601d43",
+      "destinations": [
+        "fab_sync/knowledge/evidence/history/rob-closet-records-v1.json",
+        "fab_sync/knowledge/validation/rob-closet-consolidation.json"
+      ],
+      "action": "Retained dated historical report and produced new migration validation.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "fab_sync/projects/rob-closet/learning/sources.json": {
+      "original_sha256": "bccbfb6fdfa5cc1e7eba2a7d2cdcad495d310d8754df59e3abc183d58c249e4e",
+      "destinations": [
+        "fab_sync/knowledge/sources/rob-closet.json"
+      ],
+      "action": "Merged by original location and hash; preserved source aliases and version discrepancy.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/LEARNING_WORKFLOW.md": {
+      "original_sha256": "0d8e33294d9510754e67b4feceea57c55e7e28322faf0cc52bac7f6903d5d8bd",
+      "destinations": [
+        "fab_sync/knowledge/LEARNING_WORKFLOW.md"
+      ],
+      "action": "Consolidated reusable workflow; superseded ownership and standalone-interpretation guidance."
+    },
+    "rob_closet/build_learning/README.md": {
+      "original_sha256": "f8ec7286ff620bcf39e427b9ec19e48f2fdeb0ff8959ea8da4841e9771fd7fe8",
+      "destinations": [
+        "rob_closet/BUILD_PLAN.md",
+        "fab_sync/knowledge/LEARNING_WORKFLOW.md",
+        "fab_sync/knowledge/evaluations/rob-closet-transfer-backlog.json"
+      ],
+      "action": "Split project build guidance from reusable learning guidance; original plan preserved as registered evidence."
+    },
+    "rob_closet/build_learning/baseline/source-register.json": {
+      "original_sha256": "ef26b06b6129a15795820f594f1f3f4efbf26bed638fe91fd2208088f5c63b3e",
+      "destinations": [
+        "rob_closet/build/source-register.json",
+        "fab_sync/knowledge/sources/rob-closet.json"
+      ],
+      "action": "Kept build inputs in project register; FabSync implementation evidence belongs to learning sources/history.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/LESSONS.md": {
+      "original_sha256": "41c8d43b721b21b25df3d656f4b3df8e043cc342fbde40dbe3867f231f8998ff",
+      "destinations": [
+        "fab_sync/knowledge/README.md",
+        "fab_sync/knowledge/index.json"
+      ],
+      "action": "Retired redundant navigation; substantive records are consolidated and indexed."
+    },
+    "rob_closet/build_learning/knowledge/README.md": {
+      "original_sha256": "59d954150e99ba897dfe34a469fb839d67360e9ec9cd9618603cf47b7be53b2c",
+      "destinations": [
+        "fab_sync/knowledge/README.md",
+        "fab_sync/knowledge/index.json"
+      ],
+      "action": "Retired redundant navigation; substantive records are consolidated and indexed."
+    },
+    "rob_closet/build_learning/knowledge/VALIDATION.json": {
+      "original_sha256": "2609bbf27f97b6837cf6532b58d89c4a69821b0671338b42f61bf13c2a34ce81",
+      "destinations": [
+        "fab_sync/knowledge/evidence/history/rob-closet-records-v1.json",
+        "fab_sync/knowledge/validation/rob-closet-consolidation.json"
+      ],
+      "action": "Retained dated historical report and produced new migration validation.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-001.json": {
+      "original_sha256": "027e87061df1b829abfb5a99c988f58b8a3d6d36b03690583be607f045f5fdbc",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-001.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-002.json": {
+      "original_sha256": "cd08d5287a41122a884fbfd836d349fc9fea03ebfc70bde9115cf1c30d894cd2",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-002.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-003.json": {
+      "original_sha256": "26d75d8e306c6ca63872cba1692c304b7b0c998d3125fb2bcfd8ba57636af683",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-003.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-004.json": {
+      "original_sha256": "a82b06fbe9868ba11112d71090a10d32ca05b09a341c290adf73c8986b0d120f",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-004.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-005.json": {
+      "original_sha256": "8a4951bf500106aaaa1c5cbe54b917217c1aba4ae6a46e4fb40993306fb69c63",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-005.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-006.json": {
+      "original_sha256": "14e11c913fedd4ba4b6bc213918f958a161cc7641e29f55599fb22abcb4bcf79",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-006.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-007.json": {
+      "original_sha256": "2c707ff7fa5cd1ec321f554c26980281f08dfa3ad68cc3dcfdddeaf6f9573296",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-007.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-008.json": {
+      "original_sha256": "2d943e13293d022119cc24e256586e9b757efe7addcf42a40987df92f6078625",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-008.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evaluations/RC-EVAL-009.json": {
+      "original_sha256": "8ce8097ab34b42932f84b42267f2e23a645850081e6c3a97a75993ea3e782638",
+      "destinations": [
+        "fab_sync/knowledge/evaluations/RC-EVAL-REPLAY-009.json"
+      ],
+      "action": "Preserved replay and transfer scenario under unambiguous ID.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/evidence/conversation.md": {
+      "original_sha256": "479d2de3fb1d050a29fdf94fc84fd3cc82b4426f1802c8a374501f1a97cc8c84",
+      "destinations": [
+        "fab_sync/knowledge/evidence/sources/RC-S26-conversation.md"
+      ],
+      "action": "Moved learning conversation evidence byte-for-byte."
+    },
+    "rob_closet/build_learning/knowledge/index.json": {
+      "original_sha256": "739ee5e64f1cb4f681772cf87c80d4da3fcd448b9f4faf96942ee0f31dd959a2",
+      "destinations": [
+        "fab_sync/knowledge/README.md",
+        "fab_sync/knowledge/index.json"
+      ],
+      "action": "Retired redundant navigation; substantive records are consolidated and indexed.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L001.json": {
+      "original_sha256": "e4f4290e2430bfa343a5624152e2473a5d17109971e079040917bdab888cb09a",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L001.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L002.json": {
+      "original_sha256": "4e6078057e9550c4ac143782ff295e13a2b64a250346928453bda96b4255e58e",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L002.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L003.json": {
+      "original_sha256": "70c2069369953a3e0b08412ba5e4741305802d5a85923b4e6c769e9fcdb13e53",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L003.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L004.json": {
+      "original_sha256": "5bd3f70fed689acc8e386908e47043674124cc34504174283d3f26dfd9e88061",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L004.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L005.json": {
+      "original_sha256": "f045383200a3e5d7f72a766136f4f6d1b21165d51f9ce92ced0bd485c46114f3",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L005.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L006.json": {
+      "original_sha256": "7837c3d02554d3dedc5a1f98de7b9b16afdaf59ed8502d5b3e39e51c70c5b7ec",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L006.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L007.json": {
+      "original_sha256": "a17240bb7f8489bfc30bebddd15a6ccc7432befa7239f8a86403f92dd8e4af26",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L007.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L008.json": {
+      "original_sha256": "6061ab8fc17768129bafef0807ad9f79e6b14906b3fe8a2bfaf865c5dc5f9902",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L008.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/lessons/RC-L009.json": {
+      "original_sha256": "13cc53ac5df0b158fd5de422f1d069a8515ab00630eab474ac7432b6d7b946fc",
+      "destinations": [
+        "fab_sync/knowledge/lessons/RC-L009.json"
+      ],
+      "action": "Canonical claim relocated and enriched with overlapping detailed checks; old revision retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/memories.json": {
+      "original_sha256": "5e66f8019dfc2bd0824ec0e24d0634e242b254f9a80d145719dc4bb8600da824",
+      "destinations": [
+        "fab_sync/knowledge/memories/rob-closet.json",
+        "fab_sync/knowledge/memories/fabsync.json"
+      ],
+      "action": "Merged overlapping context with aliases and revision history.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/observations.json": {
+      "original_sha256": "144d0516b2bc3487c5011cbda3921992fe73de686c73037d295071bf7a8ff2de",
+      "destinations": [
+        "fab_sync/knowledge/observations/rob-closet.json"
+      ],
+      "action": "Moved observations and mapped sources; related case links prevent double counting.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/practices.json": {
+      "original_sha256": "0baf559797eeac5a8b4315ae2dfb47b81aee8d74636f7e4a713f4e180ff86925",
+      "destinations": [
+        "fab_sync/knowledge/practices.json"
+      ],
+      "action": "Moved reusable practices with source mappings and proposal status intact.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/sources.json": {
+      "original_sha256": "2668239344525375b7ea6c3b9fbe1111c0997b956d7a276354158a89f56aaa0a",
+      "destinations": [
+        "fab_sync/knowledge/sources/rob-closet.json"
+      ],
+      "action": "Merged by original location and hash; preserved source aliases and version discrepancy.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/knowledge/validate.py": {
+      "original_sha256": "37e023e9d97b2199eef479a4ba3435535f240caa956ecab17ec7f40f9ac7211f",
+      "destinations": [
+        "fab_sync/knowledge/validate.py"
+      ],
+      "action": "Replaced location-dependent validator with consolidated integrity checker."
+    },
+    "rob_closet/build_learning/templates/core_learning_session.md": {
+      "original_sha256": "a2a8b05af4291097d3a6e28c77a57a75fcbe0d3303c686ed7b58e8486aff48c1",
+      "destinations": [
+        "fab_sync/knowledge/templates/core_learning_session.md"
+      ],
+      "action": "Moved reusable template; historical bytes preserved where source-registered."
+    },
+    "rob_closet/build_learning/templates/event.json": {
+      "original_sha256": "de5da8d2a6500c554bbc05109270d2be6dfa026dc73f967bae41e5fe7c07776e",
+      "destinations": [
+        "fab_sync/knowledge/templates/event.json"
+      ],
+      "action": "Moved reusable template; historical bytes preserved where source-registered.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/templates/lesson.json": {
+      "original_sha256": "71d9c7d0bfc98aa147a6c7ebe837d2d562f0416da27a972e52e87f91e7ac012d",
+      "destinations": [
+        "fab_sync/knowledge/templates/lesson.json"
+      ],
+      "action": "Updated the reusable template to canonical file boundaries: quality stays embedded, evaluation definitions are referenced, aliases and revision history retained.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/templates/observation.json": {
+      "original_sha256": "07910d8473c1e4bab2622c11a2114f030c59f9bdb22978a3a64ced60c4a9be8d",
+      "destinations": [
+        "fab_sync/knowledge/templates/observation.json"
+      ],
+      "action": "Moved reusable template; historical bytes preserved where source-registered.",
+      "historical_record": "knowledge/evidence/history/rob-closet-records-v1.json"
+    },
+    "rob_closet/build_learning/templates/session.md": {
+      "original_sha256": "8b9b90f860a312a4834a2b0ee6b3251937520b60b7d0ae6ea386320da7a77d40",
+      "destinations": [
+        "fab_sync/knowledge/templates/session.md"
+      ],
+      "action": "Moved reusable template; historical bytes preserved where source-registered."
+    }
+  },
+  "lessons_before": 25,
+  "canonical_lessons_after": 15,
+  "evaluations_preserved": 25,
+  "history_reference": "evidence/history/rob-closet-records-v1.json",
+  "recovery_copy": "/tmp/fabsync-closet-consolidation",
+  "recovery_note": "Local recovery copy only; durable record revisions and source snapshots are in knowledge/evidence.",
+  "retired_directories": [
+    "rob_closet/build_learning",
+    "fab_sync/projects/rob-closet"
+  ],
+  "history_sha256": "ca440c944254da77e32bd1a692cf3b139a824350ff7fc68b75e5e4f6110e012b",
+  "applied_at": "2026-09-15T20:42:39.156736+00:00",
+  "project_outputs": {
+    "BUILD_PLAN.md": "ef9b7570890d000e519095d9bad75c54454d6e02060d5573b6654a96ca2d6dec",
+    "build/source-register.json": "f321b4925605d38c7e07a9b43b38be3cb30962f823b4f7d32ad6212e5248c567",
+    "build/open-questions.json": "334d623669fcdcce996741e3154bd5224de2c34c5f9b10badb92a37803b0e4f1"
+  },
+  "validated_at": "2026-09-15T20:42:46.088476+00:00",
+  "validation_report": "validation/rob-closet-consolidation.json"
+}

@@ -1,0 +1,23 @@
+{
+  "coordinator:7213e93e671d409d": {
+    "id": "coordinator:7213e93e671d409d",
+    "reason": "The orchestrator could not finish coordinating: Working needs an actual local assignment or received external-owner assignment.",
+    "at": "2026-11-17T02:00:14.930130+00:00",
+    "status": "open",
+    "owner": "Application recovery",
+    "kind": "operational",
+    "interrupted": false,
+    "recovery_delivery_id": "recovery:7213e93e671d409d",
+    "recovery_state": "queued"
+  },
+  "coordinator:d5650cd7db814cb1": {
+    "id": "coordinator:d5650cd7db814cb1",
+    "reason": "The orchestrator could not finish coordinating: Verified result criteria need saved evidence and an independent completed check.",
+    "at": "2026-11-17T05:31:24.451791+00:00",
+    "status": "open",
+    "owner": "Application recovery",
+    "kind": "operational",
+    "interrupted": false,
+    "recovery_state": "blocked"
+  }
+}

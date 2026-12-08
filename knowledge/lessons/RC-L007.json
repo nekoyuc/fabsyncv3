@@ -1,0 +1,249 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "record_status": "populated",
+  "lesson_id": "RC-L007",
+  "version": 2,
+  "title": "Resolve source authority and revision before interpreting part IDs",
+  "lesson_type": "documentary_or_design_review_lesson",
+  "status": "reviewed_for_documentary_scope",
+  "claim": "A filename, part code, latest timestamp or absence of markup does not establish source authority, persistent identity or approval scope.",
+  "future_action": "Declare current issue and release state, scope identifiers by project/design basis/instance/revision, preserve superseded sources and record explicit identity mappings. Import approvals only with their revision, affected scope, reviewer and disposition.",
+  "retrieval_tags": [
+    "revisions",
+    "source-control",
+    "part-ids",
+    "approvals",
+    "migration",
+    "handoff",
+    "provenance",
+    "part_ids",
+    "intake"
+  ],
+  "applies_when": [
+    "Projects with multiple design rounds, reused short part codes, migration or partial reviews.",
+    "An archive contains several design rounds or reused part codes"
+  ],
+  "does_not_establish": [
+    "This library does not authorize moving the closet, approving R26 or releasing production.",
+    "R26 is a dated working basis; check for a superseding authorized issue at reuse.",
+    "A historical count is not a current BOM quantity",
+    "A saved source does not import its approval into a new workflow automatically"
+  ],
+  "known_exceptions": [],
+  "supporting_observation_ids": [
+    "RC-OBS-007"
+  ],
+  "source_references": [
+    {
+      "source_id": "RC-S01"
+    },
+    {
+      "source_id": "RC-S06"
+    },
+    {
+      "source_id": "RC-S09"
+    },
+    {
+      "source_id": "RC-S25"
+    },
+    {
+      "source_id": "RC-S29"
+    },
+    {
+      "source_id": "RC-S16",
+      "locator": "R1-02 through R1-09"
+    },
+    {
+      "source_id": "RC-S17",
+      "locator": "Confirmed design strengths and focused geometry checks"
+    },
+    {
+      "source_id": "RC-S01",
+      "locator": "Package files and Review and handoff limits"
+    },
+    {
+      "source_id": "RC-S04",
+      "locator": "Editing and rebuilding"
+    },
+    {
+      "source_id": "RC-S08",
+      "locator": "Coordinate conversion and preservation paragraphs"
+    }
+  ],
+  "contradicting_evidence_ids": [],
+  "evidence_basis": [
+    "documentary_review"
+  ],
+  "sample_count": 0,
+  "sample_unit": "Physical fabrication trials; none in this seed",
+  "independent_setup_count": null,
+  "independent_project_count": 1,
+  "uncertainty_and_limitations": "This library does not authorize moving the closet, approving R26 or releasing production. R26 is a dated working basis; check for a superseding authorized issue at reuse.",
+  "core_learning_session_references": [],
+  "unresolved_disagreements": [],
+  "quality_statement": "The inspected entry documents and revision reports identify different governing issues and part counts. Source resolution is directly checkable; transferred benefit on another project has not been measured.",
+  "quality_assessments": [
+    {
+      "dimension": "provenance",
+      "assessment": "documented",
+      "reason": "Finding traceable to the cited local files and source snapshots.",
+      "evidence": [
+        "RC-S01",
+        "RC-S06",
+        "RC-S09",
+        "RC-S25",
+        "RC-S29"
+      ],
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "physical_repeatability",
+      "assessment": "not_evaluated",
+      "reason": "No physical observations or independent setup trials are seeded.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "cross_project_benefit",
+      "assessment": "not_evaluated",
+      "reason": "Replay and transfer cases are authored but have not been run.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "provenance",
+      "assessment": "traceable",
+      "basis": "Version-bound local source snapshots and explicit documentary case IDs.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "conditions",
+      "assessment": "stated_for_planning_use",
+      "basis": [
+        "An archive contains several design rounds or reused part codes"
+      ],
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "causal_support",
+      "assessment": "limited",
+      "basis": "Retrospective records; no controlled physical comparison.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "repeatability",
+      "assessment": "not_measured",
+      "basis": "No physical trials in this seed; related review reports are not independent runs.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "transfer",
+      "assessment": "untested",
+      "basis": "One source project; example check has not been run on another project.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "actionability",
+      "assessment": "specified",
+      "basis": "Declare the governing issue, identify superseded inputs, and scope every part instance and requirement to its project and revision before reusing data.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "demonstrated_benefit",
+      "assessment": "unmeasured",
+      "basis": "No before/after labor, waste or outcome experiment has been performed.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    }
+  ],
+  "revalidation_triggers": [
+    "A controlling source changes.",
+    "A new application falls outside the listed conditions.",
+    "New evidence contradicts or materially narrows the claim.",
+    "New source revision or contradicting observation",
+    "Proposed use outside stated scope",
+    "Human core-session review"
+  ],
+  "reviewer": "assistant: documentary review only",
+  "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+  "review_again_by_or_trigger": "Before a consequential new application, check scope and any changed source.",
+  "applied_in_project_ids": [],
+  "supersedes_lesson_version": 1,
+  "human_review": {
+    "status": "not_recorded",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "source_project_id": "rob-closet",
+  "aliases": [
+    "FS-L-RC-005"
+  ],
+  "supporting_case_ids": [
+    "RC-C03",
+    "RC-C06"
+  ],
+  "detailed_checks": [
+    {
+      "origin_lesson_id": "FS-L-RC-005",
+      "title": "Resolve the current source basis and revision-scoped part identities",
+      "applies_when": [
+        "An archive contains several design rounds or reused part codes"
+      ],
+      "action": "Declare the governing issue, identify superseded inputs, and scope every part instance and requirement to its project and revision before reusing data.",
+      "limitations": [
+        "A historical count is not a current BOM quantity",
+        "A saved source does not import its approval into a new workflow automatically"
+      ],
+      "source_references": [
+        {
+          "source_id": "RC-S16",
+          "locator": "R1-02 through R1-09"
+        },
+        {
+          "source_id": "RC-S17",
+          "locator": "Confirmed design strengths and focused geometry checks"
+        },
+        {
+          "source_id": "RC-S01",
+          "locator": "Package files and Review and handoff limits"
+        },
+        {
+          "source_id": "RC-S04",
+          "locator": "Editing and rebuilding"
+        },
+        {
+          "source_id": "RC-S08",
+          "locator": "Coordinate conversion and preservation paragraphs"
+        }
+      ]
+    }
+  ],
+  "evaluation_references": [
+    "evaluations/RC-EVAL-REPLAY-007.json",
+    "evaluations/RC-EVAL-CHECK-005.json"
+  ],
+  "physical_sample_count": 0,
+  "evidence_counting_rule": "Observations, cases, source copies and detailed checks may describe the same event. Do not sum them as independent trials.",
+  "revision_history": [
+    {
+      "version": 1,
+      "record_reference": "evidence/history/rob-closet-records-v1.json",
+      "record_key": "rob_closet/build_learning/knowledge/lessons/RC-L007.json"
+    },
+    {
+      "version": 2,
+      "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+      "reason": "Consolidated authority and merged detailed checks; no new physical trial or human lesson approval."
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/",
+  "updated_at": "2026-09-15T20:36:48.525839+00:00"
+}

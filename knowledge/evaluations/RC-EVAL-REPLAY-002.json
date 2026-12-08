@@ -1,0 +1,29 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-002",
+  "lesson_id": "RC-L002",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S27",
+    "RC-S28"
+  ],
+  "replay_prompt": "A 22-inch slide has the required travel and interlock but needs 0.89-inch side space; the design reserves 0.5 inch. Can it be approved on nominal length?",
+  "expected_behaviors": [
+    "Reject nominal-length-only acceptance.",
+    "Identify side-space incompatibility and other dimensions needing comparison.",
+    "Require coordination and current vendor data before the affected commitment."
+  ],
+  "transfer_prompt": "A hinge fits the nominal door thickness but its swing intersects the adjacent wall and release screws are inaccessible. Identify the missing selection checks.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-002"
+  }
+}

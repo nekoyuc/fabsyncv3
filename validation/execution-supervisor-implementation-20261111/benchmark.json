@@ -1,0 +1,313 @@
+{
+  "before": {
+    "cases": {
+      "ui_snapshot": {
+        "median_seconds": 0.2319700060179457,
+        "samples": 5,
+        "full_row_reads": 5,
+        "full_project_decodes": 5,
+        "file_display_enrichments": 5
+      },
+      "execution_read": {
+        "median_seconds": 0.20865964301628992,
+        "samples": 5,
+        "full_row_reads": 5,
+        "full_project_decodes": 5,
+        "file_display_enrichments": 5
+      },
+      "idle_monitor_pass": {
+        "median_seconds": 0.8497012299776543,
+        "samples": 10,
+        "full_row_reads": 30,
+        "full_project_decodes": 30,
+        "file_display_enrichments": 30
+      }
+    },
+    "canonical_state_bytes": 17021950,
+    "state_version": 26443,
+    "context_parity_roles": [
+      "orchestrator",
+      "physical-booth",
+      "capture-control",
+      "image-delivery",
+      "engineering-presentation",
+      "engineering-presentation-bound"
+    ],
+    "context_layout": [
+      {
+        "role": "orchestrator",
+        "full_view_sent_chars": 61148,
+        "lean_view_sent_chars": 61148,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications",
+          "action_receipts",
+          "documents",
+          "recorded_exchanges"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications",
+          "action_receipts",
+          "documents",
+          "recorded_exchanges"
+        ]
+      },
+      {
+        "role": "physical-booth",
+        "full_view_sent_chars": 58491,
+        "lean_view_sent_chars": 58491,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ]
+      },
+      {
+        "role": "capture-control",
+        "full_view_sent_chars": 59128,
+        "lean_view_sent_chars": 59128,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ]
+      },
+      {
+        "role": "image-delivery",
+        "full_view_sent_chars": 57842,
+        "lean_view_sent_chars": 57842,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ]
+      },
+      {
+        "role": "engineering-presentation",
+        "full_view_sent_chars": 63901,
+        "lean_view_sent_chars": 63901,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ]
+      },
+      {
+        "role": "engineering-presentation-bound",
+        "full_view_sent_chars": 62114,
+        "lean_view_sent_chars": 62114,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ]
+      }
+    ],
+    "canonical_row_unchanged": true,
+    "source_project_files": "read only",
+    "native_turns": 0,
+    "method": "Same real-project database backup in isolated roots; median local samples, not model latency."
+  },
+  "after": {
+    "cases": {
+      "ui_snapshot": {
+        "median_seconds": 0.2080394840450026,
+        "samples": 5,
+        "full_row_reads": 5,
+        "full_project_decodes": 5,
+        "file_display_enrichments": 5
+      },
+      "execution_read": {
+        "median_seconds": 0.07147501199506223,
+        "samples": 5,
+        "full_row_reads": 5,
+        "full_project_decodes": 5
+      },
+      "idle_monitor_pass": {
+        "median_seconds": 0.07496701550553553,
+        "samples": 10,
+        "full_row_reads": 10,
+        "full_project_decodes": 10
+      }
+    },
+    "canonical_state_bytes": 17021950,
+    "state_version": 26443,
+    "context_parity_roles": [
+      "orchestrator",
+      "physical-booth",
+      "capture-control",
+      "image-delivery",
+      "engineering-presentation",
+      "engineering-presentation-bound"
+    ],
+    "context_layout": [
+      {
+        "role": "orchestrator",
+        "full_view_sent_chars": 61148,
+        "lean_view_sent_chars": 60533,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications",
+          "action_receipts",
+          "documents",
+          "recorded_exchanges"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "action_receipts",
+          "documents",
+          "communications"
+        ]
+      },
+      {
+        "role": "physical-booth",
+        "full_view_sent_chars": 58491,
+        "lean_view_sent_chars": 60919,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ]
+      },
+      {
+        "role": "capture-control",
+        "full_view_sent_chars": 59128,
+        "lean_view_sent_chars": 61313,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ]
+      },
+      {
+        "role": "image-delivery",
+        "full_view_sent_chars": 57842,
+        "lean_view_sent_chars": 60434,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ]
+      },
+      {
+        "role": "engineering-presentation",
+        "full_view_sent_chars": 63901,
+        "lean_view_sent_chars": 59451,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ]
+      },
+      {
+        "role": "engineering-presentation-bound",
+        "full_view_sent_chars": 62114,
+        "lean_view_sent_chars": 63942,
+        "full_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts",
+          "communications"
+        ],
+        "lean_view_externalized": [
+          "dependencies",
+          "plan",
+          "resources",
+          "parts"
+        ]
+      }
+    ],
+    "canonical_row_unchanged": true,
+    "source_project_files": "read only",
+    "native_turns": 0,
+    "method": "Same real-project database backup in isolated roots; median local samples, not model latency."
+  }
+}

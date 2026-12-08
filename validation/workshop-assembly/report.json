@@ -1,0 +1,59 @@
+{
+  "implementation_verified": true,
+  "tool": "workshop.submit_assembly_request",
+  "request_kind": "assembly",
+  "schema": {
+    "required": [
+      "submission_id",
+      "title",
+      "message"
+    ],
+    "optional": [
+      "attachment_paths"
+    ]
+  },
+  "workshop_service_active": true,
+  "native_catalog_tools": 10,
+  "backend_tests": 573,
+  "backend_skips": 58,
+  "focused_tests_passed": 35,
+  "standalone_tests_passed": 17,
+  "ui": {
+    "passed": true,
+    "requestTool": "submit_assembly_request",
+    "saveConfirmation": true,
+    "composerPreserved": true,
+    "noSubmitNavigation": true,
+    "failedSendPreservesDraft": true,
+    "lostAcknowledgmentRetryDeduplicated": true,
+    "reloadRestoresDraft": true,
+    "pollPreservesTextAndFiles": true,
+    "attachmentSubmission": true,
+    "workshopUpdateConfirmation": true,
+    "desktop": true,
+    "mobile": true
+  },
+  "fab_sync_activation": {
+    "status": "waiting_for_idle",
+    "updated_at": "2026-11-05T19:03:14.856234+00:00",
+    "active": [
+      {
+        "project": "auto-photo-booth-8",
+        "status": "scheduler_busy"
+      },
+      {
+        "project": "auto-photo-booth-9",
+        "task_id": "fb7f4ce1259d4315",
+        "status": "running"
+      },
+      {
+        "project": "auto-photo-booth-9",
+        "task_id": "6027dd1b5b9c4830",
+        "status": "queued"
+      }
+    ]
+  },
+  "activation_status_file": "/home/yucblob/src/fab_sync_v3/validation/workshop-assembly/activation.json",
+  "no_active_project_work_interrupted": true,
+  "production_test_requests_created": 0
+}

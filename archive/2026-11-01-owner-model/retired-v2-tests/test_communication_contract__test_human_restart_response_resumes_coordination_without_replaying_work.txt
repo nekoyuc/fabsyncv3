@@ -1,0 +1,20 @@
+V2 human restart question removed; covered by V3 recovery, client pause and hard-bound tests.
+
+    def test_human_restart_response_resumes_coordination_without_replaying_work(self):
+        def seed(s):
+            s['jobs'].append({'id':'interrupted','channel':'owner','outcome_key':'a','status':'running',
+                'communication_version':1,'created_at':'2026-10-29T00:00:00+00:00','started_at':'2026-10-29T00:00:00+00:00'})
+            s['jobs'].append({'id':'not-started','channel':'owner','outcome_key':'a','status':'queued'})
+        self.workspace.mutate('lamp',seed)
+        calls=[]
+        def provider(s,j,*a):calls.append(j);return report(coordination_disposition=self.disposition())
+        r=self.runtime(provider);r.recover();s=self.workspace.snapshot('lamp')
+        self.assertEqual(s['jobs'][1]['status'],'held')
+        request=s['decisions'][-1]
+        r.answer_decisions('lamp',[{'id':request['id'],'revision':request['request_revision'],'answer':'Resume coordination.'}],'restart')
+        s=self.wait_for(lambda s:len(s['jobs'])==3 and s['jobs'][-1]['status']=='complete')
+        self.assertEqual(len(calls),1);self.assertIsNone(calls[0]['outcome_key'])
+        self.assertFalse(s.get('communication_control',{}).get('resume_required'))
+        self.assertEqual(s['jobs'][1]['status'],'held')
+        self.assertEqual(s['project_status']['label'],'Project deferred')
+

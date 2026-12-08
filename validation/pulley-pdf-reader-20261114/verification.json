@@ -1,0 +1,35 @@
+{
+  "verified_at": "2026-11-15T04:57:52.424557+00:00",
+  "request_id": "4bdcada2d4b844ed",
+  "cause": "PinnedHTTPSConnection inherited HTTPConnection.default_port=80, serializing Host with redundant :443; source server canonicalizes to the same URL and loops.",
+  "fix": "Set PinnedHTTPSConnection.default_port=443.",
+  "regression_failed_before_fix": true,
+  "tests": {
+    "suite": "test_public_web test_visual_reader",
+    "native_isolated": true,
+    "run": 26,
+    "passed": 26
+  },
+  "actual_mcp": {
+    "http_status": 200,
+    "fetch_count": 1,
+    "pages": [
+      1
+    ],
+    "image_blocks": 1,
+    "visually_reviewed": true,
+    "full_table_and_40T_row_legible": true
+  },
+  "source_sha256": "cbed25edf8d755fbbd273e38fe7ad7284a116b58c3e5932013fcda342977a42e",
+  "active_reader_started_after_repair": true,
+  "restart_required": false,
+  "recovery_task": {
+    "id": "70c3180c8d8944a3",
+    "status": "running",
+    "started_at": "2026-11-15T04:57:33.648097+00:00",
+    "finished_at": null,
+    "headline": null,
+    "error": null
+  },
+  "workshop_completion_claimed": false
+}

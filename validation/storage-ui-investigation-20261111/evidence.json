@@ -1,0 +1,920 @@
+{
+  "captured_at": "2026-11-11T18:48:20.937162+00:00",
+  "state_version": 24741,
+  "state_updated_at": "2026-11-11T18:48:20.387600+00:00",
+  "state_bytes": 16129604,
+  "state_sha256": "93defc0e10c3b1cec572d1494f6feaee9d3cde5b8d9b313f3443c5dcf24c23bd",
+  "job_count": 328,
+  "guide_jobs": 41,
+  "historical_write_parse_lower_bound": 24740,
+  "lower_bound_assumption": "Normal Workspace writer from version 0; first write creates state without decoding an existing row. Manual imports or version resets would invalidate this inference. Reads, no-op mutations and failed transactions are additional uncounted parses.",
+  "field_chars": [
+    [
+      "jobs",
+      4929149
+    ],
+    [
+      "coordination_history",
+      3965307
+    ],
+    [
+      "chats",
+      1375300
+    ],
+    [
+      "activity",
+      1333000
+    ],
+    [
+      "delegation_history",
+      888126
+    ],
+    [
+      "message_submissions",
+      694796
+    ],
+    [
+      "outcome_outbox",
+      557346
+    ],
+    [
+      "effort_accounts",
+      341069
+    ],
+    [
+      "action_receipts",
+      236724
+    ],
+    [
+      "decisions",
+      228206
+    ],
+    [
+      "outcomes",
+      215819
+    ],
+    [
+      "guide_jobs",
+      174941
+    ],
+    [
+      "owner_returns",
+      174935
+    ],
+    [
+      "artifact_metadata",
+      170873
+    ],
+    [
+      "artifact_history",
+      166364
+    ],
+    [
+      "framework",
+      146956
+    ],
+    [
+      "v3_events",
+      133130
+    ],
+    [
+      "result_packages",
+      109541
+    ],
+    [
+      "external_records",
+      73077
+    ],
+    [
+      "documents",
+      39611
+    ],
+    [
+      "delegation_plan",
+      36929
+    ],
+    [
+      "action_conflicts",
+      35003
+    ],
+    [
+      "coordination_plan",
+      32434
+    ],
+    [
+      "communication_alerts",
+      26991
+    ],
+    [
+      "document_requests",
+      12416
+    ],
+    [
+      "answer_submissions",
+      12110
+    ],
+    [
+      "parts",
+      9407
+    ],
+    [
+      "requirements",
+      5225
+    ],
+    [
+      "brief",
+      1568
+    ],
+    [
+      "coordination_disposition",
+      924
+    ],
+    [
+      "authority",
+      370
+    ],
+    [
+      "coordination_outcome",
+      357
+    ],
+    [
+      "metrics",
+      218
+    ],
+    [
+      "spending",
+      146
+    ],
+    [
+      "project_control",
+      68
+    ],
+    [
+      "orchestrator_session_id",
+      38
+    ],
+    [
+      "updated_at",
+      34
+    ],
+    [
+      "imported_at",
+      34
+    ],
+    [
+      "slug",
+      20
+    ],
+    [
+      "name",
+      20
+    ],
+    [
+      "execution_model",
+      10
+    ],
+    [
+      "version",
+      5
+    ],
+    [
+      "milestones",
+      2
+    ],
+    [
+      "suggestions",
+      2
+    ],
+    [
+      "source_plan",
+      2
+    ],
+    [
+      "information_reviews",
+      2
+    ],
+    [
+      "result_feedback",
+      2
+    ],
+    [
+      "feedback_submissions",
+      2
+    ],
+    [
+      "schema",
+      1
+    ],
+    [
+      "owner_model_version",
+      1
+    ],
+    [
+      "app_version",
+      1
+    ],
+    [
+      "execution_contract_version",
+      1
+    ]
+  ],
+  "cases": {
+    "full_snapshot": [
+      {
+        "elapsed_seconds": 0.257935962988995,
+        "counts": {
+          "snapshot_calls": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:snapshot": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.05594020598800853
+        }
+      },
+      {
+        "elapsed_seconds": 0.2996020090067759,
+        "counts": {
+          "snapshot_calls": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:snapshot": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.04183116997592151
+        }
+      },
+      {
+        "elapsed_seconds": 0.24817347497446463,
+        "counts": {
+          "snapshot_calls": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:snapshot": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.0416536420234479
+        }
+      }
+    ],
+    "snapshot_without_reference_enrichment_attribution_only": [
+      {
+        "elapsed_seconds": 0.06685595196904615,
+        "counts": {
+          "snapshot_calls": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:snapshot": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.04324159602401778
+        }
+      },
+      {
+        "elapsed_seconds": 0.06680400302866474,
+        "counts": {
+          "snapshot_calls": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:snapshot": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.044076431018766016
+        }
+      },
+      {
+        "elapsed_seconds": 0.07813209301093593,
+        "counts": {
+          "snapshot_calls": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:snapshot": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.052620164991822094
+        }
+      }
+    ],
+    "no_op_mutation": [
+      {
+        "elapsed_seconds": 0.17328292498132214,
+        "counts": {
+          "mutation_calls": 1,
+          "write_transactions": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:mutate": 1,
+          "full_state_encodes": 2
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.04003396799089387,
+          "full_state_encode_seconds": 0.10371451504761353
+        }
+      },
+      {
+        "elapsed_seconds": 0.18134044599719346,
+        "counts": {
+          "mutation_calls": 1,
+          "write_transactions": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:mutate": 1,
+          "full_state_encodes": 2
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.043313481961376965,
+          "full_state_encode_seconds": 0.1067704539746046
+        }
+      },
+      {
+        "elapsed_seconds": 0.18166423100046813,
+        "counts": {
+          "mutation_calls": 1,
+          "write_transactions": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:mutate": 1,
+          "full_state_encodes": 2
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.0414780389983207,
+          "full_state_encode_seconds": 0.11049649596679956
+        }
+      }
+    ],
+    "one_telemetry_update": [
+      {
+        "elapsed_seconds": 0.3582234230125323,
+        "counts": {
+          "mutation_calls": 1,
+          "write_transactions": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:mutate": 1,
+          "full_state_encodes": 3,
+          "full_state_sql_writes": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.041660976014100015,
+          "full_state_encode_seconds": 0.14645148301497102
+        }
+      },
+      {
+        "elapsed_seconds": 0.3455574249965139,
+        "counts": {
+          "mutation_calls": 1,
+          "write_transactions": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:mutate": 1,
+          "full_state_encodes": 3,
+          "full_state_sql_writes": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.03875095397233963,
+          "full_state_encode_seconds": 0.14355202007573098
+        }
+      },
+      {
+        "elapsed_seconds": 0.3462003450258635,
+        "counts": {
+          "mutation_calls": 1,
+          "write_transactions": 1,
+          "full_state_sql_reads": 1,
+          "full_state_decodes": 1,
+          "decode_caller:workspace.py:mutate": 1,
+          "full_state_encodes": 3,
+          "full_state_sql_writes": 1
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.042721768957562745,
+          "full_state_encode_seconds": 0.1466499589732848
+        }
+      }
+    ],
+    "ten_telemetry_updates": [
+      {
+        "elapsed_seconds": 3.553486595978029,
+        "counts": {
+          "mutation_calls": 10,
+          "write_transactions": 10,
+          "full_state_sql_reads": 10,
+          "full_state_decodes": 10,
+          "decode_caller:workspace.py:mutate": 10,
+          "full_state_encodes": 30,
+          "full_state_sql_writes": 10
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.47310874110553414,
+          "full_state_encode_seconds": 1.4840362768154591
+        }
+      }
+    ],
+    "one_supervisor_check": [
+      {
+        "elapsed_seconds": 1.0481783429859206,
+        "counts": {
+          "snapshot_calls": 3,
+          "full_state_sql_reads": 3,
+          "full_state_decodes": 3,
+          "decode_caller:workspace.py:snapshot": 3
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.12590004998492077
+        }
+      },
+      {
+        "elapsed_seconds": 1.0596425599651411,
+        "counts": {
+          "snapshot_calls": 3,
+          "full_state_sql_reads": 3,
+          "full_state_decodes": 3,
+          "decode_caller:workspace.py:snapshot": 3
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.13343537994660437
+        }
+      },
+      {
+        "elapsed_seconds": 1.023875791055616,
+        "counts": {
+          "snapshot_calls": 3,
+          "full_state_sql_reads": 3,
+          "full_state_decodes": 3,
+          "decode_caller:workspace.py:snapshot": 3
+        },
+        "timings": {
+          "full_state_decode_seconds": 0.11761696904432029
+        }
+      }
+    ],
+    "context_export_from_already_loaded_state": [
+      {
+        "elapsed_seconds": 0.02340626099612564,
+        "counts": {},
+        "timings": {}
+      },
+      {
+        "elapsed_seconds": 0.020988331991247833,
+        "counts": {},
+        "timings": {}
+      },
+      {
+        "elapsed_seconds": 0.02089646802050993,
+        "counts": {},
+        "timings": {}
+      }
+    ]
+  },
+  "method": "Actual storage/supervisor/context functions run against a SQLite backup; no model turns or live mutations. Timings are local samples, not a controlled inference experiment.",
+  "context_export": {
+    "sent_chars": 61042,
+    "source_file_count": 15,
+    "note": "Uses an already loaded snapshot; exports only to temporary storage, with empty model/skill catalogs."
+  },
+  "snapshot_profile_by_cumulative": [
+    {
+      "function": "profile_storage.py:82:snapshot",
+      "calls": 1,
+      "self_seconds": 1.3615000000000001e-05,
+      "cumulative_seconds": 0.505126112
+    },
+    {
+      "function": "workspace.py:295:snapshot",
+      "calls": 1,
+      "self_seconds": 0.001822582,
+      "cumulative_seconds": 0.505112396
+    },
+    {
+      "function": "file_keys.py:126:enrich",
+      "calls": 1,
+      "self_seconds": 0.005119548000000001,
+      "cumulative_seconds": 0.426552362
+    },
+    {
+      "function": "file_keys.py:51:register",
+      "calls": 1,
+      "self_seconds": 0.05952956400000001,
+      "cumulative_seconds": 0.29122832800000004
+    },
+    {
+      "function": "file_keys.py:138:walk",
+      "calls": 265680,
+      "self_seconds": 0.090170701,
+      "cumulative_seconds": 0.12975774
+    },
+    {
+      "function": "workspace.py:42:safe_file",
+      "calls": 730,
+      "self_seconds": 0.001555226,
+      "cumulative_seconds": 0.110246862
+    },
+    {
+      "function": "file_keys.py:42:_referenced_paths",
+      "calls": 285436,
+      "self_seconds": 0.080304452,
+      "cumulative_seconds": 0.10913729600000001
+    },
+    {
+      "function": "pathlib.py:1230:resolve",
+      "calls": 1480,
+      "self_seconds": 0.0010410250000000001,
+      "cumulative_seconds": 0.06894531400000001
+    },
+    {
+      "function": "<frozen posixpath>:428:realpath",
+      "calls": 1480,
+      "self_seconds": 0.000902419,
+      "cumulative_seconds": 0.053069911000000004
+    },
+    {
+      "function": "~:0:<built-in method builtins.isinstance>",
+      "calls": 1002162,
+      "self_seconds": 0.051873383,
+      "cumulative_seconds": 0.051873383
+    },
+    {
+      "function": "<frozen posixpath>:437:_joinrealpath",
+      "calls": 1480,
+      "self_seconds": 0.008101823000000001,
+      "cumulative_seconds": 0.043039894
+    },
+    {
+      "function": "profile_storage.py:56:loads",
+      "calls": 13,
+      "self_seconds": 7.6655e-05,
+      "cumulative_seconds": 0.038914966
+    },
+    {
+      "function": "__init__.py:299:loads",
+      "calls": 13,
+      "self_seconds": 2.7302e-05,
+      "cumulative_seconds": 0.038779407
+    },
+    {
+      "function": "decoder.py:332:decode",
+      "calls": 13,
+      "self_seconds": 4.0893e-05,
+      "cumulative_seconds": 0.038746286000000005
+    },
+    {
+      "function": "decoder.py:343:raw_decode",
+      "calls": 13,
+      "self_seconds": 0.038667598000000004,
+      "cumulative_seconds": 0.038667598000000004
+    },
+    {
+      "function": "pathlib.py:690:is_relative_to",
+      "calls": 741,
+      "self_seconds": 0.000771142,
+      "cumulative_seconds": 0.027431381
+    },
+    {
+      "function": "<frozen _collections_abc>:1032:__contains__",
+      "calls": 741,
+      "self_seconds": 0.001288883,
+      "cumulative_seconds": 0.019863749
+    },
+    {
+      "function": "~:0:<built-in method posix.lstat>",
+      "calls": 10931,
+      "self_seconds": 0.019632488,
+      "cumulative_seconds": 0.019632488
+    },
+    {
+      "function": "file_keys.py:25:title",
+      "calls": 617,
+      "self_seconds": 0.000892428,
+      "cumulative_seconds": 0.019504507
+    },
+    {
+      "function": "pathlib.py:407:_load_parts",
+      "calls": 4697,
+      "self_seconds": 0.002392537,
+      "cumulative_seconds": 0.01831307
+    },
+    {
+      "function": "pathlib.py:437:__str__",
+      "calls": 8875,
+      "self_seconds": 0.003100172,
+      "cumulative_seconds": 0.018267074
+    },
+    {
+      "function": "~:0:<method 'get' of 'dict' objects>",
+      "calls": 171285,
+      "self_seconds": 0.018126031,
+      "cumulative_seconds": 0.018126031
+    },
+    {
+      "function": "pathlib.py:551:drive",
+      "calls": 4492,
+      "self_seconds": 0.001970326,
+      "cumulative_seconds": 0.016492658
+    },
+    {
+      "function": "pathlib.py:447:__fspath__",
+      "calls": 3850,
+      "self_seconds": 0.0010308820000000001,
+      "cumulative_seconds": 0.015486965
+    },
+    {
+      "function": "pathlib.py:837:stat",
+      "calls": 2268,
+      "self_seconds": 0.00042533400000000003,
+      "cumulative_seconds": 0.014627149
+    }
+  ],
+  "snapshot_profile_by_self": [
+    {
+      "function": "file_keys.py:138:walk",
+      "calls": 265680,
+      "self_seconds": 0.090170701,
+      "cumulative_seconds": 0.12975774
+    },
+    {
+      "function": "file_keys.py:42:_referenced_paths",
+      "calls": 285436,
+      "self_seconds": 0.080304452,
+      "cumulative_seconds": 0.10913729600000001
+    },
+    {
+      "function": "file_keys.py:51:register",
+      "calls": 1,
+      "self_seconds": 0.05952956400000001,
+      "cumulative_seconds": 0.29122832800000004
+    },
+    {
+      "function": "~:0:<built-in method builtins.isinstance>",
+      "calls": 1002162,
+      "self_seconds": 0.051873383,
+      "cumulative_seconds": 0.051873383
+    },
+    {
+      "function": "decoder.py:343:raw_decode",
+      "calls": 13,
+      "self_seconds": 0.038667598000000004,
+      "cumulative_seconds": 0.038667598000000004
+    },
+    {
+      "function": "~:0:<built-in method posix.lstat>",
+      "calls": 10931,
+      "self_seconds": 0.019632488,
+      "cumulative_seconds": 0.019632488
+    },
+    {
+      "function": "~:0:<method 'get' of 'dict' objects>",
+      "calls": 171285,
+      "self_seconds": 0.018126031,
+      "cumulative_seconds": 0.018126031
+    },
+    {
+      "function": "<frozen posixpath>:437:_joinrealpath",
+      "calls": 1480,
+      "self_seconds": 0.008101823000000001,
+      "cumulative_seconds": 0.043039894
+    },
+    {
+      "function": "~:0:<method 'execute' of 'sqlite3.Connection' objects>",
+      "calls": 4,
+      "self_seconds": 0.007898171,
+      "cumulative_seconds": 0.007912748
+    },
+    {
+      "function": "<frozen posixpath>:71:join",
+      "calls": 11719,
+      "self_seconds": 0.007775346000000001,
+      "cumulative_seconds": 0.013055477000000001
+    },
+    {
+      "function": "pathlib.py:387:_parse_path",
+      "calls": 4697,
+      "self_seconds": 0.007397552000000001,
+      "cumulative_seconds": 0.014297301
+    },
+    {
+      "function": "~:0:<method 'fetchone' of 'sqlite3.Cursor' objects>",
+      "calls": 1,
+      "self_seconds": 0.007077522,
+      "cumulative_seconds": 0.007077522
+    },
+    {
+      "function": "file_keys.py:126:enrich",
+      "calls": 1,
+      "self_seconds": 0.005119548000000001,
+      "cumulative_seconds": 0.426552362
+    },
+    {
+      "function": "pathlib.py:357:__init__",
+      "calls": 8239,
+      "self_seconds": 0.004851335,
+      "cumulative_seconds": 0.00733825
+    },
+    {
+      "function": "~:0:<built-in method posix.stat>",
+      "calls": 2268,
+      "self_seconds": 0.004803036,
+      "cumulative_seconds": 0.014201815000000001
+    },
+    {
+      "function": "copy.py:118:deepcopy",
+      "calls": 10857,
+      "self_seconds": 0.004723787,
+      "cumulative_seconds": 0.009616904
+    },
+    {
+      "function": "~:0:<method 'items' of 'dict' objects>",
+      "calls": 68059,
+      "self_seconds": 0.004561359,
+      "cumulative_seconds": 0.004561359
+    },
+    {
+      "function": "pathlib.py:484:_str_normcase",
+      "calls": 8564,
+      "self_seconds": 0.003533528,
+      "cumulative_seconds": 0.007343967000000001
+    },
+    {
+      "function": "~:0:<built-in method sys.intern>",
+      "calls": 30354,
+      "self_seconds": 0.0035169270000000004,
+      "cumulative_seconds": 0.0035169270000000004
+    },
+    {
+      "function": "pathlib.py:437:__str__",
+      "calls": 8875,
+      "self_seconds": 0.003100172,
+      "cumulative_seconds": 0.018267074
+    },
+    {
+      "function": "pathlib.py:1159:__init__",
+      "calls": 8239,
+      "self_seconds": 0.002843267,
+      "cumulative_seconds": 0.010181517000000001
+    },
+    {
+      "function": "pathlib.py:380:with_segments",
+      "calls": 6551,
+      "self_seconds": 0.002777875,
+      "cumulative_seconds": 0.012534192000000001
+    },
+    {
+      "function": "delegation.py:274:metrics",
+      "calls": 1,
+      "self_seconds": 0.0025787130000000003,
+      "cumulative_seconds": 0.005209997
+    },
+    {
+      "function": "pathlib.py:407:_load_parts",
+      "calls": 4697,
+      "self_seconds": 0.002392537,
+      "cumulative_seconds": 0.01831307
+    },
+    {
+      "function": "~:0:<built-in method posix.fspath>",
+      "calls": 31315,
+      "self_seconds": 0.002117241,
+      "cumulative_seconds": 0.008085928000000001
+    }
+  ],
+  "version_check_microbenchmark": {
+    "read_and_decode_full_state": [
+      0.065784088044893,
+      0.056215978984255344,
+      0.0625701189856045,
+      0.06645241600926965,
+      0.06398526497650892,
+      0.0715568540035747,
+      0.06167216401081532,
+      0.06962315400596708,
+      0.06283260596683249,
+      0.06451767502585426
+    ],
+    "sqlite_json_extract": [
+      0.02624304499477148,
+      0.025520834955386817,
+      0.025765508005861193,
+      0.025021887966431677,
+      0.025993291987106204,
+      0.02554411900928244,
+      0.025321606022771448,
+      0.0252612930489704,
+      0.025353257020469755,
+      0.025160019984468818
+    ],
+    "scalar_version_column": [
+      0.004295621998608112,
+      0.003947991994209588,
+      0.004108887980692089,
+      0.0042499760165810585,
+      0.0040470410021953285,
+      0.005572505004238337,
+      0.004556818981654942,
+      0.004168040992226452,
+      0.003973522048909217,
+      0.00401659298222512
+    ],
+    "small_metadata_table": [
+      4.8381974920630455e-05,
+      3.4570111893117428e-06,
+      2.975983079522848e-06,
+      2.83500412479043e-06,
+      2.826040145009756e-06,
+      2.835993655025959e-06,
+      3.1659728847444057e-06,
+      2.974993549287319e-06,
+      2.8649810701608658e-06,
+      2.8050271794199944e-06
+    ]
+  },
+  "live_get_samples": [
+    {
+      "seconds": 0.4626670620054938,
+      "bytes": 17742575,
+      "content_encoding": null,
+      "version": 24745
+    },
+    {
+      "seconds": 0.5033120990265161,
+      "bytes": 17742582,
+      "content_encoding": null,
+      "version": 24745
+    },
+    {
+      "seconds": 0.3865156579995528,
+      "bytes": 17742581,
+      "content_encoding": null,
+      "version": 24745
+    }
+  ],
+  "offline_compression": [
+    {
+      "level": 1,
+      "seconds": 0.08704829402267933,
+      "bytes": 4739774,
+      "ratio": 0.26714117861431774
+    },
+    {
+      "level": 6,
+      "seconds": 0.22677513398230076,
+      "bytes": 3561538,
+      "ratio": 0.20073392929698333
+    }
+  ],
+  "v8_proxy": {
+    "node": "v22.23.3",
+    "parse_samples": [
+      {
+        "milliseconds": 36.50749499999999,
+        "version": 24745
+      },
+      {
+        "milliseconds": 32.40733399999999,
+        "version": 24745
+      },
+      {
+        "milliseconds": 24.035887000000002,
+        "version": 24745
+      },
+      {
+        "milliseconds": 24.66432900000001,
+        "version": 24745
+      },
+      {
+        "milliseconds": 24.444091000000014,
+        "version": 24745
+      }
+    ],
+    "changed_poll_comparison_samples": [
+      {
+        "milliseconds": 2.6679229999999734,
+        "resultViewsChanged": false,
+        "newEvidence": false
+      },
+      {
+        "milliseconds": 1.7302740000000085,
+        "resultViewsChanged": false,
+        "newEvidence": false
+      },
+      {
+        "milliseconds": 1.3507830000000354,
+        "resultViewsChanged": false,
+        "newEvidence": false
+      },
+      {
+        "milliseconds": 1.1212879999999927,
+        "resultViewsChanged": false,
+        "newEvidence": false
+      },
+      {
+        "milliseconds": 1.1109180000000265,
+        "resultViewsChanged": false,
+        "newEvidence": false
+      }
+    ],
+    "note": "V8 parsing/comparison proxy only; excludes DOM, layout, paint, network and browser scheduling."
+  },
+  "official_sources": [
+    "https://learn.chatgpt.com/docs/app-server",
+    "https://developers.openai.com/api/docs/guides/prompt-caching"
+  ]
+}

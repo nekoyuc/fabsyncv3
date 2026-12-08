@@ -1,0 +1,366 @@
+{
+  "release_sha256": "c1e88175ec53923fb8cb8f5718f6ec7bb7eeaa154a1fabea61187bef3bdd670a",
+  "example_xyz": [
+    27.45,
+    4.0,
+    9.25
+  ],
+  "pupil_grid_xyz_mm": [
+    [
+      26.35,
+      27.45,
+      28.55
+    ],
+    [
+      0.7,
+      1,
+      4,
+      6.65,
+      7.0
+    ],
+    [
+      9.0,
+      9.25,
+      9.5
+    ]
+  ],
+  "entries": "ID and forward distance from pupil in mm; 0=no hit, -1=bench first",
+  "fields": {
+    "SIDE axes": {
+      "field_deg": [
+        35.89,
+        36.93
+      ],
+      "example": {
+        "axis": [
+          0,
+          null
+        ],
+        "-X": [
+          3,
+          13.123
+        ],
+        "+X": [
+          0,
+          null
+        ],
+        "up": [
+          0,
+          null
+        ],
+        "down": [
+          2,
+          12.7277
+        ],
+        "-X up": [
+          3,
+          13.123
+        ],
+        "+X up": [
+          0,
+          null
+        ],
+        "-X down": [
+          2,
+          12.7277
+        ],
+        "+X down": [
+          2,
+          12.7277
+        ],
+        "lower interior": [
+          6,
+          9.35
+        ]
+      },
+      "sampled_first_parts_by_ray": {
+        "axis": [
+          0
+        ],
+        "-X": [
+          0,
+          3
+        ],
+        "+X": [
+          0
+        ],
+        "up": [
+          0
+        ],
+        "down": [
+          2,
+          6
+        ],
+        "-X up": [
+          0,
+          3
+        ],
+        "+X up": [
+          0
+        ],
+        "-X down": [
+          2,
+          3,
+          6
+        ],
+        "+X down": [
+          2,
+          6
+        ],
+        "lower interior": [
+          6
+        ]
+      }
+    },
+    "SIDE 4:3": {
+      "field_deg": [
+        48.0,
+        36.93
+      ],
+      "example": {
+        "axis": [
+          0,
+          null
+        ],
+        "-X": [
+          3,
+          9.5457
+        ],
+        "+X": [
+          0,
+          null
+        ],
+        "up": [
+          0,
+          null
+        ],
+        "down": [
+          2,
+          12.7277
+        ],
+        "-X up": [
+          3,
+          9.5457
+        ],
+        "+X up": [
+          0,
+          null
+        ],
+        "-X down": [
+          3,
+          9.5457
+        ],
+        "+X down": [
+          2,
+          12.7277
+        ],
+        "lower interior": [
+          6,
+          9.35
+        ]
+      },
+      "sampled_first_parts_by_ray": {
+        "axis": [
+          0
+        ],
+        "-X": [
+          3
+        ],
+        "+X": [
+          0
+        ],
+        "up": [
+          0
+        ],
+        "down": [
+          2,
+          6
+        ],
+        "-X up": [
+          3
+        ],
+        "+X up": [
+          0
+        ],
+        "-X down": [
+          2,
+          3,
+          6
+        ],
+        "+X down": [
+          2,
+          6
+        ],
+        "lower interior": [
+          6
+        ]
+      }
+    },
+    "wide 4:3": {
+      "field_deg": [
+        63.09,
+        49.44
+      ],
+      "example": {
+        "axis": [
+          0,
+          null
+        ],
+        "-X": [
+          3,
+          6.9232
+        ],
+        "+X": [
+          0,
+          null
+        ],
+        "up": [
+          0,
+          null
+        ],
+        "down": [
+          2,
+          9.2317
+        ],
+        "-X up": [
+          3,
+          6.9232
+        ],
+        "+X up": [
+          0,
+          null
+        ],
+        "-X down": [
+          3,
+          6.9232
+        ],
+        "+X down": [
+          2,
+          9.2317
+        ],
+        "lower interior": [
+          6,
+          9.35
+        ]
+      },
+      "sampled_first_parts_by_ray": {
+        "axis": [
+          0
+        ],
+        "-X": [
+          3
+        ],
+        "+X": [
+          0
+        ],
+        "up": [
+          0
+        ],
+        "down": [
+          1,
+          2
+        ],
+        "-X up": [
+          3
+        ],
+        "+X up": [
+          0
+        ],
+        "-X down": [
+          2,
+          3
+        ],
+        "+X down": [
+          1,
+          2
+        ],
+        "lower interior": [
+          6
+        ]
+      }
+    },
+    "wall scenario": {
+      "field_deg": [
+        66.26716081971287,
+        52.20970801819858
+      ],
+      "example": {
+        "axis": [
+          0,
+          null
+        ],
+        "-X": [
+          3,
+          6.5111
+        ],
+        "+X": [
+          0,
+          null
+        ],
+        "up": [
+          0,
+          null
+        ],
+        "down": [
+          2,
+          8.6735
+        ],
+        "-X up": [
+          3,
+          6.5111
+        ],
+        "+X up": [
+          0,
+          null
+        ],
+        "-X down": [
+          3,
+          6.5111
+        ],
+        "+X down": [
+          2,
+          8.6735
+        ],
+        "lower interior": [
+          6,
+          9.35
+        ]
+      },
+      "sampled_first_parts_by_ray": {
+        "axis": [
+          0
+        ],
+        "-X": [
+          3
+        ],
+        "+X": [
+          0
+        ],
+        "up": [
+          0
+        ],
+        "down": [
+          1,
+          2
+        ],
+        "-X up": [
+          3
+        ],
+        "+X up": [
+          0
+        ],
+        "-X down": [
+          2,
+          3
+        ],
+        "+X down": [
+          1,
+          2
+        ],
+        "lower interior": [
+          6
+        ]
+      }
+    }
+  }
+}

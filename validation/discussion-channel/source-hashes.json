@@ -1,0 +1,17 @@
+{
+  "src/fab_sync/web/discussion.py": "bcc10c32938b6cd8750b97219118f3910b8d042cb4e3fa9c5870063db3327f87",
+  "src/fab_sync/web/agents.py": "c35f4d6a4eea1b72bdf7dc74541ec3643e96793926be69fc1138f02e6d5ce695",
+  "src/fab_sync/web/outcome_runtime.py": "11e56d64eb0481c098e3ca34ce30cc1cf2c964fd054e261580031c44f0bc6e82",
+  "src/fab_sync/web/isolation.py": "6d86b2cd8a8854e308df9f0b317d136ff65bb9e81f89212db4de67a134a92ac7",
+  "src/fab_sync/web/server.py": "fa9961e4a0ddc942f7f1b9ac9be9f799d39a73818199aafa33c3b762fc1a18ed",
+  "src/fab_sync/web/v3_protocol.py": "0c2807372861b82274114205af4f0764006d3ec50a13faf69ae211771551bcb5",
+  "src/fab_sync/web/static/app.js": "109d547a103edbc5ebfe65de92b88b098c53cc3ace76db26f4095a3f786084e5",
+  "src/fab_sync/web/static/discussion.js": "c567567393c67664c5d790f8a8d909fc8c0fce441d902932bea0a1d31f4ddf6a",
+  "src/fab_sync/web/static/outcomes.js": "2c0725184893d30b22fe66b71d050d3ddd65cbd513a3d8ac54049ee3dc05e1c8",
+  "src/fab_sync/web/static/style.css": "e04a60dfde466ceee86ea867fc352403cdf8859fe4bd1f55e947acf5bb8e274c",
+  "tests/test_discussion.py": "91b08f102b8f7dfa114e7c3a53fad5514e4c2e353d55ddbb66bfa51a0f737606",
+  "scripts/discussion_ui_fixture.py": "385d4a9584ab23ff35f07f1288ea1d67425fb16d5876f8c5cee974b39b42ff39",
+  "scripts/check_discussion_ui.cjs": "dc41b3c8e125238cdac7ed4d8b6355994e17394127b4f7629924444e18d2288c",
+  "scripts/native_discussion_smoke.py": "0435138d66f9a41ce5e5eafe8aa9af8846c3057f18a55c10bc4f277461278855",
+  "docs/DISCUSSION.md": "ece24839ad22f0816abb0c519508b96037cf3695aa56e5a932f3cd449324491c"
+}

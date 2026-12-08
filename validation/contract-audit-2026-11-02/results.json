@@ -1,0 +1,51 @@
+{
+  "followup_projection": {
+    "reproduced": true,
+    "evidence": {
+      "receipt_status": "held",
+      "actual_followup_status": "held",
+      "request_followup_id": null,
+      "view_incorrectly_says_assessment_missing": true
+    }
+  },
+  "stopped_answers": {
+    "reproduced": true,
+    "evidence": {
+      "receipt_status": "queued",
+      "actual_jobs": 0,
+      "outbox_status": "pending",
+      "control": "stop"
+    }
+  },
+  "stopped_requirement": {
+    "reproduced": true,
+    "evidence": {
+      "control_before": "stop",
+      "control_after": "message",
+      "job_status": "queued"
+    }
+  },
+  "optional_scope_token": {
+    "reproduced": true,
+    "evidence": {
+      "changed_wording_accepted_without_content_token": true,
+      "stale_status_and_readiness_guards_passed": true
+    }
+  },
+  "independent_citation": {
+    "reproduced": true,
+    "evidence": {
+      "invalid_citation_committed": true,
+      "receipt_created": true,
+      "remaining_central_actions": 0
+    }
+  },
+  "authority_transition": {
+    "reproduced": true,
+    "evidence": {
+      "request_kind": "observation",
+      "retained_authority_area": "desired_outcome",
+      "violates_creation_contract": "An observation supplies missing evidence; it cannot grant decision authority."
+    }
+  }
+}

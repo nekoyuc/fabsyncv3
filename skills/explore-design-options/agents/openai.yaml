@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explore Design Options"
+  short_description: "Orchestrate 20 concepts and 60 realistic renders"
+  default_prompt: "Use $explore-design-options to develop 20 independent design ideas and three realistic native-generated raster image sets per idea; never substitute SVG or vector artwork."

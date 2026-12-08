@@ -1,0 +1,169 @@
+{
+  "tests": 476,
+  "passed": true,
+  "failures": [],
+  "errors": [],
+  "skipped": [
+    {
+      "test": "test_editable_scene_revision_png_animation_and_actual_mp4 (test_blender_scene_worker.BlenderSceneWorkerTests.test_editable_scene_revision_png_animation_and_actual_mp4)",
+      "reason": "Explicit real Blender worker check."
+    },
+    {
+      "test": "test_arbitrary_transmit_shell_url_or_actor_parameters_reject (test_booth6_platform_handoffs.ConnectorTests.test_arbitrary_transmit_shell_url_or_actor_parameters_reject)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_changed_helper_route_and_symlink_inputs_fail_closed (test_booth6_platform_handoffs.ConnectorTests.test_changed_helper_route_and_symlink_inputs_fail_closed)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_existing_mailbox_or_app_envelope_requires_reconciliation (test_booth6_platform_handoffs.ConnectorTests.test_existing_mailbox_or_app_envelope_requires_reconciliation)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_foreign_owner_cannot_prepare (test_booth6_platform_handoffs.ConnectorTests.test_foreign_owner_cannot_prepare)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_http_handlers_guard_csrf_and_use_normal_state_api_without_dispatch (test_booth6_platform_handoffs.ConnectorTests.test_http_handlers_guard_csrf_and_use_normal_state_api_without_dispatch)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_prepare_exact_packet_preserves_all_state_and_no_mailbox_creation (test_booth6_platform_handoffs.ConnectorTests.test_prepare_exact_packet_preserves_all_state_and_no_mailbox_creation)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_stale_job_scope_funding_pin_or_overbudget_reject (test_booth6_platform_handoffs.ConnectorTests.test_stale_job_scope_funding_pin_or_overbudget_reject)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_status_is_bounded_and_not_queue_or_execution_proof (test_booth6_platform_handoffs.ConnectorTests.test_status_is_bounded_and_not_queue_or_execution_proof)",
+      "reason": "Snapshot/project evidence paths are required"
+    },
+    {
+      "test": "test_exact_approval_preserves_history_owner_scope_and_no_dispatch (test_booth6_platform_handoffs.LegacyFundingTests.test_exact_approval_preserves_history_owner_scope_and_no_dispatch)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_funding_guard_variants_reject_without_mutation (test_booth6_platform_handoffs.LegacyFundingTests.test_funding_guard_variants_reject_without_mutation)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_funding_survives_normal_workspace_transactions_without_duplicate_grant (test_booth6_platform_handoffs.LegacyFundingTests.test_funding_survives_normal_workspace_transactions_without_duplicate_grant)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_held_runtime_continuation_has_same_owner_session_and_estimate_instructions (test_booth6_platform_handoffs.LegacyFundingTests.test_held_runtime_continuation_has_same_owner_session_and_estimate_instructions)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_multiple_continuations_consume_one_cumulative_estimate_limit (test_booth6_platform_handoffs.LegacyFundingTests.test_multiple_continuations_consume_one_cumulative_estimate_limit)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_new_extension_is_not_an_implementation_revision_envelope (test_booth6_platform_handoffs.LegacyFundingTests.test_new_extension_is_not_an_implementation_revision_envelope)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_plain_legacy_carry_is_unchanged_without_explicit_record (test_booth6_platform_handoffs.LegacyFundingTests.test_plain_legacy_carry_is_unchanged_without_explicit_record)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_repeated_confirmations_do_not_add_another_grant (test_booth6_platform_handoffs.LegacyFundingTests.test_repeated_confirmations_do_not_add_another_grant)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_running_unsettled_competing_scope_or_revoked_authority_reject (test_booth6_platform_handoffs.LegacyFundingTests.test_running_unsettled_competing_scope_or_revoked_authority_reject)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_same_root_carry_enforces_180_not_180_point_609 (test_booth6_platform_handoffs.LegacyFundingTests.test_same_root_carry_enforces_180_not_180_point_609)",
+      "reason": "BOOTH6_CONTEXT immutable snapshot is required"
+    },
+    {
+      "test": "test_auto_render_detects_the_script_shell_and_guide_writes_no_files (test_capability_workers.CapabilityWorkerTests.test_auto_render_detects_the_script_shell_and_guide_writes_no_files)",
+      "reason": "Explicit real-worker check; requires an unnested Linux sandbox host."
+    },
+    {
+      "test": "test_blender_checks_boundaries_and_exports_a_real_model (test_capability_workers.CapabilityWorkerTests.test_blender_checks_boundaries_and_exports_a_real_model)",
+      "reason": "Explicit real-worker check; requires an unnested Linux sandbox host."
+    },
+    {
+      "test": "test_files_environment_and_host_loopback_are_not_visible (test_capability_workers.CapabilityWorkerTests.test_files_environment_and_host_loopback_are_not_visible)",
+      "reason": "Explicit real-worker check; requires an unnested Linux sandbox host."
+    },
+    {
+      "test": "test_javascript_rendering_screenshot_and_read_only_network_policy (test_capability_workers.CapabilityWorkerTests.test_javascript_rendering_screenshot_and_read_only_network_policy)",
+      "reason": "Explicit real-worker check; requires an unnested Linux sandbox host."
+    },
+    {
+      "test": "test_activity_dependency_cannot_be_bypassed (test_connector_submission.SubmissionTests.test_activity_dependency_cannot_be_bypassed)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_callback_rechecks_owner_still_active_before_registration (test_connector_submission.SubmissionTests.test_callback_rechecks_owner_still_active_before_registration)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_deferral_pause_scope_session_and_reserve_guards (test_connector_submission.SubmissionTests.test_deferral_pause_scope_session_and_reserve_guards)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_direct_registration_cannot_bypass_submission_intent (test_connector_submission.SubmissionTests.test_direct_registration_cannot_bypass_submission_intent)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_malformed_or_failed_sender_return_is_uncertain (test_connector_submission.SubmissionTests.test_malformed_or_failed_sender_return_is_uncertain)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_orchestrator_can_preflight_but_never_submit (test_connector_submission.SubmissionTests.test_orchestrator_can_preflight_but_never_submit)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_pin_stable_while_elapsed_is_checked_at_submission (test_connector_submission.SubmissionTests.test_pin_stable_while_elapsed_is_checked_at_submission)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_positive_submission_preserves_funding_and_original_owner (test_connector_submission.SubmissionTests.test_positive_submission_preserves_funding_and_original_owner)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_preflight_has_no_reservation_envelope_sender_or_grant_change (test_connector_submission.SubmissionTests.test_preflight_has_no_reservation_envelope_sender_or_grant_change)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_real_http_route_and_registered_sender_callback_without_deadlock (test_connector_submission.SubmissionTests.test_real_http_route_and_registered_sender_callback_without_deadlock)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_remote_reservation_carries_once_and_preserves_overlap (test_connector_submission.SubmissionTests.test_remote_reservation_carries_once_and_preserves_overlap)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_repeated_and_concurrent_requests_never_call_sender_twice (test_connector_submission.SubmissionTests.test_repeated_and_concurrent_requests_never_call_sender_twice)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_route_readiness_has_no_state_effect_or_dispatch (test_connector_submission.SubmissionTests.test_route_readiness_has_no_state_effect_or_dispatch)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_sender_rejects_attachment_changes_before_registration (test_connector_submission.SubmissionTests.test_sender_rejects_attachment_changes_before_registration)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_source_pin_changes_and_existing_receipts_fail_before_reservation (test_connector_submission.SubmissionTests.test_source_pin_changes_and_existing_receipts_fail_before_reservation)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_timeout_after_registration_is_unknown_and_never_retried (test_connector_submission.SubmissionTests.test_timeout_after_registration_is_unknown_and_never_retried)",
+      "reason": "Immutable Booth 6 snapshot required"
+    },
+    {
+      "test": "test_verified_helper_bytes_and_attachment_pins_are_enforced (test_connector_submission.SubmissionTests.test_verified_helper_bytes_and_attachment_pins_are_enforced)",
+      "reason": "Immutable Booth 6 snapshot required"
+    }
+  ],
+  "excluded_module": "test_motion_work_funding: requires an external Booth 6 maintenance snapshot; not a v3 capability"
+}

@@ -1,0 +1,423 @@
+{
+  "as_of": "2026-11-01T17:12:25.137284-08:00",
+  "scope": "One knowledge system; no production edits or project imports.",
+  "record_counts": {
+    "lessons": 18,
+    "observations": 19,
+    "cases": 14,
+    "memories": 15
+  },
+  "lesson_statuses": {
+    "candidate_documentary_lesson": 3,
+    "document_reviewed": 5,
+    "candidate_workflow_heuristic": 1,
+    "reviewed_for_documentary_scope": 9
+  },
+  "quality_profile_shapes": {
+    "list": 12,
+    "dict": 6
+  },
+  "learning_records": 1,
+  "learning_drafts": 1,
+  "learning_completions": 0,
+  "evaluation_definitions": 28,
+  "evaluation_statuses": {
+    "not_run": 9,
+    "specified_not_run": 19
+  },
+  "recorded_evaluation_run_files": [],
+  "recorded_applied_project_links": 0,
+  "lesson_physical_sample_counts": {
+    "0": 18
+  },
+  "source_registers": 7,
+  "registered_sources": 62,
+  "knowledge_markdown_files": 54,
+  "review_seed_probes": [
+    {
+      "lesson_id": "FS-L-DL-001",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "FS-L-MB-001",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "FS-L-MB-002",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "FS-L-RC-006",
+      "seed_and_draft_validation": "fail",
+      "error": "AttributeError: 'str' object has no attribute 'get'"
+    },
+    {
+      "lesson_id": "FS-L-RC-012",
+      "seed_and_draft_validation": "fail",
+      "error": "AttributeError: 'str' object has no attribute 'get'"
+    },
+    {
+      "lesson_id": "FS-L-RC-013",
+      "seed_and_draft_validation": "fail",
+      "error": "AttributeError: 'str' object has no attribute 'get'"
+    },
+    {
+      "lesson_id": "FS-L-RC-014",
+      "seed_and_draft_validation": "fail",
+      "error": "AttributeError: 'str' object has no attribute 'get'"
+    },
+    {
+      "lesson_id": "FS-L-RC-015",
+      "seed_and_draft_validation": "fail",
+      "error": "AttributeError: 'str' object has no attribute 'get'"
+    },
+    {
+      "lesson_id": "FS-L-RC-016",
+      "seed_and_draft_validation": "fail",
+      "error": "AttributeError: 'str' object has no attribute 'get'"
+    },
+    {
+      "lesson_id": "RC-L001",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L002",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L003",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L004",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L005",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L006",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L007",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L008",
+      "seed_and_draft_validation": "pass"
+    },
+    {
+      "lesson_id": "RC-L009",
+      "seed_and_draft_validation": "pass"
+    }
+  ],
+  "agent_actions": {
+    "owner": [
+      "update_outcome",
+      "update_workflow",
+      "report_issue",
+      "request_effort",
+      "propose_goal_change",
+      "propose_requirement",
+      "describe_output",
+      "accept_dependency",
+      "review_requirement",
+      "record_exchange",
+      "save_idea",
+      "resolve_conflict",
+      "ask_client",
+      "continue"
+    ],
+    "orchestrator": [
+      "report_issue",
+      "propose_requirement",
+      "describe_output",
+      "accept_dependency",
+      "review_requirement",
+      "record_exchange",
+      "save_idea",
+      "propose_framework",
+      "review_framework",
+      "plan",
+      "patch_plan",
+      "assign",
+      "revise_effort",
+      "dispose_effort",
+      "dispose_project",
+      "review_goal_change",
+      "review_handoff",
+      "assess_request",
+      "review_delegation",
+      "amend_requirement",
+      "resolve_conflict",
+      "ask_client",
+      "publish_result",
+      "reopen_outcome"
+    ]
+  },
+  "methods": {
+    "records": 58,
+    "reported_uses": 559,
+    "statuses": {
+      "accepted": 6,
+      "candidate": 37,
+      "observed": 15
+    },
+    "published_copied_notes": 6,
+    "projects": [
+      {
+        "project": "auto-photo-booth",
+        "path": "/home/yucblob/src/fab_sync_projects/auto-photo-booth/artifacts/webui/workspace.sqlite3",
+        "methods": 12,
+        "uses": 283,
+        "published": 5
+      },
+      {
+        "project": "auto-photo-booth-2",
+        "path": "/home/yucblob/src/fab_sync_projects/auto-photo-booth-2/artifacts/webui/workspace.sqlite3",
+        "methods": 5,
+        "uses": 12,
+        "published": 0
+      },
+      {
+        "project": "auto-photo-booth-3",
+        "path": "/home/yucblob/src/fab_sync_projects/auto-photo-booth-3/artifacts/webui/workspace.sqlite3",
+        "methods": 4,
+        "uses": 17,
+        "published": 1
+      },
+      {
+        "project": "auto-photo-booth-4",
+        "path": "/home/yucblob/src/fab_sync_projects/auto-photo-booth-4/artifacts/webui/workspace.sqlite3",
+        "methods": 10,
+        "uses": 103,
+        "published": 0
+      },
+      {
+        "project": "bauhaus-desk-lamp",
+        "path": "/home/yucblob/src/fab_sync_projects/bauhaus-desk-lamp/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      },
+      {
+        "project": "chickadee-nesting-box",
+        "path": "/home/yucblob/src/fab_sync_projects/chickadee-nesting-box/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      },
+      {
+        "project": "desk-lamp",
+        "path": "/home/yucblob/src/fab_sync_projects/desk-lamp/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      },
+      {
+        "project": "magsafe-bonsai",
+        "path": "/home/yucblob/src/fab_sync_projects/magsafe-bonsai/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      },
+      {
+        "project": "my-project",
+        "path": "/home/yucblob/src/fab_sync_projects/my-project/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      },
+      {
+        "project": "painted-q-board",
+        "path": "/home/yucblob/src/fab_sync_projects/painted-q-board/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      },
+      {
+        "project": "snowman",
+        "path": "/home/yucblob/src/fab_sync_projects/snowman/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      },
+      {
+        "project": "auto-phone-booth-6",
+        "path": "/home/yucblob/src/fab_sync_v2_projects/auto-phone-booth-6/artifacts/webui/workspace.sqlite3",
+        "methods": 16,
+        "uses": 117,
+        "published": 0
+      },
+      {
+        "project": "auto-photo-booth-5",
+        "path": "/home/yucblob/src/fab_sync_v2_projects/auto-photo-booth-5/artifacts/webui/workspace.sqlite3",
+        "methods": 3,
+        "uses": 7,
+        "published": 0
+      },
+      {
+        "project": "auto-photo-booth-7",
+        "path": "/home/yucblob/src/fab_sync_v2_projects/auto-photo-booth-7/artifacts/webui/workspace.sqlite3",
+        "methods": 8,
+        "uses": 20,
+        "published": 0
+      },
+      {
+        "project": "example-reading-light",
+        "path": "/home/yucblob/src/fab_sync_v2_projects/example-reading-light/artifacts/webui/workspace.sqlite3",
+        "methods": 0,
+        "uses": 0,
+        "published": 0
+      }
+    ],
+    "distinct_title_counts": [
+      {
+        "project": "auto-photo-booth",
+        "key": "review-agent",
+        "uses": 86,
+        "distinct_titles": 84
+      },
+      {
+        "project": "auto-photo-booth",
+        "key": "cross-host-transfer-protocol-research",
+        "uses": 15,
+        "distinct_titles": 13
+      },
+      {
+        "project": "auto-photo-booth",
+        "key": "interface-first-parameterized-motion-concept",
+        "uses": 86,
+        "distinct_titles": 86
+      },
+      {
+        "project": "auto-photo-booth",
+        "key": "synthetic-streaming-ingress-independent-reread",
+        "uses": 56,
+        "distinct_titles": 54
+      },
+      {
+        "project": "auto-photo-booth",
+        "key": "one-shot-failure-safe-unittest-recorder-validation",
+        "uses": 29,
+        "distinct_titles": 28
+      },
+      {
+        "project": "auto-photo-booth-2",
+        "key": "requirements-coverage-map-before-mechanism-selection",
+        "uses": 4,
+        "distinct_titles": 4
+      },
+      {
+        "project": "auto-photo-booth-3",
+        "key": "static-independent-media-evidence-source-review",
+        "uses": 13,
+        "distinct_titles": 5
+      },
+      {
+        "project": "auto-photo-booth-4",
+        "key": "review-agent",
+        "uses": 28,
+        "distinct_titles": 15
+      },
+      {
+        "project": "auto-photo-booth-4",
+        "key": "feature-directed-synthetic-capture-screen",
+        "uses": 5,
+        "distinct_titles": 5
+      },
+      {
+        "project": "auto-photo-booth-4",
+        "key": "static-independent-media-evidence-source-review",
+        "uses": 30,
+        "distinct_titles": 12
+      },
+      {
+        "project": "auto-photo-booth-4",
+        "key": "interface-first-parameterized-motion-concept",
+        "uses": 25,
+        "distinct_titles": 24
+      },
+      {
+        "project": "auto-photo-booth-4",
+        "key": "saved-result-layout-and-pixel-review",
+        "uses": 9,
+        "distinct_titles": 6
+      },
+      {
+        "project": "auto-phone-booth-6",
+        "key": "source-bound-assembly-explanation",
+        "uses": 19,
+        "distinct_titles": 5
+      },
+      {
+        "project": "auto-phone-booth-6",
+        "key": "cost-exposure-ledger-reconciliation",
+        "uses": 13,
+        "distinct_titles": 4
+      },
+      {
+        "project": "auto-phone-booth-6",
+        "key": "capture-path-capability-evidence-layers",
+        "uses": 16,
+        "distinct_titles": 13
+      },
+      {
+        "project": "auto-phone-booth-6",
+        "key": "bounded-cross-host-diagnostic-handoff",
+        "uses": 15,
+        "distinct_titles": 5
+      }
+    ]
+  },
+  "sources": {
+    "knowledge/index.json": "d284604f9d285b114e2efe64d6019299c3607629e0c6fecd0bb05001e0fda7e2",
+    "knowledge/source-catalog.json": "17e945ccd05f4147348cef577bbf217f84a9b6ac476653b0bd2f3e86e05cfa84",
+    "knowledge/README.md": "cbd0cd458c3ace6060c82b747a7f5304c24b0ef84340b4d2e3016ec73334f104",
+    "knowledge/learning/README.md": "b6417718b8648d657e8da24821a8744d32a0c04d45ce9939a006e48d4f4f58a4",
+    "knowledge/LEARNING_WORKFLOW.md": "0a9d226d666c60684de713bd3aed78e39cccd05b5e49c04673372ea60e67548d",
+    "knowledge/templates/lesson.json": "085550b117f0b89c018151bc6f840ae1b35c14f25e1c5b76c7061054ce763eb2",
+    "knowledge/templates/observation.json": "c8f587dc580838c3c90efb8e72ba2d795732d248ae903dbb11a52cc1277eeef0",
+    "src/fab_sync/web/learning.py": "770fdf73181c366a7ca5cc3dbaf6329147889ef8b7e6469752dc707bbfc4d57f",
+    "src/fab_sync/web/v3_protocol.py": "2e06b4a9c0f8b0b6fbd56525a538fedafdc500491c3fe9aee038dcf5104e60d0",
+    "src/fab_sync/web/v3_actions.py": "8c9575df3114296b9f25d51c00337edc6b454d727d3bc5ead97a009bd3a7082b",
+    "src/fab_sync/web/v3_runtime.py": "a2f4e42e29f0f54be73a211a56f928e36697ad0143422c01c5f23407939de6c6",
+    "src/fab_sync/web/workspace.py": "87d5faae6befed172adeb5a6b220711ee32c64dd973969e37172e98099c2c29c",
+    "src/fab_sync/web/design.py": "dd00e6748e8c07f72fc9ba8122fd91b12bfbafe72373fe0de4a45008ff830b60",
+    "src/fab_sync/web/method_revisions.py": "baa15afcf68089e17659cbf58508d253caeccdece576e047a754b361c3f63761",
+    "src/fab_sync/web/agents.py": "986f467c295805acbbd3c47222965639719205cb9c6c7ca2d137736a88a49383",
+    "src/fab_sync/web/v3_policy.py": "c7fdbd2125a47956d2570aec94cc7eae9780c8f0ec13647375dfd049a204fcb2",
+    "src/fab_sync/web/delegation.py": "1869debe4b48d6fd82293d05027b43a941cebadb2b1958d60dfefcf98fc5dd90",
+    "src/fab_sync/knowledge_sources.py": "1d2ba49ed0e79af5747e3611242a95839c9a7d1c467549d4b6ab34d52ed92538",
+    "knowledge/validate.py": "489c3d40e5d7ea50de12bb3d7174bab7863cc6433d420960ce498a81ead676fe"
+  },
+  "limits": [
+    "Reported method uses are not independent trials or observed reuse benefit.",
+    "Absence of recorded application evidence does not prove nobody manually consulted the files.",
+    "Read-only probes do not complete a learning or modify its canonical data."
+  ],
+  "verification": {
+    "library_integrity": "pass",
+    "learning_tests": {
+      "tests": 9,
+      "passed": true,
+      "scope": "isolated synthetic lesson fixtures; six real profile-shape failures are not covered"
+    },
+    "legacy_portability_tests": {
+      "tests": 2,
+      "passed": 1,
+      "errors": 1,
+      "reason": "The negative-test fixture looks for an old project in the intentionally empty executable registry."
+    },
+    "source_catalog_portability_probe": {
+      "passed": true,
+      "scope": "An isolated copy; provenance uses the source catalog, with no executable project import.",
+      "validator_exit": 1,
+      "errors": [
+        "active record: unknown qualified source ('da82f50c-5134-491d-806d-4682883bfc3a', 'DL-S002')"
+      ]
+    }
+  }
+}

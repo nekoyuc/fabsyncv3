@@ -1,0 +1,28 @@
+{
+  "active": true,
+  "restarted": [
+    "fabsync-v3-3a81d8705803.service",
+    "physical-workshop.service"
+  ],
+  "active_agent_work_interrupted": false,
+  "changes": [
+    "Concise task-focused owner/orchestrator instructions",
+    "Concise style guidance on all five workshop request tools",
+    "Matching standalone and FabSync contracts",
+    "Workshop communication documentation"
+  ],
+  "checks": {
+    "fabsync_focused_tests": 24,
+    "schemas_unchanged": true,
+    "contract_copies_match": true,
+    "both_services_healthy": true,
+    "standalone_tests": 17,
+    "live_workshop_metadata_verified": {
+      "request_tool_search": true,
+      "submit_print_request": true,
+      "submit_assembly_request": true,
+      "submit_purchase_request": true,
+      "send_message": true
+    }
+  }
+}

@@ -1,0 +1,24 @@
+V2 administrator context-repair API is outside V3 Stage 1; current effort state is exercised directly.
+
+    def test_supported_http_preview_prepare_apply_and_independent_readback(self):
+        runtime=OutcomeRuntime(self.workspace,lambda *args:report());self.addCleanup(runtime.close)
+        server=WebServer(('127.0.0.1',0),self.workspace,runtime)
+        threading.Thread(target=server.serve_forever,daemon=True).start()
+        self.addCleanup(server.server_close);self.addCleanup(server.shutdown)
+        base='http://127.0.0.1:'+str(server.server_address[1])+'/api/projects/lamp/platform/effort-context'
+        view=json.load(urlopen(base+'?account_id=original-task'))
+        payload=self.payload();self.assertEqual(payload['expected_preview_token'],view['preview_token'])
+        def post(url,data,token=''):
+            return json.load(urlopen(Request(url,data=json.dumps(data).encode(),
+                headers={'Content-Type':'application/json','X-FabSync-Token':token})))
+        with self.assertRaises(HTTPError) as caught:post(base,payload)
+        self.assertEqual(caught.exception.code,403)
+        proposal=post(base,payload,server.token)
+        body={'proposal_digest':proposal['proposal_digest'],'confirm_context_only':True}
+        receipt=post(base+'/'+proposal['id']+'/apply',body,server.token)
+        readback=json.load(urlopen(base+'/'+proposal['id']))
+        self.assertEqual(readback['receipt'],receipt)
+        self.assertEqual(readback['current_account']['revision'],2)
+        self.assertEqual(post(base+'/'+proposal['id']+'/apply',body,server.token),receipt)
+        self.assertEqual(len(self.raw()['jobs']),1)
+

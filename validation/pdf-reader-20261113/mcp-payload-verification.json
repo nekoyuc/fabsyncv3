@@ -1,0 +1,12 @@
+{
+  "verified_at": "2026-11-13T09:15:11.143801+00:00",
+  "mcp_image_blocks": 2,
+  "pages": [
+    3,
+    6
+  ],
+  "image_hashes_match_rendered_pages": true,
+  "source_sha256": "57f64aac0966e7798d83f63f00baeb9b71784c2075a299c769a99a6bcb8da5a8",
+  "model_turns_started": 0,
+  "external_requests": 0
+}

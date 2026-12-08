@@ -1,0 +1,6 @@
+{
+  "file": "src/fab_sync/web/v3_protocol.py",
+  "sha256": "426eba9ec3a169d9833e1b4c8d6220a6028ecfda8466ec83acf984c7f0f8698d",
+  "previous_verified_sha256": "38780058d5ee849c60cca0115cf9aa8b13d727c9fe72de20edbd9b3485aa6e8e",
+  "focused_tests": 7
+}

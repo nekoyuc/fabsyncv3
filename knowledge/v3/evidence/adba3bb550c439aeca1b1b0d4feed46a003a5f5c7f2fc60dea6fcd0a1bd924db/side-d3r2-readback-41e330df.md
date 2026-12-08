@@ -1,0 +1,5 @@
+# D3-R2 screw-check clarification
+
+Workshop event 782, request `1fbf76be3b104ec0`, 2026-12-04 22:00:30 UTC, package v2: the operator identified the printed job as the newest slicer file and reported that the screws were very hard to turn in, not that they failed to start. This is an operator readback of v2, not independent verification of the file hash or effective settings used. It establishes one reported run against the one-print limit. No torque, finished bore dimension, clean full engagement, bench pass or camera fit was reported.
+
+The [v2 fit card](../outcomes/capture-control/d3-reinforced-bcd85b66/D3-R2-fit-card.pdf) requires stopping for binding. Screw entry does not clear that stop. Leave the bracket set aside as previously requested; no further check, print or fit is authorized here. This clarification reinforces the already-running [tapless comparison](side-d3r2-fit-blocker-e0a1e6b7.md); it does not require changing its scope or waiting on the Workshop before assessing alternatives.

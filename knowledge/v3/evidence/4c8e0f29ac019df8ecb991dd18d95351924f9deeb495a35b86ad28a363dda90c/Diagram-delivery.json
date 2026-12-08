@@ -1,0 +1,50 @@
+{
+  "request_id": "95e1f89b4833465b",
+  "originating_task_id": "a227db7d277d4ef6",
+  "workshop_readability_feedback": {
+    "event_id": 718,
+    "at": "2026-12-04T00:25:18.806411+00:00",
+    "summary": "The Workshop could not read page 4 or tell how the shoes and carriers mate; it requested clearer diagrams."
+  },
+  "original_page": {
+    "path": "artifacts/coordination/fr03-workshop-a227db7d/R2-FR03-Guarded-Fit-Up.pdf",
+    "page": 4,
+    "sha256": "5ac8ff59165e9374fec9c94e0d03fdabd6a1672913664701d49767d96e010b40"
+  },
+  "diagnosis": "Page 4 showed individual parts and how to load the nuts, but did not illustrate the installed inside/outside relation, wall choice or the shared screw axis. This reply starts after the already-reported nut-loading step.",
+  "technical_sources": [
+    {
+      "path": "artifacts/coordination/r2-stage1-steps-01954d59/R2-Stage-1-Guarded-Fit-Up-Steps.pdf",
+      "page": 4
+    },
+    {
+      "path": "artifacts/outcomes/physical-booth/empty-frame-f05b4ecc/saddles/review.md",
+      "section": "Stack and fit"
+    },
+    {
+      "path": "artifacts/outcomes/physical-booth/s03-audit-20828a93/R2-Fixed-Seats-S04.3mf",
+      "sha256": "2ab52f037e633567e0fe89d31b9ad7adbbc2971ba2667bfa4727d98a91ad61c6",
+      "note": "S04 retains the S03 geometry and plate names."
+    }
+  ],
+  "correction": {
+    "path": "artifacts/coordination/fr03-shoe-visual-4ac8a4cc/R2-S04-Bare-Shoe-Fit.png",
+    "checked": "Compared the handed plan, tie and open end, same-wall top-feed carrier and two horizontal screws with the retained fit instructions and model-backed stack. Inspected the full PNG export and the 390 px visual proof; labels and arrows are legible. Schematic only; no design changes.",
+    "outgoing_sha256": "114195f206c7a99e6ac2ffa720677c45461042d458221c20ba93c1dc316d6298",
+    "submission_id": "4ac8a4cced9048e8-s04-shoe-diagram-v1",
+    "receipt": {
+      "attachments": [
+        {
+          "filename": "R2-S04-Bare-Shoe-Fit.png",
+          "id": "43dba49b5204cca93b50ccb1ddff92e8",
+          "sha256": "114195f206c7a99e6ac2ffa720677c45461042d458221c20ba93c1dc316d6298",
+          "size": 437969
+        }
+      ],
+      "event_id": 719,
+      "request_id": "95e1f89b4833465b",
+      "status": "needs_information"
+    }
+  },
+  "limit": "The native receipt confirms delivery of the exact image, not operator comprehension or a fit result."
+}

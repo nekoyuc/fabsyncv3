@@ -1,0 +1,105 @@
+{
+  "request": "da5be4235473455d",
+  "origin_task": "7116c7248c2544a5",
+  "operator_reply": {
+    "event_id": 1093,
+    "at": "2026-12-07T22:31:00.717170+00:00",
+    "status": "needs_information",
+    "text": "I don’t understand. 4.4mm seems a bit wide, so both screws kind of angle a bit? Is that what you expect?",
+    "document": "f81adae506154581@1",
+    "sha256": "d8a571c281cd0b28b2d3edc280758fee08f7894d3196c9a531159b6d75815ccc"
+  },
+  "assessment": {
+    "observed": "Workshop reports both M2 screws appear to angle at the 4.40 mm setting. The oblique side photo shows the dummy and hardware, but cannot resolve eye centers, narrow versus wide ear positions, contact with both rings, thread status, or whether the screws were unloaded. Do not treat the angle as permissible, assume a cause, or infer that 3.60 passed Step 4.",
+    "mechanical_basis": "The fit card and plate-bound Review.md require straight starts and independent alignment before and after locking the two sliding ears. A centered 3.60 to 4.40 mm pitch change moves each eye outward by 0.40 mm, without yaw. Rotating F4 alone does not move the ears. Mis-set ears, lock-induced shift or as-built interference are possible, not identified by the photo.",
+    "action": "Stop tilted or binding insertion. Clarified the existing Step 2 adjustment on the original specimen only if still at narrow pitch and unbound/undamaged. If centered correctly and still tilted, preserve the setting and report the first blocker; no force, modification, reprint, retry or camera fit. Ask for the 3.60 Step 4 result, not new photographs.",
+    "drawing_check": "Inspected actual exported PDF. Two keyed screw-head views show the loosened outer locks and arrows parallel to the frame guides, then the clipped-end pair over both reset eyes. The rib and contour geometry was sectioned from the same verified plate-bound mesh sources as Fit Card R2; arrows are explanatory and hardware head/washer shapes representative.",
+    "wake": "Normal intake on the same thread; by December 9 if silent Coordination checks it without resubmitting."
+  },
+  "sent": {
+    "request_id": "da5be4235473455d",
+    "submission_id": "side-4p40-ear-setting-491cb4dd531f4776",
+    "message": "No—both black screws should start straight by hand. Don’t tighten them at an angle. The drawing shows how to spread the ears if they’re still set narrow. Please let us know where 4.40 mm stopped, and whether 3.60 mm passed Step 4 or was only assembled.",
+    "attachment_paths": [
+      "artifacts/coordination/side-witness-wide-491cb4dd/Two-seat-4p40-ear-setting.pdf"
+    ],
+    "required_attachment_paths": [
+      "artifacts/coordination/side-witness-wide-491cb4dd/Two-seat-4p40-ear-setting.pdf"
+    ]
+  },
+  "receipt": {
+    "attachments": [
+      {
+        "filename": "Two-seat-4p40-ear-setting.pdf",
+        "id": "c68cf3f9a08ef79f4bbcfcae4a8ce463",
+        "sha256": "3dff0c640a349ce7ab52754ea44b2591bae71d3ae4b68a181b31a04ef89f67ea",
+        "size": 82283
+      }
+    ],
+    "event_id": 1094,
+    "print_package": {
+      "acceptance": "pending",
+      "attachments": [
+        {
+          "filename": "Witness-supported-v3.3mf",
+          "id": "91c5e76e4eac1a4f916e6dd510a7da82",
+          "sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+          "size": 81991
+        },
+        {
+          "filename": "Two-seat-off-camera-fit-card-R2.pdf",
+          "id": "d7d202fe97d891d74bcaea7a56f3e249",
+          "sha256": "eaf094e4fd4df2bde9c58d2cc912e4b46a2c7e3783c9a6489d104317f4e90696",
+          "size": 70393
+        }
+      ],
+      "preflight": [
+        {
+          "attachment_sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+          "critical_settings": [
+            {
+              "key": "printer_model",
+              "require_preset_override": false,
+              "value": "Bambu Lab H2D"
+            },
+            {
+              "key": "printer_settings_id",
+              "require_preset_override": false,
+              "value": "Bambu Lab H2D 0.2 nozzle"
+            },
+            {
+              "key": "filament_type",
+              "require_preset_override": false,
+              "value": "PETG"
+            },
+            {
+              "key": "layer_height",
+              "require_preset_override": true,
+              "value": "0.1"
+            },
+            {
+              "key": "wall_loops",
+              "require_preset_override": true,
+              "value": "3"
+            },
+            {
+              "key": "enable_support",
+              "require_preset_override": true,
+              "value": "1"
+            },
+            {
+              "key": "support_type",
+              "require_preset_override": true,
+              "value": "normal(auto)"
+            }
+          ],
+          "slice_record_path": "artifacts/outcomes/capture-control/bambu/workspace/slices/eb35e22d803d451f937674298d302bb8/slice.json"
+        }
+      ],
+      "supersedes_version": 1,
+      "version": 2
+    },
+    "request_id": "da5be4235473455d",
+    "status": "needs_information"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "stop_preserved": true,
+  "partial_answers": true,
+  "lost_acknowledgment_retry": true,
+  "one_saved_response": true,
+  "no_execution_jobs": true,
+  "delivery_hold_visible": true,
+  "no_false_assessment_warning": true,
+  "desktop_mobile": true,
+  "uncaught_errors": []
+}

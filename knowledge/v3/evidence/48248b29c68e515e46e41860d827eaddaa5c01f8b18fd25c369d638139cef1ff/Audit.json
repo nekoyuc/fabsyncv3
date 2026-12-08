@@ -1,0 +1,55 @@
+{
+  "outgoing_3mf": "artifacts/outcomes/physical-booth/k2-persist-515821be/K2-M3-0125-PETG-R2.3mf",
+  "sha256": "5879a7f0cf54e7f818a78c511614ecc1667c1959327f295a0062d2c4d69827ba",
+  "supersedes_sha256": "8e044a4fdf235caf997ddab7383c0263cdcb46806c89a6c6f1dfae7e72ffed07",
+  "archive_members_changed": [
+    "Metadata/project_settings.config"
+  ],
+  "only_changed_setting_in_archive_and_resolved_settings": "different_settings_to_system",
+  "old_declaration": [
+    "",
+    "",
+    ""
+  ],
+  "new_declaration": [
+    "brim_type;enable_arc_fitting;enable_support;initial_layer_print_height;layer_height;wall_loops",
+    "",
+    ""
+  ],
+  "saved_and_resolved": {
+    "layer_height": "0.125",
+    "initial_layer_print_height": "0.125",
+    "wall_loops": "3",
+    "enable_support": "0",
+    "brim_type": "no_brim",
+    "enable_arc_fitting": "0"
+  },
+  "preset": "0.16mm Standard @BBL H2D",
+  "bed": "Textured PEI Plate",
+  "nozzle_diameter": [
+    "0.4",
+    "0.4"
+  ],
+  "filament": [
+    "Generic PETG @BBL H2D"
+  ],
+  "editable_mesh_plate_and_transforms_identical": true,
+  "native_slice": "artifacts/outcomes/physical-booth/bambu/workspace/slices/97ad501072bf43d69bbce3b2265e1a80/slice.json",
+  "saved_revision": "1657ca865778464f94a16ddea3cbdae5",
+  "slice_source_sha256": "5879a7f0cf54e7f818a78c511614ecc1667c1959327f295a0062d2c4d69827ba",
+  "native_slice_status": "succeeded",
+  "objects_from_cache": 0,
+  "warning": "",
+  "local_validators": "Passed schema, required attachment / recipient binding, and full print preflight including brim_type; no upload or submission.",
+  "verified_bench_card_sha256": "b3b82f5af9530521a62e258ba851ee63267927ba9a137bee534ad14c393dc927",
+  "material_g": {
+    "part": 1.1666274070739746,
+    "support": 0,
+    "brim": 0,
+    "startup_purge_allowance": 10,
+    "handling_waste_allowance": 3,
+    "planning_contingency": 0.11666274070739746,
+    "all_in_plan": 14.283,
+    "hard_cap": 20
+  }
+}

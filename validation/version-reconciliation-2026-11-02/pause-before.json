@@ -1,0 +1,71 @@
+{
+  "control": {
+    "last_action": "pause",
+    "at": "2026-11-02T09:07:42.788973+00:00"
+  },
+  "jobs": [
+    {
+      "id": "493702714f2a4eb5",
+      "outcome_key": null,
+      "status": "failed",
+      "finished_at": "2026-11-02T08:18:42.728585+00:00",
+      "error": "The approved MCP capability inventory is missing, malformed or unexpectedly changed; no model turn was started."
+    },
+    {
+      "id": "7fedc4c7e6f247e2",
+      "outcome_key": null,
+      "status": "failed",
+      "finished_at": "2026-11-02T08:18:46.400307+00:00",
+      "error": "thread/resume failed: no rollout found for thread id 01a19b56-d341-7d11-bac6-c613192e53ce"
+    },
+    {
+      "id": "a1cff74577434f57",
+      "outcome_key": null,
+      "status": "complete",
+      "finished_at": "2026-11-02T08:30:57.243237+00:00",
+      "error": null
+    },
+    {
+      "id": "be676094984c4109",
+      "outcome_key": null,
+      "status": "failed",
+      "finished_at": "2026-11-02T08:46:15.644747+00:00",
+      "error": "Use a stable outcome key of 1\u201380 letters, numbers, underscores or hyphens."
+    },
+    {
+      "id": "9b4a879ce82a45ad",
+      "outcome_key": null,
+      "status": "complete",
+      "finished_at": "2026-11-02T08:47:50.642396+00:00",
+      "error": null
+    },
+    {
+      "id": "82b8652d25974d6c",
+      "outcome_key": "capture-system",
+      "status": "complete",
+      "finished_at": "2026-11-02T09:01:58.727755+00:00",
+      "error": null
+    },
+    {
+      "id": "2422b51f46604af0",
+      "outcome_key": "photo-pipeline",
+      "status": "running",
+      "finished_at": null,
+      "error": null
+    },
+    {
+      "id": "ba490c812aa94a47",
+      "outcome_key": null,
+      "status": "failed",
+      "finished_at": "2026-11-02T09:05:23.181077+00:00",
+      "error": "The handoff already has a different disposition."
+    },
+    {
+      "id": "238475f3032541da",
+      "outcome_key": null,
+      "status": "complete",
+      "finished_at": "2026-11-02T09:06:24.098322+00:00",
+      "error": null
+    }
+  ]
+}

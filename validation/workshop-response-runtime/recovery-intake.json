@@ -1,0 +1,7 @@
+{
+  "submission_id": "workshop-runtime-recovery-event-36",
+  "message": "Recover processing of the already saved workshop replies workshop-event-35 and workshop-event-36 for request 6ccf0ecf20d740f5, originating task 360ed276057f4a1b. Both replies reached FabSync, but intake tasks cf630d3b61f14539 and 9e2ad59643b74cb6 and their automatic recovery tasks failed during the sandbox file-access probe before any agent turn started. The application now uses the previously working Codex 0.166 runtime; its actual write-access and owner-boundary probes both pass. The user has asked to investigate and restore processing of this failed workshop response.\n\nThe operator wrote \"parts have been all successfully printed\" in both replies, attached IMG_8185.JPG to the first, then changed the request status to completed in the second. The attached pinned document is the same photograph already uploaded for workshop-event-35. Read the current request and inspect the returned evidence. Assess the report with the originating owner, then coordinate the still-useful authorized next work. Preserve the reported completion separately from evidence of material, dimensions, fit, or assembly. Do not replay completed physical operations. Record the resulting next action or concrete project disposition. This recovery does not grant new scope or funding.",
+  "attachments": [
+    "0d7a9a165b414d3f@1"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "recorded_at": "2026-11-13T07:00:23.250743+00:00",
+  "diagnosis": [
+    "The saved DigiKey/Home Depot/Lowes failures are real HTTP403 responses, not local reader exceptions.",
+    "Hemptique returned a real HTTP429 with Retry-After:60; the prior transport discarded that header.",
+    "The selected Remington and Adafruit344 URLs have no failed direct-read evidence in the handoff: research stopped globally after Hemptique rate limiting.",
+    "One bounded current request with the same PublicReader transport read Remington and Adafruit344 successfully. No live stock, exact selected-variant price, or installed suitability is asserted."
+  ],
+  "live_transport_observations": [
+    {
+      "url": "https://www.adafruit.com/product/344",
+      "http_status": 200,
+      "bytes": 81251,
+      "sha256": "25ad9afd0472a4dc73fbdd9e0d1080237786a2515b0e50e44f1872b256f3bab1"
+    },
+    {
+      "url": "https://www.remingtonindustries.com/raw-metals/aluminum-flat-bar-1-8-x-1-1-2-6061-general-purpose-plate-10-lengths-available-t6511-mill-stock-extruded-0-125-thick/",
+      "http_status": 200,
+      "bytes": 147031,
+      "sha256": "3efadef382b08d682cc46c5b45ba6066d16a3ed4d53c5f02f3d419db0f3ea2a1"
+    },
+    {
+      "url": "https://hemptique.com/collections/waxed-polyester-threads/products/0-8mm-braided-flat-waxed-thread",
+      "http_status": 429,
+      "bytes": 18,
+      "sha256": "fa2dd01ed96d38758e89e354653c39f366bc7a34e485772c8aa2174b53a465d3",
+      "body": "local_rate_limited",
+      "retry_after": "60",
+      "server_header": "cloudflare"
+    }
+  ],
+  "repair": {
+    "preserve_retry_after_header": true,
+    "include_retry_after_in_fetch_diagnostics": true,
+    "automatic_retry_added": false,
+    "tool_description_clarifies_url_specific_failures": true,
+    "sandbox_or_authentication_weakened": false,
+    "app_restarted": false,
+    "activation": "Application-owned MCP processes launched for subsequent tasks load the source change; already-running MCP processes remain in place."
+  },
+  "validation": {
+    "focused_suite": {
+      "tests": 37,
+      "skipped": 18,
+      "passed": true,
+      "before_additional_worker_case": true
+    },
+    "real_worker_and_boundary_checks": {
+      "tests": 17,
+      "skipped": 0,
+      "passed": true,
+      "external_network_requests": 0
+    }
+  }
+}

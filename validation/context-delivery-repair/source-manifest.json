@@ -1,0 +1,16 @@
+{
+  "src/fab_sync/web/context.py": "99022191a1eaf72042cd5ec710231e4a601f2842e8baf98bb072b589013a2af8",
+  "src/fab_sync/web/v3_context.py": "dcfb622fd528b32cead7e869c9bccfa1916ed2f999966dabb6a5ccc465f4bdc1",
+  "src/fab_sync/web/v3_protocol.py": "38780058d5ee849c60cca0115cf9aa8b13d727c9fe72de20edbd9b3485aa6e8e",
+  "src/fab_sync/web/project_intake.py": "c7773c086fd9381cdffcd7830bff0d15c59554e177cec06830b7dcdb3ee4a818",
+  "src/fab_sync/web/outcome_runtime.py": "27183f9ab97c37716327f3ab1a10ea7cde62c7bf6ffb561cdf1d183e3860f15d",
+  "src/fab_sync/web/v3_runtime.py": "8c9e8ae5a4ca34a2926c0af1650b90fed7e5ae3ca1a9fe7c6a50fe1563783188",
+  "src/fab_sync/web/agents.py": "e0a9dc3285f6b8d93828c505b6ec444426b7d74681cf4a2e88783e3a6c58090e",
+  "src/fab_sync/web/communications.py": "5e721d47fb1825e59e5d4e4ec72cc241cdeb136fd24d33df0cff7f10aa455aa2",
+  "src/fab_sync/web/server.py": "3e83f88dcaa488ee01833b675a0e3ed7227da20ea69dd61b5144958397c14e50",
+  "src/fab_sync/intake_mcp.py": "75ed2cdeb6c31348ec3a68537481a24b38a2612b4d1476ab859b20471a93e76c",
+  "tests/test_context_delivery.py": "31947cca751d44581396b6916bb41640caa5cefacb97c9b3b8e88e6171f54bcc",
+  "tests/test_project_intake.py": "d2defc5753f3542061dc2dec977f0f6f511aebe7863f3ec3b13e8758a64c773a",
+  "scripts/native_context_smoke.py": "2a31e44426d61dc3d725a85d65e8e1322e55b615252ab8de35710ddef609db01",
+  "docs/CONTEXT_DELIVERY.md": "44d8fa67b55991f53cc3a8febd667cc048eddbca9a7e04fe87db1a99bd33eb97"
+}

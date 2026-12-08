@@ -1,0 +1,34 @@
+test_discussion_is_private_and_starts_with_only_the_orchestrator_even_when_paused (test_discussion.DiscussionTests.test_discussion_is_private_and_starts_with_only_the_orchestrator_even_when_paused) ... ok
+test_draft_edit_export_and_exactly_once_explicit_delivery_with_lost_ack (test_discussion.DiscussionTests.test_draft_edit_export_and_exactly_once_explicit_delivery_with_lost_ack) ... ok
+test_http_guard_project_binding_and_private_image_source (test_discussion.DiscussionTests.test_http_guard_project_binding_and_private_image_source) ... 127.0.0.1 - - [03/Nov/2026 14:39:33] "POST /api/projects/lamp/discussions HTTP/1.1" 403 -
+127.0.0.1 - - [03/Nov/2026 14:39:33] "POST /api/projects/lamp/discussions HTTP/1.1" 201 -
+127.0.0.1 - - [03/Nov/2026 14:39:33] "GET /api/projects/other/discussions/b90bde5289c13775 HTTP/1.1" 404 -
+127.0.0.1 - - [03/Nov/2026 14:39:33] "POST /api/projects/lamp/discussions/b90bde5289c13775/messages HTTP/1.1" 202 -
+ok
+test_owners_join_in_parallel_then_the_host_synthesizes_in_the_same_discussion (test_discussion.DiscussionTests.test_owners_join_in_parallel_then_the_host_synthesizes_in_the_same_discussion) ... ok
+test_project_actions_are_rejected_and_read_only_catalog_excludes_status_and_modeling (test_discussion.DiscussionTests.test_project_actions_are_rejected_and_read_only_catalog_excludes_status_and_modeling) ... ok
+test_public_reader_previews_survive_private_temporary_context_cleanup (test_discussion.DiscussionTests.test_public_reader_previews_survive_private_temporary_context_cleanup) ... ok
+test_queue_order_future_messages_do_not_leak_and_cancel_frees_capacity (test_discussion.DiscussionTests.test_queue_order_future_messages_do_not_leak_and_cancel_frees_capacity) ... ok
+test_restart_interrupts_only_discussion_records_and_owner_failure_is_visible_to_host (test_discussion.DiscussionTests.test_restart_interrupts_only_discussion_records_and_owner_failure_is_visible_to_host) ... ok
+test_three_reserved_discussion_slots_do_not_consume_execution_or_guide_slots (test_discussion.DiscussionTests.test_three_reserved_discussion_slots_do_not_consume_execution_or_guide_slots) ... ok
+test_bundled_servers_include_empty_tools_all_pages_and_prior_names (test_isolation.IsolationTests.test_bundled_servers_include_empty_tools_all_pages_and_prior_names) ... ok
+test_effective_inventory_unions_installed_disabled_duplicates_and_configured (test_isolation.IsolationTests.test_effective_inventory_unions_installed_disabled_duplicates_and_configured) ... ok
+test_full_denial_on_start_and_same_thread_resume (test_isolation.IsolationTests.test_full_denial_on_start_and_same_thread_resume) ... ok
+test_guide_loaded_remote_tool_still_blocks_before_turn (test_isolation.IsolationTests.test_guide_loaded_remote_tool_still_blocks_before_turn) ... ok
+test_incomplete_inventory_fails_without_sensitive_error_values (test_isolation.IsolationTests.test_incomplete_inventory_fails_without_sensitive_error_values) ... ok
+test_incomplete_server_inventory_prevents_thread_and_turn (test_isolation.IsolationTests.test_incomplete_server_inventory_prevents_thread_and_turn) ... ok
+test_inventory_failure_prevents_thread_and_turn (test_isolation.IsolationTests.test_inventory_failure_prevents_thread_and_turn) ... ok
+test_missing_rollout_rebuilds_session_and_checks_catalog_before_turn (test_isolation.IsolationTests.test_missing_rollout_rebuilds_session_and_checks_catalog_before_turn) ... ok
+test_process_and_thread_share_complete_denial_set (test_isolation.IsolationTests.test_process_and_thread_share_complete_denial_set) ... ok
+test_provider_refreshes_each_invocation_with_no_shared_inventory_cache (test_isolation.IsolationTests.test_provider_refreshes_each_invocation_with_no_shared_inventory_cache) ... ok
+test_sanitizer_drops_arbitrary_values (test_isolation.IsolationTests.test_sanitizer_drops_arbitrary_values) ... ok
+test_tools_and_cursor_still_block_both_paths_before_turn (test_isolation.IsolationTests.test_tools_and_cursor_still_block_both_paths_before_turn) ... ok
+test_cancelled_guide_queue_entry_frees_capacity_and_never_executes (test_chat_queue.ChatQueueTests.test_cancelled_guide_queue_entry_frees_capacity_and_never_executes) ... ok
+test_guide_queue_is_serial_and_later_questions_do_not_leak_backwards (test_chat_queue.ChatQueueTests.test_guide_queue_is_serial_and_later_questions_do_not_leak_backwards) ... ok
+test_orchestrator_messages_wait_and_reuse_the_latest_session (test_chat_queue.ChatQueueTests.test_orchestrator_messages_wait_and_reuse_the_latest_session) ... ok
+test_thread_created_without_a_turn_is_not_saved_for_reuse (test_chat_queue.ChatQueueTests.test_thread_created_without_a_turn_is_not_saved_for_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 4.915s
+
+OK

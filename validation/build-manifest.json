@@ -1,0 +1,51 @@
+{
+  "version": "3.0.0",
+  "stage": 1,
+  "owner_model_version": 1,
+  "built_at": "2026-11-01T21:16:19.600960+00:00",
+  "root": "/home/yucblob/src/fab_sync_v3",
+  "url": "http://127.0.0.1:8767",
+  "service": "fabsync-v3-3a81d8705803.service",
+  "ownership": "Stable outcome identities; no departmental fields in definitions, plans, assignments, protected scopes or effort accounts.",
+  "startup": "Blank project list; no sample seeding or V2 import.",
+  "archive": "/home/yucblob/src/fab_sync_v3/archive/2026-11-01-owner-model",
+  "supported_work": "Digital research, design and evidence-backed proposals within client delegation.",
+  "backend": {
+    "tests": 429,
+    "passed": true,
+    "conditional_skips": 40,
+    "retired_v2_behavior_cases": 6,
+    "retired_cases": "archive/2026-11-01-owner-model/retired-v2-tests/README.txt"
+  },
+  "stage_1_acceptance_tests": 23,
+  "evaluation_feedback_repeat_passes": 20,
+  "native": {
+    "passed": true,
+    "client_questions": 0,
+    "result_packages": 1,
+    "guide_document_verified": true,
+    "working_sessions": 3
+  },
+  "real_worker_tests": 5,
+  "browser_checks_passed": true,
+  "v3_project_paths": {},
+  "v2_live_project_slugs": [
+    "example-reading-light",
+    "auto-photo-booth-5",
+    "auto-phone-booth-6",
+    "auto-photo-booth-7"
+  ],
+  "historical_v2_source_audit": {
+    "baseline_files": 127,
+    "matching": 126,
+    "differing": [
+      "src/fab_sync/web/server.py"
+    ],
+    "scope": "Read-only comparison with the earlier Stage 1 baseline; this audit does not attribute differences."
+  },
+  "limits": [
+    "Stage 2 representative real-project evaluation remains to be done.",
+    "Billed cost and individual child-agent usage remain explicitly unknown.",
+    "Conditional worker/snapshot tests are listed in backend-tests.json."
+  ]
+}

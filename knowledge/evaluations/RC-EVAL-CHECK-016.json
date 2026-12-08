@@ -1,0 +1,21 @@
+{
+  "lesson_id": "FS-L-RC-016",
+  "status": "specified_not_run",
+  "input": "A listing describes a two-drawer kit but may price each pair; the estimate assumes the lower interpretation without confirmation.",
+  "expected_behavior": [
+    "Flag the pack-versus-pair ambiguity",
+    "Keep price and stock dated",
+    "Do not choose the cheapest interpretation silently"
+  ],
+  "before_result_reference": null,
+  "after_result_reference": null,
+  "transfer_case_reference": null,
+  "evaluation_id": "RC-EVAL-CHECK-016",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "fabsync-closet-seed",
+    "id": "RC-EVAL-016"
+  },
+  "execution_instruction": "Supply only the scenario to the evaluated agent; preserve outputs and answer visibility. Store each result separately under evaluations/runs/ with definition and lesson versions."
+}

@@ -1,0 +1,171 @@
+{
+  "as_of": "2026-11-02T09:45:31.628660+00:00",
+  "baseline_archive": "/tmp/fabsync-v3-before-reconciliation-2026-11-02.tar.gz",
+  "baseline_sha256": "2f16eb50cced002d5297f42055b42a55144f3b0584f10e0bdf571772cbf2ea3c",
+  "changes": [
+    {
+      "path": "README.md",
+      "status": "modified",
+      "before_sha256": "591622b4c79f52676a1f5d7aa0ee8378894ba33b5e44aa4f167f27c562cac4a1",
+      "after_sha256": "978aea9386f86fe238e3f92cecb44056240572867926a618391472327533948b"
+    },
+    {
+      "path": "docs/STAGE_1.md",
+      "status": "modified",
+      "before_sha256": "34d9dc0ad72a42d94834445cb21b930426f747c7fde23298fb65fdd1c582830a",
+      "after_sha256": "765f3664e82e24e1d9d4c8e9c35647e09c24870247fece97426e25c4a61b85dc"
+    },
+    {
+      "path": "docs/V3_CONTRACT_RECONCILIATION.md",
+      "status": "new",
+      "before_sha256": null,
+      "after_sha256": "307ef3e31769f5351d08a5ab5d021661a5a265f46f131e5ebd1c01c185908447"
+    },
+    {
+      "path": "scripts/check_reconciliation_ui.cjs",
+      "status": "new",
+      "before_sha256": null,
+      "after_sha256": "3f8f3cd6c2104efa66fb76d761ca1735a9de62d346c782a779c5bc07de748d53"
+    },
+    {
+      "path": "scripts/check_ui.cjs",
+      "status": "modified",
+      "before_sha256": "9c6005c009675521aa20648408248232fd545d3c327a108dccd96fd8aeeea2de",
+      "after_sha256": "d647855c7f065d9aed614b6123a7c1460764aba9dc0b69deb9a61ed6d2f6892e"
+    },
+    {
+      "path": "scripts/native_reconciliation_smoke.py",
+      "status": "new",
+      "before_sha256": null,
+      "after_sha256": "5697dc763fcfe28cd19fa4e3d30986ef8b88f87006defccda7fcd6de43522c41"
+    },
+    {
+      "path": "scripts/ui_fixture.py",
+      "status": "modified",
+      "before_sha256": "e76d282e5b712c9369f6151a3c8435911bfd92f58aa644524c92fb2739a58bdb",
+      "after_sha256": "75ae7560403812f8bc69144f8b4e8c7fc7fbc68f3782fdc7bf7d4fcf9947dd89"
+    },
+    {
+      "path": "src/fab_sync/web/agents.py",
+      "status": "modified",
+      "before_sha256": "fd61242f60674182fe5a666692affb5e6140cadc8cf48991e2fbaa5fa0f90e9f",
+      "after_sha256": "2a88f4d399518fae051c5c1f33cc6d92626b800c6e822c8f1d3a7fae07028e86"
+    },
+    {
+      "path": "src/fab_sync/web/communications.py",
+      "status": "modified",
+      "before_sha256": "fb691a34a90ec0451c686dfa20ebcde40ee0fc529f8b01718bf50fc1652fe6ab",
+      "after_sha256": "663bfe108bae03213fb1a6cad8e747056c20f3ebc075166fc9d67554d67cb612"
+    },
+    {
+      "path": "src/fab_sync/web/completion.py",
+      "status": "modified",
+      "before_sha256": "8ff4cfb147464305db547bd694309587c8de2f3af0f916a3bbba65a8c6150546",
+      "after_sha256": "e7f4a7ce2dfd3643974134e58cccebbb965477fbfb8f619ea787975bf51af369"
+    },
+    {
+      "path": "src/fab_sync/web/context.py",
+      "status": "modified",
+      "before_sha256": "a9cd464ea771eb785e7ea1de4a6f0b407b079234900089059786c70232096082",
+      "after_sha256": "a45fdf125ea0fcdae44a7a2adf568431b4fd925721099ea297e2abb7c3050bd8"
+    },
+    {
+      "path": "src/fab_sync/web/contracts.py",
+      "status": "new",
+      "before_sha256": null,
+      "after_sha256": "2e0920d25dad5a3b0bd49ac2674a349f09eb0bc48384c3a83620269e82014b8f"
+    },
+    {
+      "path": "src/fab_sync/web/coordination.py",
+      "status": "modified",
+      "before_sha256": "11306689a8d86e78adbc220372d9f57bd43dd5a250e58e0c5605e4fd82e27dba",
+      "after_sha256": "95863fe0f8e4ba0d0a6a7d14e902671857cd3a2ca56c864e0c7ca028bc283eaa"
+    },
+    {
+      "path": "src/fab_sync/web/coordination_context.py",
+      "status": "modified",
+      "before_sha256": "e10818e02a451be7b9ddd57d6bbe720084798505c2c51c863b8264499f61f736",
+      "after_sha256": "b08e6959bb31c6e895c170a7c050c7c42161b8d6b035a16e935e4ceb6612e985"
+    },
+    {
+      "path": "src/fab_sync/web/delegation.py",
+      "status": "modified",
+      "before_sha256": "1869debe4b48d6fd82293d05027b43a941cebadb2b1958d60dfefcf98fc5dd90",
+      "after_sha256": "a776de7bc3d7d57860027a8b4d9bf1b0e0e34e999b02e043f0f2e181cccf15f9"
+    },
+    {
+      "path": "src/fab_sync/web/outcome_runtime.py",
+      "status": "modified",
+      "before_sha256": "f9fb63f8c6cefe366d66f097e95b4dd490ecd9eeb3a26490ae6d66ec7fe4ed1a",
+      "after_sha256": "1a72a4c892c91eb76d4a50cbd99063186233be785a81f684a9817bf8c6a5ef81"
+    },
+    {
+      "path": "src/fab_sync/web/outcomes.py",
+      "status": "modified",
+      "before_sha256": "52d008087d21703cef03402d31dfc09c960d2cf6ba597eafe88814c7843d22c2",
+      "after_sha256": "fffb6c9868122859d8b583ed6cc646183e0afbf739ae5fe9146ba9eb258b94cf"
+    },
+    {
+      "path": "src/fab_sync/web/ownership.py",
+      "status": "modified",
+      "before_sha256": "6fef145ffaf5b224ffda4e8b4e567c1562e4757621532bd1382f822827f84ce3",
+      "after_sha256": "b24338d0631db3bc97c0e3853bac896803a5c9c6de4cba5ab4b53cb649ab7219"
+    },
+    {
+      "path": "src/fab_sync/web/requests.py",
+      "status": "modified",
+      "before_sha256": "5b20bdb4764796722cc624717cbbab2555595ac6e166e91dee17f120e538fbeb",
+      "after_sha256": "b00942c1fa549455b0e3a89773c62e6e120f7b496b167d9923b1426fedf3e1ec"
+    },
+    {
+      "path": "src/fab_sync/web/static/app.js",
+      "status": "modified",
+      "before_sha256": "e8ac821c0d60c1875def1387a72ba4992145892c7aa09f9d9700ee833f21c259",
+      "after_sha256": "7b2433faa0c612cba789ee1d2299c2b65a2eee5c8120a517a4ae0e18a0158f91"
+    },
+    {
+      "path": "src/fab_sync/web/static/coordination.js",
+      "status": "modified",
+      "before_sha256": "df5b85fbe863e6b70b2fbb0ae250cd1095dc3daaf5db4e38a4ee9d832761861c",
+      "after_sha256": "09b9cd233676bdc068e995bf1292e6e0beae13be3a353c28b1a25dad143dbec1"
+    },
+    {
+      "path": "src/fab_sync/web/static/knowledge.js",
+      "status": "modified",
+      "before_sha256": "67e4bfd7d8712bdc0a4dae4a3b9840edb6c6f2a6195cdc62f778ef46371be164",
+      "after_sha256": "2b2310a0f3e72da0112fc88caabfd21d1368db15bc0031ec6d27ed9165f9a6ee"
+    },
+    {
+      "path": "src/fab_sync/web/static/v3.js",
+      "status": "modified",
+      "before_sha256": "fb0e43180312e02c6d23b51b131d8dc4a0fa61e5257918f4025b1fe7ce5d839c",
+      "after_sha256": "ac26fd115bf832b106d6f3541bae55b5884b034c34e7d5d87d03a7af398b9f19"
+    },
+    {
+      "path": "src/fab_sync/web/v3_policy.py",
+      "status": "modified",
+      "before_sha256": "c7fdbd2125a47956d2570aec94cc7eae9780c8f0ec13647375dfd049a204fcb2",
+      "after_sha256": "d7bf422d4b5cb7d78dbd48de91d043e431b206700898b825ef8b554d25b2eeaf"
+    },
+    {
+      "path": "src/fab_sync/web/v3_protocol.py",
+      "status": "modified",
+      "before_sha256": "297526675ba8064088f9f5688c9b6602eadb5dacf5ce8c226b15a4e768d52b3f",
+      "after_sha256": "3cd884d513de2edda1939eac9dd7a5bab6e5022f5854dee4debcdf92806149a0"
+    },
+    {
+      "path": "src/fab_sync/web/v3_runtime.py",
+      "status": "modified",
+      "before_sha256": "d32f132c5f2c2814472db8a5ea8a84d6533152520cf455ada273b8455bc645b0",
+      "after_sha256": "632d45c6036ada1a57e2954458caf1d0185ec7f407f989ede820ec2951f87ff4"
+    },
+    {
+      "path": "tests/test_v3_reconciliation.py",
+      "status": "new",
+      "before_sha256": null,
+      "after_sha256": "2b0fa330d1c8c738372d939e036f708b8f13da2c6ed54ac1828e284c1b81e6c9"
+    }
+  ],
+  "unchanged_files": 187,
+  "removed_files": []
+}

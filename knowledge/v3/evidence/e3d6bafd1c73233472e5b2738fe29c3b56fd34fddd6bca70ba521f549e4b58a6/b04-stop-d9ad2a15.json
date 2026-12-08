@@ -1,0 +1,119 @@
+{
+  "task_id": "d9ad2a15ce5e4112",
+  "request_id": "be507758a33c4255",
+  "origin_task_id": "6aa84b644bf94f98",
+  "authority_decision": "c9a382169d7b4819",
+  "prior_stop_instruction": "artifacts/coordination/b04-current-run-b26e7d67.json",
+  "workshop_messages": [
+    {
+      "at": "2026-12-04T04:00:02.093575+00:00",
+      "actor": "workshop",
+      "text": "it is 3.5h in. the piece that has long thin support starts to shake as print head move back and forth on it. the support is very fragile. should i stop printing?",
+      "package_version": 1,
+      "attachment": {
+        "document": "c257bc488cd04e95@1",
+        "sha256": "41d1180ba50a71d4530a3cbf87b81ff2f9381c359d0237dd274bbe83b747061c",
+        "kind": "annotated slicer still"
+      }
+    },
+    {
+      "at": "2026-12-04T04:00:36.253406+00:00",
+      "actor": "workshop",
+      "text": "The print already broke.",
+      "package_version": 1,
+      "attachment": {
+        "document": "42aaf37042784824@1",
+        "sha256": "7a334ac5b3085dcc39e887c3f3bc36071583720602f4f021e3ca0175c5433a15",
+        "kind": "Workshop plate photo"
+      }
+    }
+  ],
+  "assessment": {
+    "disposition": "End the existing attempt; no restart.",
+    "basis": "The operator reported shaking during head travel and then breakage. This crosses the stop condition; a slicer still locates the reported long support and a plate still shows the as-run print, but neither shows movement or certifies which parts are usable.",
+    "unknowns": [
+      "Machine stop and final plate condition",
+      "Usable pieces and datum integrity",
+      "Actual material consumed and precise failure mechanism"
+    ]
+  },
+  "follow_up": {
+    "args": {
+      "request_id": "be507758a33c4255",
+      "submission_id": "booth9-b04-stop-d9ad2a15-v1",
+      "message": "Yes—stop this run if it’s still active. Don’t restart. Once it’s cool, leave the parts and supports as they are. Let me know when the run is stopped and which pieces, if any, finished intact."
+    },
+    "receipt": {
+      "attachments": [],
+      "event_id": 748,
+      "print_package": {
+        "acceptance": "operator_accepted",
+        "attachments": [
+          {
+            "filename": "Model-B-Bench-Insert-H2D-020-PETG-B04-R220.3mf",
+            "id": "e2d8e3947d35b0d2429e77f16f9b86f3",
+            "sha256": "30c7db3ee5125f37ab3331253ca9a9827ef250652cbb96aacc76537c243c04ae",
+            "size": 618713
+          }
+        ],
+        "preflight": [
+          {
+            "attachment_sha256": "30c7db3ee5125f37ab3331253ca9a9827ef250652cbb96aacc76537c243c04ae",
+            "critical_settings": [
+              {
+                "key": "printer_model",
+                "require_preset_override": false,
+                "value": "Bambu Lab H2D"
+              },
+              {
+                "key": "printer_settings_id",
+                "require_preset_override": false,
+                "value": "Bambu Lab H2D 0.2 nozzle"
+              },
+              {
+                "key": "layer_height",
+                "require_preset_override": true,
+                "value": "0.1"
+              },
+              {
+                "key": "wall_loops",
+                "require_preset_override": true,
+                "value": "3"
+              },
+              {
+                "key": "sparse_infill_density",
+                "require_preset_override": true,
+                "value": "18%"
+              },
+              {
+                "key": "enable_support",
+                "require_preset_override": true,
+                "value": "1"
+              },
+              {
+                "key": "support_type",
+                "require_preset_override": true,
+                "value": "normal(auto)"
+              },
+              {
+                "key": "filament_type",
+                "require_preset_override": false,
+                "value": "PETG"
+              }
+            ],
+            "slice_record_path": "artifacts/outcomes/physical-booth/bambu/workspace/slices/e51c054405224acd89a5b5da6c2a587d/slice.json"
+          }
+        ],
+        "version": 1
+      },
+      "request_id": "be507758a33c4255",
+      "status": "needs_information"
+    },
+    "isError": false
+  },
+  "next": {
+    "owner": "Coordination reviews actual stop/condition response through this same thread on intake; if absent, check once December 4 during Pacific working hours. Physical Booth applies the retained keep-or-reject screen to the identified pieces; no cleanup, fixture fit or alternate print is released.",
+    "screen": "artifacts/outcomes/physical-booth/b04-salvage-56aa913e/Keep-or-reject.md",
+    "side_milestone": "First fixed SIDE photo is independent; separate rigid-mount work continues."
+  }
+}

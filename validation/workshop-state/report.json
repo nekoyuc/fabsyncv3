@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "backend_tests": 565,
+  "backend_passed": true,
+  "backend_skips": 54,
+  "workshop_tests": 13,
+  "workshop_passed": true,
+  "ui": {
+    "passed": true,
+    "review": true,
+    "editOverview": true,
+    "editResources": true,
+    "addResource": true,
+    "removeResource": true,
+    "toolAndUIIdentical": true,
+    "reloadPersistence": true,
+    "pollPreservesEdits": true,
+    "conflictPreservesDraft": true,
+    "desktop": true,
+    "mobile": true
+  },
+  "initial_state_resources": 2,
+  "ui_and_live_tool_identical": true,
+  "existing_requests_preserved": true,
+  "current_state_url": "http://127.0.0.1:8778/",
+  "read_tool": "workshop.read_workshop_state",
+  "operator_write_tool": "save_workshop_state",
+  "preserves_revision_history": true,
+  "optimistic_concurrency": true,
+  "initial_import_only": true,
+  "stock_rows_imported": false
+}

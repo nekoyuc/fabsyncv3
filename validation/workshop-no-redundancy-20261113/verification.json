@@ -1,0 +1,26 @@
+{
+  "verified_at": "2026-11-13T09:04:05.325866+00:00",
+  "rule": "Every repeated or redundant detail adds reading burden. State each fact once; remove anything already clear from the task.",
+  "changes": [
+    "No default scope labels",
+    "No redundant no-physical-work qualifiers on reading requests",
+    "No repeated project metadata",
+    "No moving boilerplate to attachments"
+  ],
+  "schemas_unchanged": true,
+  "matching_contract_copies": true,
+  "focused_tests_passed": 24,
+  "pending_request_shortened": {
+    "request_id": "73355f1bbf8a40e4",
+    "title": "Screenshots of printed PDF pages 3 and 6",
+    "message_count_preserved": 1,
+    "source_pages_and_required_legibility_preserved": true,
+    "internal_context_attachments_removed_from_display": 2,
+    "original_record_saved_in_audit": true
+  },
+  "activation": {
+    "status": "waiting_for_idle",
+    "updated_at": "2026-11-13T09:04:03.483481+00:00",
+    "active_work_interrupted": false
+  }
+}

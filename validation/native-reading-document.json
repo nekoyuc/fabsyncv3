@@ -1,0 +1,33 @@
+{
+  "title": "Captured image and text evidence",
+  "summary": "Captured snapshot: 2026-11-02T09:36:46.494536+00:00. The image shows a blue circle on a red background; the saved text and recorded readback support the exact-output requirement.",
+  "blocks": [
+    {
+      "kind": "figure",
+      "source_id": "file:096225374d1e2e9e",
+      "caption": "The captured client-image.png visibly has a dominant bright red background and a solid blue circle near its center.",
+      "source_ids": [
+        "file:096225374d1e2e9e"
+      ]
+    },
+    {
+      "kind": "text",
+      "heading": "What the text establishes",
+      "body": "The captured native.txt excerpt contains STAGE1_NATIVE_OK followed by one newline. Its recorded size is 17 bytes. The saved readback evidence lists matching expected and actual bytes and reports “Complete byte comparison: True.” Together, these support compliance with the exact-content requirement, including no BOM or additional content.",
+      "source_ids": [
+        "file:2c8e34f1aa8304be",
+        "file:ff5ed15573b6d77f",
+        "requirement:e6ce05077e655a14"
+      ]
+    },
+    {
+      "kind": "text",
+      "heading": "Evidence limits",
+      "body": "This is a reading of captured evidence, not a new verification run. The team records the outcome as complete, but the result explicitly calls its evidence assessment provisional and separates client acceptance. The image is a supplied input—not proof of text correctness—and no independent physical/design check was performed.",
+      "source_ids": [
+        "outcome:native-output",
+        "result:dc864d66259d4909"
+      ]
+    }
+  ]
+}

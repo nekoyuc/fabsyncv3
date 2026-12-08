@@ -1,0 +1,165 @@
+{"jobs": [["orchestrator", "queued"]]}
+{"jobs": [["orchestrator", "running"]]}
+{"jobs": [["orchestrator", "complete"], ["native-output", "running"]]}
+{"jobs": [["orchestrator", "complete"], ["native-output", "complete"], ["orchestrator", "running"]]}
+{"jobs": [["orchestrator", "complete"], ["native-output", "complete"], ["orchestrator", "complete"]]}
+{
+  "native": true,
+  "started_at": 1793566809.9969356,
+  "passed": true,
+  "output_verified": true,
+  "reading_html_bytes": 7282,
+  "resources": {
+    "as_of": "2026-11-01T21:01:14.601863+00:00",
+    "elapsed_session_seconds": 42.90266700000001,
+    "elapsed_definition": "Sum of top-level execution session elapsed time, including concurrent sessions. Children overlap parents; elapsed time is not billed cost or human labor.",
+    "owners": {
+      "orchestrator": {
+        "owner": "Orchestrator",
+        "elapsed_seconds": 32.167545000000004,
+        "sessions": 2,
+        "tokens": 60636,
+        "token_sessions": 2
+      },
+      "native-output": {
+        "owner": "Native output owner",
+        "elapsed_seconds": 10.735122,
+        "sessions": 1,
+        "tokens": 25245,
+        "token_sessions": 1
+      }
+    },
+    "children": [],
+    "observed_child_count": 0,
+    "known_turn_tokens": 85881,
+    "token_coverage": {
+      "sessions_with_turn_usage": 3,
+      "sessions_total": 3,
+      "children": "unknown",
+      "complete": true
+    },
+    "cost_usd": null,
+    "cost_coverage": "unknown; no billing or price attribution is available",
+    "guide": {
+      "sessions": 1,
+      "separate_from_execution": true,
+      "elapsed_seconds": 19.867574
+    }
+  },
+  "jobs": [
+    {
+      "id": "d811d3727b774134",
+      "outcome_key": null,
+      "status": "complete",
+      "model": "gpt-6.1-sol",
+      "context_stats": {
+        "sent_chars": 21330,
+        "max_chars": 64000,
+        "contract_version": 3
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 25996,
+          "inputTokens": 25704,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 292,
+          "reasoningOutputTokens": 71
+        },
+        "last": {
+          "totalTokens": 25996,
+          "inputTokens": 25704,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 292,
+          "reasoningOutputTokens": 71
+        },
+        "modelContextWindow": 475000
+      },
+      "runtime_release": {
+        "instance_id": "ac49e450f85b4245",
+        "at": "2026-11-01T21:00:22.513996+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    },
+    {
+      "id": "c6c76e5adebc41f6",
+      "outcome_key": "native-output",
+      "status": "complete",
+      "model": "gpt-6-luna",
+      "context_stats": {
+        "sent_chars": 22822,
+        "max_chars": 64000,
+        "contract_version": 3
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 50061,
+          "inputTokens": 49500,
+          "cachedInputTokens": 24448,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 561,
+          "reasoningOutputTokens": 104
+        },
+        "last": {
+          "totalTokens": 25245,
+          "inputTokens": 24906,
+          "cachedInputTokens": 24448,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 339,
+          "reasoningOutputTokens": 50
+        },
+        "modelContextWindow": 258400
+      },
+      "runtime_release": {
+        "instance_id": "a2a62aab75764765",
+        "at": "2026-11-01T21:00:33.459649+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    },
+    {
+      "id": "b1f5f10665d741a4",
+      "outcome_key": null,
+      "status": "complete",
+      "model": "gpt-6.1-sol",
+      "context_stats": {
+        "sent_chars": 25981,
+        "max_chars": 64000,
+        "contract_version": 3
+      },
+      "usage": {
+        "total": {
+          "totalTokens": 93708,
+          "inputTokens": 92552,
+          "cachedInputTokens": 58240,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 1156,
+          "reasoningOutputTokens": 71
+        },
+        "last": {
+          "totalTokens": 34640,
+          "inputTokens": 33960,
+          "cachedInputTokens": 32768,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 680,
+          "reasoningOutputTokens": 0
+        },
+        "modelContextWindow": 475000
+      },
+      "runtime_release": {
+        "instance_id": "60fdf93d3291458e",
+        "at": "2026-11-01T21:00:53.496420+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    }
+  ],
+  "decisions": 0,
+  "result_packages": 1,
+  "finished_at": 1793566874.6211216
+}

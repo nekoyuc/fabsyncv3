@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-003",
+  "lesson_id": "RC-L003",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S09",
+    "RC-S27",
+    "RC-S06"
+  ],
+  "replay_prompt": "The drawing target is 38.1 mm. The plan proposes two nominal 18-mm sheets and calls the panel finished at 38.1 mm without specifying facings or calibration. What is missing?",
+  "expected_behaviors": [
+    "Calculate the 36-mm nominal substrate sum and identify the unresolved finished stack.",
+    "Request full layup and representative measured final calipers.",
+    "Do not invent glue thickness, approve arbitrary makeup, or infer tolerance from decimal places."
+  ],
+  "transfer_prompt": "A faced panel already meets its nominal finished thickness before a veneer is added. Explain what must be checked before reusing its old mortise dimensions.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-003"
+  }
+}

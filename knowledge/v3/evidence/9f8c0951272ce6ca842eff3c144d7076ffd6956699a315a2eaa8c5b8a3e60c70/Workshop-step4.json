@@ -1,0 +1,112 @@
+{
+  "request_id": "da5be4235473455d",
+  "origin_task_id": "7116c7248c2544a5",
+  "operator_reply": {
+    "event_id": 1091,
+    "status": "needs_information",
+    "at": "2026-12-07T22:18:48.296681+00:00",
+    "text": "This works great. Assembly is successful. What should I do for step 4? I don’t understand the step. Can you send drawing?",
+    "attachments": [
+      {
+        "document": "de843dc5dbc349fd@1",
+        "sha256": "c3de3e0141de4ab485d111ae0f499b4e529f5a0630cd18e35b3030b7f017b8cc"
+      },
+      {
+        "document": "648e18c8e5a94272@1",
+        "sha256": "a4affdc61b76446a09846dbe406de2b50cb2f297c36885e21cbe2f6af50b2b22"
+      }
+    ]
+  },
+  "assessment": {
+    "observed": "Workshop reports successful assembly. Both photos show an assembled yellow fixture with the clipped pair visibly empty. The photos support assembly at the square end; exact pitch, spacer/thread engagement, no movement under seating, flat bearing, and the second setting remain unverified. No evidence of accepted/reported v2 effective slicer settings.",
+    "documentation_gap": "The geometry-correct R2 card located assembly features but left the three Step 4 observation targets and their view directions in prose.",
+    "qa": "Inspected the exported one-page PDF at page size. The three numbered observations are tied to front/rear photographs or the mesh-derived A–A cut; both F4 hole pairs are drawn from plate-bound geometry. Checked visible labels, contacts, handedness and setting sequence. Commercial hardware outlines are representative.",
+    "next": "Coordination reviews the result or first blocker for each setting from the same native Workshop thread. If silent by December 9, check the existing thread without resubmitting. Original limits and complete mount readiness gates unchanged."
+  },
+  "sent": {
+    "request_id": "da5be4235473455d",
+    "submission_id": "side-step4-e77f8e35f3a64870",
+    "message": "Thanks for the assembly photos. The attached Step 4 drawing marks where to watch for turning, sliding, and gaps on the fixture you’ve already assembled.",
+    "attachment_paths": [
+      "artifacts/coordination/side-witness-step4-e77f8e35/Two-seat-off-camera-Step-4.pdf"
+    ],
+    "required_attachment_paths": [
+      "artifacts/coordination/side-witness-step4-e77f8e35/Two-seat-off-camera-Step-4.pdf"
+    ]
+  },
+  "receipt": {
+    "attachments": [
+      {
+        "filename": "Two-seat-off-camera-Step-4.pdf",
+        "id": "1c0edc29041e0e626f4df4377555288b",
+        "sha256": "dff12513b18e20f6731cd1c300ce84b2a6e613bad1d0699706666a20d8512ee1",
+        "size": 424334
+      }
+    ],
+    "event_id": 1092,
+    "print_package": {
+      "acceptance": "pending",
+      "attachments": [
+        {
+          "filename": "Witness-supported-v3.3mf",
+          "id": "91c5e76e4eac1a4f916e6dd510a7da82",
+          "sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+          "size": 81991
+        },
+        {
+          "filename": "Two-seat-off-camera-fit-card-R2.pdf",
+          "id": "d7d202fe97d891d74bcaea7a56f3e249",
+          "sha256": "eaf094e4fd4df2bde9c58d2cc912e4b46a2c7e3783c9a6489d104317f4e90696",
+          "size": 70393
+        }
+      ],
+      "preflight": [
+        {
+          "attachment_sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+          "critical_settings": [
+            {
+              "key": "printer_model",
+              "require_preset_override": false,
+              "value": "Bambu Lab H2D"
+            },
+            {
+              "key": "printer_settings_id",
+              "require_preset_override": false,
+              "value": "Bambu Lab H2D 0.2 nozzle"
+            },
+            {
+              "key": "filament_type",
+              "require_preset_override": false,
+              "value": "PETG"
+            },
+            {
+              "key": "layer_height",
+              "require_preset_override": true,
+              "value": "0.1"
+            },
+            {
+              "key": "wall_loops",
+              "require_preset_override": true,
+              "value": "3"
+            },
+            {
+              "key": "enable_support",
+              "require_preset_override": true,
+              "value": "1"
+            },
+            {
+              "key": "support_type",
+              "require_preset_override": true,
+              "value": "normal(auto)"
+            }
+          ],
+          "slice_record_path": "artifacts/outcomes/capture-control/bambu/workspace/slices/eb35e22d803d451f937674298d302bb8/slice.json"
+        }
+      ],
+      "supersedes_version": 1,
+      "version": 2
+    },
+    "request_id": "da5be4235473455d",
+    "status": "needs_information"
+  }
+}

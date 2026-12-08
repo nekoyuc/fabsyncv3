@@ -1,0 +1,14 @@
+# Authority and response-delivery repairs
+
+This change fixes findings 1, 2, 3, 5 and 6 from the 2 November contract audit. It does not change Knowledge citation validation (finding 4).
+
+- Requirement scope review preserves explicit stop, pause and coordination-recovery holds. Existing saved-document notifications use the same hold policy. Recording input is separate from permission to execute it.
+- Native v3 scope decisions require the exact current requirement content token. Readiness preparation alone does not change scope. Durable retry receipts retain the original decision binding and reject conflicting reuse.
+- Request revision validates the entire proposed record with the creation-time human-input contract. A decision changed to an observation explicitly clears its authority and approval fields. Invalid merged records are rejected before mutation.
+- Each saved response binds to a durable delivery ID before a task exists. Multiple requests may bind to one coalesced task. Read-only status follows delivery/task identity and recorded recovery, rather than requiring an immediately available continuation task ID. Existing responses can resolve their delivery through their original submission receipt without rewriting history.
+- Immutable submission receipts describe persistence/admission at save time. The normal answer API additionally returns current `delivery` status separately from `submission`. A deprecated `job` alias remains for already-open clients; it aliases the receipt and does not invent a task. Stopped or interrupted work is held, an undelivered intent is pending, and queued/running states require actual task evidence. Delivery errors remain visible as waiting/attention rather than silently appearing queued.
+- The answer UI uses the same projected status for acknowledgments and saved-response cards. After a lost acknowledgment, it checks the exact durable receipt and submitted payload using a read-only refresh. A confirmed save is displayed as saved; matching drafts are cleared while new edits remain. No ambiguous submission is automatically replayed. HTTP retries with the same submission ID remain idempotent. Stop-specific labels do not imply that saving answers resumes the project.
+
+Verification uses disposable workspaces and synthetic answers only. The focused tests cover exact/stale/missing tokens, stop and recovery holds, invalid authority transitions, coalescing, pending/queued/failed/recovered follow-ups, existing response projection, and HTTP retry identity. Desktop/mobile browser checks drop the first successful acknowledgment, confirm the saved receipt without replay, preserve a second unanswered request, show the stop hold and verify zero execution tasks.
+
+Build receipts are in `validation/authority-response-fix/`. Live project data and Twin predictions are not test fixtures. Deployment is limited to the v3 service when its projects are idle, retaining existing pause/stop state.

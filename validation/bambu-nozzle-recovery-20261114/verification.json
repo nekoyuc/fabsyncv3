@@ -1,0 +1,31 @@
+{
+  "status": "succeeded",
+  "input_compatibility": {
+    "kind": "empty_nozzle_stats_compatibility",
+    "removed_keys": [
+      "extruder_nozzle_stats"
+    ],
+    "source_sha256": "2633e60bc77d14d82cc3fb901bebffb71f8ea7dc0e41bb1c50f0045a5c7e7909",
+    "input_sha256": "4eddb071909b85160f3656f0d2087a1a46a13ea4f3c16250c8168e28a1c422d4"
+  },
+  "saved_revision_unchanged": true,
+  "tests_passed": 8,
+  "effective_nozzles": {
+    "extruder_nozzle_stats": [
+      "Standard#1",
+      "Standard#1"
+    ]
+  },
+  "effective_settings": {
+    "printer_model": "Bambu Lab H2D",
+    "printer_settings_id": "Bambu Lab H2D 0.4 nozzle",
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "sparse_infill_density": "15%",
+    "enable_support": "0",
+    "support_type": "tree(auto)",
+    "filament_type": [
+      "PETG"
+    ]
+  }
+}

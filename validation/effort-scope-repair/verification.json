@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "as_of": "2026-11-02T20:46:57.858674+00:00",
+  "service": "fabsync-v3-3a81d8705803.service",
+  "final_deployment_preserved_workspaces": {
+    "auto-photo-booth-8": true,
+    "auto-photo-booth-9": true
+  },
+  "http_available": true,
+  "backend": {
+    "tests": 500,
+    "skipped": 40,
+    "passed": true
+  },
+  "focused_tests": 25,
+  "scope_only_repairs_finish_without_coordination_nudge": true,
+  "legacy_maintenance_routes_remain_disabled": true,
+  "live_verification": "live-verification.json"
+}

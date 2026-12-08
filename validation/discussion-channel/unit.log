@@ -1,0 +1,17 @@
+test_discussion_is_private_and_starts_with_only_the_orchestrator_even_when_paused (test_discussion.DiscussionTests.test_discussion_is_private_and_starts_with_only_the_orchestrator_even_when_paused) ... ok
+test_draft_edit_export_and_exactly_once_explicit_delivery_with_lost_ack (test_discussion.DiscussionTests.test_draft_edit_export_and_exactly_once_explicit_delivery_with_lost_ack) ... ok
+test_http_guard_project_binding_and_private_image_source (test_discussion.DiscussionTests.test_http_guard_project_binding_and_private_image_source) ... 127.0.0.1 - - [03/Nov/2026 14:20:54] "POST /api/projects/lamp/discussions HTTP/1.1" 403 -
+127.0.0.1 - - [03/Nov/2026 14:20:54] "POST /api/projects/lamp/discussions HTTP/1.1" 201 -
+127.0.0.1 - - [03/Nov/2026 14:20:54] "GET /api/projects/other/discussions/5dd0a85e8cbfac29 HTTP/1.1" 404 -
+127.0.0.1 - - [03/Nov/2026 14:20:54] "POST /api/projects/lamp/discussions/5dd0a85e8cbfac29/messages HTTP/1.1" 202 -
+ok
+test_owners_join_in_parallel_then_the_host_synthesizes_in_the_same_discussion (test_discussion.DiscussionTests.test_owners_join_in_parallel_then_the_host_synthesizes_in_the_same_discussion) ... ok
+test_project_actions_are_rejected_and_read_only_catalog_excludes_status_and_modeling (test_discussion.DiscussionTests.test_project_actions_are_rejected_and_read_only_catalog_excludes_status_and_modeling) ... ok
+test_queue_order_future_messages_do_not_leak_and_cancel_frees_capacity (test_discussion.DiscussionTests.test_queue_order_future_messages_do_not_leak_and_cancel_frees_capacity) ... ok
+test_restart_interrupts_only_discussion_records_and_owner_failure_is_visible_to_host (test_discussion.DiscussionTests.test_restart_interrupts_only_discussion_records_and_owner_failure_is_visible_to_host) ... ok
+test_three_reserved_discussion_slots_do_not_consume_execution_or_guide_slots (test_discussion.DiscussionTests.test_three_reserved_discussion_slots_do_not_consume_execution_or_guide_slots) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.420s
+
+OK

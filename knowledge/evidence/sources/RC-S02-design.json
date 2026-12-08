@@ -1,0 +1,106 @@
+{
+  "revision": "R26",
+  "date": "2026-09-14",
+  "fronts": {
+    "L1": {
+      "x": 73.025,
+      "z": 38.1,
+      "w": 1060.45,
+      "h": 149.225
+    },
+    "L2": {
+      "x": 73.025,
+      "z": 190.5,
+      "w": 1060.45,
+      "h": 149.225
+    },
+    "L3": {
+      "x": 73.025,
+      "z": 342.9,
+      "w": 1060.45,
+      "h": 149.225
+    },
+    "R1": {
+      "x": 1177.925,
+      "z": 38.1,
+      "w": 400.05,
+      "h": 314.325
+    },
+    "R2": {
+      "x": 1177.925,
+      "z": 355.6,
+      "w": 400.05,
+      "h": 314.325
+    }
+  },
+  "base_joint": {
+    "panel_axes_x": [
+      50.8,
+      1155.7,
+      1600.2
+    ],
+    "stations_from_base_front": [
+      76.2,
+      558.8
+    ],
+    "male": [
+      19.05,
+      76.2,
+      25.4
+    ],
+    "clearance_per_side": 0.15,
+    "depth_clearance": 0.25
+  },
+  "relief": {
+    "min_thickness": 9.525,
+    "max_thickness": 22.225,
+    "edge_gap": 2.0,
+    "grain": "horizontal",
+    "mounting": "one fixed center; other attachments permit vertical motion",
+    "edge_ease_mm": 0.8,
+    "profile": "Prism: one continuous arrangement of irregular planar facets across five separate fields",
+    "relief_depth_mm": 12.7,
+    "extra_forward_projection_vs_R22_mm": 6.35,
+    "geometry_source": "model/input_R23_Prism.blend",
+    "edge_ease_status": "0.8 mm target; physical sample and shop development required"
+  },
+  "grip": {
+    "width": 177.8,
+    "front_notch_depth": 31.75,
+    "inside_notch_depth": 50.8,
+    "corner_radius": 12.7,
+    "edge_ease": 1.5,
+    "walnut_setback": 3.0,
+    "field_edge_travel": 1.0
+  },
+  "base_capture": {
+    "bolt_count": 3,
+    "axis_y": 317.5,
+    "nut_z": 57.15,
+    "bolt_nominal_diameter": 6,
+    "base_clearance_diameter": 6.6,
+    "nut_diameter": 10,
+    "nut_length": 25.4,
+    "nut_pocket_diameter": 10.3,
+    "head_recess_diameter": 18,
+    "head_recess_depth": 6,
+    "washer_diameter": 16,
+    "washer_thickness": 1.5,
+    "head_diameter": 10,
+    "head_height": 3.5,
+    "thread_engagement": 8.0,
+    "thread_representation": "M6 nominal envelopes; exact thread form/product delegated"
+  },
+  "source_revision": "R25 design geometry; drawing clarification from user markups",
+  "stage": "STAGE: DESIGN DEVELOPMENT / DESIGN INTENT",
+  "status": "NOT FOR FABRICATION",
+  "selected_design": "R23 D / Prism",
+  "envelope": {
+    "width_mm": 1651,
+    "max_height_mm": 1793.875,
+    "base_depth_mm": 635,
+    "front_projection_limit_mm": 47.625,
+    "closed_depth_limit_mm": 682.625,
+    "front_back_plane_y_mm": -25.4
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-09-15T20:42:46.088476+00:00",
+  "status": "pass",
+  "mode": "final",
+  "checks": {
+    "json_files": 54,
+    "source_snapshots": 36,
+    "markdown_links": 135,
+    "record_references": 382,
+    "build_baseline_sources": 9
+  },
+  "canonical_lessons": 15,
+  "evaluation_definitions": 25,
+  "memories": 9,
+  "observations": 9,
+  "cases": 10,
+  "practices": 6,
+  "historical_version_discrepancies": [
+    "RC-S34"
+  ],
+  "originals_changed_since_snapshot": [],
+  "errors": [],
+  "limits": [
+    "Structural and provenance validation only.",
+    "No physical work, human core session, lesson behavior evaluation or transfer measurement was performed."
+  ]
+}

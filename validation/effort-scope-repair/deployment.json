@@ -1,0 +1,8 @@
+{
+  "service": "fabsync-v3-3a81d8705803.service",
+  "workspaces_unchanged": {
+    "auto-photo-booth-8": true,
+    "auto-photo-booth-9": true
+  },
+  "http_available": true
+}

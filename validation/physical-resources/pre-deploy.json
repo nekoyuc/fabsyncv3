@@ -1,0 +1,22 @@
+{
+  "at": "2026-11-02T19:16:35.052765+00:00",
+  "projects": {
+    "auto-photo-booth-8": {
+      "state_sha256": "331caa004fa639ae3ba2ab3d34aa16f7701c9a558af8f78f2094ceea51525851",
+      "control": {
+        "last_action": "pause",
+        "at": "2026-11-02T09:07:42.788973+00:00",
+        "paused_at": "2026-11-02T09:09:13.676981+00:00"
+      },
+      "active_jobs": []
+    },
+    "auto-photo-booth-9": {
+      "state_sha256": "12a6b51bf36626255a2340cacdb71b8a12b5b7cee7a6d41d75779887562d41d2",
+      "control": {
+        "last_action": "message",
+        "at": "2026-11-02T18:53:25.569087+00:00"
+      },
+      "active_jobs": []
+    }
+  }
+}

@@ -1,0 +1,899 @@
+{
+  "schema_version": 3,
+  "internal_resources": {
+    "equipment": {
+      "bambu-lab-h2d": {
+        "name": "Bambu Lab H2D",
+        "category": "3d_printer",
+        "quantity_owned": 1,
+        "ownership": "existing",
+        "availability": "available",
+        "summary": "Verified and available for immediate use. Both left and right sides can use 0.4 mm or 0.2 mm nozzles as needed. The build plate is a standard Bambu Lab textured plate.",
+        "configuration_status": "verified",
+        "verified_on": "2026-11-04",
+        "verified_by": "User",
+        "current_configuration": {
+          "nozzle_options_mm": {
+            "left": [
+              0.4,
+              0.2
+            ],
+            "right": [
+              0.4,
+              0.2
+            ]
+          },
+          "build_plate": "Standard Bambu Lab textured plate"
+        },
+        "historical_configuration": {
+          "description": "Earlier project records report one AMS and two installed 0.4 mm nozzles. This is historical context, not a current setup check.",
+          "source": "knowledge/evidence/imports/magsafe-bonsai/91c65fa43fed7e6ed278a35c546fe5e9a9a4e1752f2a41bfe9f0b7cc04961e38/manual-handoff.md"
+        },
+        "stock_tracking": "reusable_equipment_not_consumable",
+        "recorded_on": "2026-11-04",
+        "source": "User verified immediate availability, nozzle options for both sides, and the build plate in this conversation on 2026-11-04."
+      }
+    },
+    "consumables": {
+      "items": {},
+      "reservations": {},
+      "sources": {
+        "3d-printing-filament-stock": {
+          "name": "Current 3D-printing filament stocks",
+          "category": "filament",
+          "type": "google_sheets",
+          "url": "https://docs.google.com/spreadsheets/d/1s7EmFeIrG4RhEwfTvaUKO3fHamVHqsJtrHGz1A4bKyY/edit?gid=995240270#gid=995240270",
+          "canonical": true,
+          "access_mode": "online_reference",
+          "download_policy": "do_not_download",
+          "instructions": "Consult this sheet online for current 3D-printing filament stock. It is the canonical source for this category. Do not download, export, mirror, or cache its rows in local inventory. If the sheet cannot be read, current filament availability is unknown; request verification instead of assuming stock is absent. Local inventory operations do not update this sheet."
+        }
+      }
+    }
+  },
+  "external_resources": {
+    "bay-area-material-sources": {
+      "name": "Wood Sources in Bay Area",
+      "record_type": "supplier_directory",
+      "category": "materials_and_suppliers",
+      "type": "google_docs",
+      "url": "https://docs.google.com/document/d/1hsOSfxT90sfjXJu5oSjE0uCSsCAPnDoZ_J23Y6BnRSM/edit?tab=t.0",
+      "categories": [
+        "Wood and lumber",
+        "Paints",
+        "Reclaimed furniture and wood"
+      ],
+      "instructions": "Consult this list when researching Bay Area wood and lumber suppliers, paints, and reclaimed furniture or wood. Check the named supplier for current offerings, availability and terms when planning a purchase. These are external sourcing options, not owned stock or equipment.",
+      "access_mode": "online_reference",
+      "source_document_modified_at": "2026-08-20T08:46:29.511Z",
+      "reviewed_on": "2026-10-30"
+    },
+    "metric-screws-nuts-washers": {
+      "name": "Metric M2 M3 M4 M5 M6 screws, nuts and washers",
+      "record_type": "component_catalog",
+      "category": "metric_fasteners",
+      "type": "supplier_catalog",
+      "summary": "Useful starting lengths are M2 × 6/8 mm for small covers and boards, M3 × 8/12/16 mm for enclosures, M4 × 8/12/16 mm for brackets, and M5 × 12/16/20 mm for fixtures. Add matching plain hex nuts and flat washers. Booth 9 repeatedly used M3 × 12/16 and M5 × 16.",
+      "url": "https://www.mcmaster.com/products/metric-socket-head-cap-screw-assortments/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Specify thread pitch, head style, grade, finish and length convention. Common coarse pitches are M2 × 0.4, M3 × 0.5, M4 × 0.7, M5 × 0.8 and M6 × 1. Check the drawing for countersunk heads and for partially threaded bolts.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Bolt Depot metric socket screws",
+          "url": "https://boltdepot.com/BrowseList?Category=Socket_screws&Units=Metric"
+        },
+        {
+          "label": "TR Fastenings metric pitch",
+          "url": "https://www.trfastenings.com/knowledge-base/thread-geometries/metric-coarse-standard"
+        }
+      ]
+    },
+    "brass-heat-set-inserts": {
+      "name": "M2 M3 M4 brass heat-set inserts for printed plastic",
+      "record_type": "component_catalog",
+      "category": "metric_fasteners",
+      "type": "supplier_catalog",
+      "summary": "A small selection of brass heat-set inserts, especially M3, is useful for repeatedly opened printed enclosures and covers. Captive hex nuts are another reusable printed-joint option.",
+      "url": "https://www.mcmaster.com/products/heat-inserts/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Keep the insert supplier part and boss/pilot geometry together. Confirm outside diameter, length, plastic wall thickness and fit on a coupon before designing the final enclosure.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "SPIROL insert selection for printed assemblies",
+          "url": "https://www.spirol.com/resources/white-papers/how-to-select-a-threaded-insert-for-your-3d-printed-assembly/"
+        }
+      ]
+    },
+    "pcb-spacers-standoffs": {
+      "name": "M2 M2.5 M3 PCB spacers and standoffs",
+      "record_type": "component_catalog",
+      "category": "metric_fasteners",
+      "type": "supplier_catalog",
+      "summary": "Short nylon spacers and threaded standoffs in several heights work for PCB mounting, insulating supports and enclosure gaps.",
+      "url": "https://www.mcmaster.com/products/standoffs/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Confirm the actual board hole and keep-out diameters, screw length and terminal access. Specify male/female or female/female ends and the material where insulation is needed.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Spacer Express miniature spacers",
+          "url": "https://spacer-express.com/plastic-spacer/223-plain-white-plastic-polyamide-pa6-spacer-1-6x4mm-for-screw-m1-6.html"
+        }
+      ]
+    },
+    "alignment-and-retention": {
+      "name": "Dowel pins, shoulder screws, clevis pins and retaining clips",
+      "record_type": "component_catalog",
+      "category": "metric_fasteners",
+      "type": "supplier_catalog",
+      "summary": "Reusables for pivot joints, removable fixtures and repeatable alignment. Use a diameter and shoulder length that fit the particular stack.",
+      "url": "https://www.wdscomponents.com/en-us/5mm-x-30mm-steel-precision-dowel-pin",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record smooth diameter and length, thread or clip location, fit and withdrawal access. Include the correct retaining hardware in the BOM.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "Boneham metric clevis pin drawing",
+          "url": "https://www.bonehamusa.com/wp-content/uploads/2017/11/Boneham-Metric-Clevis-Pins-P64.pdf"
+        }
+      ]
+    },
+    "608-bearing-and-8mm-shaft-hardware": {
+      "name": "608 bearings, 8 mm shafts, collars and spacers",
+      "record_type": "component_catalog",
+      "category": "small_motion",
+      "type": "supplier_catalog",
+      "summary": "Start with the 608 bearing family, 8 × 22 × 7 mm. The Booth 9 reference uses a smooth Ø8 × 43 mm M4-ended journal, 8 mm collars and Ø8 ID × Ø10 OD spacers in 3 and 7 mm lengths.",
+      "url": "https://www.servocity.com/8mm-id-x-22mm-od-non-flanged-ball-bearing-2-pack/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record bearing seal or shield variant and exact shaft fit. Keep round 8 mm and shaped 8 mm REX shafts distinct. Check that spacers and collars contact the intended race.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "8 mm M4-ended standoff",
+          "url": "https://www.servocity.com/1523-series-stainless-steel-m4-x-0-7mm-standoff-8mm-diameter-43mm-length/"
+        },
+        {
+          "label": "ServoCity metric spacers",
+          "url": "https://www.servocity.com/metric-spacers/"
+        }
+      ]
+    },
+    "extrusion-t-slot-v-slot": {
+      "name": "2020 metric V-slot and 1 inch 10 Series T-slot framing",
+      "record_type": "component_catalog",
+      "category": "structural_framing",
+      "type": "supplier_catalog",
+      "summary": "Useful for adjustable jigs, instrument frames and gantries. Maker Store 20 Series has matching metric hardware. AutomationDirect SureFrame and 80/20 have documented 1 inch series options.",
+      "url": "https://makerstore.cc/product-category/20-series-v-slot/20-series-hardware/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Enter the series, slot geometry, matching T-nut, screw, corner bracket and end cap as a system. Verify inter-brand compatibility at the exact profile and hardware level.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "SureFrame 1010C drawing",
+          "url": "https://cdn.automationdirect.com/static/drawings/1010C.pdf"
+        },
+        {
+          "label": "80/20 1010-S profile",
+          "url": "https://8020.net/1010-s.html"
+        }
+      ]
+    },
+    "gt2-belts-pulleys-idlers": {
+      "name": "2 mm pitch GT2 belts, pulleys and idlers",
+      "record_type": "component_catalog",
+      "category": "small_motion",
+      "type": "supplier_catalog",
+      "summary": "A timing-belt kit is useful for light sliders, feeds and small rotary fixtures. Candidate family is 2 mm pitch and 6 mm wide with matching pulley, shaft bore and idler.",
+      "url": "https://www.servocity.com/2mm-pitch-gt2-hub-mount-timing-belt-pulley-14mm-bore-60-tooth/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Choose tooth profile, belt width and construction, loop length or open-belt clamp, pulley tooth count and bore together. Use the documented working load and bend limits for the application.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "SDP/SI metric belt and pulley catalog",
+          "url": "https://sdp-si.com/D815/D815-Metric-Section2-Belt-and-Chain-Drives.pdf"
+        }
+      ]
+    },
+    "mgn12-guides-and-leadscrews": {
+      "name": "MGN12 rail, linear carriage and lead-screw hardware",
+      "record_type": "component_catalog",
+      "category": "small_motion",
+      "type": "supplier_catalog",
+      "summary": "Useful for constrained small-axis travel. ZYLtech MGN12 is a reference for miniature rail and carriage. MISUMI and igus support precision or polymer-guide alternatives.",
+      "url": "https://www.zyltech.com/zyltech-mgn12-linear-rail-with-type-c-single-or-double-carriage-block/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record carriage type such as MGN12C or MGN12H, rail length and mounting pitch. For a screw-driven axis also record lead, nut, shaft ends, supports and coupling.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "MISUMI configurable mechanics",
+          "url": "https://us.misumi-ec.com/misumi-configurable-solution/"
+        },
+        {
+          "label": "igus drylin guides",
+          "url": "https://www.igus.com/drylin/linear-guide"
+        }
+      ]
+    },
+    "nema17-bipolar-stepper-motor": {
+      "name": "NEMA 17 bipolar stepper motor, 42 mm frame",
+      "record_type": "component_catalog",
+      "category": "small_motion",
+      "type": "supplier_catalog",
+      "summary": "Start with a four-wire, 1.8° motor for positionable fixtures. StepperOnline 17HS15-1504S-X1 is a 1.5 A/phase reference with drawing. Pololu 2267 is a separate 1.7 A/phase option.",
+      "url": "https://omc-stepperonline.com/download/17HS15-1504S-X1.pdf",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "NEMA 17 specifies the frame size. Record phase current, winding, length, shaft diameter and flat, connector pinout and torque at the required speed. Select the motor with a suitably rated driver.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Pololu 2267 motor",
+          "url": "https://www.pololu.com/product/2267"
+        }
+      ]
+    },
+    "stepper-driver-carriers": {
+      "name": "Bipolar stepper drivers A4988 DRV8825 TMC2209 and USB controllers",
+      "record_type": "component_catalog",
+      "category": "small_motion",
+      "type": "supplier_catalog",
+      "summary": "STEP/DIR daughterboards suit dedicated microcontrollers. For USB host control, use a documented controller such as a Pololu Tic. A TMC2209 carrier is a quiet-motion alternative when selected by exact board model.",
+      "url": "https://www.pololu.com/category/120/stepper-motor-drivers",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Check the carrier's continuous phase current and cooling, motor supply range, logic level and board pinout. Use the specific board's current-limit instructions. A chip peak rating is a different specification from a carrier continuous rating.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "DRV8825 carrier",
+          "url": "https://www.pololu.com/product/2133/"
+        },
+        {
+          "label": "Tic guide",
+          "url": "https://www.pololu.com/docs/0j71"
+        },
+        {
+          "label": "TMC2209 IC data",
+          "url": "https://www.analog.com/en/products/TMC2209.html"
+        }
+      ]
+    },
+    "dc-gearmotors-h-bridge": {
+      "name": "Brushed DC gearmotor with encoder and H-bridge",
+      "record_type": "component_catalog",
+      "category": "small_motion",
+      "type": "supplier_catalog",
+      "summary": "Useful for speed-controlled feeds and compact mechanisms. Pololu micro metal gearmotors and TB6612FNG-style drivers are representative families.",
+      "url": "https://www.pololu.com/category/174/6v-high-power-carbon-brush-hpcb-micro-metal-gearmotors",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Match voltage, speed and torque at load. Check stall current against the driver and supply, and record encoder supply, output levels and shaft geometry.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "Pololu TB6612FNG carrier specifications",
+          "url": "https://www.pololu.com/product/713/specs"
+        }
+      ]
+    },
+    "micro-servo-pwm": {
+      "name": "Micro positional servo and PCA9685 PWM board",
+      "record_type": "component_catalog",
+      "category": "small_motion",
+      "type": "supplier_catalog",
+      "summary": "Small 9 g-class positional servos such as SG92R work for light flaps and linkages. PCA9685 is useful for multiple PWM channels.",
+      "url": "https://www.adafruit.com/product/169",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Keep positional and continuous-rotation models distinct. Check torque, angular range, horn spline and actuator supply current under load.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "PCA9685 breakout",
+          "url": "https://www.adafruit.com/product/815"
+        }
+      ]
+    },
+    "home-limit-sense-switch": {
+      "name": "SPDT lever microswitch for home and limit sensing",
+      "record_type": "component_catalog",
+      "category": "controls_and_sensors",
+      "type": "supplier_catalog",
+      "summary": "Roller lever and straight lever switches make simple position indicators for small machines. Pololu 1404 roller lever and 1402 plain lever were Booth 9 candidates.",
+      "url": "https://www.pololu.com/product/1404",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Check the installed switch throw, mounting pitch, actuation repeatability and logic input compatibility. Record an independent mechanical stop where the design requires one.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Pololu 1402",
+          "url": "https://www.pololu.com/product/1402"
+        }
+      ]
+    },
+    "prototype-sensors-and-inputs": {
+      "name": "Distance and force sensors, buttons and rotary encoders",
+      "record_type": "component_catalog",
+      "category": "controls_and_sensors",
+      "type": "supplier_catalog",
+      "summary": "Stock a few momentary buttons for basic UI. Choose modular sensors by application, such as a VL53L1X distance breakout, HX711 plus a load cell, or an encoder knob.",
+      "url": "https://www.sparkfun.com/sparkfun-distance-sensor-breakout-4-meter-vl53l1x-qwiic.html",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record interface, logic level, connector, measurement range and mechanical mounting details. Load cell geometry and rating are selected separately from its amplifier.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "SparkFun HX711",
+          "url": "https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html"
+        },
+        {
+          "label": "Adafruit EC11J encoder",
+          "url": "https://www.adafruit.com/product/5454"
+        }
+      ]
+    },
+    "rp2040-rp2350-esp32-boards": {
+      "name": "RP2040 RP2350 and ESP32 microcontroller development boards",
+      "record_type": "component_catalog",
+      "category": "controls_and_sensors",
+      "type": "supplier_catalog",
+      "summary": "Booth 9 used the Adafruit QT Py RP2040 as a reference. Raspberry Pi Pico 2 is a larger RP2350 option. Seeed XIAO ESP32C3 is useful for Wi-Fi or BLE.",
+      "url": "https://www.adafruit.com/product/4900",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record exact board revision, logic voltage, firmware environment, USB connector, needed IO pins, USB role and wireless requirements.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Raspberry Pi Pico series",
+          "url": "https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html"
+        },
+        {
+          "label": "Seeed XIAO ESP32C3",
+          "url": "https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/"
+        }
+      ]
+    },
+    "i2c-oled-ssd1306-display": {
+      "name": "SSD1306 128 × 64 I2C OLED status screen",
+      "record_type": "component_catalog",
+      "category": "digital_displays",
+      "type": "supplier_catalog",
+      "summary": "A small monochrome OLED is the starter display for status, readings and compact menus. Adafruit 938 is a 1.3 inch example with STEMMA QT.",
+      "url": "https://www.adafruit.com/product/938",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record controller, I2C address, module supply and logic limits, visible window and active area. Check the exact module and firmware library when substituting.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Adafruit OLED drawings and libraries",
+          "url": "https://learn.adafruit.com/monochrome-oled-breakouts/downloads"
+        }
+      ]
+    },
+    "spi-tft-st7789-display": {
+      "name": "ST7789 1.3 inch 240 × 240 SPI color TFT screen",
+      "record_type": "component_catalog",
+      "category": "digital_displays",
+      "type": "supplier_catalog",
+      "summary": "A compact graphic display for charts, icons and menus. Adafruit 4313 is a documented IPS breakout with a mounting drawing.",
+      "url": "https://www.adafruit.com/product/4313",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record SPI pins, display controller, reset, backlight drive, mounting pattern, viewable area and cover clearance. Check firmware memory and refresh requirements.",
+      "stock_priority": "core"
+    },
+    "character-lcd-16x2-display": {
+      "name": "16 × 2 character LCD with serial or I2C backpack",
+      "record_type": "component_catalog",
+      "category": "digital_displays",
+      "type": "supplier_catalog",
+      "summary": "SparkFun Qwiic SerLCD is a documented text-only display for equipment status and messages. A 20 × 4 variant can fit more lines.",
+      "url": "https://www.sparkfun.com/sparkfun-16x2-serlcd-rgb-text-qwiic.html",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record display characters, interface, supply and logic, backlight and bezel. Check the actual I2C backpack or UART voltage before substitution.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "SparkFun SerLCD pinout and dimensional drawings",
+          "url": "https://learn.sparkfun.com/tutorials/avr-based-serial-enabled-lcds-hookup-guide/hardware-overview"
+        }
+      ]
+    },
+    "seven-segment-numeric-display": {
+      "name": "Four-digit 7-segment LED display with I2C backpack",
+      "record_type": "component_catalog",
+      "category": "digital_displays",
+      "type": "supplier_catalog",
+      "summary": "Adafruit 5599 is a compact assembled example for timers, counters, RPM or measured values.",
+      "url": "https://www.adafruit.com/product/5599",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record digit height and color, supply, I2C address and visibility. Use a different display family for text or graphs.",
+      "stock_priority": "core"
+    },
+    "hdmi-usb-touch-display": {
+      "name": "5 inch HDMI display with USB capacitive touch",
+      "record_type": "component_catalog",
+      "category": "digital_displays",
+      "type": "supplier_catalog",
+      "summary": "Waveshare 5inch HDMI LCD (H), SKU 14300, is an 800 × 480 host-display reference for a Pi or a PC. AutomationDirect C-more is an industrial HMI option for PLC-style controls.",
+      "url": "https://www.waveshare.com/5inch-HDMI-LCD-H.htm",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Check host display output, touch support on the target OS, standalone power, cable bend space and mounting/cutout. Verify exact HDMI and touch interface by SKU.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "Waveshare wiki",
+          "url": "https://www.waveshare.com/wiki/5inch_HDMI_LCD_%28H%29"
+        },
+        {
+          "label": "C-more CM5-T4W datasheet",
+          "url": "https://cdn.automationdirect.com/static/specs/cutsheet/CM5-T4W_cutsheet.pdf"
+        }
+      ]
+    },
+    "spi-epaper-display": {
+      "name": "2.13 inch SPI e-paper display",
+      "record_type": "component_catalog",
+      "category": "digital_displays",
+      "type": "supplier_catalog",
+      "summary": "Waveshare 250 × 122 e-paper is useful for signs or labels that change infrequently.",
+      "url": "https://www.waveshare.com/product/displays/e-paper/2.13inch-e-paper-hat.htm",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record panel revision and driver compatibility, full and partial refresh behavior, operating temperature and electronics keep-outs.",
+      "stock_priority": "project_specific"
+    },
+    "prototype-passives-and-breadboards": {
+      "name": "Breadboards, perfboard, headers, resistors and capacitors",
+      "record_type": "component_catalog",
+      "category": "prototype_electronics",
+      "type": "supplier_catalog",
+      "summary": "Useful basics include 2.54 mm headers and jumpers, a solderless breadboard, perfboard, 1 kΩ/4.7 kΩ/10 kΩ resistors, status LEDs, 100 nF bypass capacitors and small electrolytics.",
+      "url": "https://www.jameco.com/c/Passive-Component-Kits.html",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "For repeated BOMs specify tolerance, power, voltage rating, polarity and package. Select the LED series resistor for the actual LED and supply.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Newark passive components",
+          "url": "https://www.newark.com/c/passive-components"
+        }
+      ]
+    },
+    "hookup-wire-heat-shrink-splice": {
+      "name": "22 AWG stranded wire, heat-shrink and WAGO 221 splices",
+      "record_type": "component_catalog",
+      "category": "wiring_and_power",
+      "type": "supplier_catalog",
+      "summary": "Red and black 22 AWG, small heat-shrink and 2/3/5-port lever splices are useful for short stationary low-voltage harnesses and serviceable joins.",
+      "url": "https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-412",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Choose conductor size for the current, length and flex duty. Use the exact terminal's accepted wire class, strip length and compatible strain relief.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Adafruit 22 AWG stranded wire",
+          "url": "https://www.adafruit.com/product/2976"
+        },
+        {
+          "label": "Adafruit heat-shrink assortment",
+          "url": "https://www.adafruit.com/product/344"
+        }
+      ]
+    },
+    "jst-and-usb-cables": {
+      "name": "JST PH, XH and SH harnesses plus USB data leads",
+      "record_type": "component_catalog",
+      "category": "wiring_and_power",
+      "type": "supplier_catalog",
+      "summary": "Keep known data-capable USB-A to USB-C and Micro-B leads. Use premade JST pigtails or correctly matched housings and contacts for short harnesses. STEMMA QT/Qwiic uses four-pin JST SH. STEMMA may use JST PH.",
+      "url": "https://learn.adafruit.com/introducing-adafruit-stemma-qt/what-is-stemma",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Specify the connector series, pitch, positions and exact pinout at both ends. PH, XH and SH share a maker but have different pitches. Cable color is insufficient to identify polarity.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "JST XH datasheet",
+          "url": "https://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
+        }
+      ]
+    },
+    "regulated-dc-adapters-and-bucks": {
+      "name": "Regulated 12 V and 24 V adapters, DC-DC buck and barrel pigtails",
+      "record_type": "component_catalog",
+      "category": "wiring_and_power",
+      "type": "supplier_catalog",
+      "summary": "MEAN WELL GST25A12-P1J and Tensility 10-03609 are the Booth 9 12 V reference family. A 5 V buck is useful for logic rails. Choose a 24 V adapter for a documented motion load.",
+      "url": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST25A12-P1J/7703648",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Match voltage, peak load, polarity, barrel size and protection. 5.5 × 2.1 mm and 5.5 × 2.5 mm are separate connector sizes. Check cord and pigtail ratings and the load's current headroom.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Tensility pigtail",
+          "url": "https://www.digikey.com/en/products/detail/tensility/10-03609/12090912"
+        },
+        {
+          "label": "Pololu 5 V buck",
+          "url": "https://www.pololu.com/product/2858/specs"
+        },
+        {
+          "label": "Mouser MEAN WELL 24 V example",
+          "url": "https://www.mouser.com/en/ProductDetail/MEAN-WELL/GST120A24-P1M"
+        }
+      ]
+    },
+    "dc-fuse-holders-and-switches": {
+      "name": "Inline blade fuse holder, DC fuse and panel switch",
+      "record_type": "component_catalog",
+      "category": "wiring_and_power",
+      "type": "supplier_catalog",
+      "summary": "A protected DC entry is useful for lights and small mechanisms. Littelfuse FHAC0001ZXJA is a documented inline holder example.",
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJA/4556497",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Choose fuse family and rating to suit the wire, load and available fault current. Check the switch's DC rating and the supply's load behavior. Record the holder and installed fuse as separate parts.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Littelfuse FHA/FHAC datasheet",
+          "url": "https://media.digikey.com/pdf/Data%20Sheets/Littelfuse%20PDFs/FHA_FHAC_Series.pdf"
+        }
+      ]
+    },
+    "led-strip-mosfet-output": {
+      "name": "12 V LED strip and logic-controlled MOSFET breakout",
+      "record_type": "component_catalog",
+      "category": "prototype_electronics",
+      "type": "supplier_catalog",
+      "summary": "Useful for simple dimmable task lighting or switched DC loads. Booth 9 recorded Adafruit 5864 LED strip and 5648 MOSFET board.",
+      "url": "https://www.adafruit.com/product/5648",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Check MOSFET board continuous current and logic input, LED current per installed length and the power source. Verify wiring and the terminal with the exact board revision.",
+      "stock_priority": "core",
+      "references": [
+        {
+          "label": "Adafruit 12 V strip",
+          "url": "https://www.adafruit.com/product/5864"
+        }
+      ]
+    },
+    "supplier-mcmaster-carr": {
+      "name": "McMaster-Carr industrial hardware and CAD",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "U.S. catalog for metric and inch fasteners, heat-set inserts, pins, bearings, shafts, raw stock and fixture hardware. Start here for dimensioned parts and CAD.",
+      "url": "https://www.mcmaster.com/cad-models/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "When automated access only shows a shell or fails, retain the catalog link and record exact order data after a human lookup or from a permitted public manufacturer source. Record part number, order unit and drawing revision.",
+      "references": [
+        {
+          "label": "McMaster screws",
+          "url": "https://www.mcmaster.com/products/screws/"
+        },
+        {
+          "label": "McMaster heat inserts",
+          "url": "https://www.mcmaster.com/products/heat-inserts/"
+        }
+      ]
+    },
+    "supplier-industrial-fastener-mro": {
+      "name": "Grainger and Fastenal US industrial supply",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Useful for industrial standard fasteners, hardware, electrical enclosures and maintenance supplies. Indexed catalog pages can provide a lead even when the full browser experience is gated or JavaScript dependent.",
+      "url": "https://www.grainger.com/category/fasteners",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Check the exact SKU, pack quantity, branch pickup, account or shipping terms through supported vendor access. Public category pages establish range only.",
+      "references": [
+        {
+          "label": "Fastenal fastener catalog",
+          "url": "https://www.fastenal.com/product/Fasteners?categoryId=600000"
+        }
+      ]
+    },
+    "supplier-metric-fasteners": {
+      "name": "Bolt Depot, Albany County Fasteners, FMW Fasteners and Accu",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Bracket, frame and enclosure fasteners from broad metric and inch catalogs. Accu provides specialist sizes and dimensional CAD. Check U.S. delivery and pack sizes on exact parts.",
+      "url": "https://boltdepot.com/BrowseList?Category=Socket_screws&Units=Metric",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Source by standard or dimensioned manufacturer part. Verify head and drive, pitch, material, quantity per pack and delivered price.",
+      "references": [
+        {
+          "label": "Albany County Fasteners M6 hex nut",
+          "url": "https://www.albanycountyfasteners.com/metric-finished-hex-nuts-zinc-plated-class-8-steel-m6-x-10-5602-022-032/"
+        },
+        {
+          "label": "FMW Fasteners M6 hex nut",
+          "url": "https://www.fmwfasteners.com/products/m6-1-0-finished-hex-nut-din-934-class-8-plain"
+        },
+        {
+          "label": "Accu M2 socket countersunk screw",
+          "url": "https://accu-components.com/us/countersunk-socket-head-screws/153218-SSK-M2-5-A2-BL"
+        }
+      ]
+    },
+    "supplier-configurable-mechanics": {
+      "name": "MISUMI USA, igus and SDP/SI precision mechanics",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "MISUMI is useful for configurable shafts, guides, brackets, couplings and extrusion. igus covers polymer guides and cable carriers. SDP/SI covers timing transmissions.",
+      "url": "https://us.misumi-ec.com/misumi-configurable-solution/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Save the configured order code, drawing, CAD and any fit-critical dimensions. Validate lead time for the selected configuration.",
+      "references": [
+        {
+          "label": "igus drylin",
+          "url": "https://www.igus.com/drylin/linear-guide"
+        },
+        {
+          "label": "SDP/SI timing drives",
+          "url": "https://sdp-si.com/D815/D815-Metric-Section2-Belt-and-Chain-Drives.pdf"
+        }
+      ]
+    },
+    "supplier-modular-framing": {
+      "name": "Maker Store USA, 80/20 and AutomationDirect framing",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "U.S. sourcing lanes for extrusion, gussets and matching T-slot fasteners. AutomationDirect also supplies industrial motion, control panels and HMIs.",
+      "url": "https://makerstore.cc/product-category/20-series-v-slot/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Check rail series, hardware compatibility, cut length tolerance and delivered freight on the proposed basket.",
+      "references": [
+        {
+          "label": "80/20 1010-S",
+          "url": "https://8020.net/1010-s.html"
+        },
+        {
+          "label": "AutomationDirect SureFrame family",
+          "url": "https://cdn.automationdirect.com/static/specs/sureframe10series.pdf"
+        },
+        {
+          "label": "AutomationDirect HMI example",
+          "url": "https://cdn.automationdirect.com/static/specs/cutsheet/CM5-T4W_cutsheet.pdf"
+        }
+      ]
+    },
+    "supplier-modular-robotics": {
+      "name": "ServoCity, goBILDA and RobotShop robotics hardware",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Useful for motor brackets, bearings, spacers, collars, shafts, couplings, wheels and small actuators. ServoCity and goBILDA offer parts built around the same documented grid system.",
+      "url": "https://www.servocity.com/gobilda",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Mounting patterns and bores vary by series. Check exact shaft geometry, fastener thread and pack quantity.",
+      "references": [
+        {
+          "label": "RobotShop stepper catalog",
+          "url": "https://www.robotshop.com/collections/stepper-motors"
+        }
+      ]
+    },
+    "supplier-small-motors": {
+      "name": "Pololu and StepperOnline motor suppliers",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Pololu documents small motors, drivers and switch boards. StepperOnline offers motor, gearbox and drive families with dimensional drawings and U.S. warehouse options for some orders.",
+      "url": "https://www.pololu.com/category/87/stepper-motors",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Verify warehouse, pack and lead time for the exact SKU. Use the matching torque curves, carrier ratings and dimensions in the design.",
+      "references": [
+        {
+          "label": "StepperOnline motor catalog",
+          "url": "https://www.omc-stepperonline.com/"
+        },
+        {
+          "label": "StepperOnline shipping policy",
+          "url": "https://www.omc-stepperonline.com/shipping-policy"
+        }
+      ]
+    },
+    "supplier-distributors-electronics": {
+      "name": "DigiKey, Mouser, Newark and Arrow electronics distributors",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Use for exact manufacturer part numbers, datasheets, component lifecycle, connectors, fuses, passives and production sourcing. DigiKey's Newhaven catalog is useful for panel-level display choices.",
+      "url": "https://www.digikey.com/",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Record who sells the item, order unit, location and mounting/interface details. Check live price, stock and minimum quantity at purchase time.",
+      "references": [
+        {
+          "label": "DigiKey Newhaven display catalog",
+          "url": "https://www.digikey.com/en/supplier-centers/newhaven-display"
+        },
+        {
+          "label": "Mouser power supply example",
+          "url": "https://www.mouser.com/en/ProductDetail/MEAN-WELL/GST120A24-P1M"
+        },
+        {
+          "label": "Newark passives",
+          "url": "https://www.newark.com/c/passive-components"
+        },
+        {
+          "label": "Arrow manufacturers",
+          "url": "https://www.arrow.com/en/manufacturers.html"
+        }
+      ]
+    },
+    "supplier-maker-electronics": {
+      "name": "Adafruit, SparkFun, Jameco and Micro Center prototyping electronics",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Adafruit and SparkFun are strong for documented modules and breakout boards. Jameco is useful for small bench assortments. Micro Center is a U.S. retail option for maker electronics and local pickup checks.",
+      "url": "https://www.adafruit.com/category/1018",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Select the exact breakout revision, connector and cable. Check the pickup store and SKU before relying on immediate availability.",
+      "references": [
+        {
+          "label": "SparkFun hardware and links",
+          "url": "https://learn.sparkfun.com/tutorials/avr-based-serial-enabled-lcds-hookup-guide/hardware-overview"
+        },
+        {
+          "label": "Jameco passive kits",
+          "url": "https://www.jameco.com/c/Passive-Component-Kits.html"
+        },
+        {
+          "label": "Micro Center maker electronics",
+          "url": "https://www.microcenter.com/site/brands/maker-electronics.aspx"
+        }
+      ]
+    },
+    "supplier-display-makers": {
+      "name": "Newhaven Display and Waveshare digital screens",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Newhaven Display supplies character, graphic and touch display families, including through DigiKey. Waveshare covers host-connected HDMI displays, e-paper and small display modules.",
+      "url": "https://www.digikey.com/en/supplier-centers/newhaven-display",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Classify display interface, touch interface and controller independently. Check enclosure, logic and host requirements before selecting a SKU.",
+      "references": [
+        {
+          "label": "Waveshare 5 inch HDMI touch example",
+          "url": "https://www.waveshare.com/5inch-HDMI-LCD-H.htm"
+        },
+        {
+          "label": "Waveshare e-paper",
+          "url": "https://www.waveshare.com/product/displays/e-paper/2.13inch-e-paper-hat.htm"
+        }
+      ]
+    },
+    "inch-machine-and-wood-screws": {
+      "name": "Inch #4-40 #6-32 #8-32 1/4-20 hardware and wood screws",
+      "record_type": "component_catalog",
+      "category": "inch_and_wood_fasteners",
+      "type": "supplier_catalog",
+      "summary": "Small U.S. machine screws are useful for legacy panels and electronics. 1/4-20 studs, screws and nuts cover common fixture or camera interfaces. Wood and cabinet screws cover plywood and lumber prototypes.",
+      "url": "https://www.homedepot.com/b/Hardware-Fasteners/N-5yc1vZc255",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Separate metric and inch bins. Record the exact thread on a purchased mount. Choose wood screw gauge, length, head and drive for the joint, along with the manufacturer's pilot and edge-distance guidance.",
+      "stock_priority": "project_specific",
+      "references": [
+        {
+          "label": "Bolt Depot US screw dimensions",
+          "url": "https://boltdepot.com/fastener-information/Printable-Tools/Printable-Fastener-Tools.pdf"
+        },
+        {
+          "label": "Lowe's wood screws",
+          "url": "https://www.lowes.com/pl/fasteners/screws/wood-screws/4294710838"
+        }
+      ]
+    },
+    "supplier-local-us-hardware": {
+      "name": "Home Depot, Lowe's and Ace Hardware US retail sources",
+      "record_type": "supplier_directory",
+      "category": "supplier_directory",
+      "type": "supplier_catalog",
+      "summary": "Useful for local pickup checks on ordinary fasteners, wood screws, sheet goods, flat stock and workshop consumables.",
+      "url": "https://www.homedepot.com/b/Hardware-Fasteners/N-5yc1vZc255",
+      "evidence_status": "External sourcing reference",
+      "access_mode": "online_reference",
+      "reviewed_on": "2026-11-28",
+      "instructions": "Check the exact grade, actual dimensions, pack and store availability. Use specialty suppliers when the build calls for a dimensioned miniature part or documented fit.",
+      "references": [
+        {
+          "label": "Lowe's fasteners",
+          "url": "https://www.lowes.com/c/Fasteners-Hardware"
+        },
+        {
+          "label": "Ace wood screws",
+          "url": "https://www.acehardware.com/departments/hardware/screws-and-anchors/wood-screws-near-me"
+        }
+      ]
+    }
+  },
+  "updated_at": "2026-11-29T06:16:51.901386+00:00",
+  "restored_from": {
+    "source": "FabSync v2 shared resource register",
+    "source_sha256": "727b913009bb6d7cb97016e7128d3f4d719fa1f75b909045165e84b3263ad480",
+    "restored_at": "2026-11-02T19:09:45.670906+00:00",
+    "meaning": "Retained resource facts and canonical source links only; current stock, configuration and availability were not reverified."
+  }
+}

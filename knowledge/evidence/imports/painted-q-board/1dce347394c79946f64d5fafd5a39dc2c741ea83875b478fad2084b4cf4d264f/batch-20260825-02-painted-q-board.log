@@ -1,0 +1,174 @@
+FabSync execution
+Request: Paint a large capital Q on a 12-inch section of two-by-four and ship it to Resident, 202 Fabrication Lane, Demo City, NY 00000 (fictional shipping address).
+
+Log file: /Users/racarr/src/fab_sync/logs/batch-20260825-02-painted-q-board.log
+
+[1] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com 2 in. x 4 in. x 8 ft. stud price",
+    "site:homedepot.com black acrylic craft paint 2 oz price"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[2] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com/p \"Apple Barrel\" \"Black\" \"2 oz\" paint",
+    "site:walmart.com Apple Barrel Acrylic Paint Black 2 oz price",
+    "site:michaels.com black acrylic paint 2 oz price"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[3] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "Home Depot 058449 2 in x 4 in x 96 product page",
+    "site:homedepot.com/p/058449"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[4] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "2 in. x 4 in. x 96 in. #2 Premium Grade KD-HT Stud",
+  "product_url": "https://www.homedepot.com/p/312528776",
+  "quantity": 1,
+  "specification": "Untreated, paintable wood; nominal 2x4, actual 1.5 x 3.5 in.; shopkeeper will cut one clean 12-inch section.",
+  "unit_price": 4.25
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:21:35.463553+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-FF18F1BAAA1E",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-FF18F1BAAA1E.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-FF18F1BAAA1E.json",
+  "line_total": 4.25,
+  "order_id": "PURCHASE-9878F216D21D",
+  "product": "2 in. x 4 in. x 96 in. #2 Premium Grade KD-HT Stud",
+  "product_url": "https://www.homedepot.com/p/312528776",
+  "quantity": 1,
+  "specification": "Untreated, paintable wood; nominal 2x4, actual 1.5 x 3.5 in.; shopkeeper will cut one clean 12-inch section.",
+  "status": "completed",
+  "unit_price": 4.25
+}
+
+[5] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": null,
+  "query": "site:walmart.com/ip/130962968 Apple Barrel Multi-Surface Acrylic Craft Paint Satin Finish Black 2 fl oz current price",
+  "type": "search"
+}
+
+[6] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "type": "openPage",
+  "url": "https://www.walmart.com/ip/130962968"
+}
+
+[7] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "Apple Barrel Multi-Surface Acrylic Craft Paint, Satin Finish, Black, 2 fl oz",
+  "product_url": "https://www.walmart.com/ip/130962968",
+  "quantity": 1,
+  "specification": "Black, 2 fl oz, satin finish, multi-surface acrylic suitable for wood.",
+  "unit_price": 1.07
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:21:45.794146+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-BC51F916D14C",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-BC51F916D14C.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-BC51F916D14C.json",
+  "line_total": 1.07,
+  "order_id": "PURCHASE-960D51A7E3B8",
+  "product": "Apple Barrel Multi-Surface Acrylic Craft Paint, Satin Finish, Black, 2 fl oz",
+  "product_url": "https://www.walmart.com/ip/130962968",
+  "quantity": 1,
+  "specification": "Black, 2 fl oz, satin finish, multi-surface acrylic suitable for wood.",
+  "status": "completed",
+  "unit_price": 1.07
+}
+
+[8] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "One 12-inch section of untreated nominal 2x4 (actual about 1.5 x 3.5 in.) with a large black capital Q painted on the broad face.",
+  "task": "From the purchased 96-inch 2x4, select a clean, straight, stamp-free area and crosscut one section to exactly 12.0 inches. Sand the cut ends and all edges smooth, remove splinters and dust, and leave the wood natural/unpainted except for the letter. On the best broad 12 x 3.5 inch face, paint one bold, clearly legible uppercase Q in the purchased black satin acrylic, centered and oriented so it reads upright when the 12-inch piece is vertical. Make the Q as large as the face permits (approximately 3 inches wide and 8–9 inches tall), with an obvious diagonal tail, clean edges, and uniform opaque coverage; apply additional coats if needed. Allow the paint to cure fully, inspect for clean finish and exact size, then protect the painted face and pack the finished wood securely in a rigid shipping box with adequate padding. Mark it ready to ship."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:21:55.962191+00:00",
+  "item_description": "One 12-inch section of untreated nominal 2x4 (actual about 1.5 x 3.5 in.) with a large black capital Q painted on the broad face.",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "From the purchased 96-inch 2x4, select a clean, straight, stamp-free area and crosscut one section to exactly 12.0 inches. Sand the cut ends and all edges smooth, remove splinters and dust, and leave the wood natural/unpainted except for the letter. On the best broad 12 x 3.5 inch face, paint one bold, clearly legible uppercase Q in the purchased black satin acrylic, centered and oriented so it reads upright when the 12-inch piece is vertical. Make the Q as large as the face permits (approximately 3 inches wide and 8–9 inches tall), with an obvious diagonal tail, clean edges, and uniform opaque coverage; apply additional coats if needed. Allow the paint to cure fully, inspect for clean finish and exact size, then protect the painted face and pack the finished wood securely in a rigid shipping box with adequate padding. Mark it ready to ship.",
+  "work_order_id": "HUMAN-10E6A8DEA070"
+}
+
+[9] CALL fabsync.order_shipping_label
+    arguments: {
+  "address": "202 Fabrication Lane, Demo City, NY 00000",
+  "carrier": "USPS",
+  "package_description": "Rigid box containing one finished 12-inch section of 2x4 with a large black capital Q painted on the broad face.",
+  "recipient_name": "Resident"
+}
+    COMPLETED: {
+  "address": "202 Fabrication Lane, Demo City, NY 00000",
+  "carrier": "USPS",
+  "completed_at": "2026-08-26T04:21:59.461315+00:00",
+  "label_id": "LABEL-09E25139BDFA",
+  "label_uri": "fabsync://shipping-labels/LABEL-09E25139BDFA.pdf",
+  "package_description": "Rigid box containing one finished 12-inch section of 2x4 with a large black capital Q painted on the broad face.",
+  "recipient_name": "Resident",
+  "status": "completed",
+  "tracking_number": "TRACK5205AEBE9C0C"
+}
+
+[10] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "Packed 12-inch painted-Q 2x4 shipment with USPS label LABEL-09E25139BDFA.",
+  "task": "Print and securely affix shipping label LABEL-09E25139BDFA to the packed rigid box without covering seams. Verify the recipient is Resident at 202 Fabrication Lane, Demo City, NY 00000 and that tracking number TRACK5205AEBE9C0C is readable. Seal the package completely and hand it off to USPS for shipment."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:07.620899+00:00",
+  "item_description": "Packed 12-inch painted-Q 2x4 shipment with USPS label LABEL-09E25139BDFA.",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "Print and securely affix shipping label LABEL-09E25139BDFA to the packed rigid box without covering seams. Verify the recipient is Resident at 202 Fabrication Lane, Demo City, NY 00000 and that tracking number TRACK5205AEBE9C0C is readable. Seal the package completely and hand it off to USPS for shipment.",
+  "work_order_id": "HUMAN-4FBD3806318C"
+}
+
+FabSync result
+Completed and shipped to **Resident, 202 Fabrication Lane, Demo City, NY 00000**.
+
+- [2×4×96-in. stud](https://www.homedepot.com/p/312528776): **$4.25 USD** — Invoice `INVOICE-FF18F1BAAA1E`
+- [Black satin acrylic paint](https://www.walmart.com/ip/130962968): **$1.07 USD** — Invoice `INVOICE-BC51F916D14C`
+- **Total recorded product spend: $5.32 USD**
+- Fabrication/packing job: `HUMAN-10E6A8DEA070`
+- Label attachment and USPS handoff: `HUMAN-4FBD3806318C`
+- Shipping label: `LABEL-09E25139BDFA`
+- USPS tracking: `TRACK5205AEBE9C0C`
+Turn status: completed

@@ -1,0 +1,10 @@
+test_auto_render_detects_the_script_shell_and_guide_writes_no_files (test_capability_workers.CapabilityWorkerTests.test_auto_render_detects_the_script_shell_and_guide_writes_no_files) ... ok
+test_blender_checks_boundaries_and_exports_a_real_model (test_capability_workers.CapabilityWorkerTests.test_blender_checks_boundaries_and_exports_a_real_model) ... ok
+test_files_environment_and_host_loopback_are_not_visible (test_capability_workers.CapabilityWorkerTests.test_files_environment_and_host_loopback_are_not_visible) ... ok
+test_javascript_rendering_screenshot_and_read_only_network_policy (test_capability_workers.CapabilityWorkerTests.test_javascript_rendering_screenshot_and_read_only_network_policy) ... ok
+test_editable_scene_revision_png_animation_and_actual_mp4 (test_blender_scene_worker.BlenderSceneWorkerTests.test_editable_scene_revision_png_animation_and_actual_mp4) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 8.813s
+
+OK

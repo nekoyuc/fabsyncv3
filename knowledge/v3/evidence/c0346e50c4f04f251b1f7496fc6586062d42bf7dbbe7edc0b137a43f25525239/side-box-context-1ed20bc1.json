@@ -1,0 +1,38 @@
+{
+  "request_id": "2c2b01ab968e4b89",
+  "origin": {
+    "project_slug": "auto-photo-booth-9",
+    "task_id": "01e424de6adb4383"
+  },
+  "workshop_reply": {
+    "actor": "workshop",
+    "at": "2026-12-05T05:30:30.005743+00:00",
+    "files": [],
+    "text": "what do you need the shell for? can you send some context?"
+  },
+  "context_follow_up": {
+    "s": {
+      "request_id": "2c2b01ab968e4b89",
+      "submission_id": "booth9-side-shell-purpose-1ed20bc1",
+      "message": "It’s for a tabletop photo setup. The print sits on the box’s flat floor, and the sides and back hold up a black cloth to block room light. The camera and lamp stay on their own supports. The sketch shows the layout. We’re only checking whether one of the boxes could work, so please leave it uncut.",
+      "attachment_paths": [
+        "artifacts/outcomes/physical-booth/side-backdrop-independent-190cd4cb/Stage-shell.pdf"
+      ]
+    },
+    "q": {
+      "attachments": [
+        {
+          "filename": "Stage-shell.pdf",
+          "id": "a68b1518508c2bbd2edaf26c66267257",
+          "sha256": "8d02eaf285dbd8e5b40186b099669f1a8bd1b6a0c9f5267bbaedf015e38950c9",
+          "size": 40990
+        }
+      ],
+      "event_id": 835,
+      "request_id": "2c2b01ab968e4b89",
+      "status": "needs_information"
+    }
+  },
+  "assessment": "The Workshop asked what the shell is for; no stock dimensions or condition were reported. Sent the existing sketch and a short explanation on the same stock thread, not an assembly release.",
+  "next": "Coordination compares the largest box's inside dimensions and condition with the existing stock screen when the Workshop replies; revisit December 7 if silent. Keep hardware receiving independent."
+}

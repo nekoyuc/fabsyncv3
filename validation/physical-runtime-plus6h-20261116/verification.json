@@ -1,0 +1,36 @@
+{
+  "verified_at": "2026-11-17T06:23:02.144595+00:00",
+  "account_id": "b40dd683929045b8",
+  "authorized_total_seconds": 237600,
+  "additional_seconds": 21600,
+  "account_revision": 54,
+  "preserved_consumption_seconds": 215999.57811899995,
+  "remaining_at_resumption_seconds": 21600.421881000046,
+  "active_owner": {
+    "id": "a4cb5be12189463c",
+    "outcome_key": "physical-booth",
+    "status": "running",
+    "session_id": "01a19d8d-0307-7952-a78c-a1e3e1358bae",
+    "effort_account_id": "b40dd683929045b8",
+    "task_time_limit": 10800,
+    "budget_used": 215999.57811899995
+  },
+  "open_alerts": [],
+  "project_status": {
+    "state": "running",
+    "label": "Project running",
+    "detail": "1 running \u00b7 0 queued",
+    "running": 1,
+    "queued": 0,
+    "stopping": 0,
+    "held": 0,
+    "is_running": true,
+    "can_start": false,
+    "can_resume": false,
+    "can_pause": true,
+    "can_stop": true,
+    "pending_decisions": 1,
+    "runtime_waiting": 0
+  },
+  "workshop_http_status": 200
+}

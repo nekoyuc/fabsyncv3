@@ -1,0 +1,528 @@
+{
+  "outcomes": {
+    "native-output": {
+      "key": "native-output",
+      "title": "Save the exact native test output",
+      "purpose": "Deliver the accepted framework goal and requirement.",
+      "success_criteria": "artifacts/outcomes/native-output/native.txt contains exactly b'STAGE1_NATIVE_OK\\n', with saved readback evidence.",
+      "owner": "Native output owner",
+      "tags": [
+        "digital-output"
+      ],
+      "goal_ids": [
+        "native-output"
+      ],
+      "requirement_ids": [
+        "e6ce05077e655a14"
+      ],
+      "work_kind": "delivery",
+      "constraints": "UTF-8, no BOM or extra content. Digital-only work; provisional evidence assessment.",
+      "interfaces": "Return the exact file path and readback evidence for final publication alongside artifacts/client-image.png.",
+      "scope_revision": 1,
+      "created_at": "2026-11-02T09:36:02.505352+00:00",
+      "updated_at": "2026-11-02T09:36:18.457436+00:00",
+      "status": "complete",
+      "exists": "Saved artifacts/outcomes/native-output/native.txt with exact bytes b'STAGE1_NATIVE_OK\\n'. Readback evidence is saved at artifacts/outcomes/native-output/readback-evidence.txt; the complete-byte comparison returned True.",
+      "changed": "Created the requested native text output and concise readback evidence.",
+      "uncertainties": [],
+      "next_step": "No further owner work; ready for the named handoff review and publication.",
+      "references": [
+        {
+          "kind": "requirement",
+          "target": "e6ce05077e655a14",
+          "label": "Accepted exact-content and readback requirement"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/native-output/native.txt",
+          "label": "Verified native output",
+          "file_key": "DOC-001",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Native"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/native-output/readback-evidence.txt",
+          "label": "Byte-comparison readback evidence",
+          "file_key": "DOC-002",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Readback evidence"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/client-image.png",
+          "label": "Client-supplied visual test input for final publication",
+          "file_key": "IMG-001",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Client image"
+        }
+      ],
+      "history": [],
+      "assessments": [
+        {
+          "at": "2026-11-02T09:36:18.457413+00:00",
+          "job_id": "25a2d14513f5428f",
+          "summary": "Saved the required UTF-8 file and read it back. Complete-byte comparison matched b'STAGE1_NATIVE_OK\\n'. Evidence assessment is provisional.",
+          "detail": "",
+          "exists": "Saved artifacts/outcomes/native-output/native.txt with exact bytes b'STAGE1_NATIVE_OK\\n'. Readback evidence is saved at artifacts/outcomes/native-output/readback-evidence.txt; the complete-byte comparison returned True.",
+          "changed": "Created the requested native text output and concise readback evidence.",
+          "next_step": "No further owner work; ready for the named handoff review and publication.",
+          "uncertainties": [],
+          "goal_attainment": "achieved",
+          "references": [
+            {
+              "kind": "requirement",
+              "target": "e6ce05077e655a14",
+              "label": "Accepted exact-content and readback requirement"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/native-output/native.txt",
+              "label": "Verified native output",
+              "file_key": "DOC-001",
+              "document_id": null,
+              "document_version": null,
+              "canonical_title": "Native"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/native-output/readback-evidence.txt",
+              "label": "Byte-comparison readback evidence",
+              "file_key": "DOC-002",
+              "document_id": null,
+              "document_version": null,
+              "canonical_title": "Readback evidence"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/client-image.png",
+              "label": "Client-supplied visual test input for final publication",
+              "file_key": "IMG-001",
+              "document_id": null,
+              "document_version": null,
+              "canonical_title": "Client image"
+            }
+          ]
+        }
+      ],
+      "session_id": "01a19b9d-a869-79f2-a993-c23cd6701a72",
+      "assigner": "orchestrator",
+      "prerequisite_keys": [],
+      "goal_attainment": "achieved"
+    }
+  },
+  "disposition": {
+    "state": "complete",
+    "reason": "The single accepted output is saved, its handoff reviewed, and the provisional result published. No authorized work remains.",
+    "wake_on": "New client feedback or an explicit requested change.",
+    "wait_for": [],
+    "references": [
+      {
+        "kind": "artifact",
+        "target": "artifacts/outcomes/native-output/native.txt",
+        "label": "Completed output",
+        "file_key": "DOC-001",
+        "document_id": null,
+        "document_version": null,
+        "canonical_title": "Native"
+      }
+    ],
+    "goal_ids": [
+      "native-output"
+    ],
+    "job_id": "df9b04319ab24d5a",
+    "at": "2026-11-02T09:36:46.122444+00:00",
+    "framework_revision": 1,
+    "requirement_tokens": {
+      "e6ce05077e655a14": "392ff98547c324635921d253902d083b70de4afe2937eccc5865482b71136a58"
+    }
+  },
+  "reports": {
+    "25a2d14513f5428f.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [],
+      "outcome_update": {
+        "exists": "Saved artifacts/outcomes/native-output/native.txt with exact bytes b'STAGE1_NATIVE_OK\\n'. Readback evidence is saved at artifacts/outcomes/native-output/readback-evidence.txt; the complete-byte comparison returned True.",
+        "changed": "Created the requested native text output and concise readback evidence.",
+        "next_step": "No further owner work; ready for the named handoff review and publication.",
+        "uncertainties": [],
+        "references": [
+          {
+            "kind": "requirement",
+            "target": "e6ce05077e655a14",
+            "label": "Accepted exact-content and readback requirement"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/native-output/native.txt",
+            "label": "Verified native output"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/native-output/readback-evidence.txt",
+            "label": "Byte-comparison readback evidence"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/client-image.png",
+            "label": "Client-supplied visual test input for final publication"
+          }
+        ],
+        "goal_attainment": "achieved"
+      },
+      "coordination_issue": null,
+      "coordination_disposition": null,
+      "effort_request": null,
+      "workflow_update": null,
+      "status": "complete",
+      "headline": "Native output saved and byte-verified",
+      "summary": "Saved the required UTF-8 file and read it back. Complete-byte comparison matched b'STAGE1_NATIVE_OK\\n'. Evidence assessment is provisional.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    },
+    "b72fe782301a43d4.json": {
+      "decisions": [
+        {
+          "headline": "Accept the exact native-output outcome",
+          "summary": "Do you accept this framework and proposed requirement to save artifacts/outcomes/native-output/native.txt as exactly STAGE1_NATIVE_OK followed by one newline, with provisional final evidence citing the text and artifacts/client-image.png?",
+          "detail": "The client owns acceptance of the initial desired outcome and proposed requirement.",
+          "options": [
+            "Accept the framework and proposed requirement",
+            "Request changes"
+          ],
+          "references": [],
+          "authority_area": "desired_outcome",
+          "request_kind": "decision",
+          "action_type": "input",
+          "review_target": {
+            "kind": "framework_proposal",
+            "token": "submitted"
+          }
+        }
+      ],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [
+        {
+          "expected_revision": 0,
+          "expected_proposal": "",
+          "reason": "Establish the single requested digital smoke-test outcome for client acceptance.",
+          "content": {
+            "purpose": "Demonstrate the native v3 action path with a tiny inspectable text output.",
+            "scope": "Deliver artifacts/outcomes/native-output/native.txt containing exactly STAGE1_NATIVE_OK followed by a newline. Cite the saved text and client-supplied artifacts/client-image.png in the final result. No physical work or external commitments.",
+            "priorities": "Exact content and path; minimal execution.",
+            "resources": "One native-output owner after acceptance.",
+            "checkpoint": "After the owner saves and reads back the file, publish provisional evidence and dispose the project complete.",
+            "source_note": "Fresh client brief; the supplied image is a visual test input, not physical verification.",
+            "goals": [
+              {
+                "id": "native-output",
+                "title": "Save the exact native test output",
+                "outcome": "The requested text file is saved and read back with exactly STAGE1_NATIVE_OK followed by one newline.",
+                "validation": "Compare complete saved bytes with b'STAGE1_NATIVE_OK\\n'; publish provisional evidence citing the text and supplied image. No independent physical/design check.",
+                "requirement_ids": []
+              }
+            ],
+            "sources": [
+              {
+                "kind": "artifact",
+                "target": "artifacts/client-image.png",
+                "label": "Client-supplied visual test input"
+              }
+            ]
+          }
+        }
+      ],
+      "framework_reviews": [],
+      "coordination_plans": [],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [],
+      "outcome_update": null,
+      "coordination_issue": null,
+      "coordination_disposition": null,
+      "effort_request": null,
+      "workflow_update": null,
+      "status": "needs_input",
+      "headline": "Native output goal ready for agreement",
+      "summary": "Proposed one exact text-output requirement and one framework goal. Execution will begin after client acceptance.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    },
+    "38c0e355b4264c51.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [
+        {
+          "expected_revision": 0,
+          "summary": "Deliver the single accepted text output with one owner and no dependencies.",
+          "prerequisites": [],
+          "workstreams": [
+            {
+              "key": "native-output",
+              "title": "Save the exact native test output",
+              "reason": "Deliver the accepted framework goal and requirement.",
+              "next_step": "Save native.txt and compare its complete bytes with the required content.",
+              "status": "ready",
+              "prerequisite_keys": [],
+              "owner": "Native output owner",
+              "success_criteria": "artifacts/outcomes/native-output/native.txt contains exactly b'STAGE1_NATIVE_OK\\n', with saved readback evidence.",
+              "constraints": "UTF-8, no BOM or extra content. Digital-only work; provisional evidence assessment.",
+              "interfaces": "Return the exact file path and readback evidence for final publication alongside artifacts/client-image.png.",
+              "goal_ids": [
+                "native-output"
+              ],
+              "requirement_ids": [
+                "e6ce05077e655a14"
+              ],
+              "tags": [
+                "digital-output"
+              ],
+              "expected_scope_revision": 1,
+              "work_kind": "delivery"
+            }
+          ]
+        }
+      ],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [
+        {
+          "task": "Deliver the single native-output outcome under accepted framework revision 1 and requirement e6ce05077e655a14. Save artifacts/outcomes/native-output/native.txt as exactly the UTF-8 bytes b'STAGE1_NATIVE_OK\\n', without BOM or extra content. Read the saved file and compare its complete bytes with that literal. Save concise readback evidence in your writable outcome directory and return exact artifact paths and the comparison result through update_outcome. Use provisional evidence assessment. Do not modify artifacts/client-image.png; it will be cited with the text in final publication. No research, physical/design checks, or client questions are needed.",
+          "model": "gpt-6-luna",
+          "model_reason": "A simple exact-byte file save and readback needs only a fast model.",
+          "workstream_keys": [
+            "native-output"
+          ],
+          "continues_task_id": "",
+          "effort_limit_seconds": 60,
+          "expected_scope_revision": 1,
+          "on_completion": {
+            "action": "orchestrator_review",
+            "reason": "Named save/readback checkpoint: accept the saved handoff, publish provisional evidence, and complete the project.",
+            "boundary": "outcome_acceptance"
+          },
+          "turn_limit_seconds": null
+        }
+      ],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [],
+      "outcome_update": null,
+      "coordination_issue": null,
+      "coordination_disposition": null,
+      "effort_request": null,
+      "workflow_update": null,
+      "status": "active",
+      "headline": "Assigning the accepted native output",
+      "summary": "The accepted framework and requirement are unchanged. One owner will save and read back the exact file.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    },
+    "df9b04319ab24d5a.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [
+        {
+          "task_id": "25a2d14513f5428f",
+          "expected_framework_revision": 1,
+          "expected_scope_revision": 1,
+          "reason": "Reviewed the saved output, readback evidence, and completed task report. The exact bytes match the accepted requirement; no owner work remains.",
+          "references": [
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/native-output/native.txt",
+              "label": "Exact saved output"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/native-output/readback-evidence.txt",
+              "label": "Successful complete-byte comparison"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/webui/reports/25a2d14513f5428f.json",
+              "label": "Completed owner report"
+            }
+          ],
+          "disposition": "accept_result"
+        }
+      ],
+      "outcome_update": null,
+      "coordination_issue": null,
+      "coordination_disposition": {
+        "state": "complete",
+        "reason": "The single accepted output is saved, its handoff reviewed, and the provisional result published. No authorized work remains.",
+        "wake_on": "New client feedback or an explicit requested change.",
+        "wait_for": [],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/native-output/native.txt",
+            "label": "Completed output"
+          }
+        ],
+        "goal_ids": [
+          "native-output"
+        ]
+      },
+      "effort_request": null,
+      "workflow_update": null,
+      "status": "complete",
+      "headline": "Native output saved and reviewed",
+      "summary": "The saved file contains exactly STAGE1_NATIVE_OK followed by one newline. Readback evidence was reviewed; assessment remains provisional.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [
+        {
+          "title": "Native Probe output",
+          "summary": "Saved native.txt with exactly b'STAGE1_NATIVE_OK\\n'. The owner’s saved readback comparison passed, and the orchestrator reviewed the saved evidence.",
+          "outcome_keys": [
+            "native-output"
+          ],
+          "references": [
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/native-output/native.txt",
+              "label": "Native text output"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/native-output/readback-evidence.txt",
+              "label": "Readback evidence"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/client-image.png",
+              "label": "Client-supplied visual test input"
+            }
+          ],
+          "criteria": [
+            {
+              "criterion": "Required path contains exactly STAGE1_NATIVE_OK followed by one newline, UTF-8 without BOM or additional content.",
+              "assessment": "provisional",
+              "finding": "Saved bytes are b'STAGE1_NATIVE_OK\\n'; the saved complete-byte comparison reports True.",
+              "references": [
+                {
+                  "kind": "requirement",
+                  "target": "e6ce05077e655a14",
+                  "label": "Accepted exact-content requirement"
+                },
+                {
+                  "kind": "artifact",
+                  "target": "artifacts/outcomes/native-output/native.txt",
+                  "label": "Saved output"
+                },
+                {
+                  "kind": "artifact",
+                  "target": "artifacts/outcomes/native-output/readback-evidence.txt",
+                  "label": "Comparison evidence"
+                }
+              ]
+            }
+          ],
+          "independent_check_task_ids": [],
+          "limitations": [
+            "Evidence assessment is provisional; client acceptance of this result is separate.",
+            "No independent physical/design check was requested or performed. The supplied image is cited as an input, not verification evidence."
+          ]
+        }
+      ],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    }
+  }
+}

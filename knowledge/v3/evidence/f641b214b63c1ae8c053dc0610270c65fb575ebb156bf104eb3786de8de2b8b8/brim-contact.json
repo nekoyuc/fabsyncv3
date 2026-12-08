@@ -1,0 +1,53 @@
+{
+  "gcode_sha256": "ad7ef817a2cd883e3280f9b1fd339af5530c129d4d40c57400363ac855dddec6",
+  "rows": [
+    {
+      "x_machine": 150,
+      "wall_center_y": 100.25,
+      "brim_center_y": 99.771,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": -0.021
+    },
+    {
+      "x_machine": 150,
+      "wall_center_y": 102.75,
+      "brim_center_y": 103.229,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": -0.021
+    },
+    {
+      "x_machine": 165,
+      "wall_center_y": 100.25,
+      "brim_center_y": 99.771,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": -0.021
+    },
+    {
+      "x_machine": 165,
+      "wall_center_y": 102.75,
+      "brim_center_y": 103.229,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": -0.021
+    },
+    {
+      "x_machine": 175,
+      "wall_center_y": 100.25,
+      "brim_center_y": 99.771,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": -0.021
+    },
+    {
+      "x_machine": 175,
+      "wall_center_y": 102.75,
+      "brim_center_y": 103.229,
+      "wall_width": 0.49999,
+      "brim_width": 0.5,
+      "bead_edge_gap_mm": -0.021
+    }
+  ]
+}

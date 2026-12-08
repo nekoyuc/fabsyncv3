@@ -1,0 +1,29 @@
+{
+  "unit": "fabsync-v3-3a81d8705803.service",
+  "started_at": 1793821126.6931424,
+  "checks": {
+    "auto-photo-booth-8": {
+      "active_jobs": 0
+    },
+    "auto-photo-booth-9": {
+      "active_jobs": 0
+    },
+    "discussion": {
+      "active_jobs": 0
+    }
+  },
+  "previous_pid": 581481,
+  "new_pid": 748568,
+  "http_status": 200,
+  "finished_at": 1793821127.8585355,
+  "source_sha256": {
+    "src/fab_sync/capability_mcp.py": "f54452d07b7da1008450588f13b9b5b6bba15522728373ca161cd9c01dee3781",
+    "src/fab_sync/url_reader.py": "b76e80003e7b0814956c4b17bb9419f9370cc58926f6afacd2870ca7ca65397e",
+    "src/fab_sync/url_render.mjs": "fbcf41c3d45edf556a0aa486c11a8069773d80dba90ca5aa117694197171049c",
+    "src/fab_sync/url_browser.mjs": "ecaa11aed965136a6673dc388ff0ca6af152ab435b82d08eef18de389304aa54",
+    "src/fab_sync/public_web.py": "f637719bc91dbeef1e34968425304608703a4fa06d22f10d44cd9365910d0cf8",
+    "src/fab_sync/web/v3_protocol.py": "b6fcdcfd7daa59946965c1ff5274308890bc57091323dbcc74745c4e985c6ad6",
+    "src/fab_sync/web/guide.py": "212b6cf8d24009fbf8473c6091b84b3004006a97165b0bbd756aa9153059465a",
+    "src/fab_sync/web/discussion.py": "68ac296d21f467871d6c9d1c989d265d1542fce9f62f4529a0355f8cac9d65bd"
+  }
+}

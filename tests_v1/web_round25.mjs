@@ -1,0 +1,58 @@
+// Inline question backlinks and lightweight history grouping, with no real agent turns.
+import {createRequire} from 'node:module';
+import {spawn} from 'node:child_process';
+import {mkdir} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url),{chromium}=require(process.env.PLAYWRIGHT_PATH || 'playwright');
+const fixture=spawn('python3',['tests/web_fixture.py'],{env:{...process.env,PYTHONPATH:'src',FABSYNC_ROUND25_FIXTURE:'1'},stdio:['ignore','pipe','inherit']});
+let browser;
+try {
+  const url=await new Promise((resolve,reject)=>{let output='';fixture.stdout.on('data',chunk=>{output+=chunk;if(output.includes('\n'))resolve(output.split('\n')[0]);});fixture.on('exit',code=>reject(new Error('Fixture exited '+code)));});
+  browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+  const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];
+  page.on('pageerror',error=>errors.push(error.message));page.setDefaultTimeout(12000);
+  await page.goto(url+'/#decisions');
+  const card=page.locator('.decision-card').filter({has:page.getByRole('heading',{name:'Which material direction feels right?',exact:true})});
+  const later=page.locator('.decision-card').filter({has:page.getByRole('heading',{name:'Which finish sample should we compare?',exact:true})});
+  await card.waitFor();assert.equal(await page.locator('.decision-card').getByRole('button',{name:'Explore context',exact:true}).count(),0);
+  await card.getByRole('heading',{name:'Related context',exact:true}).waitFor();
+  await card.getByRole('heading',{name:'Referenced by',exact:true}).waitFor();
+  assert.equal(await later.getByRole('heading',{name:'Referenced by',exact:true}).count(),0,'No empty backlink heading');
+  await card.getByLabel('Response or additional context',{exact:true}).fill('Preserve this draft while exploring.');
+  await card.getByRole('button',{name:'Which finish sample should we compare? decision',exact:true}).click();
+  const modal=page.locator('#modal');await modal.getByRole('heading',{name:'Which finish sample should we compare?',exact:true}).waitFor();
+  assert.ok((await modal.innerText()).includes('Compare the choices without changing the original answer.'));
+  await page.mouse.click(3,3);await modal.waitFor({state:'hidden'});
+  assert.equal(await card.getByLabel('Response or additional context',{exact:true}).inputValue(),'Preserve this draft while exploring.');
+  await card.getByText('Read the full context',{exact:true}).click();await card.getByText('This is a browser test fixture. No purchase or fabrication is authorized.',{exact:true}).waitFor();
+  await mkdir('/tmp/fabsync-web-qa',{recursive:true});await card.screenshot({path:'/tmp/fabsync-web-qa/round25-question.png'});
+  await page.getByRole('button',{name:'Designing',exact:true}).click();
+  await page.getByLabel('Group by').selectOption('all');
+  await page.getByLabel('Search evidence',{exact:true}).fill('finish-study');
+  // Search deliberately exposes history; clearing it restores the report hierarchy.
+  await page.locator('.button[data-preview="artifacts/designing/finish-study/development-first/README.md"]').waitFor();
+  await page.getByLabel('Search evidence',{exact:true}).fill('');
+  assert.equal(await page.locator('[data-preview="artifacts/designing/finish-study/development-first/README.md"]').count(),0);
+  await page.locator('[data-preview="artifacts/designing/finish-study/README.md"]').click();
+  await modal.getByText(/Supporting files & test details.*includes development\/history/).click();
+  await modal.getByRole('button',{name:/First finish attempt/}).click();
+  await modal.getByRole('heading',{name:'First finish attempt',exact:true}).waitFor();
+  await modal.getByText('Retained for comparison; the initial check failed.',{exact:true}).waitFor();
+  await modal.getByText('Supporting files & test details · 1 · includes development/history',{exact:true}).click();
+  await modal.getByRole('button',{name:/Check check.json/}).click();
+  await modal.getByText(/uneven finish/).waitFor();
+  await page.getByRole('button',{name:'← Back',exact:true}).click();
+  await modal.getByRole('heading',{name:'First finish attempt',exact:true}).waitFor();
+  await page.getByRole('button',{name:'← Back',exact:true}).click();
+  await modal.getByRole('heading',{name:'Finish study',exact:true}).waitFor();
+  await page.screenshot({path:'/tmp/fabsync-web-qa/round25-history.png'});
+  await page.mouse.click(3,3);
+  await page.setViewportSize({width:390,height:844});
+  await page.goto(url+'/#decisions');await card.getByRole('heading',{name:'Referenced by',exact:true}).waitFor();
+  await card.scrollIntoViewIfNeeded();await page.screenshot({path:'/tmp/fabsync-web-qa/round25-mobile.png'});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  const state=await (await page.request.get(url+'/api/projects/studio-lamp')).json();
+  assert.equal(state.jobs.length,0);assert.equal(Object.keys(state.artifact_metadata || {}).length,0,'History inference creates no saved file metadata');
+  assert.deepEqual(errors,[]);
+  console.log('Round 25 passed: inline backlinks, absent empty controls, context navigation with draft preservation, development/report nesting, source access, no per-file metadata, desktop/mobile.');
+} finally {await browser?.close();fixture.kill('SIGINT');}

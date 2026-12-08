@@ -1,0 +1,121 @@
+{
+  "sha256": "c1e88175ec53923fb8cb8f5718f6ec7bb7eeaa154a1fabea61187bef3bdd670a",
+  "source_sha256": "51be76fc9f2d7dce0044ec8586115bf96be8c9e20b63b010b904703dba1817d3",
+  "gcode_sha256": "f573971bffc75f8a17ace9c51062be7faa29351de67df6338c1af72447c2ae70",
+  "preset_overrides": [
+    "bottom_surface_density",
+    "brim_type",
+    "enable_prime_tower",
+    "enable_support",
+    "fuzzy_skin_scale",
+    "independent_support_layer_height",
+    "infill_lock_depth",
+    "layer_height",
+    "monotonic_travel_into_wall",
+    "skin_infill_depth",
+    "sparse_infill_density",
+    "sparse_infill_pattern",
+    "support_base_pattern",
+    "support_bottom_z_distance",
+    "support_interface_bottom_layers",
+    "support_interface_top_layers",
+    "support_ironing_inset",
+    "support_object_xy_distance",
+    "support_on_build_plate_only",
+    "support_remove_small_overhang",
+    "support_style",
+    "support_threshold_angle",
+    "support_top_z_distance",
+    "support_type",
+    "top_shell_thickness",
+    "top_surface_density",
+    "wall_loops"
+  ],
+  "bundled_process_declared_differences": {
+    "bottom_surface_density": [
+      "100",
+      "100%"
+    ],
+    "enable_prime_tower": [
+      "1",
+      "0"
+    ],
+    "enable_support": [
+      "0",
+      "1"
+    ],
+    "fuzzy_skin_scale": [
+      "1.0",
+      "1"
+    ],
+    "infill_lock_depth": [
+      "1.0",
+      "1"
+    ],
+    "monotonic_travel_into_wall": [
+      "45.0",
+      "45%"
+    ],
+    "skin_infill_depth": [
+      "2.0",
+      "2"
+    ],
+    "support_base_pattern": [
+      "default",
+      "rectilinear"
+    ],
+    "support_ironing_inset": [
+      "0.0",
+      "0"
+    ],
+    "support_object_xy_distance": [
+      "0.35",
+      "0.5"
+    ],
+    "support_style": [
+      "default",
+      "snug"
+    ],
+    "support_threshold_angle": [
+      "30",
+      "20"
+    ],
+    "support_type": [
+      "tree(auto)",
+      "normal(auto)"
+    ],
+    "top_shell_thickness": [
+      "1.0",
+      "1"
+    ],
+    "top_surface_density": [
+      "100",
+      "100%"
+    ],
+    "wall_loops": [
+      "2",
+      "3"
+    ]
+  },
+  "stored_settings": {
+    "enable_support": "1",
+    "support_remove_small_overhang": "0",
+    "support_on_build_plate_only": "0",
+    "support_type": "normal(auto)",
+    "support_style": "snug",
+    "support_threshold_angle": "20",
+    "support_base_pattern": "rectilinear",
+    "support_object_xy_distance": "0.5",
+    "independent_support_layer_height": "0",
+    "support_top_z_distance": "0.2",
+    "support_bottom_z_distance": "0.2",
+    "support_interface_top_layers": "2",
+    "support_interface_bottom_layers": "2",
+    "layer_height": "0.2",
+    "wall_loops": "3",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "grid",
+    "brim_type": "no_brim",
+    "enable_prime_tower": "0"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "blank_library": true,
+  "receipt_retry": true,
+  "quality_preserved": true,
+  "physical_content_review": true,
+  "software_revision_preserves_review": true,
+  "physical_revision_resets_review": true,
+  "stale_review_rejected": true,
+  "immutable_evidence": true,
+  "execution_unchanged": true,
+  "desktop_mobile": true,
+  "uncaught_errors": []
+}

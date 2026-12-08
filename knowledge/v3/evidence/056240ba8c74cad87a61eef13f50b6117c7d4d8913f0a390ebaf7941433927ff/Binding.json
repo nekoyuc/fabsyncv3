@@ -1,0 +1,259 @@
+{
+  "upright": {
+    "editable_path": "artifacts/outcomes/physical-booth/d3-print-c45cfe36/volume/Fixed-SIDE-D3-H2D-PETG-pilot-guards.3mf",
+    "attachment_sha256": "311c1a0fd0d42d7b4df3a637a75bf513a03c6b4787cc9797344f06c2be168461",
+    "native_slice_record": "artifacts/outcomes/physical-booth/bambu/workspace/slices/b7461748fa084ffb9d9da33d1024a737/slice.json",
+    "native_source_sha256": "311c1a0fd0d42d7b4df3a637a75bf513a03c6b4787cc9797344f06c2be168461",
+    "slice_id": "b7461748fa084ffb9d9da33d1024a737",
+    "revision": "86d9ac1c286345b4bea4bd7b6cd37cbe",
+    "cache_hits": 0,
+    "gcode_sha256": "2a9a1c8d62d8976078c2ad93aa265cf593e57c9a603c3124f2df965a870e0abd",
+    "mesh_sha256": "46062e174dae3596fba8f1e3e04789877d58ae7f7c5959b979de5bb6dcad6436",
+    "stand_mesh_identical_to_design_diagnostic": true,
+    "build_matrix": "1 0 0 0 1 0 0 0 1 187.49999 155.00001 0",
+    "process_override_keys": [
+      "enable_support",
+      "support_type",
+      "wall_loops"
+    ],
+    "saved_and_effective": {
+      "print_settings_id": [
+        "0.20mm Standard @BBL H2D",
+        "0.20mm Standard @BBL H2D"
+      ],
+      "printer_settings_id": [
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle"
+      ],
+      "filament_settings_id": [
+        [
+          "Generic PETG @BBL H2D"
+        ],
+        [
+          "Generic PETG @BBL H2D"
+        ]
+      ],
+      "nozzle_diameter": [
+        [
+          "0.4",
+          "0.4"
+        ],
+        [
+          "0.4",
+          "0.4"
+        ]
+      ],
+      "curr_bed_type": [
+        "Textured PEI Plate",
+        "Textured PEI Plate"
+      ],
+      "layer_height": [
+        "0.2",
+        "0.2"
+      ],
+      "initial_layer_print_height": [
+        "0.2",
+        "0.2"
+      ],
+      "sparse_infill_density": [
+        "15%",
+        "15%"
+      ],
+      "wall_loops": [
+        "3",
+        "3"
+      ],
+      "brim_type": [
+        "auto_brim",
+        "auto_brim"
+      ],
+      "support_type": [
+        "normal(auto)",
+        "normal(auto)"
+      ],
+      "support_style": [
+        "default",
+        "default"
+      ],
+      "support_object_xy_distance": [
+        "0.35",
+        "0.35"
+      ],
+      "support_top_z_distance": [
+        "0.2",
+        "0.2"
+      ],
+      "support_bottom_z_distance": [
+        "0.2",
+        "0.2"
+      ],
+      "support_on_build_plate_only": [
+        "0",
+        "0"
+      ],
+      "enable_support": [
+        "1",
+        "1"
+      ]
+    },
+    "normalized_mismatches": [],
+    "native_warning": "",
+    "time_s": 8786.9453125,
+    "material_g": {
+      "native_plate": 36.992,
+      "role_estimate_support": 2.438,
+      "role_estimate_brim": 0.0,
+      "part_by_difference": 34.554,
+      "startup_purge_planning": 10,
+      "handling_waste_planning": 3,
+      "plate_contingency_percent": 10,
+      "all_in_estimate": 53.69
+    }
+  },
+  "rear_down": {
+    "editable_path": "artifacts/outcomes/physical-booth/d3-print-c45cfe36/alternate/Fixed-SIDE-D3-rear-down-Arachne.3mf",
+    "attachment_sha256": "f2e5d51a3f2ca7fea21daa2fc1e39c01cf454e9b133b7762fbe7eaec5e5ae375",
+    "native_slice_record": "artifacts/outcomes/physical-booth/bambu/workspace/slices/18f0b1bb2d3b4238ac365953652032a7/slice.json",
+    "native_source_sha256": "f2e5d51a3f2ca7fea21daa2fc1e39c01cf454e9b133b7762fbe7eaec5e5ae375",
+    "slice_id": "18f0b1bb2d3b4238ac365953652032a7",
+    "revision": "65658f53cbfd4ed78657e8c070e0b542",
+    "cache_hits": 0,
+    "gcode_sha256": "9776ea8a70260cfe2b53ba84528acf2b74ea868abc560cd44c68f0a4a3e50a71",
+    "mesh_sha256": "46062e174dae3596fba8f1e3e04789877d58ae7f7c5959b979de5bb6dcad6436",
+    "stand_mesh_identical_to_design_diagnostic": true,
+    "build_matrix": "1 0 0 0 0 -1 0 1 0 187.5 100 36",
+    "process_override_keys": [
+      "brim_type",
+      "brim_width",
+      "enable_support",
+      "min_bead_width",
+      "min_feature_size",
+      "outer_wall_line_width",
+      "sparse_infill_density",
+      "support_on_build_plate_only",
+      "support_remove_small_overhang",
+      "support_style",
+      "support_top_z_distance",
+      "support_type",
+      "wall_generator",
+      "wall_loops"
+    ],
+    "saved_and_effective": {
+      "print_settings_id": [
+        "0.20mm Standard @BBL H2D",
+        "0.20mm Standard @BBL H2D"
+      ],
+      "printer_settings_id": [
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle"
+      ],
+      "filament_settings_id": [
+        [
+          "Generic PETG @BBL H2D"
+        ],
+        [
+          "Generic PETG @BBL H2D"
+        ]
+      ],
+      "nozzle_diameter": [
+        [
+          "0.4",
+          "0.4"
+        ],
+        [
+          "0.4",
+          "0.4"
+        ]
+      ],
+      "curr_bed_type": [
+        "Textured PEI Plate",
+        "Textured PEI Plate"
+      ],
+      "layer_height": [
+        "0.2",
+        "0.2"
+      ],
+      "initial_layer_print_height": [
+        "0.2",
+        "0.2"
+      ],
+      "sparse_infill_density": [
+        "15%",
+        "15%"
+      ],
+      "wall_loops": [
+        "3",
+        "3"
+      ],
+      "brim_type": [
+        "outer_only",
+        "outer_only"
+      ],
+      "support_type": [
+        "normal(auto)",
+        "normal(auto)"
+      ],
+      "support_style": [
+        "snug",
+        "snug"
+      ],
+      "support_object_xy_distance": [
+        "0.35",
+        "0.35"
+      ],
+      "support_top_z_distance": [
+        "0.2",
+        "0.2"
+      ],
+      "support_bottom_z_distance": [
+        "0.2",
+        "0.2"
+      ],
+      "support_on_build_plate_only": [
+        "1",
+        "1"
+      ],
+      "enable_support": [
+        "1",
+        "1"
+      ],
+      "brim_width": [
+        "8",
+        "8"
+      ],
+      "min_bead_width": [
+        "60%",
+        "60%"
+      ],
+      "min_feature_size": [
+        "25%",
+        "25%"
+      ],
+      "outer_wall_line_width": [
+        "0.30",
+        "0.3"
+      ],
+      "support_remove_small_overhang": [
+        "0",
+        "0"
+      ],
+      "wall_generator": [
+        "arachne",
+        "arachne"
+      ]
+    },
+    "normalized_mismatches": [],
+    "native_warning": "",
+    "time_s": 7055.04833984375,
+    "material_g": {
+      "native_plate": 46.442,
+      "role_estimate_support": 9.729,
+      "role_estimate_brim": 0.294,
+      "part_by_difference": 36.42,
+      "startup_purge_planning": 10,
+      "handling_waste_planning": 3,
+      "plate_contingency_percent": 10,
+      "all_in_estimate": 64.09
+    }
+  }
+}

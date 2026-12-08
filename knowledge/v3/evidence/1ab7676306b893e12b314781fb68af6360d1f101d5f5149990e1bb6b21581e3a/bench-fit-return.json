@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-11-23T18:08:17.618257+00:00",
+  "delivery": [
+    {
+      "attempts": 1,
+      "error": null,
+      "receipt": "{\"id\": \"workshop-event-411\", \"task_id\": \"a9352b9cfff348e0\", \"status\": \"queued\", \"accepted_at\": \"2026-11-23T18:21:38.445022+00:00\", \"meaning\": \"Saved for scheduler processing; not proof of model execution.\"}",
+      "seq": 411
+    }
+  ],
+  "id": "ae076b3d9e4e4ee5",
+  "kind": "assembly",
+  "messages": [
+    {
+      "actor": "requester",
+      "at": "2026-11-23T18:08:17.618263+00:00",
+      "files": [
+        {
+          "filename": "assembly-preview.png",
+          "id": "1785516228976e4028bd72a21e5b2962",
+          "mime": "image/png",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/1785516228976e4028bd72a21e5b2962/assembly-preview.png",
+          "sha256": "ef0a789677c7dc6a2c820270166196af131eb30b21cf5e489c13c842c4475d05",
+          "size": 168544,
+          "url": "/api/files/1785516228976e4028bd72a21e5b2962"
+        }
+      ],
+      "text": "At the Workshop, fit the just-printed Runner A, Runner B and insert once, unloaded on a flat bench that supports both runners. Follow the drawing: load four plain M5 nuts into the insert, slide the runners on until the ends meet, and gently seat four M5 × 16 screws with flat washers from the same side. Remove only external brims if needed. Stop if any part is missing, damaged, binds, rocks, or needs force or drilling. Please report whether the insert slides freely and all four screws seat, and note any seam step, twist or play. Use a straightedge and feeler if available and give the smallest blade used. Include total PETG used with waste only if it was already recorded."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-23T18:21:36.980546+00:00",
+      "files": [],
+      "text": "Assembled successfully. It looks great!"
+    }
+  ],
+  "origin": {
+    "project_slug": "auto-photo-booth-9",
+    "task_id": "18568c95355242da"
+  },
+  "project_slug": "auto-photo-booth-9",
+  "status": "completed",
+  "title": "Bench-fit the printed PETG base splice",
+  "updated_at": "2026-11-23T18:21:36.980546+00:00"
+}

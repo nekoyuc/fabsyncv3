@@ -1,0 +1,31 @@
+test_closed_bounded_read_options (test_visual_reader.VisualOptionsTests.test_closed_bounded_read_options) ... ok
+test_static_media_discovery_and_priority_documents (test_visual_reader.VisualOptionsTests.test_static_media_discovery_and_priority_documents) ... ok
+test_visual_content_is_not_hidden_in_structured_text (test_visual_reader.VisualOptionsTests.test_visual_content_is_not_hidden_in_structured_text) ... ok
+test_animation_and_video_return_distinct_sampled_frames (test_visual_reader.VisualWorkerTests.test_animation_and_video_return_distinct_sampled_frames) ... ok
+test_direct_drawing_and_zoomed_region_retain_original_and_provenance (test_visual_reader.VisualWorkerTests.test_direct_drawing_and_zoomed_region_retain_original_and_provenance) ... ok
+test_page_tiles_and_format_specific_options_are_explicit (test_visual_reader.VisualWorkerTests.test_page_tiles_and_format_specific_options_are_explicit) ... ok
+test_pdf_pages_text_pixels_and_region (test_visual_reader.VisualWorkerTests.test_pdf_pages_text_pixels_and_region) ... ok
+test_svg_and_scrolled_selected_page_image (test_visual_reader.VisualWorkerTests.test_svg_and_scrolled_selected_page_image) ... ok
+test_auto_render_detects_the_script_shell_and_guide_writes_no_files (test_capability_workers.CapabilityWorkerTests.test_auto_render_detects_the_script_shell_and_guide_writes_no_files) ... ok
+test_blender_checks_boundaries_and_exports_a_real_model (test_capability_workers.CapabilityWorkerTests.test_blender_checks_boundaries_and_exports_a_real_model) ... ok
+test_files_environment_and_host_loopback_are_not_visible (test_capability_workers.CapabilityWorkerTests.test_files_environment_and_host_loopback_are_not_visible) ... ok
+test_javascript_rendering_screenshot_and_read_only_network_policy (test_capability_workers.CapabilityWorkerTests.test_javascript_rendering_screenshot_and_read_only_network_policy) ... ok
+test_mislabelled_html_is_rejected_and_original_download_retained (test_video_artifacts.VideoArtifactTests.test_mislabelled_html_is_rejected_and_original_download_retained) ... 127.0.0.1 - - [03/Nov/2026 11:26:56] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 400 -
+ok
+test_saved_webm_and_gif_are_available_with_the_right_media_types (test_video_artifacts.VideoArtifactTests.test_saved_webm_and_gif_are_available_with_the_right_media_types) ... 127.0.0.1 - - [03/Nov/2026 11:26:57] "GET /api/projects/lamp/file?path=artifacts/demo.webm HTTP/1.1" 206 -
+ok
+test_video_is_listed_and_served_as_media (test_video_artifacts.VideoArtifactTests.test_video_is_listed_and_served_as_media) ... ok
+test_video_range_seek_suffix_and_invalid_requests (test_video_artifacts.VideoArtifactTests.test_video_range_seek_suffix_and_invalid_requests) ... 127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 206 -
+127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 206 -
+127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 206 -
+127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [03/Nov/2026 11:26:58] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 12.851s
+
+OK

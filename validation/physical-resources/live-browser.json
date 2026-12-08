@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "live": true,
+  "register_available": true,
+  "equipment": 1,
+  "stock_sources": 1,
+  "external_sources": 1,
+  "uncaught_errors": [],
+  "writes": []
+}

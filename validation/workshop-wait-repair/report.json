@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "project_slug": "auto-photo-booth-9",
+  "project_uuid": "312ed434-0f8f-466b-9e3b-4bf2b9b77618",
+  "inquiry": {
+    "id": "f04ab445c6cf4d94",
+    "status": "queued",
+    "origin": {
+      "project_slug": "auto-photo-booth-9",
+      "task_id": "9159486e5ce04946"
+    },
+    "created_at": "2026-11-05T02:05:41.532319+00:00",
+    "updated_at": "2026-11-05T02:05:41.532328+00:00",
+    "operator_replies": 0,
+    "deliveries": 0,
+    "original_attachments_verified": 4,
+    "unchanged": true
+  },
+  "scheduled_reconciliation": {
+    "id": "34279c93d56844bf",
+    "trigger": "project_intake",
+    "status": "complete",
+    "finished_at": "2026-11-05T03:12:08.115203+00:00",
+    "headline": "Existing workshop inquiry reconciled as the project dependency"
+  },
+  "project_status": {
+    "state": "waiting",
+    "label": "Waiting on the named next action",
+    "detail": "Read-only verification confirmed workshop request f04ab445c6cf4d94 remains queued for this project, originating from task 9159486e5ce04946, with its original four attachments and no operator replies. The workshop owns readiness observations; the orchestrator will assess its actual return. Answered human route request 482ecb69800542ef is no longer a dependency. Preserve retained work, owner scopes, consumed effort and readiness-only limits; current files remain NOT FOR SEND/PRINT. Wake-up: Automatic workshop findings, question or rejection for request f04ab445c6cf4d94, followed by orchestrator assessment of the returned evidence.",
+    "running": 0,
+    "queued": 0,
+    "stopping": 0,
+    "held": 0,
+    "is_running": false,
+    "can_start": true,
+    "can_resume": false,
+    "can_pause": false,
+    "can_stop": false,
+    "pending_decisions": 1,
+    "runtime_waiting": 0
+  },
+  "coordination_disposition": {
+    "state": "waiting",
+    "reason": "Read-only verification confirmed workshop request f04ab445c6cf4d94 remains queued for this project, originating from task 9159486e5ce04946, with its original four attachments and no operator replies. The workshop owns readiness observations; the orchestrator will assess its actual return. Answered human route request 482ecb69800542ef is no longer a dependency. Preserve retained work, owner scopes, consumed effort and readiness-only limits; current files remain NOT FOR SEND/PRINT.",
+    "wake_on": "Automatic workshop findings, question or rejection for request f04ab445c6cf4d94, followed by orchestrator assessment of the returned evidence.",
+    "wait_for": [
+      {
+        "kind": "external_return",
+        "id": "f04ab445c6cf4d94"
+      }
+    ],
+    "references": [
+      {
+        "kind": "artifact",
+        "target": "artifacts/coordination/workshop-readiness-dispatch-f04ab445-v1.json",
+        "label": "Original inquiry, provenance, attachments and limits",
+        "file_key": "FILE-18638",
+        "document_id": null,
+        "document_version": null,
+        "canonical_title": "Workshop readiness dispatch receipt"
+      },
+      {
+        "kind": "artifact",
+        "target": "artifacts/outcomes/physical-booth/joint-stage-plain-petg-v1/plain-petg-review.md",
+        "label": "Retained provisional preparation and unresolved readiness",
+        "file_key": "DOC-493",
+        "document_id": null,
+        "document_version": null,
+        "canonical_title": "Provisional plain-PETG review"
+      },
+      {
+        "kind": "artifact",
+        "target": "artifacts/coordination/coordination-disposition-852bb508-v1.json",
+        "label": "Prior recovery record; its wait-recording blocker is superseded by the deployed repair",
+        "file_key": "FILE-18648",
+        "document_id": null,
+        "document_version": null,
+        "canonical_title": "Bounded recovery disposition and owned next actions"
+      }
+    ],
+    "goal_ids": [
+      "G1",
+      "G2",
+      "G3"
+    ],
+    "economic_stop": null,
+    "job_id": "34279c93d56844bf",
+    "at": "2026-11-05T03:12:08.118256+00:00",
+    "framework_revision": 2,
+    "requirement_tokens": {}
+  },
+  "resolved_gap_notices": [
+    {
+      "id": "gap:0f1aeb8a5e444be0",
+      "reason": "The coordination turn ended without an owned next action or explicit project disposition.",
+      "at": "2026-11-05T02:13:43.099251+00:00",
+      "status": "resolved",
+      "owner": "Application recovery",
+      "kind": "operational",
+      "interrupted": false,
+      "recovery_delivery_id": "recovery:0f1aeb8a5e444be0",
+      "recovery_state": "queued",
+      "resolved_at": "2026-11-05T03:12:08.118369+00:00",
+      "resolved_by": "34279c93d56844bf",
+      "resolution": "Superseded by the current validated project disposition."
+    },
+    {
+      "id": "gap:852bb50858cb41b1",
+      "reason": "The coordination turn ended without an owned next action or explicit project disposition.",
+      "at": "2026-11-05T02:15:33.939933+00:00",
+      "status": "resolved",
+      "owner": "Application recovery",
+      "kind": "operational",
+      "interrupted": false,
+      "recovery_state": "blocked",
+      "resolved_at": "2026-11-05T03:12:08.118372+00:00",
+      "resolved_by": "34279c93d56844bf",
+      "resolution": "Superseded by the current validated project disposition."
+    }
+  ],
+  "open_alerts": [],
+  "preserved": {
+    "outcomes": true,
+    "effort_accounts": true,
+    "framework": true,
+    "requirements": true,
+    "all_prior_jobs": true,
+    "inquiry": true,
+    "attachments": true
+  },
+  "new_jobs": 1,
+  "fake_legacy_jobs": 0,
+  "tests": {
+    "focused_tests": 64,
+    "focused_passed": true,
+    "backend_tests": 564,
+    "backend_passed": true,
+    "backend_skips": 54
+  },
+  "changes": [
+    "src/fab_sync/web/workshop_waits.py",
+    "src/fab_sync/web/communications.py",
+    "src/fab_sync/web/v3_protocol.py",
+    "tests/test_workshop_waits.py",
+    "docs/WORKSHOP.md"
+  ],
+  "remaining_blocker": null,
+  "next_action": "Workshop operator returns observations, asks a question, or rejects the same readiness inquiry."
+}

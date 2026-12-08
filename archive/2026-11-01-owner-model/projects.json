@@ -1,0 +1,14 @@
+{
+  "schema_version": "fabsync-projects-1",
+  "projects": [
+    {
+      "project_id": "b6236c2d-220a-40db-94a9-371c3cc86573",
+      "slug": "example-stage-1",
+      "name": "example-stage-1",
+      "registered_at": "2026-11-01T07:14:59.176821+00:00",
+      "identity_manifest": ".fabsync-project.json",
+      "source_register": "sources/example-stage-1.json"
+    }
+  ],
+  "updated_at": "2026-11-01T07:14:59.176828+00:00"
+}

@@ -1,0 +1,232 @@
+{
+  "state": "Digitally reviewed. One editable plate; no embedded g-code. Not a physical release.",
+  "design_inputs": [
+    {
+      "path": "artifacts/outcomes/physical-booth/side-shelf-81eba28f/SIDE-shelf-card.pdf",
+      "sha256": "cd900de552165b94dafd676cd99d3dd7a616cec6f0558c767f54dab0e457cde5",
+      "bytes": 51623
+    },
+    {
+      "path": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/model/landscape_shelf_r3.py",
+      "sha256": "6f7c8f9ba7b6ad152bf305502ab3fe81a706f2a517c7178e7eb5abe6b64b3a95",
+      "bytes": 4595
+    },
+    {
+      "path": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/model/landscape_shelf_r3.stl",
+      "sha256": "19a45f39489c42adcb208c92595dcdcee30ec2d6b8d8ecca19a47a0f479ebc30",
+      "bytes": 42084
+    }
+  ],
+  "print_preflight": [
+    {
+      "attachment_sha256": "8bf1780cfbba678d2f8c0691de01b7cb929a50c2764f9de49a55e43511ed6b67",
+      "slice_record_path": "artifacts/outcomes/physical-booth/bambu/workspace/slices/41f86925289b456c8f6702eeb28ae872/slice.json",
+      "critical_settings": [
+        {
+          "key": "printer_model",
+          "value": "Bambu Lab H2D",
+          "require_preset_override": false
+        },
+        {
+          "key": "printer_settings_id",
+          "value": "Bambu Lab H2D 0.4 nozzle",
+          "require_preset_override": false
+        },
+        {
+          "key": "layer_height",
+          "value": "0.2",
+          "require_preset_override": false
+        },
+        {
+          "key": "wall_loops",
+          "value": "3",
+          "require_preset_override": true
+        },
+        {
+          "key": "sparse_infill_density",
+          "value": "15%",
+          "require_preset_override": false
+        },
+        {
+          "key": "enable_support",
+          "value": "0",
+          "require_preset_override": false
+        },
+        {
+          "key": "filament_type",
+          "value": "PETG",
+          "require_preset_override": false
+        }
+      ]
+    }
+  ],
+  "editable": {
+    "path": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/Landscape-SIDE-Shelf-R3-H2D-PETG.3mf",
+    "sha256": "8bf1780cfbba678d2f8c0691de01b7cb929a50c2764f9de49a55e43511ed6b67",
+    "bytes": 23662
+  },
+  "native": {
+    "studio_version": "02.08.04.57",
+    "source_sha256": "8bf1780cfbba678d2f8c0691de01b7cb929a50c2764f9de49a55e43511ed6b67",
+    "reopened_copy_sha256": "8bf1780cfbba678d2f8c0691de01b7cb929a50c2764f9de49a55e43511ed6b67",
+    "native_project_id": "3e0403bf347949a79d10c4d03a91507d",
+    "native_revision": "743bd3346e1f44f1a0cbdb7946a83a0c",
+    "slice_id": "41f86925289b456c8f6702eeb28ae872",
+    "slice_record": {
+      "path": "artifacts/outcomes/physical-booth/bambu/workspace/slices/41f86925289b456c8f6702eeb28ae872/slice.json",
+      "sha256": "605625b73be6064ea5d8e9ef8e9342985ffb8edfa8c6f7e037db2e891ebb4dfc",
+      "bytes": 4514
+    },
+    "fresh_slice_archive": {
+      "path": "artifacts/outcomes/physical-booth/bambu/workspace/slices/41f86925289b456c8f6702eeb28ae872/sliced.3mf",
+      "sha256": "e68700d584eaa5476bb2fe6ea39e38a431365eb3b84c60ef632e7fcb8525bfb6",
+      "bytes": 1591687
+    },
+    "fresh_gcode_sha256": "ce37abdeb1ea2718afc90735c78600ffeb5b4ac2eb561b4438a4bf679573b43f",
+    "gcode_member": "Metadata/plate_1.gcode",
+    "exact_input_without_compatibility_shim": true,
+    "effective_settings_path": "artifacts/outcomes/physical-booth/bambu/workspace/slices/41f86925289b456c8f6702eeb28ae872/effective-settings.json",
+    "cached_objects": 0,
+    "plate_warnings": "",
+    "outside": "false",
+    "repair_stats_from_editable": {
+      "face_count": "840",
+      "edges_fixed": "0",
+      "degenerate_facets": "0",
+      "facets_removed": "0",
+      "facets_reversed": "0",
+      "backwards_edges": "0"
+    }
+  },
+  "geometry": {
+    "mesh_triangles": 840,
+    "distinct_source_vertices": 410,
+    "same_oriented_triangles_as_STL": true,
+    "max_nearest_vertex_error_mm": 2.43916199489504e-06,
+    "source_model_to_bed_translation_mm": [
+      159.0,
+      153.0,
+      -0.0
+    ],
+    "reopened_bounds_mm": [
+      [
+        111.0,
+        115.0,
+        0.0
+      ],
+      [
+        239.0,
+        205.0,
+        124.0999984
+      ]
+    ],
+    "normal_parts": 1,
+    "model_copies": 1,
+    "local_process_overrides": null,
+    "layer_height_ranges": null
+  },
+  "selected_effective_settings": {
+    "printer_model": "Bambu Lab H2D",
+    "printer_settings_id": "Bambu Lab H2D 0.4 nozzle",
+    "print_settings_id": "0.20mm Standard @BBL H2D",
+    "nozzle_diameter": [
+      "0.4",
+      "0.4"
+    ],
+    "nozzle_volume_type": [
+      "Standard",
+      "Standard"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "filament_type": [
+      "PETG"
+    ],
+    "filament_settings_id": [
+      "Generic PETG @BBL H2D"
+    ],
+    "filament_density": [
+      "1.27"
+    ],
+    "filament_diameter": [
+      "1.75"
+    ],
+    "layer_height": "0.2",
+    "initial_layer_print_height": "0.2",
+    "wall_loops": "3",
+    "wall_generator": "arachne",
+    "sparse_infill_density": "15%",
+    "sparse_infill_pattern": "gyroid",
+    "bottom_shell_layers": "4",
+    "top_shell_layers": "5",
+    "brim_type": "no_brim",
+    "enable_support": "0",
+    "enable_prime_tower": "0",
+    "enable_arc_fitting": "0"
+  },
+  "process_overrides": {
+    "bottom_shell_layers": "4",
+    "brim_type": "no_brim",
+    "enable_arc_fitting": "0",
+    "enable_prime_tower": "0",
+    "sparse_infill_pattern": "gyroid",
+    "wall_generator": "arachne",
+    "wall_loops": "3"
+  },
+  "critical_geometry_paths": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/layers/toolpaths.json",
+  "support_comparison": {
+    "native_record_path": "artifacts/outcomes/physical-booth/bambu/workspace/slices/1517fc6546654e9094df11ae8ee91b78/slice.json",
+    "effective": {
+      "printer_model": "Bambu Lab H2D",
+      "printer_settings_id": "Bambu Lab H2D 0.4 nozzle",
+      "layer_height": "0.2",
+      "wall_loops": "3",
+      "sparse_infill_density": "15%",
+      "enable_support": "1",
+      "support_type": "normal(auto)",
+      "filament_type": [
+        "PETG"
+      ]
+    },
+    "same_geometry": true,
+    "summary": "30-degree automatic normal support, snug, allowed from model itself. No support extrusion paths in the control. Final is supports off."
+  },
+  "estimated": {
+    "sliced_g": 74.61843872070312,
+    "printing_seconds": 12238.9072265625,
+    "layer_count": 620,
+    "startup_purge_allowance_g": 10,
+    "handling_waste_allowance_g": 3,
+    "mass_variation_allowance_10_percent_rounded_up_g": 7.47,
+    "all_in_planned_g": 95.1,
+    "headroom_to_proposed_100_g_cap_g": 4.9,
+    "attempts_planned": 1,
+    "actual_consumption_g": null
+  },
+  "limits": "No observed physical seating, insulation, smoothness, keeper retention, cable loading, print result or capture. Digital readiness does not authorize fabrication or a fit.",
+  "recipient_check_for_this_file_if_submitted": {
+    "attachment_sha256": "8bf1780cfbba678d2f8c0691de01b7cb929a50c2764f9de49a55e43511ed6b67",
+    "observations": "In the opened project confirm Arachne and 3 walls. In fresh Preview at Z110.8, both short seat tips must show an unbroken outer-wall road; at Z117 the outboard keeper eye must be open."
+  },
+  "feature_evidence": [
+    {
+      "path": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/layers/Fresh-sections.png",
+      "sha256": "4b7d98e5dbfe58c58a7f4513cc0542d5afa3aa27322bf53ad98af492474cb355",
+      "bytes": 122526
+    },
+    {
+      "path": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/layers/toolpaths.json",
+      "sha256": "f712ea443ba7dba5f0581d1f21f998624fec3b63fece20037476fcf66600f03e",
+      "bytes": 20312
+    },
+    {
+      "path": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/layers/Crown-roads.json",
+      "sha256": "1dfa310c0679e0bb95b81fc5a3f49e121a46b7be1b4542a63f574c0aa8fdb159",
+      "bytes": 5173
+    },
+    {
+      "path": "artifacts/outcomes/physical-booth/side-shelf-print-d15bd921/fit/mesh-audit-r3.json",
+      "sha256": "84a4225099f1fbf385576ffa81d46559fe2be80cf1effb99027d818bc1ef9a29",
+      "bytes": 3836
+    }
+  ]
+}

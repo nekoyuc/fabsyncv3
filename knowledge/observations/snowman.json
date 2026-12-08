@@ -1,0 +1,35 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "dd5ec463-8537-48ce-810d-b8afaf3db8b8",
+  "path_base": "knowledge/",
+  "observations": [
+    {
+      "observation_id": "SN-OBS-001",
+      "version": 1,
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-18T22:38:02.805659+00:00",
+      "observed_by": "assistant: source review",
+      "physical_work_performed": false,
+      "independent_physical_trials": 0,
+      "finding": "The retained attempt reports snowman fabrication and shipping. Treat the log as a software workflow record; the STL artifacts and completion text do not establish a printed or delivered object.",
+      "conditions": {
+        "environment": "legacy FabSync prototype execution",
+        "physical_setup": "not established in reviewed sources"
+      },
+      "interpretation": "Use as an example of why completion language needs evidence classification; it is not a validated fabrication recipe.",
+      "source_references": [
+        {
+          "project_id": "dd5ec463-8537-48ce-810d-b8afaf3db8b8",
+          "source_id": "SN-S001",
+          "sha256": "d836cd01e63b78551682bfa6a3dcdaa3df0f212ad62074c949b6dabba0eb8741"
+        }
+      ],
+      "limitations": [
+        "Tool assertions have not been independently corroborated.",
+        "Artifact and invoice existence do not establish physical fulfillment."
+      ],
+      "review_status": "human_cross_check_pending",
+      "counting_note": "Snapshots, summaries, reviews and event records may describe the same episode; do not count them as independent trials."
+    }
+  ]
+}

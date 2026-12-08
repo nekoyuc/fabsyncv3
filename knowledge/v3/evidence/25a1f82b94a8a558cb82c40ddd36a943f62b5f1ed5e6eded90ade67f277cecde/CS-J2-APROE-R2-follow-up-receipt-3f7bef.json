@@ -1,0 +1,27 @@
+{
+  "assessed_workshop_reply_at": "2026-12-06T17:59:53.011176+00:00",
+  "assessed_workshop_reply": "Your instructions lack context - what material? any spec? what are these things in the drawings? What do they look like in 3D? and your instructions use too much text to describe process. Please use drawings as much as possible.",
+  "originating_task_id": "29ba1a645a5347bd",
+  "follow_up_task_id": "3f7bef0b05b34c0e",
+  "submission_id": "3f7bef0b05b34c0e-aproe-r2",
+  "attachment_path": "artifacts/coordination/CS-J2-APROE-estimate-drawing-R2.pdf",
+  "receipt": {
+    "attachments": [
+      {
+        "filename": "CS-J2-APROE-estimate-drawing-R2.pdf",
+        "id": "003c764ff4e6186b56dee3952f174b68",
+        "sha256": "2041641901bab1cb704687e86f873dae8da4afde37a28d70fa261410f9ec24c9",
+        "size": 49510
+      }
+    ],
+    "event_id": 988,
+    "request_id": "4fbd8dde01654fe5",
+    "status": "needs_information"
+  },
+  "interpretation": "Same-thread attachment received by Workshop, hash matched. The status remains needs_information; neither APROE forwarding nor capability, cost, dates, test authorization or joint qualification is evidenced. Recheck by noon Pacific December 7. Production machining is a separate inquiry.",
+  "basis": {
+    "geometry": "artifacts/coordination/CS-J2-joint-section-29ba1a-1.pdf",
+    "loads": "artifacts/coordination/CS-J2-first-off-quote-29ba1a.txt",
+    "material": "Manufacturer product listing gives 6063-T6 for 40-4080-Lite; saved legacy catalog p. 681 gives 6105-T5. Drawing specifies the exact 80/20 profile, 6063-T6 for pricing only and asks to identify the actual lot alloy."
+  }
+}

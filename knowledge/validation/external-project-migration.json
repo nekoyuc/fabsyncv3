@@ -1,0 +1,76 @@
+{
+  "migrated_at": "2026-09-18T22:31:21.555489+00:00",
+  "status": "pass",
+  "project_count": 6,
+  "files_preserved": 7431,
+  "bytes_preserved": 1893447919,
+  "source_commit": "b0d5ae22181f42049f94203368809ca96dd55e8b",
+  "inventory_sha256": "5b37bef4b9c67babe9021f3a87b2c8a0cfac44d92ccabd059044852a3f5eac2b",
+  "projects": [
+    {
+      "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+      "name": "bauhaus-desk-lamp",
+      "files": 100,
+      "inventory": "migration/2026-09-18/files.json",
+      "inventory_sha256": "b3d52303751f0f3a7133dadf36eeb040929eeab20201e8be32f90d932e762705"
+    },
+    {
+      "project_id": "132c5d5f-9d78-4533-a8c2-b693771c7a9a",
+      "name": "chickadee-nesting-box",
+      "files": 7,
+      "inventory": "migration/2026-09-18/files.json",
+      "inventory_sha256": "5852aa5cee1b9291ebda15de82ee21266a5771b9e82b9675d64dc68956498f54"
+    },
+    {
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "name": "desk-lamp",
+      "files": 232,
+      "inventory": "migration/2026-09-18/files.json",
+      "inventory_sha256": "478c38bafdfa1629c39eb75ea94408c36520c1f1e63c0145ab8918affa16e36d"
+    },
+    {
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "name": "magsafe-bonsai",
+      "files": 7083,
+      "inventory": "migration/2026-09-18/files.json",
+      "inventory_sha256": "963de4546ca4c062cd9e6530b245797586eaccb0e8a1eed1420768f1f38094fe"
+    },
+    {
+      "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+      "name": "painted-q-board",
+      "files": 6,
+      "inventory": "migration/2026-09-18/files.json",
+      "inventory_sha256": "78eb81bd33bc1c0b0b4958faa44012ff0df344e86c25530e94383b9450d68904"
+    },
+    {
+      "project_id": "dd5ec463-8537-48ce-810d-b8afaf3db8b8",
+      "name": "snowman",
+      "files": 3,
+      "inventory": "migration/2026-09-18/files.json",
+      "inventory_sha256": "d2ae635af9f198e23c24a5bb05d33184e68396ec831f1c0c05cd1c41a7708bfa"
+    }
+  ],
+  "scope": "All original file bytes and symlink targets preserved; active bonsai launcher/navigation originals retained separately. No fabrication or project execution.",
+  "final_verification_at": "2026-09-19T00:12:35.298698+00:00",
+  "current_projects_root": "/home/yucblob/src/fab_sync_projects",
+  "location_history": [
+    {
+      "from": "/home/yucblob/src/fab_sync/projects",
+      "to": "/home/yucblob/syc/fab_sync_projects",
+      "recorded_at": "2026-09-18T22:31:21.555489+00:00"
+    },
+    {
+      "from": "/home/yucblob/syc/fab_sync_projects",
+      "to": "/home/yucblob/src/fab_sync_projects",
+      "recorded_at": "2026-09-19T00:11:47.218431+00:00",
+      "reason": "Corrected requested external projects root"
+    }
+  ],
+  "current_location_verification": {
+    "status": "pass",
+    "projects_verified": 6,
+    "original_files_verified": 7431,
+    "bindings_verified": 6,
+    "old_root_absent": true
+  }
+}

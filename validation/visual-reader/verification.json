@@ -1,0 +1,51 @@
+{
+  "observed_at": 1793734391.014162,
+  "deployed_to": "fabsync-v3-3a81d8705803.service",
+  "port": 8767,
+  "backend": {
+    "tests": 526,
+    "passed": true,
+    "skipped": 46
+  },
+  "isolated_media_and_delivery_checks": {
+    "tests": 16,
+    "passed": true,
+    "log": "workers.log"
+  },
+  "redirect_and_contract_checks": {
+    "tests": 24,
+    "passed": true,
+    "log": "final-focused.log"
+  },
+  "native": {
+    "passed": true,
+    "model_tasks": 1,
+    "client_questions": 0,
+    "drawing_pixels_read": true
+  },
+  "project_workspaces_unchanged_across_restart": true,
+  "booth8_remains_paused": true,
+  "booth9_review": [
+    {
+      "id": "5994cdcc6906418f",
+      "role": "orchestrator",
+      "status": "complete",
+      "error": null,
+      "started_at": "2026-11-03T19:29:40.383930+00:00",
+      "finished_at": "2026-11-03T19:31:32.483176+00:00"
+    },
+    {
+      "id": "45ff15c4d9ca47d8",
+      "role": "owner",
+      "status": "running",
+      "error": null,
+      "started_at": "2026-11-03T19:31:33.832195+00:00",
+      "finished_at": null
+    }
+  ],
+  "limitations": [
+    "Sampled video frames, without audio transcription.",
+    "No authenticated, DRM or streaming-manifest player support.",
+    "No general webpage clicking or form actions."
+  ]
+}

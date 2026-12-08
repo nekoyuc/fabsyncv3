@@ -1,0 +1,372 @@
+{
+  "schema_version": "fabsync-learning-review-1",
+  "learning_id": "learning-RC-L001",
+  "lesson_id": "RC-L001",
+  "revision": 1,
+  "draft": {
+    "question": "Review drawing comprehension through concrete reader tasks",
+    "account": "Documentary extraction for human review:\n\nThe R26 markup response records that R25 page review passed broad communication checks, while the user still could not identify some parts, dimension endpoints, section directions and assembly locations. It also records positive feedback on the locally labeled D-110 support view.",
+    "background": [
+      {
+        "path": "observations/rob-closet.json",
+        "sha256": "80b699120cec4e6d357ffa700e6c69afb2e7e50ef52d75757abbb7ff187647d1",
+        "record": {
+          "observation_id": "RC-OBS-001",
+          "record_type": "documentary_finding",
+          "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+          "observed_by": "assistant: source review",
+          "evidence_basis": "local_documents_or_source_code",
+          "physical_work_performed": false,
+          "finding": "The R26 markup response records that R25 page review passed broad communication checks, while the user still could not identify some parts, dimension endpoints, section directions and assembly locations. It also records positive feedback on the locally labeled D-110 support view.",
+          "source_references": [
+            "RC-S06"
+          ],
+          "source_locator": "What the markups establish; Review lesson and issue boundary",
+          "limitations": [
+            "The source is a written markup-response record; this seed did not independently re-review the original PDF pixels.",
+            "No measured comprehension improvement or proof of complete R26 client acceptance is available."
+          ],
+          "independent_physical_trials": 0,
+          "related_case_ids": [
+            "RC-C01"
+          ],
+          "counting_note": "Related case accounts and observations may describe the same evidence; they are not additional physical trials."
+        }
+      },
+      {
+        "path": "cases/rob-closet.json",
+        "sha256": "6b9c54ac818760b0144dfaf1d14fb598b3a95624bf25468e9a29d55874d9e9b8",
+        "record": {
+          "case_id": "RC-C01",
+          "title": "R25 review pass challenged by user comprehension feedback",
+          "evidence_type": "human_feedback_and_documented_revision",
+          "observation": "An agent review reported readable, locally bound drawing information. User markups still asked what parts meant, where they were, and where dimensions belonged. R26 records a communication revision; fresh builder acceptance is not recorded.",
+          "source_references": [
+            {
+              "source_id": "RC-S05",
+              "locator": "Result and Meaning and coordination checks"
+            },
+            {
+              "source_id": "RC-S18",
+              "locator": "D-102 through D-113; especially D-110"
+            },
+            {
+              "source_id": "RC-S19",
+              "locator": "PDF page 11 / D-110"
+            },
+            {
+              "source_id": "RC-S06",
+              "locator": "What the markups establish"
+            }
+          ],
+          "physical_work_observed": false,
+          "prospective_prediction_available": false,
+          "chronology_precision": "revision_order_only; not physical timing",
+          "assessed_by": "Codex document review",
+          "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+          "related_observation_ids": [
+            "RC-OBS-001"
+          ]
+        }
+      },
+      {
+        "path": "cases/rob-closet.json",
+        "sha256": "53c7304ee7b176ebd5be0e4f044a5a9ede4e6d285ce486351552beec1e472c89",
+        "record": {
+          "case_id": "RC-C02",
+          "title": "R16 annotation gate failed despite other passes",
+          "evidence_type": "agent_review_report",
+          "observation": "The saved-model, appearance and constructibility-study categories passed in the report while leader binding and dimension depiction failed. This is a historical review finding, not a new physical or visual audit.",
+          "source_references": [
+            {
+              "source_id": "RC-S13",
+              "locator": "Frozen evaluation state and R16-PX-01 through R16-PX-04"
+            }
+          ],
+          "physical_work_observed": false,
+          "prospective_prediction_available": false,
+          "chronology_precision": "revision_order_only; not physical timing",
+          "assessed_by": "Codex document review",
+          "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+          "related_observation_ids": []
+        }
+      },
+      {
+        "path": "cases/rob-closet.json",
+        "sha256": "b3f10a490e0aeabbd8f567ef6c02f1a8e1655e8f4f523acc6168309e1ae169b9",
+        "record": {
+          "case_id": "RC-C03",
+          "title": "R19 projections and requirement fulfillment needed correction",
+          "evidence_type": "agent_review_report",
+          "observation": "A fresh critique identified the missing second base-joint station, reversed joint depiction, mixed projection conventions and rear-view handedness. The R22 critique later reported six actual joint pairs, with physical performance still untested.",
+          "source_references": [
+            {
+              "source_id": "RC-S16",
+              "locator": "R1-02 through R1-09"
+            },
+            {
+              "source_id": "RC-S17",
+              "locator": "Confirmed design strengths and focused geometry checks"
+            }
+          ],
+          "physical_work_observed": false,
+          "prospective_prediction_available": false,
+          "chronology_precision": "revision_order_only; not physical timing",
+          "assessed_by": "Codex document review",
+          "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+          "related_observation_ids": [
+            "RC-OBS-007"
+          ]
+        }
+      }
+    ],
+    "reasoning": "",
+    "conclusion": "",
+    "disagreements": "",
+    "reviewer": "",
+    "reason": "Initial learning",
+    "disposition": "provisional",
+    "lesson": {
+      "title": "Review drawing comprehension through concrete reader tasks",
+      "claim": "A drawing review should verify whether a reader can identify the physical part, its assembly location, section direction and dimension endpoints; text presence and reference validity alone do not answer those questions.",
+      "future_action": "Ask a fresh reader to trace whole assembly to part, explain the cut direction, identify both endpoints, and name each component in the detail. Pair part codes with plain names and local leaders. Retain markups and corrected views as a review case.",
+      "applies_when": [
+        "Furniture/casework drawings with coded parts, sections or detached dimensional schedules.",
+        "Communication review where model/file checks are already available.",
+        "A drawing package is intended to guide another person",
+        "Reviewer can inspect the final issued artifact",
+        "Parts or thin layers are identified by codes",
+        "A reader must transfer information from a detail to an assembly",
+        "Multiple projections describe a joint or removable component"
+      ],
+      "does_not_establish": [
+        "No measured comprehension improvement or proof of complete R26 client acceptance is available.",
+        "R26 has not been confirmed understandable by a new physical builder",
+        "An agent PASS is not client approval",
+        "Color coding alone does not establish identity",
+        "A correct target in source code does not prove the exported leader lands correctly",
+        "Readable linework does not establish geometric correctness",
+        "An illustrated service path does not establish physical access or retention"
+      ],
+      "known_exceptions": [],
+      "quality_statement": "Direct user markup text and the earlier agent PASS support the mismatch in this project. D-110 target context was visually checked during extraction. Whether R26 fixes comprehension for a fresh builder remains untested. User markups plus R16 and R26 reports document recurring binding problems across revisions of one project. Their recurrence supports the review check; it is not independent fabrication evidence or a measured error rate. Historical critiques document projection contradictions and later reported corrections. No CAD section was regenerated in this extraction; service access and understanding by a builder remain untested."
+    },
+    "quality_assessments": [
+      {
+        "dimension": "provenance",
+        "assessment": "documented",
+        "reason": "Finding traceable to the cited local files and source snapshots.",
+        "evidence": [
+          "RC-S06"
+        ],
+        "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+        "reviewer": "assistant: documentary review only"
+      },
+      {
+        "dimension": "physical_repeatability",
+        "assessment": "not_evaluated",
+        "reason": "No physical observations or independent setup trials are seeded.",
+        "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+        "reviewer": "assistant: documentary review only"
+      },
+      {
+        "dimension": "cross_project_benefit",
+        "assessment": "not_evaluated",
+        "reason": "Replay and transfer cases are authored but have not been run.",
+        "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+        "reviewer": "assistant: documentary review only"
+      },
+      {
+        "dimension": "provenance",
+        "assessment": "traceable",
+        "basis": "Version-bound local source snapshots and explicit documentary case IDs.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "conditions",
+        "assessment": "stated_for_planning_use",
+        "basis": [
+          "A drawing package is intended to guide another person",
+          "Reviewer can inspect the final issued artifact"
+        ],
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "causal_support",
+        "assessment": "limited",
+        "basis": "Retrospective records; no controlled physical comparison.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "repeatability",
+        "assessment": "not_measured",
+        "basis": "No physical trials in this seed; related review reports are not independent runs.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "transfer",
+        "assessment": "untested",
+        "basis": "One source project; example check has not been run on another project.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "actionability",
+        "assessment": "specified",
+        "basis": "Ask a fresh reader to locate the part, explain the action and identify dimension endpoints and section direction without coaching; keep structural and file checks separate.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "demonstrated_benefit",
+        "assessment": "unmeasured",
+        "basis": "No before/after labor, waste or outcome experiment has been performed.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "conditions",
+        "assessment": "stated_for_planning_use",
+        "basis": [
+          "Parts or thin layers are identified by codes",
+          "A reader must transfer information from a detail to an assembly"
+        ],
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "actionability",
+        "assessment": "specified",
+        "basis": "Pair IDs with plain names, place leaders on the actual part or gap, show both dimension endpoints, and provide a whole-to-detail locator.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "conditions",
+        "assessment": "stated_for_planning_use",
+        "basis": [
+          "Multiple projections describe a joint or removable component"
+        ],
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "actionability",
+        "assessment": "specified",
+        "basis": "Trace a named cut from the parent view to a true section; show material ownership, voids, orientation, insertion and removal consistently across views.",
+        "reviewer": "Codex: documentary extraction and source checks",
+        "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+      },
+      {
+        "dimension": "measurement_quality",
+        "assessment": "unknown",
+        "reason": "Not assessed."
+      }
+    ],
+    "evidence": [
+      {
+        "reference": {
+          "source_id": "RC-S06",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "8702424388a451f6b65ccb61ab95cd4f7d8b35f3e012b64a311d6d4f372aad4c"
+        },
+        "label": "Interpretation of user markups and revision response",
+        "snapshot_path": "evidence/sources/RC-S06-MARKUP_RESPONSE.md",
+        "sha256": "8702424388a451f6b65ccb61ab95cd4f7d8b35f3e012b64a311d6d4f372aad4c",
+        "available": true
+      },
+      {
+        "reference": {
+          "source_id": "RC-S05",
+          "locator": "Result and Meaning and coordination checks",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "886f5207601115735ad1846f058546bfb1b5538bfb39a5b12041592a0c46f66f"
+        },
+        "label": "Earlier agent review reporting a communication pass",
+        "snapshot_path": "evidence/sources/RC-S05-INDEPENDENT_PAGE_QA.md",
+        "sha256": "886f5207601115735ad1846f058546bfb1b5538bfb39a5b12041592a0c46f66f",
+        "available": true
+      },
+      {
+        "reference": {
+          "source_id": "RC-S18",
+          "locator": "D-102 through D-113; especially D-110",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "085d8c248f6f738d0138765e873846cb8a83d92a23ca5c6cc0910e8d46896f57"
+        },
+        "label": "Original user-marked drawing artifact",
+        "snapshot_path": "evidence/sources/RC-S18-Wardrobe_R25_Design_Intent_markups.pdf",
+        "sha256": "085d8c248f6f738d0138765e873846cb8a83d92a23ca5c6cc0910e8d46896f57",
+        "available": true
+      },
+      {
+        "reference": {
+          "source_id": "RC-S19",
+          "locator": "PDF page 11 / D-110",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "59ceed1764d38291874f6eb1a17d2a4b625c4683e3a49839e4af3e88e83771bd"
+        },
+        "label": "Extracted text including user markup wording; page breaks retained",
+        "snapshot_path": "evidence/derived/RC-S19-markups-pdftotext.txt",
+        "sha256": "59ceed1764d38291874f6eb1a17d2a4b625c4683e3a49839e4af3e88e83771bd",
+        "available": true
+      },
+      {
+        "reference": {
+          "source_id": "RC-S06",
+          "locator": "What the markups establish",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "8702424388a451f6b65ccb61ab95cd4f7d8b35f3e012b64a311d6d4f372aad4c"
+        },
+        "label": "Interpretation of user markups and revision response",
+        "snapshot_path": "evidence/sources/RC-S06-MARKUP_RESPONSE.md",
+        "sha256": "8702424388a451f6b65ccb61ab95cd4f7d8b35f3e012b64a311d6d4f372aad4c",
+        "available": true
+      },
+      {
+        "reference": {
+          "source_id": "RC-S13",
+          "locator": "Frozen evaluation state and R16-PX-01 through R16-PX-04",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "445c00de94d8baad2a5b3be8b6a0e4f8e719cfc14851c39dfe8861f0d5d91bf2"
+        },
+        "label": "Annotation failures despite model/aesthetic passes",
+        "snapshot_path": "evidence/sources/RC-S13-round16_independent_evaluation_strict_fail.md",
+        "sha256": "445c00de94d8baad2a5b3be8b6a0e4f8e719cfc14851c39dfe8861f0d5d91bf2",
+        "available": true
+      },
+      {
+        "reference": {
+          "source_id": "RC-S16",
+          "locator": "R1-02 through R1-09",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "7c8d41ea8c29afc174ba7d158edb4c6330789387c542f3203854fc0983356c35"
+        },
+        "label": "R19 critique: requirement omissions and contradictory projections",
+        "snapshot_path": "evidence/sources/RC-S16-round1_critique.md",
+        "sha256": "7c8d41ea8c29afc174ba7d158edb4c6330789387c542f3203854fc0983356c35",
+        "available": true
+      },
+      {
+        "reference": {
+          "source_id": "RC-S17",
+          "locator": "Confirmed design strengths and focused geometry checks",
+          "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+          "sha256": "1b7e47cc9e37050f4fca916461437dbaacee09b83e1f8f9594cc8784269e0c3c"
+        },
+        "label": "R22 critique: load-brief clarification and digital-only limits",
+        "snapshot_path": "evidence/sources/RC-S17-round3_critique.md",
+        "sha256": "1b7e47cc9e37050f4fca916461437dbaacee09b83e1f8f9594cc8784269e0c3c",
+        "available": true
+      }
+    ],
+    "base_lesson_hash": "ec5e6cf66a668a920d7e1cc59ff1c9bf6bf31216d6d68290f036434559302457",
+    "base_lesson_version": 2,
+    "started_at": "2026-10-21T21:01:46.601900+00:00"
+  },
+  "completions": []
+}

@@ -1,0 +1,46 @@
+test_binary_upload_then_pinned_intake_is_small_idempotent_and_paused (test_context_delivery.ContextDeliveryTests.test_binary_upload_then_pinned_intake_is_small_idempotent_and_paused) ... 127.0.0.1 - - [02/Nov/2026 23:15:30] "POST /api/projects/lamp/documents/upload HTTP/1.1" 201 -
+127.0.0.1 - - [02/Nov/2026 23:15:30] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 23:15:30] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 23:15:30] "POST /api/projects/lamp/intake/messages HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 23:15:30] "POST /api/projects/lamp/intake/messages HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 23:15:30] "POST /api/projects/lamp/intake/messages HTTP/1.1" 400 -
+ok
+test_eight_large_queued_inputs_are_metadata_and_exact_sources (test_context_delivery.ContextDeliveryTests.test_eight_large_queued_inputs_are_metadata_and_exact_sources) ... ok
+test_huge_assignment_is_an_exact_required_read_not_an_excerpt (test_context_delivery.ContextDeliveryTests.test_huge_assignment_is_an_exact_required_read_not_an_excerpt) ... ok
+test_irreducible_scope_failure_has_sizes_and_no_partial_bundle (test_context_delivery.ContextDeliveryTests.test_irreducible_scope_failure_has_sizes_and_no_partial_bundle) ... ok
+test_large_optional_sections_move_to_exact_sources_without_shortening_scope (test_context_delivery.ContextDeliveryTests.test_large_optional_sections_move_to_exact_sources_without_shortening_scope) ... ok
+test_missing_unpinned_or_foreign_attachment_does_not_queue (test_context_delivery.ContextDeliveryTests.test_missing_unpinned_or_foreign_attachment_does_not_queue) ... ok
+test_preflight_rejects_unfit_scope_before_queue_and_preserves_state (test_context_delivery.ContextDeliveryTests.test_preflight_rejects_unfit_scope_before_queue_and_preserves_state) ... ok
+test_queued_recovery_can_grow_but_running_context_is_not_changed (test_context_delivery.ContextDeliveryTests.test_queued_recovery_can_grow_but_running_context_is_not_changed) ... ok
+test_related_failures_get_one_recovery_and_only_covered_notices_resolve (test_context_delivery.ContextDeliveryTests.test_related_failures_get_one_recovery_and_only_covered_notices_resolve) ... ok
+test_connector_invocation_reads_status_without_bootstrap_or_native_calls (test_project_intake.ProjectIntakeTests.test_connector_invocation_reads_status_without_bootstrap_or_native_calls) ... ok
+test_historical_missing_turn_id_does_not_falsely_establish_outside_execution (test_project_intake.ProjectIntakeTests.test_historical_missing_turn_id_does_not_falsely_establish_outside_execution) ... ok
+test_http_intake_guards_receipts_status_and_answer_gates (test_project_intake.ProjectIntakeTests.test_http_intake_guards_receipts_status_and_answer_gates) ... 127.0.0.1 - - [02/Nov/2026 23:15:33] "POST /api/projects/lamp/intake/messages HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 23:15:33] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 23:15:33] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 23:15:33] "POST /api/projects/lamp/intake/messages HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 23:15:33] "POST /api/projects/lamp/intake/answers HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 23:15:33] "POST /api/projects/lamp/intake/answers HTTP/1.1" 202 -
+ok
+test_intake_does_not_restart_stopped_or_interrupted_coordination (test_project_intake.ProjectIntakeTests.test_intake_does_not_restart_stopped_or_interrupted_coordination) ... ok
+test_message_receipt_is_atomic_idempotent_and_preserves_pause (test_project_intake.ProjectIntakeTests.test_message_receipt_is_atomic_idempotent_and_preserves_pause) ... ok
+test_observation_reports_outside_turn_without_unlocking_or_applying_it (test_project_intake.ProjectIntakeTests.test_observation_reports_outside_turn_without_unlocking_or_applying_it) ... ok
+test_observation_requires_existing_session_and_valid_source_times (test_project_intake.ProjectIntakeTests.test_observation_requires_existing_session_and_valid_source_times) ... ok
+test_old_observations_are_labeled_historical_and_cannot_override_newer_evidence (test_project_intake.ProjectIntakeTests.test_old_observations_are_labeled_historical_and_cannot_override_newer_evidence) ... ok
+test_scoped_connector_has_no_native_or_maintenance_operations (test_project_intake.ProjectIntakeTests.test_scoped_connector_has_no_native_or_maintenance_operations) ... ok
+test_wait_predecessor_is_named_and_original_order_retained (test_project_intake.ProjectIntakeTests.test_wait_predecessor_is_named_and_original_order_retained) ... ok
+test_provider_retains_turn_identity_and_own_runtime_exit_evidence (test_project_intake.RuntimeIdentityTests.test_provider_retains_turn_identity_and_own_runtime_exit_evidence) ... ok
+test_assignment_scope_failure_is_corrected_before_commit (test_v3_reconciliation.ReconciliationTests.test_assignment_scope_failure_is_corrected_before_commit) ... ok
+test_context_bundle_is_atomic_and_budget_failure_leaves_no_partial_snapshot (test_v3_reconciliation.ReconciliationTests.test_context_bundle_is_atomic_and_budget_failure_leaves_no_partial_snapshot) ... ok
+test_decision_and_observation_do_not_share_approval_authority (test_v3_reconciliation.ReconciliationTests.test_decision_and_observation_do_not_share_approval_authority) ... ok
+test_explicit_checkpoint_reason_is_not_overwritten_by_plan_reason (test_v3_reconciliation.ReconciliationTests.test_explicit_checkpoint_reason_is_not_overwritten_by_plan_reason) ... ok
+test_future_observation_gates_only_its_activity_without_new_owner (test_v3_reconciliation.ReconciliationTests.test_future_observation_gates_only_its_activity_without_new_owner) ... ok
+test_native_knowledge_citation_is_checked_as_a_versioned_record (test_v3_reconciliation.ReconciliationTests.test_native_knowledge_citation_is_checked_as_a_versioned_record) ... ok
+test_native_schema_and_runtime_agree_on_dependency_activity_keys (test_v3_reconciliation.ReconciliationTests.test_native_schema_and_runtime_agree_on_dependency_activity_keys) ... ok
+test_pending_peer_checkpoint_is_owned_work_not_an_idle_repair (test_v3_reconciliation.ReconciliationTests.test_pending_peer_checkpoint_is_owned_work_not_an_idle_repair) ... ok
+test_rejected_shape_does_not_claim_independent_actions_already_committed (test_v3_reconciliation.ReconciliationTests.test_rejected_shape_does_not_claim_independent_actions_already_committed) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 8.606s
+
+OK

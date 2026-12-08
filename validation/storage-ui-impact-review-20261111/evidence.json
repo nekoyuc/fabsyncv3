@@ -1,0 +1,334 @@
+{
+  "captured_at": "2026-11-11T19:48:13.063126+00:00",
+  "checks": [
+    {
+      "name": "structured round trip preserves all values",
+      "passed": true
+    },
+    {
+      "name": "structured round trip preserves map/list insertion order",
+      "passed": true
+    },
+    {
+      "name": "structured round trip preserves serialized project bytes",
+      "passed": true
+    },
+    {
+      "name": "targeted job read matches original record",
+      "passed": true
+    },
+    {
+      "name": "content and revision roll back together",
+      "passed": true
+    },
+    {
+      "name": "current attempt progress accepted",
+      "passed": true
+    },
+    {
+      "name": "out of order progress rejected",
+      "passed": true
+    },
+    {
+      "name": "duplicate progress rejected",
+      "passed": true
+    },
+    {
+      "name": "late old-attempt progress fenced",
+      "passed": true
+    },
+    {
+      "name": "new attempt may restart sequence",
+      "passed": true
+    },
+    {
+      "name": "usage deduplicates responses and separates correction turns",
+      "passed": true
+    },
+    {
+      "name": "conflicting duplicate usage is rejected",
+      "passed": true
+    },
+    {
+      "name": "failed terminal commit leaves no false completion or receipt",
+      "passed": true
+    },
+    {
+      "name": "late progress cannot revive terminal task",
+      "passed": true
+    },
+    {
+      "name": "backup restores terminal state and its receipt together",
+      "passed": true
+    },
+    {
+      "name": "separate reads can mix metadata and body generations",
+      "passed": true
+    },
+    {
+      "name": "short read transaction keeps metadata and body coherent",
+      "passed": true
+    },
+    {
+      "name": "fresh transaction observes newer committed state",
+      "passed": true
+    },
+    {
+      "name": "stale version guard rejects cached-state write",
+      "passed": true
+    },
+    {
+      "name": "main DB mtime can stay unchanged after a WAL commit",
+      "passed": true
+    },
+    {
+      "name": "data_version does not change on its own connection commit",
+      "passed": true
+    },
+    {
+      "name": "data_version detects another connection commit",
+      "passed": true
+    },
+    {
+      "name": "data_version is not a global revision across new connections",
+      "passed": true
+    },
+    {
+      "name": "declared artifact remains visible inside runtime directory",
+      "passed": true
+    },
+    {
+      "name": "unreferenced runtime asset can be omitted",
+      "passed": true
+    },
+    {
+      "name": "omitted runtime file ID still resolves",
+      "passed": true
+    },
+    {
+      "name": "omitted runtime file bytes remain on disk",
+      "passed": true
+    },
+    {
+      "name": "stable IDs survive listing changes",
+      "passed": true
+    },
+    {
+      "name": "filtering before supersession analysis can change meaning",
+      "passed": true,
+      "full_catalog": "superseded",
+      "naively_paged": "current"
+    },
+    {
+      "name": "filtering after supersession analysis retains meaning",
+      "passed": true
+    },
+    {
+      "name": "visibility policy cannot bypass path security",
+      "passed": true
+    },
+    {
+      "name": "targeted registry lookup preserves selected IDs and document aliases",
+      "passed": true
+    },
+    {
+      "name": "elapsed resource view changes without project writes",
+      "passed": true
+    },
+    {
+      "name": "external deadline stays quiet before due time",
+      "passed": true
+    },
+    {
+      "name": "deadline check must still run without revision change",
+      "passed": true
+    },
+    {
+      "name": "lean execution context preserves current non-display fields",
+      "passed": true,
+      "different_paths": []
+    },
+    {
+      "name": "raw database read is not a drop-in execution snapshot",
+      "passed": true,
+      "different_sections": [
+        "requirements",
+        "resources"
+      ]
+    },
+    {
+      "name": "shared mutable cache allows reader contamination",
+      "passed": true
+    },
+    {
+      "name": "private read copy preserves canonical cache",
+      "passed": true
+    },
+    {
+      "name": "copied current result starts non-stale",
+      "passed": true
+    },
+    {
+      "name": "unchanged DB version does not imply unchanged evidence",
+      "passed": true,
+      "result_id": "eab80eda60d54a6b",
+      "db_version": 25278,
+      "reason": "A referenced file changed; this evaluation belongs to its earlier hash."
+    },
+    {
+      "name": "same size and restored mtime do not hide evidence change",
+      "passed": true
+    },
+    {
+      "name": "missing file invalidates result despite unchanged revision",
+      "passed": true
+    }
+  ],
+  "scope": "Read-only live SQLite backup; actual artifact/context/result readers and disposable SQLite/JS design prototypes. Production functions remain unchanged.",
+  "state_version": 25278,
+  "state_bytes": 16348531,
+  "structured_storage": {
+    "rows": 3894,
+    "monolithic_full_read": {
+      "median_ms": 67.70252401474863,
+      "samples_ms": [
+        68.27717600390315,
+        65.12938201194629,
+        68.5959630063735,
+        67.70252401474863,
+        65.6956090242602
+      ]
+    },
+    "structured_full_rehydration": {
+      "median_ms": 114.79697498725727,
+      "samples_ms": [
+        120.9474159986712,
+        66.06809695949778,
+        116.31477897753939,
+        63.24221601244062,
+        114.79697498725727
+      ]
+    },
+    "targeted_job_read": {
+      "median_ms": 0.008766015525907278,
+      "samples_ms": [
+        0.08905900176614523,
+        0.011191004887223244,
+        0.008766015525907278,
+        0.008094997610896826,
+        0.008285976946353912
+      ]
+    },
+    "note": "Generic section/record prototype preserves order; real schema and validators have not been migrated."
+  },
+  "small_progress_row_write": {
+    "median_ms": 1.3999920047353953,
+    "samples_ms": [
+      0.9866449981927872,
+      1.4337250031530857,
+      1.3742930022999644,
+      1.4359399792738259,
+      0.9705150150693953,
+      1.4298679889179766,
+      0.9711870225146413,
+      1.4360689674504101,
+      0.9736199863255024,
+      1.4256910071708262,
+      0.9630009881220758,
+      1.4308399986475706,
+      0.9667680133134127,
+      1.428966992534697,
+      0.9638320188969374,
+      1.4382340013980865,
+      0.9583520004525781,
+      1.4283849741332233,
+      0.971826957538724,
+      1.4497950323857367
+    ]
+  },
+  "monolithic_progress_write_same_database": {
+    "median_ms": 295.72781099705026,
+    "samples_ms": [
+      323.8580640172586,
+      294.9023119872436,
+      288.15567801939324,
+      295.72781099705026,
+      296.27699503907934
+    ]
+  },
+  "registry_reads": {
+    "full_rows": 43152,
+    "wanted_paths": 704,
+    "selected_rows": 672,
+    "full_query": {
+      "median_ms": 30.01581598073244,
+      "samples_ms": [
+        47.52324498258531,
+        29.4533179840073,
+        30.182752991095185,
+        30.01581598073244,
+        28.860090009402484
+      ]
+    },
+    "targeted_query": {
+      "median_ms": 0.8705350337550044,
+      "samples_ms": [
+        1.4942300040274858,
+        0.8907329756766558,
+        0.8705350337550044,
+        0.8671380346640944,
+        0.8517390233464539
+      ]
+    },
+    "note": "Lookup prototype only. New-ID allocation, adoption and concurrent registration still require the existing transaction rules."
+  },
+  "result_file_probe": {
+    "result_id": "eab80eda60d54a6b",
+    "copied_files": 6,
+    "live_files_modified": false
+  },
+  "ui_protocol_prototype": [
+    {
+      "name": "status can be visible while catalog pending",
+      "passed": true
+    },
+    {
+      "name": "older catalog cannot overwrite newer catalog",
+      "passed": true
+    },
+    {
+      "name": "late prior-project catalog rejected",
+      "passed": true
+    },
+    {
+      "name": "late prior-project state rejected",
+      "passed": true
+    },
+    {
+      "name": "catalog error does not make healthy project disconnected",
+      "passed": true
+    },
+    {
+      "name": "restart epoch invalidates same-number revision",
+      "passed": true
+    },
+    {
+      "name": "scheduler availability can change without content revision",
+      "passed": true
+    },
+    {
+      "name": "async catalog refresh is single flight",
+      "passed": true
+    },
+    {
+      "name": "single flight coalesces newer requested generations",
+      "passed": true
+    },
+    {
+      "name": "consistent older catalog can appear before latest refresh",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "check_count": 53
+}

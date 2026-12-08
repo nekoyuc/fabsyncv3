@@ -1,0 +1,1019 @@
+                                                                                                                                                              STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-000                  Wardrobe | Prism walnut                                                                                                                                     NOT FOR FABRICATION
+
+
+
+
+  1 Revised design                                                                                       2 Sheet index
+
+                                                                                                            Sheet           Contents
+
+                                                                                                            D-000           Wardrobe | Prism walnut
+
+                                                                                                            D-101           Appearance
+
+                                                                                                            D-102           Overall arrangement
+
+                                                                                                            D-103           Drawer operation
+
+                                                                                                            D-104           Drawer pattern and grip
+
+                                                                                                            D-105           Front construction
+
+                                                                                                            D-106           Drawer box assembly
+
+                                                                                                            D-107           Drawer box joints
+
+                                                                                                            D-108           Front attachment
+
+                                                                                                            D-109           Slide and interlock
+
+                                                                                                            D-110           Clothes rod and supports
+
+                                                                                                            D-111           Crown joints
+
+                                                                                                            D-112           Two-station base joints
+
+                                                                                                            D-113           Deck pins and keepers
+
+                                                                                                            D-114           Removable backs
+
+                                                                                                            D-115           Materials and finishes
+
+                                                                                                            D-116           Components and quantities
+
+   Selected: R23 D / Prism. Irregular walnut facets, oak borders                                            D-117           Procurement basis
+   and centered hand openings.
+                                                                                                            D-118           Review and shop-drawing handoff
+
+
+   R25 carries this surface through the construction set.
+                                                                   general comment: show
+   Base joints retain two tenons per upright.
+                                                                   dimensions in inches, not
+
+
+
+
+R25 | 2026-09-09 | Codex design study                               17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                     D-000 · 1/19
+                                                                                                                                                 STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-101                  Appearance                                                                                                                                     NOT FOR FABRICATION
+
+
+
+
+  1 Front                                                                                                                      2 Three-quarter
+
+
+
+
+   Color is directional; physical samples govern. The shared Prism geometry is defined on D-104.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                              17 × 11 in | Dimensions in mm | Diagrams not to scale                                         D-101 · 2/19
+                                                                                                                                                                                                                         STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-102                                 Overall arrangement                                                                                                                                                                                         NOT FOR FABRICATION
+
+
+
+
+  1 Front elevation                                                                                                                                       2 Base and upright plan
+  Looking toward the back; origin at left/front/base bottom                                                                                               Front at bottom; dashed line marks the closed front limit
+                                                                                        Crown joints: 1/D-111
+
+
+
+
+                                                                                                                                                                                                                                                                    682.625 maximum closed depth
+                                                 Rod: 1/D-110
+
+
+
+
+                                                                                                                                                                                                                  1651
+     1793.875 maximum height
+
+
+
+
+                                                                                                                                                                    Base depth 635; maximum front projection 47.625.
+
+
+                                                                                                                                                          3 Side section at left bank                                                                  show these
+                                                                                                                                                          Cut between divider and left upright; front at left                                          dimensions on a
+                                                                                                                                                                                                                                                       drawing
+                                                                                                                                                                                                                Base top / lowest front bottom: 38.1
+                               P01                                                P02                                     P03                                                                                   Lowest box underside: 50.8
+                                                                                                                                                                                                                Clear above base: 12.7
+                                                                                            R2                                                                                                                  Drawer deck tops: 533.4 left; 711.2
+                                     L3                                                                                                                                                                         right
+                                                                                                                                                                                                                Walnut shown at maximum projection.
+                                                                                                                                                                                                                Front and box datums: D-104 / D-109
+                                     L2
+                                                                                            R1
+
+                                     L1
+
+
+
+
+                                                                   1651 overall width
+
+
+                       Base: two joints at each upright; see 1/D-112.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                                 17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                                    D-102 · 3/19
+                                                                                                                           STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-103                  Drawer operation                                                                                                         NOT FOR FABRICATION
+
+
+
+
+  1 Permitted open state                                                                          2 Use and removal
+  One drawer per bank; two total
+                                                                                                  1 Pull at the centered hand opening.
+
+                                                                                                  2 Close that drawer before opening another
+                                                                                                  in the same bank.
+
+                                                                                                  3 To remove a drawer, use the approved
+                                                                                                  slide release.
+
+                                                                                                  4 Remove the applied front to reach
+                                                                                                  relief-panel attachments.
+
+                                                                                                  Full extension: 584.2 from closed.
+                                                                                                  Box depth: 558.8.
+
+                                                                                                  Final slide, interlock and release details:
+                                                                                                  D-109.
+
+                                                                                                  Clearance behind grip: D-105.
+                                                                                                  Front attachment: D-108.
+
+
+
+
+R25 | 2026-09-09 | Codex design study     17 × 11 in | Dimensions in mm | Diagrams not to scale                                                            D-103 · 4/19
+                                                                                                                                                                                                     STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-104                  Drawer pattern and grip                                                                                                                                                                            NOT FOR FABRICATION
+
+
+
+
+  1 Prism surface across the five fronts
+  Front view of approved model facets; field IDs follow 1/D-102
+
+
+
+
+                                                                                                                                                                    R2
+
+
+
+
+        L3
+
+
+
+
+   A                                                                                                                                                    A
+        L2
+
+
+
+                                                                                                                                                                    R1
+
+
+
+
+        L1
+
+
+
+
+                                                                                                                                                                          A–A → 1/D-105
+
+  2 Face dimensions                                                                                                                3 Geometry controls
+  Widths × heights; field sizes include the notch cut                                                                              One planar-facet field per front; all walnut grain horizontal →
+                                                                                                                                    Facet positions: output/3d/Wardrobe_R25.blend.
+    Front                     Overall                             Walnut field size                                                 Coordinate data: output/reports/prism_vertices.csv.
+                                                                                                                                    Origin: D-102; X right, Y rearward, Z upward.
+    L1–L3                     1060.45 ×149.225                    1018.35 ×119.825                                                  Gap to frame 2.0; drawer reveal 3.175. Profile/grip: D-105.
+
+    R1–R2                     400.05 ×314.325                     357.95 ×284.925
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                 17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                          D-104 · 5/19
+                                                                                                                                                show section cut
+                                                                                                                                                location on a drawing,                                    STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-105                  Front construction                                                                                                       similar to A-A at                                                                        NOT FOR FABRICATION
+                                                                                                                                                1/D-104
+
+  1 Prism section A–A                                                                                                              2 Hand opening section                                                                                     show these
+                                                                                                                                                                                                                                              dimensions on a
+  Cut at L2 mid-height; looking down. Source: 1/D-104.                                                                             Cut through the centered notch; front at left
+                                                                                                                                                                                                                                              drawing
+       Front ↑                                                                                                                                     Front-top datum
+                                                                                                                                                                                                  Fingers enter from above.
+
+
+
+
+                                                                                                                                       31.75
+                                                                                                                                                                                                  D03 top is lowered 50.8 below the
+                                                                                                                                                                                                  front top.
+
+
+
+
+                                                                                                                                                                                          19.05
+                                              FP01 walnut                                                                                                                                         Finished grip width 177.8; lower
+                                                                                                   F07/F06                                                                                        corners R12.7.
+                                                                                                                                                                                                  Ease touch edges R1.5 and finish
+                                                                                                                                                                                                  the exposed core.
+                                               F01 core
+
+
+                                                                                                                                                                                                    Grip-floor edge limits
+                                                                                                   F08/F09
+                                                                                                                                                                                                                      Fixed core floor
+
+       Thin face and rear layers: see schedule below.                                                                                                                     D03 inner front
+                                                                                                                                                                                                                      2.0 minimum
+                                                                                                                                                                                                                      3.0 nominal
+                                                                                                                                       FP01 is recessed below the fixed grip floor.
+       60.325 max total; FP01 9.525–22.225. Length compressed; depths from model.                                                                                                                                     4.0 maximum
+
+                                                                                  it is hard to understand
+                                                                                  what AF01 is. no
+  3 Front layer schedule                                                          reference, no                                    4 Relief attachment and movement
+  Finished dimensions; adhesive thickness is a study allowance                    wayfinding                                       Rear access after AF01 is detached; typical all five fields
+                                                                                                                                    Fix at the field center. Other rear fixings permit vertical movement across
+    Part                       Thickness         Material / role                                                                    horizontal grain; do not glue walnut to the stable core.                                         unclear what
+                                                                                                                                                                                                                                     these are
+    FP01                       9.525–22.225      Solid walnut; horizontal grain                                                     Allow ±1.0 edge travel: perimeter gap 2.0 nominal,1.0–3.0 permitted. Walnut
+                                                                                                                                    notch is 3.0 larger than the fixed core cut:183.8 wide,34.75 deep, R15.7.
+    F07 / F06                  0.80 /0.15        Face balance veneer /bond                                                          Grip-edge setback stays 2.0–4.0. The eased stable core is the hand-contact
+                                                                                                                                    edge.
+    F01                        36.20             Stable plywood substrate
+                                                                                                                                    Fabricator: confirm moisture and movement. Develop rear fixings for 9.525
+    F08 / F09                  0.15 /0.80        Rear bond /balancing veneer
+                                                                                                                                    minimum stock, clear of grip/H05/H09. Submit pull-off and movement trials;
+                                                                                                                                    D-118.
+    F02–F05                    38.10 total       Oak border; top split at grip
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                 17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                                        D-105 · 6/19
+                                                                                                                                                                                              STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-106                  Drawer box assembly                                                                                                                                                                            NOT FOR FABRICATION
+
+
+
+
+  1 Exploded drawer plan                                                                                                                   2 Component key
+  Typical five boxes; front at bottom                                                                                                      Names correspond to the exploded plan
+
+
+
+                                                  D04 rear      Insert from rear
+                                                                                                                                             ID             Component                                    Per drawer
+
+
+                                                                                                                                             D01            Left side                                    1
+
+
+                                                                                                                                             D02            Right side                                   1
+
+
+                                                                                                                                             D03            Inner front                                  1
+
+
+                                                   D05 bottom                                                                                D04            Rear closure                                 1
+
+
+                                                                                                                                             D05            Captured bottom                              1
+
+
+
+
+                                                                                                                                            Applied front AF01 and walnut field FP01 are separate; see
+                                                                                                                                            D-105 / D-108.
+
+
+
+
+     D01 side                                                                                         D02 side
+                                                                                                                                           3 Assembly order
+
+                                                                                                                                            1 Join D03 to the two sides.
+                                                                                                                                            2 Slide D05 forward from the open rear.
+                                             D03 inner front
+                                                                                                                                            3 Fit D04 last to close the rear.
+                                                                                                                                            4 Attach AF01 with H05 and H09.
+                                                                                                                                            5 Fit the approved slide/interlock set.
+           Joint sections: D-107. Front attachment: D-108.
+                                                                maybe this makes sense somehow
+                                                                but it is very hard to understand what
+                                                                AF01 H05 or H09 are without
+                                                                adjacent reference on the same page
+                                                                or wayfinding signals.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                              17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                        D-106 · 7/19
+                                                                                                                                                                                        STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-107                  Drawer box joints                                                                                                                                                                         NOT FOR FABRICATION
+
+
+
+
+  1 Side-to-front joint                                                                                                               2 Captured bottom
+  Transverse section through a tongue; typical D03/D04 into D01/D02                                                                   Vertical section through drawer side
+
+
+
+                                                          D03/D04 tongue
+
+
+
+                                                                                                                                                                                  D05 bottom
+
+
+
+
+         D01/D02 dado
+
+                                        6.25           i guess this is a plan                                                                      D01/D02 side
+                                                       section view but                                                                                                             i guess this is a vertical
+                                                       seriously is there                                                                                                           section view and again
+                                                       anyway to technically                                                                                                        is there a way to
+                                                       confirm it?                                                                                                                  technically confirm it?
+
+
+  3 Master joint dimensions
+  Female allowance applied once; sharp pocket corners need an approved process
+
+     Feature                                   Male                        Female                                         Fit / consequence
+
+
+     Tongue thickness                          5.50                        5.80                                           0.15 per mating face
+                                                                                                                                                                                   these are really hard to
+     Tongue engagement                         6.00                        6.25                                           0.25 pocket-bottom clearance
+                                                                                                                                                                                   understand. i can make a
+                                                                                                                                                                                   good guess of what they
+     Captured bottom                           12.00                       12.30                                          0.15 each face; 6.00 engagement
+                                                                                                                                                                                   mean but there is no way to
+     Closure                                   D04 last                    Rear path open                                 Fit coupon and loaded drawer prototype before release    tell if my guess is correct
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                   17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                              D-107 · 8/19
+                                                                                                                          i guess "front" is associated with D03. It would be                                 STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-108                  Front attachment                                                                                   good to call out D03 because "front" is ambiguous
+                                                                                                                                                                                                                                   NOT FOR FABRICATION
+                                                                                                                          and is open to different interpretations
+
+
+  1 H05 connector section                                                             what and                                                 2 Lower registration pins                                          Where is H09?
+                                                                                      where is H05?
+  Rear face is the boring datum; relief is outside the connector substrate                                                                     Typical two H09 per front; separate from H05 retention
+
+
+
+
+                                                                               H05: two upper connectors per                                             AF01 core                                      D03
+                                                                               front.
+                  FP01 walnut                        F01 core                  Core web 18.10; minimum 15.875.
+                                                                               Bore Ø6.65; seam reserve 12.70.
+                                                                               Veneer and relief do not count
+                                                                               as substrate.
+                                                                               Exact product and drilling
+                                                                               template: D-118.
+
+
+
+
+                                                                19.05
+                                                                                                                                                                                          12.70
+
+
+                                                                                       what and where are                                                 H09 Ø8; front engagement 6.35; D03 engagement 8.00. Female Ø8.30.
+
+                                                                                       these? better to show
+                                                                                       them on a drawing
+
+
+
+  3 Attachment locations and service
+  Front-local coordinates: X from left edge; Z from lower edge
+
+
+    Part                                Location / count                                                   Required behavior
+
+
+    H05                                 L X275.717/784.733; R X104.013/296.037                             Z =front height−28.725; clamps AF01; approved template required
+
+
+    H09                                 X at 1/4 and 3/4 front width; Z 50.8                               2 lower pins prevent lower-edge rotation; 10 total
+
+
+    FP01 fixing                         Rear access; clear of H05/H09 and grip                             1 fixed datum; remaining points permit vertical wood movement
+
+
+    Removal                             Release H05; draw AF01 straight forward                            H09 withdraws along its axis; lift no part through another
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                        17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                            D-108 · 9/19
+                                                                                   how to understand this page? is it assumed that                                                                          STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-109                   Slide and interlock                                        more information should be obtained from                                                                                                          NOT FOR FABRICATION
+                                                                                   manufacturer?
+
+
+  1 Drawer-side section                                                                                                                                                      2 Side-clearance section
+  Front at left; slide envelope located on the host and adapter                                                                                                              Looking along the drawer length
+
+
+
+              Host upright is behind this section; adapter fixes the drawer-side interface. The
+                                                                                                                                                                                  Upright
+              approved slide supplies its exact attachment pattern.
+
+
+
+
+                      D01/D02 side
+
+                        H03 adapter
+
+                              H01 / H02 slide
+
+
+
+
+                                                                                                                                                                                                    Slide
+                         Opens toward front
+                                                                                                                                                                                                                  Adapter / drawer
+
+                                                        556.26 slide-body envelope
+                                                                                                                                                                                             1.5 controlled clearance
+
+
+
+
+  3 Hardware basis and release limits
+
+
+    Item                                        Design basis                                           Required confirmation
+
+    Slide/interlock                             5 handed pairs; H04 rods 2 left /1 right               Maximum 1 drawer open per bank; exact product/load/template open
+
+    H03 adapter                                 540 ×63.5 ×12; 10 total                                Final bores follow manufacturer; no drilling from placeholder zones
+
+    Travel                                      584.2; 25.4 overtravel                                 Check hand access, releases and front clearance with prototype
+
+
+
+R25 | 2026-09-09 | Codex design study                                                        17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                             D-109 · 10/19
+                                                                                                                                            this is good. labels are
+                                                                                                                                                                                                         STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+     D-110                  Clothes rod and supports                                                                                        shown next to drawing that
+                                                                                                                                                                                                                                   NOT FOR FABRICATION
+                                                                             there is another A-A section on D-104                          includes such labels.
+                                                                             and D-105. Use different indexing to
+                                                                             avoid confusion.
+       1 Longitudinal elevation                                                                                                                          4 Current support assembly
+       Looking toward rear; rod axis horizontal. Dimensions: mm.                                                                                         Caps seat on raised cheeks. NTS.
+
+                                                                       C02 crown
+                                                                                                       R04 center hanger
+
+                                                                                                                                                                                                                             R03 cap
+                B                                                     A
+
+
+
+                                                                                                                                                                    R02 saddle
+
+                                                                                                                                                                                              R04 hanger                               R01 rod
+                B                                                     A
+
+                                                                   R01 rod length 1066.8                                                                  End saddle at P02 is partly concealed in this view.
+                P01                                                                                                                         P02           R01 ×1 / R02 ×2 / R03 ×3 / R04 ×1 / H07 ×12                This is not good. It is
+         Overall location: 1/D-102
+                                                                                                                                                                                                                     unclear what H07 is or
+                                                                                                                                                                                                                     where it is.
+       2 Section A–A · center                                                                3 Section B–B · end                                                    5 Fixing and removal
+       YZ cut at X590.55; looking right. Front at left.                                      YZ cut at X82.55; P02 end mirrored. Front at left.
+                                                                                                                                                                      Rod center: Y304.8 / Z1587.5.
+                                                                                                                                                                      Support centers X95.25 /603.25 /1111.25.
+                                                                                                                                                                      End saddle: 2 screws along X into each upright.
+                                                                    C02
+                                                                                                 R03 cap                                                              Passage 50.8; host engagement 12.7.
+                                                                                                                                                                      Each cap: 2 screws spaced 25.4 along X.
+            R03 cap                                                 R04                                                                                               12.7 cap +12.7 engagement into the seat.
+                                                                                                                                                                      Crown: 2 screws from the top; heads recessed.
+
+
+
+                                                                    R01                                                                                               Service
+
+what is H07?                                                                                                                                                          Release six cap screws; lift all three caps.
+                                                                                                                                                                      Lift the rod upward through the open seats.
+                                                                                                                                                                      Rear back removal gives hanger access: 1/D-114.
+                                                                                                 R02 saddle
+          H07 crown screws: 2, inserted from above.
+                                                                                                R01 Ø38.10; seat Ø38.70                                               OPEN · select fixing products; verify load and tool access
+          20 nominal engagement into the hanger.
+                                                                                                Radial gap 0.30; cap-to-rod gap 2.00.                                 on a physical support sample before shop approval.
+
+
+
+
+     R25 | 2026-09-09 | Codex design study                                                 17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                                 D-110 · 11/19
+                                                                                                                                                                                            STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-111                   Crown tenons and wedges                                                                                                                                                                           NOT FOR FABRICATION
+
+
+
+
+  1 Crown plan · six joint stations                                                                                                         3 Front and rear wedge orientation
+  Looking down; front edge at bottom. Dimensions: mm.                                                                                       Six identical joint families. NTS.
+             P01                                                                              P02                                 P03
+                                                                                                                                                             Front station                                        Rear station
+
+                    Rear stations Y558.8
+
+
+
+
+                                                                                          C                                                                  Front (+Y entry)                                    Rear (−Y entry)
+
+                    Front stations Y76.2                                                  C                                                      C02 crown (gray) · Upright tenon (birch) · J02 wedge (brown)
+
+                                                                                                                                              Plan schematics; arrows show insertion from the free end.
+                    P01 X50.8 P02 X1155.7 P03 X1600.2                                     Front datum Y0
+                                                                                                                                              Overall location: 1/D-102
+
+
+
+  2 Section C–C · front station                                                               if I understand it                            4 Transverse joint and fit
+                                                                                              correctly, another piece
+  YZ cut through the wedge slot at P02; looking right. Front at left.                                                                       XZ section through tenon, below the wedge slot. Typical at six stations.
+                                                                                              of upright is also cut, as
+                                  Insert +Y                                                                                                                                                    Through-mortise:
+            Thick end                                     Thin end                            indicated by the
+                                                                                              rectangle here?                                                                                  32.35 X × 76.80 Y
+                                                                                                 J02 wedge:                                                                                    0.30 clearance per face.
+                                                                                                 19.05 wide × 127 long
+                                                                                                 4.500 → 6.524 thick                                                                           Wedge slot:
+                                                                                                                                                                                               0.15 per side / top / bottom.
+                                                                            38.10 crown
+
+
+
+
+                                                                                                 Projection above crown:
+                                                                        C02 crown                28.575                                                   31.75 tenon along X
+
+                                                                                                    P02 integral tenon                        Seat crown over tenons, then insert wedges thin end first.
+                                                                                                                                              OPEN · confirm wedge bearing/preload and final fit by coupon.
+
+                              76.20 tenon along Y                                                                                             Saved shoulder pull-down allowance: 0.25.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                               17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                           D-111 · 12/19
+                                                                                                                                                                                                                      STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-112                  Two-station base joints                                                                                                                                                                                              NOT FOR FABRICATION
+
+
+
+
+  1 Base plan                                                                                                                                  2 Tenon width section
+                                                                                                                                                                                                                                               show these
+  Front at bottom; axes measured from left/front base edges                                                                                    Through either mortise; same at all three uprights
+                                                                                                                                                                                                                                               dimensions on a
+         P01                                                                          P02                          P03                                                                                                                         drawing
+                                                                                                                                                                                                                 Tenon 19.05 wide
+                                                                                                                                                                                                                 Pocket 19.35 wide
+                                                                                                                                                                                                                 Shoulder 9.525 each side
+                                                                                                                                                                                                                 Clearance 0.15 each side
+                                                                                                                                                                                                                 Upright 38.10 thick
+
+
+
+
+                                                                                                                                                             Pocket floor 12.45; bottom clearance 0.25.
+         X50.8 /1155.7 /1600.2. Mortise Y76.2 /558.8; tie Y317.5.
+
+
+
+
+  3 Longitudinal joint section                                                                                                                 4 H11 removable base tie
+  Through both tenons and the center tie; tie dimensions in 4/D-112                                                                            At Y317.5; typical three. Section along X through the nut.
+
+                                                                                                                                                      Nut enters from left                                       M6 bolt +cross-nut
+                                                                      Lower upright                                                                                                                              Nut Ø10 ×25.4
+                                                                                                                                                                                                                 Axis Z57.15
+                                                                                                                                                                                                                 Nominal engagement 8.0
+
+
+                                                                                                                                                                                                                 Bore Ø6.6 through base
+                                                                                                                                                                                                                 Recess Ø18 ×6 deep
+                                                                                                                                                                                                                 Washer Ø16 ×1.5
+                                                                                                                                                                                                                 Head Ø10 ×3.5
+
+
+
+
+                                                    406.10 between mortises
+
+                                                                                                                                                     Support base on blocks. Fit nuts; lower uprights; tighten ties
+    Male 76.20 long ×25.40 engagement; pocket 76.50 ×25.65 deep.
+    Shoulders bear on base top 38.10. Both tenons enter together.
+                                                                                            show these                                               from below before crown and drawers. Reverse while supported.
+
+    Two stations guide each upright; H11 ties provide lift capture.
+                                                                                            dimensions on a                                          Head/washer bear on base; nut bears in upright. Products,
+                                                                                            drawing                                                  thread fit, loading and repeated assembly: D-118.
+                                            what and
+                                            where is H11?
+
+R25 | 2026-09-09 | Codex design study                                                        17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                                    D-112 · 13/19
+                                                                                                                                                                                     STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-113                  Deck pin and removable cover                                                                                                                                                                NOT FOR FABRICATION
+
+
+
+                                                                                                      unclear what C03 is
+  1 Axial section · left deck at P01                                                                  without labeling it in a                    2 Cover face · screw positions
+                                                                                                      drawing that shows a
+  XZ cut at Y570; service face at left. Dimensions: mm.                                                                                           Looking inward along the pin axis. Pin concealed behind cover.
+                                                                                                      larger picture.
+       J06 cover                           P01 upright (part)                                                                                                                        J06 cover: 20 ×45 ×1.60
+
+                                                                                            C03 deck (part)                                                                          H10: two screws per cover
+                                                                             H10 cover screw                                                                                         Centers 32 apart vertically
+
+                                                                                                                                                                                     Head envelope Ø6
+                                                                                        J05 headed pin Ø6.20
+                                                                                                                                                                                     13.8 engagement into upright
+
+
+                                                                                                                                                                                     is this an industrial
+                                                                                                                                                                  20
+                                                                                                                                                                                     standard plate? if so,
+                                                                                                                                                                                     use standard plate
+       Ø12 head                                                                                                                                                                      name/number.
+                                                                                                                                                  3 Current service face
+                                                                                                                                                  Left P01; viewed from outside and rear. NTS.
+
+                                                                                                                                                                                           P01 upright
+                                                                                                                                                                                           H10 screw
+       Ø16.60 counterbore; 3.90 deep                                            25.40
+                                                                                                                                                                                           J06 cover
+                                                                                 Deck embedment
+     Guide Ø7.00; radial pin clearance 0.40. Deck thickness 38.10.
+     Cover 1.60 thick; recess 1.80 deep. Head gap 0.25 at each axial stop.                                                                                                                 J05 pin concealed behind cover.
+
+     Overall location: 1/D-102
+
+
+
+  4 Capture and release                                                                                                                           5 Four locations · Y570
+
+    The Ø12 pin head bears against the cover outward and the pocket floor inward.
+                                                                                                                                                    Joint                  Z              Service direction
+    Remove the two H10 screws and cover; withdraw the pin along its service axis.
+                                                                                                                                                    C03 / P01              514.35         −X, toward left side
+    Provide 85 clear for pin withdrawal and tool access after back removal.
+                                                                                                                                                    C03 / P02              514.35         +X, into right bay
+    OPEN · select cover/screw products and verify retention and service on a sample.
+                                                                                                                                                    C04 / P02              692.15         −X, into left bay
+
+                                                                                                                                                    C04 / P03              692.15         +X, toward right side
+                                                                                                                                                   Total: J05 pins 4 / J06 covers 4 / H10 screws 8.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                     17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                              D-113 · 14/19
+                                                                                                                                                                                                      STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-114                  Rear panels and fixed ledgers                                                                                                                                                                             NOT FOR FABRICATION
+
+
+
+
+  1 Rear elevation · panel identities                                                                                                                2 Current rear supports
+  Looking toward front (−Y). Part names follow the front elevation.                                                                                  B01 backs removed; eight B02 ledgers remain. NTS.
+                                               Common top Z1724.2
+
+
+                                                                                                                                                                                                         B02 vertical ledger
+
+                                                                                                                                                                                                         Fixes into upright along X.
+
+
+                                                                                                                                                                                                         B02 horizontal ledger
+
+                                                                                                                                                                                                         Fixes into crown / deck along Z.
+                                        1010.00
+
+
+
+
+                                                        B01-R
+
+
+
+
+                                                                                                                                        1187.80
+                                                       34 H06A                               B01-L
+                                                                                           34 H06A
+
+
+
+
+                                                                                                                                                     3 Panel and support fixing
+
+                                                        400.40
+                                                                                                                                                       H06A panel screws             Positions from B01 edge
+
+                                                                                                                                                       Top / bottom                  9 each; 15 from edge
+   Overall location: 1/D-102                                                                 1060.80
+                                                                                                                                                       First / last along X          21 from end; equal spacing
+
+  4 Ledger attachment sections                                                                                                                         Each side                     8; 15 from edge
+
+  Back bears at Y622.3; ledger stays inside the case. Dimensions: mm.                                                                                  First / last along Z          45 from end; equal spacing
+
+                                                                                                                                                      H06A: 68 total. H06B: 3 per ledger, 24 total.
+     Plan · vertical ledger                                                YZ · top ledger
+                                                                                                                                                      B02 section: 31.75 face width ×19.05 depth.
+                                                                                                                  C02 crown (part)
+         P01
+                                                  H06B: −X
+                                                                                                                  B02 ledger
+                                                                                                                                                     5 Rearward panel removal
+                               B02
+                                                                                                                                                      Remove H06A only, then withdraw B01 toward +Y.
+                                                                                                                  B01 back ·9 thick
+                                                                                                                                                      H06A passes through 9 back +16.4 into B02.
+                                 B01
+                                                                                                      H06B: +Z                                        H06B and B02 remain fixed during back removal.
+      31.75 passage +12.7 upright engagement.                              31.75 passage +12.7 crown engagement.                                      OPEN · confirm screw products, capacity and service access.
+      Bottom ledgers fix downward into decks (−Z). Right vertical ledgers fix toward +X.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                        17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                          D-114 · 15/19
+                                                                                                                                                                                            STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-115                  Materials and finishes                                                                                                                                                                    NOT FOR FABRICATION
+
+
+
+
+  1 Material and finish schedule
+  Visible material intent; sample review before purchase or manufacture
+
+
+     ID                      Material                                          Where used                                                    Visible requirement
+
+
+
+     M01                     38.1 laminated all-birch ply                      Base, crown, uprights, decks                                  Oak appearance on exposed case surfaces
+
+
+
+     M02                     12 all-birch ply                                  Drawer boxes and captured bottoms                             Clear finish; smooth interior edges
+
+
+
+     M03                     9 all-birch ply                                   Removable back panels                                         Oak appearance on visible interior faces
+
+
+
+     F01                     36.2 stable plywood                               AF01 substrate                                                No exposed unfinished substrate at grips
+
+
+
+     F02–F05                 Solid rift white oak                              Applied-front borders                                         Side border 19.05; top/bottom 12.70
+
+
+
+     F06–F09                 Balanced veneer /bond /backer                     Front substrate faces                                         Equalizing veneer; see D-105 schedule
+
+
+
+     FP01                    Solid black walnut                                5 faceted front fields                                        Horizontal grain; retain planar Prism facets
+
+
+
+     M05                     Hard maple                                        Rod, saddles, caps, ledgers, adapters                         Smooth satin contact surfaces
+
+
+
+     M06                     Black walnut                                      6 crown wedges                                                Grain along wedge length
+
+
+
+     FN01                    Clear protective finish                           All exposed wood                                              Low-sheen sample; smooth grip and facet edges
+
+
+
+    Finish all sides of the walnut fields before final fitting; ease facet edges 0.8 nominal.
+    Approve matching color, sheen, repair method and edge treatment on one full-size front of each size.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                 D-115 · 16/19
+                                                                                                                                                                             STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-116                  Components and quantities                                                                                                                                                          NOT FOR FABRICATION
+
+
+
+
+  1 Furniture components                                                                                    2 Hardware quantities
+
+
+
+    ID                     Component                    Design count                                           ID                   Function                                        Design count
+
+
+                                                                                                               H01/H02              Slide/interlock pairs                           5
+    C01/C02                Base /crown                  1 each
+
+                                                                                                               H03                  Slide adapters                                  10
+    P01–P03                Uprights                     3
+
+                                                                                                               H04                  Interlock rods                                  3
+    C03/C04                Drawer decks                 2
+                                                                                                               H05                  Front connectors                                10
+
+    D01–D05                Drawer-box members           5 boxes
+                                                                                                               H09                  Lower front locator dowels                      10
+
+    AF01                   Balanced fronts              5
+                                                                                                               H06A                 Back-panel screws                               68
+
+    FP01                   Prism walnut fields          5
+                                                                                                               H06B                 Ledger host fasteners                           24
+
+
+    F02–F05                Oak border pieces            25 after grips                                         H07                  Rod support/cap fasteners                       12
+
+
+    J03/J04                Integral tenon /mortise      6 pairs                                                H11                  Base bolt /nut /washer                          3 each
+
+
+                                                                                                               H10                  Deck cover fasteners                            8
+    J02                    Crown wedges                 6
+
+                                                                                                               FP01 fixings         Moving-field retention                          Fabricator develops
+    J05/J06                Headed deck pin /cover       4 sets
+
+
+    B01/B02                Backs /ledgers               2 /8                                                  Quantities are design counts, not an order release. Exact products,
+                                                                                                              pilots, load ratings and fit evidence are in the review register on
+    R01/R02/R03/R04        Rod /saddles /caps /hanger   1 /2 /3 /1                                            D-118.
+
+                                                                                                              Full procurement worksheet: PURCHASE_INVENTORY.csv.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                          17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                                D-116 · 17/19
+                                                                                                                                                                                                        STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-117                  Procurement basis                                                                                                                                                                                     NOT FOR FABRICATION
+
+
+
+
+  1 Pricing and procurement basis
+  Detailed quantities and supplier references: PURCHASE_INVENTORY.csv
+
+
+
+    Group                                    Planning quantity                                                                 Condition
+
+
+
+
+    Structural 19.05 ply                     12 sheets gross incl. matched spare pair                                          Or 6 approved factory 38.1 sheets; alternatives are not additive
+
+
+
+
+    Drawer 12 ply                            3 sheets incl. prototype allowance                                                Final nesting to follow approved slide/product sizes
+
+
+
+
+    Back 9 ply                               2 sheets gross allowance                                                          Final nesting and visible face direction to be confirmed
+
+
+
+
+    Applied-front cores                      5 production +2 full-size trials                                                  Caliper and balance per D-105
+
+
+
+
+    Prism walnut                             5 production +2 full-size trials                                                  22.225 maximum finished stock; gross yield and tooling to be developed
+
+
+
+
+    Border oak                               25 production +10 trial pieces                                                    Top border split at each hand opening
+
+
+
+
+    Hardware                                 Use D-116 design counts                                                           Products and drilling data require approved submittal
+
+
+
+
+    Samples /tests                           One coordinated evidence package                                                  Holds and responsible parties on D-118
+
+
+
+
+    Supplier names and links remain the user-supplied candidates in reference/Wood Sources in Bay Area.txt.
+    Availability and prices have not been verified.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                   17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                                          D-117 · 18/19
+                                                                                                                                                                                            STAGE: DESIGN DEVELOPMENT / DESIGN INTENT
+D-118                  Review and shop-drawing handoff                                                                                                                                                           NOT FOR FABRICATION
+
+
+
+
+  1 Review holds and responsibility
+  Complete before fabrication release; designer controls visible geometry and operation
+
+
+     Type        Owner                                  Required result                                                                               Acceptance evidence
+
+
+     C           Site /installer                        Verify dimensions, floor, delivery and host                                                   Survey +anchorage design
+
+
+     P           Fabricator /engineer                   Case, rod and drawer loads; rack/tip stability                                                Calculations +loaded prototype
+
+
+     F           Hardware supplier                      Slides, interlock, H05 and releases                                                           Product data +mounting templates
+
+
+     F           Fabricator                             Prism stock, facets and moving-field fixings                                                  Stock/tooling plan +pull/cycle/moisture trial
+
+
+     F           Fabricator                             Base/crown/drawer fit and tooling                                                             Production-stock coupons +assembly trial
+
+
+     F           Hardware supplier /fabricator          Base ties, headed deck pins and covers                                                        Thread/product fit +capture/release trial
+
+
+     P/F         Fabricator /engineer                   Rod, back and keeper fixing capacities                                                        Fixing specification +loaded assembly test
+
+
+     F           Fabricator                             Planar facets,0.8 ease and safe grip edges                                                    Two full-size front samples +five-front layout
+
+
+    C =coordinate/verify; P =performance; F =fabricator develops.
+
+
+  2 Design use and load basis                                                                                                                               3 Shop-drawing handoff
+
+    Rod: 60 lb distributed is an unverified design target; see D-110.                                                                                        Submit coordinated drawings, fixing layouts,
+    Designer and fabricator/engineer: agree drawer/deck payloads before hardware approval or prototype                                                       hardware data, samples and test evidence. Mark
+    loading.                                                                                                                                                 departures from this issue. Designer review
+    One drawer per bank may open, including both banks together; D-103/D-109.                                                                                checks intent; the fabricator is responsible
+    Agree the proposed acceptance basis before tests. Verification methods, test limits and product                                                          for dimensions, fit, engineering and
+    ratings remain delegated.                                                                                                                                manufacture.
+
+
+
+
+R25 | 2026-09-09 | Codex design study                                                         17 × 11 in | Dimensions in mm | Diagrams not to scale                                                                        D-118 · 19/19
+

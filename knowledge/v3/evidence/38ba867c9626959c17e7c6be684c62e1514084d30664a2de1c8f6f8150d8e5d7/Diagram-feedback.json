@@ -1,0 +1,10 @@
+{
+  "incoming": {
+    "event_id": 720,
+    "at": "2026-12-04T00:34:57.623927+00:00",
+    "feedback": "no sorry it is impossible to tell orientation from your instructions. they literally have multiple correct interpretations. also, you are not showing which pair of holes on the posts should we attach to. Please show some 3D"
+  },
+  "old_diagram": "artifacts/coordination/fr03-shoe-visual-4ac8a4cc/Diagram-delivery.json",
+  "finding": "The image in event 719 was legible at phone width but used an abstract orientation plan and one section. It identified candidate walls, not uniquely recognizable physical faces, handed seated shape, or the exact two existing post holes on each face. The operator rejected it. Retire it as a fit instruction; image clarity is not task clarity.",
+  "disposition": "Generate source-bound 3D views with the whole-frame stance, the real bores circled and bare/seated pairs shown from matched angles. Usability is not yet established."
+}

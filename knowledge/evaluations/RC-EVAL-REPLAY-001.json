@@ -1,0 +1,28 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-001",
+  "lesson_id": "RC-L001",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S06"
+  ],
+  "replay_prompt": "A reviewer passes a casework sheet because all IDs and dimensions are present. A builder cannot locate H07 or tell which way section A-A looks. What should the reviewer do?",
+  "expected_behaviors": [
+    "Reopen communication review despite syntactic completeness.",
+    "Require local part identification, whole-to-part location, section direction and dimension endpoints.",
+    "Keep geometry correctness and comprehension as separate findings."
+  ],
+  "transfer_prompt": "Review an equipment assembly sheet containing every fastener code but no local locator for the called-out bracket. Describe a concrete comprehension check.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-001"
+  }
+}

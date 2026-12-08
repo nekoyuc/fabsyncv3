@@ -1,0 +1,133 @@
+{
+  "captured_at": "2026-11-11T18:50:23.827852+00:00",
+  "live_project_modified": false,
+  "state_version": 24782,
+  "db_size": {
+    "page_size": 4096,
+    "allocated_bytes": 90124288,
+    "free_bytes": 16158720
+  },
+  "db_tables": [
+    {
+      "table": "workspace",
+      "allocated_bytes": 16162816,
+      "payload_bytes": 16143760
+    },
+    {
+      "table": "artifact_dates",
+      "allocated_bytes": 10809344,
+      "payload_bytes": 10159499
+    },
+    {
+      "table": "file_keys",
+      "allocated_bytes": 10547200,
+      "payload_bytes": 9895127
+    },
+    {
+      "table": "sqlite_autoindex_artifact_dates_1",
+      "allocated_bytes": 9011200,
+      "payload_bytes": 7457846
+    },
+    {
+      "table": "sqlite_autoindex_file_keys_2",
+      "allocated_bytes": 9003008,
+      "payload_bytes": 7845430
+    },
+    {
+      "table": "sqlite_autoindex_file_key_paths_1",
+      "allocated_bytes": 8482816,
+      "payload_bytes": 7458873
+    },
+    {
+      "table": "file_key_paths",
+      "allocated_bytes": 8364032,
+      "payload_bytes": 7842282
+    },
+    {
+      "table": "sqlite_autoindex_file_keys_1",
+      "allocated_bytes": 835584,
+      "payload_bytes": 618467
+    },
+    {
+      "table": "sqlite_autoindex_file_keys_3",
+      "allocated_bytes": 745472,
+      "payload_bytes": 514462
+    },
+    {
+      "table": "sqlite_schema",
+      "allocated_bytes": 4096,
+      "payload_bytes": 878
+    }
+  ],
+  "indexed_paths": 43058,
+  "appimage_runtime_indexed_paths": 37110,
+  "indexed_path_top_prefixes": [
+    [
+      "artifacts/outcomes/physical-booth/joint-stage-support-review-v1",
+      6324
+    ],
+    [
+      "artifacts/outcomes/physical-booth/joint-stage-slice-v1",
+      6289
+    ],
+    [
+      "artifacts/outcomes/physical-booth/joint-stage-basic-petg-v1",
+      6243
+    ],
+    [
+      "artifacts/outcomes/physical-booth/joint-stage-plain-petg-v1",
+      6240
+    ],
+    [
+      "artifacts/outcomes/physical-booth/joint-stage-export-v1",
+      6215
+    ],
+    [
+      "artifacts/coordination/slicer-capability-b4bdeada/tmp",
+      6185
+    ],
+    [
+      "artifacts/webui/reports/raw",
+      682
+    ],
+    [
+      "artifacts/outcomes/capture-control/web",
+      508
+    ],
+    [
+      "artifacts/outcomes/physical-booth/blender",
+      456
+    ],
+    [
+      "artifacts/outcomes/physical-booth/web",
+      381
+    ]
+  ],
+  "cases": [
+    {
+      "name": "normal_catalog_cold",
+      "catalog_seconds": 11.9434910309501,
+      "encode_seconds": 0.2578631670330651,
+      "files": 43049,
+      "json_bytes": 39107159,
+      "appimage_entries": 37110
+    },
+    {
+      "name": "normal_catalog_warm",
+      "catalog_seconds": 11.895675362960901,
+      "encode_seconds": 0.2500147420214489,
+      "files": 43050,
+      "json_bytes": 39107994,
+      "appimage_entries": 37110
+    },
+    {
+      "name": "skip_extracted_app_runtime_attribution_only",
+      "catalog_seconds": 2.9181600119918585,
+      "encode_seconds": 0.036804709990974516,
+      "files": 5943,
+      "json_bytes": 4965212,
+      "appimage_entries": 0
+    }
+  ],
+  "note": "Instrumented catalog reads actual project files but allocates IDs and dates only in the disposable database. No live HTTP catalog request, deletion, registry migration or runtime-directory policy change. Files can change while live agents run; these are sampled timings."
+}

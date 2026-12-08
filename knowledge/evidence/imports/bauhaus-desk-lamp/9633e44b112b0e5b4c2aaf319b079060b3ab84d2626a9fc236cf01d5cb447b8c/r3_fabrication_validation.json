@@ -1,0 +1,16 @@
+{
+  "inspected_at": "2026-08-25T23:20:47-07:00",
+  "bambu_studio": "02.00.03.54",
+  "printer_profile": "Bambu H2D, 0.4 mm nozzle",
+  "material": "PETG",
+  "parts": [
+    {"file": "r2_base_upper_black_petg.stl", "manifold": true, "facets": 11928, "bounds_mm": [180.0,180.0,74.0], "slice_id": "SLICE-7F046DF5B676", "orientation": "service-cover flange on bed", "supports": "build-plate-only under collar bridge", "estimated_material_g": 300},
+    {"file": "r2_base_service_cover_black_petg.stl", "manifold": true, "facets": 4582, "bounds_mm": [173.4,173.4,42.0], "slice_id": "SLICE-A81BB5AA09D8", "orientation": "outer face on bed", "supports": "none", "estimated_material_g": 140},
+    {"file": "r2_shade_203p2_white_petg.stl", "manifold": true, "facets": 45986, "bounds_mm": [203.2,203.2,63.9504], "slice_id": "SLICE-99B3E1CB01FD", "orientation": "rim on bed with 8 mm brim", "supports": "painted support only beneath three LED lands", "estimated_material_g": 230},
+    {"file": "r3_elbow_clamshell_red_petg.stl", "manifold": true, "facets": 4502, "bounds_mm": [56.0,68.0,56.0], "slice_id": "SLICE-67B1C0B2746F", "orientation": "both split faces on bed", "supports": "none", "estimated_material_g": 66},
+    {"file": "r2_shade_saddle_clamp_red_petg.stl", "manifold": true, "facets": 6082, "bounds_mm": [82.0,40.0,38.0], "slice_id": "SLICE-84C2605C0CDA", "orientation": "saddle lower on broad back; cap split face on bed", "supports": "build-plate-only under curved saddle", "estimated_material_g": 110},
+    {"file": "r2_interface_coupons.stl", "manifold": true, "facets": 2824, "bounds_mm": [155.0,30.0,14.0], "slice_id": "SLICE-BCA15D0146A7", "orientation": "flat engraved face up", "supports": "none", "estimated_material_g": 18}
+  ],
+  "repair_report": "Bambu Studio reported manifold=yes for every retained STL and for the replacement R3 elbow. The non-manifold R2 elbow was rejected and replaced; no automatic normalization or mesh repair is relied upon.",
+  "render_qa": "Final R3 PNGs were visually inspected. Hero and LED-on YAVG are 113.369 and 121.158 on an 8-bit scale; each R3 image has YMAX 235 and materially visible white, red, black, aluminum, brass, steel, cable, and warm lenses."
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "path_base": "knowledge/",
+  "evidence_register": "sources/rob-closet.json",
+  "purpose": "Unanswered learning and transfer questions. Active physical closet work is owned by the linked project backlog.",
+  "questions": [
+    {
+      "question_id": "RC-TQ01",
+      "title": "Finished panel layup and joinery fit",
+      "question": "Which measured layup and fit variables predict changes when stock, tooling or setup changes?",
+      "source_ids": [
+        "RC-S09",
+        "RC-S22"
+      ],
+      "required_evidence": [
+        "material lot and measured caliper",
+        "layer stack and cure state",
+        "tool/fixture/setup version",
+        "measured mating geometry and repeat trials",
+        "lesson ID/version actually applied",
+        "matched and changed conditions",
+        "independent outcome comparison and limitations"
+      ],
+      "status": "not_tested",
+      "observed_result": null,
+      "owner": "to_assign_with_builder",
+      "project_work_reference": {
+        "question_id": "RC-Q01",
+        "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+        "path_relative_to_project_root": "build/open-questions.json"
+      }
+    },
+    {
+      "question_id": "RC-TQ02",
+      "title": "Walnut retention and seasonal behavior",
+      "question": "Which retention and environmental conditions bound a transferable walnut-field procedure?",
+      "source_ids": [
+        "RC-S23",
+        "RC-S22"
+      ],
+      "required_evidence": [
+        "field/grain geometry",
+        "retention layout",
+        "moisture and room conditions",
+        "gap/cupping measurements at dated intervals",
+        "cycle and retention evidence",
+        "lesson ID/version actually applied",
+        "matched and changed conditions",
+        "independent outcome comparison and limitations"
+      ],
+      "status": "not_tested",
+      "observed_result": null,
+      "owner": "to_assign_with_builder",
+      "project_work_reference": {
+        "question_id": "RC-Q02",
+        "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+        "path_relative_to_project_root": "build/open-questions.json"
+      }
+    },
+    {
+      "question_id": "RC-TQ03",
+      "title": "Hardware and drawer operation",
+      "question": "Does the complete-interface selection check prevent incompatibility on another hardware system?",
+      "source_ids": [
+        "RC-S10",
+        "RC-S22"
+      ],
+      "required_evidence": [
+        "current manufacturer data",
+        "approved interface revision",
+        "representative interlock setup",
+        "measured travel/clearances and removal access",
+        "lesson ID/version actually applied",
+        "matched and changed conditions",
+        "independent outcome comparison and limitations"
+      ],
+      "status": "not_tested",
+      "observed_result": null,
+      "owner": "to_assign_with_builder",
+      "project_work_reference": {
+        "question_id": "RC-Q03",
+        "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+        "path_relative_to_project_root": "build/open-questions.json"
+      }
+    },
+    {
+      "question_id": "RC-TQ04",
+      "title": "Capacity and installed stability",
+      "question": "Does matching performance claims to appropriate evidence improve later release decisions?",
+      "source_ids": [
+        "RC-S17",
+        "RC-S22"
+      ],
+      "required_evidence": [
+        "agreed use/load/test basis",
+        "responsible fabricator or engineer",
+        "site/anchorage conditions",
+        "actual acceptance results",
+        "lesson ID/version actually applied",
+        "matched and changed conditions",
+        "independent outcome comparison and limitations"
+      ],
+      "status": "not_tested",
+      "observed_result": null,
+      "owner": "to_assign_with_builder",
+      "project_work_reference": {
+        "question_id": "RC-Q04",
+        "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+        "path_relative_to_project_root": "build/open-questions.json"
+      }
+    },
+    {
+      "question_id": "RC-TQ05",
+      "title": "Real effort, cost and material yield",
+      "question": "Can comparable actual session records improve estimates on later work without counting overlaps twice?",
+      "source_ids": [
+        "RC-S20",
+        "RC-S09"
+      ],
+      "required_evidence": [
+        "prospective estimates with author/time",
+        "occurred_at and recorded_at events",
+        "overlap/resource/batch records",
+        "receipts and material disposition",
+        "rework attribution",
+        "lesson ID/version actually applied",
+        "matched and changed conditions",
+        "independent outcome comparison and limitations"
+      ],
+      "status": "not_tested",
+      "observed_result": null,
+      "owner": "to_assign_with_builder",
+      "project_work_reference": {
+        "question_id": "RC-Q05",
+        "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+        "path_relative_to_project_root": "build/open-questions.json"
+      }
+    },
+    {
+      "question_id": "RC-TQ06",
+      "title": "Fresh-reader comprehension and transfer",
+      "question": "Does applying the comprehension lesson improve an uncoached reader task on another project?",
+      "source_ids": [
+        "RC-S06",
+        "RC-S07"
+      ],
+      "required_evidence": [
+        "uncoached comprehension tasks",
+        "exact artifact revision",
+        "remaining questions",
+        "different-project comparison",
+        "whether reviewer saw expected answers",
+        "lesson ID/version actually applied",
+        "matched and changed conditions",
+        "independent outcome comparison and limitations"
+      ],
+      "status": "not_tested",
+      "observed_result": null,
+      "owner": "to_assign_with_builder",
+      "project_work_reference": {
+        "question_id": "RC-Q06",
+        "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+        "path_relative_to_project_root": "build/open-questions.json"
+      }
+    }
+  ]
+}

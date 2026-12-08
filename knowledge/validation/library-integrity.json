@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-09-19T00:12:13.578674+00:00",
+  "status": "pass",
+  "mode": "final",
+  "checks": {
+    "json_files": 85,
+    "source_snapshots": 62,
+    "markdown_links": 171,
+    "record_references": 477,
+    "build_baseline_sources": 9
+  },
+  "canonical_lessons": 18,
+  "evaluation_definitions": 28,
+  "memories": 15,
+  "observations": 19,
+  "cases": 14,
+  "practices": 6,
+  "historical_version_discrepancies": [
+    "RC-S34"
+  ],
+  "originals_changed_since_snapshot": [
+    {
+      "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+      "source_id": "RC-S30",
+      "status": "changed",
+      "observed_sha256": "222e0269000e212352cf8c3e6d9dc6c2a8c811e84c46ca58eb9f3da6e52432fb",
+      "knowledge_review_required": true
+    },
+    {
+      "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+      "source_id": "RC-S33",
+      "status": "changed",
+      "observed_sha256": "755b413b253f5c72ef19c9178a00a2396a9c05ceb7bca19a7c8122cbc1ce73ba",
+      "knowledge_review_required": true
+    }
+  ],
+  "unavailable_originals": [],
+  "registered_projects": 7,
+  "events": 4,
+  "errors": [],
+  "limits": [
+    "Structural and provenance validation only.",
+    "No physical work, human core session, lesson behavior evaluation or transfer measurement was performed."
+  ]
+}

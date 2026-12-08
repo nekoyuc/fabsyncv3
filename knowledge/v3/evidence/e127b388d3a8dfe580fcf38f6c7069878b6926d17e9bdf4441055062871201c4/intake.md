@@ -1,0 +1,14 @@
+# R2 first upright — as-built washer discrepancy
+
+Workshop request `8cf3f767f19948db`, event **569**, 2026-12-01 01:54:43 UTC. Originating coordination task `1318e7b06f8148e9`; technical owner: **Physical Booth**.
+
+> wait i didn't realize the screws need washers behind them? i didn't use washers, they seem fine
+
+No photos, dimensions, or fastener-by-fastener locations were supplied. Treat the reference screw as reported washerless and do not assume which other foot or seam screws are affected. The [earlier upright report](../r2-assembly-return-7c6c7c62/receipt.json) remains an operator report of seating, access and unloaded stance only.
+
+The [original upright card](../../outcomes/physical-booth/r2-release-da9e0eac/card/R2-upright-assembly-card.pdf) and actual assembly request `be65949a16b74f8f` specified 12 M5 screw, nut and flat-washer sets. At the affected joints, omitting the nominal 1 mm washer moves the installed head inward toward the runner face and increases nominal tip projection by about 1 mm if the rest of the stack is unchanged. This is not evidence of actual bottoming, loss of engagement, damage or acceptable direct bearing on PETG.
+
+- **Wing register:** [W03d's documented envelope](../../outcomes/physical-booth/wing-envelope-441011d7/Fit-window.md) assumes one washer; its 2.52 mm worst-case usable overlap does not transfer to the as-built reference screw. First-pass sensitivity using the published head-height range and the same axial guards (0.20 mm indentation allowance, 0.10 mm tilt guard, 0.50 mm top-rim debit, 2.40 mm farthest near-eye face) gives 4.82 − 0.20 − 0.10 − 0.50 − 2.40 = **1.62 mm** for the head-tip-limited term in the washerless bound. These are assumptions, particularly for direct PETG bearing; neither that overlap nor adequate retention has been observed. Apply the discrepancy at checkpoint `e0c9752cf3654241` for task `441011d7cb2b4ac4`. Do not discard its valid washered-case geometry.
+- **Empty frame:** [T03](../../outcomes/physical-booth/empty-frame-f05b4ecc/tie/tie-note.md) surrounds a different, forward screw and was checked against the washered stack. Removing a washer may give more side clearance but also reduces projection and can change effective engagement. Physical Booth must disposition the actual T03 interface and direct bearing, usable thread engagement and bottoming at the affected joints before Stage 1 release. Keep S04 and the 42 new unallocated specified fastener sets as separate conditions; do not use those sets to credit a retrofit. No loosening, retrofit or fabrication released.
+
+**Workshop follow-up:** Same request, event **570**; asked whether the foot, mast seams or both missed washers, and to leave the upright unloaded without loosening screws. At send the thread remained `needs_information`; it is not a verified fit or an outstanding native work queue.

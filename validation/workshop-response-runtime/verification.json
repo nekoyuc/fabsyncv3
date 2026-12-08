@@ -1,0 +1,69 @@
+{
+  "verified_at": "2026-11-06T23:58:54.774169+00:00",
+  "cause": {
+    "component": "FabSync Codex sandbox startup",
+    "runtime": "0.167.0",
+    "error": "bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted",
+    "host_apparmor_profile": "codex-local-userns-1000",
+    "profile_covers_versions": [
+      "0.165.0",
+      "0.166.0"
+    ],
+    "profile_missing_version": "0.167.0",
+    "kernel_denials": [
+      "unprivileged_userns:setpcap",
+      "unprivileged_userns:net_admin"
+    ]
+  },
+  "workshop_delivery": {
+    "saved": true,
+    "delivered": true,
+    "events": [
+      35,
+      36
+    ],
+    "original_receipts_unchanged": true,
+    "original_message_prefix_unchanged": true,
+    "photo_reference": "0d7a9a165b414d3f@1",
+    "photo_sha256_verified": true
+  },
+  "repair": {
+    "runtime_pin": "0.166.0",
+    "override": "/home/yucblob/.config/systemd/user/fabsync-v3-3a81d8705803.service.d/50-codex-runtime.conf",
+    "fabsync_restarted": true,
+    "workshop_restarted": false,
+    "active_work_interrupted": false,
+    "global_security_settings_changed": false,
+    "source_code_changes": false,
+    "future_upgrade": "Update the version-specific host AppArmor profile and repeat the native probes before removing the runtime pin."
+  },
+  "probes": [
+    {
+      "version": "0.167.0",
+      "model_turns_started": 0,
+      "passed": false,
+      "error": "Project file access failed for /home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/coordination. No agent turn was started. bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted"
+    },
+    {
+      "version": "0.166.0",
+      "model_turns_started": 0,
+      "access": "Read/write access verified: /home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/coordination",
+      "boundary": "Shared project context readable; writes outside the owner directory denied.",
+      "passed": true
+    }
+  ],
+  "recovery": {
+    "id": "3e54854992e141aa",
+    "status": "running",
+    "trigger": "project_intake",
+    "created_at": "2026-11-06T23:58:12.088792+00:00",
+    "turn_started_at": "2026-11-06T23:58:16.436922+00:00",
+    "codex_turn_id": "01a1b34c-7ac3-7f33-8e83-571380249e69",
+    "thread_id": "01a19d88-3a9b-7191-99b2-f0205eb5d247",
+    "model": "gpt-6.1-sol",
+    "error": null,
+    "headline": null,
+    "finished_at": null
+  },
+  "workshop_tool_count": 10
+}

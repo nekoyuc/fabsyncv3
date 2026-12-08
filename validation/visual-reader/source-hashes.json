@@ -1,0 +1,20 @@
+{
+  "src/fab_sync/url_reader.py": "e70205d1b1125fd57d6958e76c9d727536b2fd1c3c4092a2dc65c622454027ec",
+  "src/fab_sync/url_render.mjs": "901b462a5fe3aa0991f8e736e2b3ef6e350d9ac011b51691c9c67bc9984e0ca4",
+  "src/fab_sync/url_media.py": "92083bef5c0a55cdab246fdb505c96aefd6cad8eed8a5dfa5ea9da79e82862c7",
+  "src/fab_sync/url_extract.py": "133401518d569fec090a3df7a933c9443567291b7466b2bc68a9429ddc8b455c",
+  "src/fab_sync/public_web.py": "6bda48627c728b2dbd48f08221911e27dbb2fa22960dddaa6b4b0df731cf6d72",
+  "src/fab_sync/capability_mcp.py": "dda514c3f0f1ebe10c70ce669b50fe586661fc24058f0491e9bf16e64ae7cf1c",
+  "src/fab_sync/web/isolation.py": "edea0081e352670a6cdc5ab207b70a4cb0704d0bb25cf6bf9eb6a5309437cc66",
+  "src/fab_sync/web/agents.py": "f3e57ecbcffc93f7d40ab8c3b08e266c585453f88477ff0811e97eb999ee06c2",
+  "src/fab_sync/web/v3_protocol.py": "23e5186143d8f7f1c7aa50113ee1cbd9cb6a110636322462b1a7735f8baa95b5",
+  "src/fab_sync/web/workspace.py": "c36eadc7d12f4e7792d76e43c8b00173b5c16302fef073250efd55b65cf1fe32",
+  "src/fab_sync/web/server.py": "d5c886f3ad7514e5e606fd081a2742f17fc7b8d60fca4b34f339bda3d45b1c7d",
+  "src/fab_sync/web/file_keys.py": "040f08d89e12e0a176d7c74ba7b0a01ce21bdf649873f65af63440b0eb16653c",
+  "src/fab_sync/web/static/app.js": "011cded32d4ddc3b50ce1b71c6ed967827bccaa6a9017a4e46cc5df6314e6cf1",
+  "tests/test_visual_reader.py": "fea247c8faa1b59892a43a9830fe700edce90b88a79c49730e349b57d0ee4b3c",
+  "tests/test_public_web.py": "1f685bb2f6109f44a4191495c185f58f8a9f7fe56dd543601f2d044a26f478df",
+  "tests/test_video_artifacts.py": "bd396c94aa6a27b1de07d2d12a8bba60cc7b59151ebcc2befcefc8e62b5413ce",
+  "scripts/native_visual_reader_smoke.py": "8493cd09745b81563033761e2961cb80401b3710013db7b0faf595f2b4db371e",
+  "docs/VISUAL_WEB_READER.md": "471fe0ae914288a059f20a48bba0c0cf7dca16b00aa718c878a1f7ebe3849dbf"
+}

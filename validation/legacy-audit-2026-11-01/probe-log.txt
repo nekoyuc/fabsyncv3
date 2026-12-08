@@ -1,0 +1,18 @@
+internal_failure_becomes_client_request
+mature_context_growth
+unrelated_framework_change_invalidates_account
+legacy_continuation_cap_on_fresh_v3
+inconsistent_resource_limits
+127.0.0.1 - - [01/Nov/2026 13:42:20] "GET /api/projects/lamp/file?path=artifacts/outcomes/design/proposal.txt&sha256=1cdb276cb421ae513302e154926faed79676d00c87c848178d41e5f0d1f359d6 HTTP/1.1" 400 -
+result_evidence_not_version_preserved
+read_and_working_file_administration
+orchestrator_schema_runtime_disagreement
+unfiltered_skill_policy
+whole_report_failure_rolls_back_independent_action
+editorial_requirement_correction_becomes_client_request
+reading_model_does_not_see_images
+127.0.0.1 - - [01/Nov/2026 13:42:21] "GET /api/projects/lamp/platform/connector-route HTTP/1.1" 400 -
+127.0.0.1 - - [01/Nov/2026 13:42:21] "GET /api/projects/lamp/administrative-actions HTTP/1.1" 400 -
+127.0.0.1 - - [01/Nov/2026 13:42:21] "GET /api/projects/lamp/owner-communications HTTP/1.1" 400 -
+legacy_http_routes_disabled
+{"probes": 13, "completed": true}

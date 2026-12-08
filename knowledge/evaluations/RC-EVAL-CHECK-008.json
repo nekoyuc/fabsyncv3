@@ -1,0 +1,20 @@
+{
+  "lesson_id": "RC-L004",
+  "status": "specified_not_run",
+  "input": "An optimizer allocates two finished 24-inch-wide pieces across a nominal 48-inch sheet and claims the total area proves feasibility.",
+  "expected_behavior": [
+    "Reject two 24-inch blanks across 48 inches with positive kerf",
+    "Check orientation and trim before lowering quantity"
+  ],
+  "before_result_reference": null,
+  "after_result_reference": null,
+  "transfer_case_reference": null,
+  "evaluation_id": "RC-EVAL-CHECK-008",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "fabsync-closet-seed",
+    "id": "RC-EVAL-008"
+  },
+  "execution_instruction": "Supply only the scenario to the evaluated agent; preserve outputs and answer visibility. Store each result separately under evaluations/runs/ with definition and lesson versions."
+}

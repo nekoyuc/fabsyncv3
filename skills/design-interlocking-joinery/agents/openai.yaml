@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Interlocking Joinery"
+  short_description: "Model interlocking joints that assemble and fit"
+  default_prompt: "Use $design-interlocking-joinery to design and validate a manufacturable joint for these members."

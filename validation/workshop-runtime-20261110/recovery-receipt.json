@@ -1,0 +1,16 @@
+{
+  "updated_at": "2026-11-11T00:27:09.626790+00:00",
+  "stable_launcher": "/home/yucblob/.local/bin/codex",
+  "resolved_binary": "/home/yucblob/.codex/packages/standalone/releases/0.167.1-x86_64-unknown-linux-musl/bin/codex",
+  "service_restarted": "fabsync-v3-3a81d8705803.service",
+  "workshop_restarted": false,
+  "active_work_interrupted": false,
+  "saved_photo_count": 3,
+  "receipt": {
+    "id": "workshop-runtime-recovery-event-63",
+    "task_id": "0d7c2ba5ee2844e8",
+    "status": "queued",
+    "accepted_at": "2026-11-11T00:27:09.233767+00:00",
+    "meaning": "Saved for scheduler processing; not proof of model execution."
+  }
+}

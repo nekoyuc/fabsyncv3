@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "stage": 1,
+  "workshop_pilot_projects": ["auto-photo-booth-9"],
+  "supported_work": "Digital research, design and evidence-backed proposals, plus workshop requests. FabSync agents may send requests; the workshop operator executes or rejects them without another approval stage."
+}

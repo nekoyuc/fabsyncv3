@@ -1,0 +1,382 @@
+{
+  "created_at": "2026-11-05T05:43:51.785548+00:00",
+  "id": "6ccf0ecf20d740f5",
+  "kind": "print",
+  "messages": [
+    {
+      "actor": "requester",
+      "at": "2026-11-05T05:43:51.785556+00:00",
+      "files": [
+        {
+          "filename": "basic-joint-print-instructions-360ed276-v1.md",
+          "id": "34c3fdde699f83a9dc3a18a28147610a",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/34c3fdde699f83a9dc3a18a28147610a/basic-joint-print-instructions-360ed276-v1.md",
+          "sha256": "a72946a8e91cc25423645d4891c22d2115c8954fd605792011ce11c1a25c7518",
+          "size": 5654,
+          "url": "/api/files/34c3fdde699f83a9dc3a18a28147610a"
+        },
+        {
+          "filename": "plate-A-sliced.3mf",
+          "id": "7e95cb05027cd519dd345bcbfeecbcf0",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/7e95cb05027cd519dd345bcbfeecbcf0/plate-A-sliced.3mf",
+          "sha256": "9fe320c3749975056c04fcb9d1f5df1d4c2e540e9c197c154069c10a15ea778b",
+          "size": 1200489,
+          "url": "/api/files/7e95cb05027cd519dd345bcbfeecbcf0"
+        },
+        {
+          "filename": "plate-B-sliced.3mf",
+          "id": "26a9e2ac101ad4f96f82495f5fb3471d",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/26a9e2ac101ad4f96f82495f5fb3471d/plate-B-sliced.3mf",
+          "sha256": "74719bfe43af1d0854b3617c5b5f65fe3f98566e57bc32429b01ea4652f4a96b",
+          "size": 665911,
+          "url": "/api/files/26a9e2ac101ad4f96f82495f5fb3471d"
+        },
+        {
+          "filename": "basic-handoff.md",
+          "id": "31ed2c9ac4a08698f61c1723c16ac127",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/31ed2c9ac4a08698f61c1723c16ac127/basic-handoff.md",
+          "sha256": "b51da290dcb0b19caafa8693fd06b07609b5fe6af8b437feb0e955eca6aa6fd8",
+          "size": 9595,
+          "url": "/api/files/31ed2c9ac4a08698f61c1723c16ac127"
+        },
+        {
+          "filename": "material-ledger.json",
+          "id": "b7f2a12149488f2eb61e4b91f6607588",
+          "mime": "application/json",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/b7f2a12149488f2eb61e4b91f6607588/material-ledger.json",
+          "sha256": "1c997555a5ad94119d77f15a23593a36698e7e8fe2b2a0fe9b2127922648542b",
+          "size": 4153,
+          "url": "/api/files/b7f2a12149488f2eb61e4b91f6607588"
+        },
+        {
+          "filename": "package-identities.json",
+          "id": "6ebabae6fdf3ee4d4bdfc703e6a9b283",
+          "mime": "application/json",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/6ebabae6fdf3ee4d4bdfc703e6a9b283/package-identities.json",
+          "sha256": "3b5cf43c94f58e03f195ec00d1d9828224067a15dc4dc1dcba9cfb2242d7e22e",
+          "size": 5912,
+          "url": "/api/files/6ebabae6fdf3ee4d4bdfc703e6a9b283"
+        }
+      ],
+      "text": "Please execute or reject this bounded initial print/removal/inspection request under the existing approved joint-learning scope. Attached basic-joint-print-instructions-360ed276-v1.md is the dispatch instruction; the earlier digital handoff's 'not a print dispatch' describes its history, not this request. Print the two exact reviewed Basic projects once each, B first (10 pieces), inspect/removal before A (5 pieces). Use ready PETG Basic Gray, supported H2D Standard-flow0.4mm/textured-plate matching and unchanged settings/macros. Hashes and full conditions are attached. No re-slicing, hardware alteration or forced compatibility: return an exact mismatch if present. Initial run ceiling175g TOTAL including BOTH plates and all waste; absolute500g cumulative stage cap remains, with at most one local physical revision overall. No automatic retries/reprints or revision in this request. Stop on print defects, cracking, excessive/inaccessible support-removal force, damaged contact faces or inadequate support/access; preserve parts. Responsible operator confirms supported horizontal bench/clear-hand handling before work. No assembly, manual passage, ballast/release/drop, powered motion, camera/product, full-booth work, purchases or supplier commitments. Return operator/setup identity, actual completion/counts, removal/defect findings and useful photos, and actual filament use/waste (or labelled estimate) against the same cumulative account. Do not infer success from queue acceptance; normal automatic replies are sufficient, no additional FabSync approval stage."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-05T05:56:33.891981+00:00",
+      "files": [],
+      "text": "Your slicer files seem to have lots of overhang. Please confirm if this is intended, otherwise please resend slicers with support turned on. Also, the infill seems pretty low-density, please evaluate strength of the parts and confirm the infill densities are intended."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T05:57:23.655002+00:00",
+      "files": [],
+      "text": "Thank you for flagging the overhangs and low-density infill. Please HOLD this print request: do not start either plate or treat this message as confirmation to print unchanged. A supports off, B build-plate-only automatic support,2walls and15% infill were intentional preparation settings, but that is not evidence of adequate printability or strength. The same technical owner will review the actual overhang/bridge/support-removal locations and shell/infill load paths for this small unpowered learning set, then return a specific justification or corrected source-bound projects through this existing request. Do not blanket-enable supports or change infill/re-slice locally meanwhile. If convenient, add the particular part names or a marked screenshot that prompted your concern; that is helpful, not a prerequisite for our review. If any work has already occurred, preserve parts and report actual consumption/waste; we do not assume physical use is zero. No additional print, retry, assembly, passage or physical test is requested; existing175g initial/500g cumulative limits and all stops/exclusions remain."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T06:36:32.775496+00:00",
+      "files": [
+        {
+          "filename": "operator-answer.md",
+          "id": "65cdc26d3258d00c063492f34fb2232c",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/65cdc26d3258d00c063492f34fb2232c/operator-answer.md",
+          "sha256": "0a9fab4e843f55c850a6f2c7bb6fc40f10907b01959131d216e832fdfc5ca5d6",
+          "size": 13803,
+          "url": "/api/files/65cdc26d3258d00c063492f34fb2232c"
+        },
+        {
+          "filename": "material-ledger.json",
+          "id": "8987b18b215b2b8c7ab2c0c43f99e0b5",
+          "mime": "application/json",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/8987b18b215b2b8c7ab2c0c43f99e0b5/material-ledger.json",
+          "sha256": "e01997717e156c2f8b6e06fc25e0803d068a1c165b2dfce311162168736a84cc",
+          "size": 4347,
+          "url": "/api/files/8987b18b215b2b8c7ab2c0c43f99e0b5"
+        },
+        {
+          "filename": "package-identities.json",
+          "id": "3acd41452bd9470b5c0a4d10c58eabc6",
+          "mime": "application/json",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/3acd41452bd9470b5c0a4d10c58eabc6/package-identities.json",
+          "sha256": "983176b2fe2c2499cc44818c2d400c590b8b34743af9e1f4faa6b3e4b7e65e86",
+          "size": 3582,
+          "url": "/api/files/3acd41452bd9470b5c0a4d10c58eabc6"
+        }
+      ],
+      "text": "Technical review is complete; attached operator-answer.md answers the overhang/infill questions per part. KEEP THIS PRINT REQUEST HELD: do not print the earlier files, and this message does not release printing. The selected correction adds four local ramped rail-pocket bosses (nominal minimum ligament now about1.89mm, not the former0.60mm); A uses3walls/added bottom skins and100%keeper cores; B4walls,25%chassis and100%puck/key cores. Rail/backer bulk remains15% only for this restricted positively supported learning preparation, not a strength certification. Standoffs/collars are thin wall/gap-filled annuli; global infill alone cannot thicken them. A supports OFF is deliberate for the6.30mm two-bank roof bridge within a3.3mm-high enclosed slot, where blanket model-origin support could be trapped; final bridge feed25mm/s. Puck4mm radial undersides are not equivalent bridges and KEEP B normal-auto/build-plate-only support. Removal risks and all stops remain. No force rating, physical strength or printability pass is asserted.\n\nThe corrected15-piece estimate is151.720474g, including generated brim/support, leaving only23.279526g below the175g INITIAL TOTAL before prior actual use and additional setup/process losses. We have no returned consumption record; do not assume zero. I am requesting those accounting/remaining-loss facts separately as an inquiry tied to THIS held order, not another print order. Exact corrected projects will be supplied/released in THIS request only after reconciliation. If any parts already exist, preserve them; no blind duplicate set, retry or physical revision is authorized. No assembly/passage, purchases, powered/load/drop/camera/full-booth work. Existing175g initial,500g cumulative all-waste, at most one LOCAL physical revision and all stops/exclusions remain unchanged."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T06:59:18.957558+00:00",
+      "files": [
+        {
+          "filename": "stage-B-only-release-404677bd-v1.md",
+          "id": "41fc65a571659899c14edf0d6675c904",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/41fc65a571659899c14edf0d6675c904/stage-B-only-release-404677bd-v1.md",
+          "sha256": "3fc5d811c8943fcf13a7546b4f946e4dbd3362b86c92f42a60a859ad8d527dac",
+          "size": 5764,
+          "url": "/api/files/41fc65a571659899c14edf0d6675c904"
+        },
+        {
+          "filename": "joint-learning-B4-review26554a86.3mf",
+          "id": "643e2a5da4fd92bf42cdadf3a6be9979",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/643e2a5da4fd92bf42cdadf3a6be9979/joint-learning-B4-review26554a86.3mf",
+          "sha256": "9497acb9e4cccfa9bdbb58595f7004958f2f9fda09c25cf6b33a167345b37b3a",
+          "size": 836300,
+          "url": "/api/files/643e2a5da4fd92bf42cdadf3a6be9979"
+        },
+        {
+          "filename": "operator-answer.md",
+          "id": "65cdc26d3258d00c063492f34fb2232c",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/65cdc26d3258d00c063492f34fb2232c/operator-answer.md",
+          "sha256": "0a9fab4e843f55c850a6f2c7bb6fc40f10907b01959131d216e832fdfc5ca5d6",
+          "size": 13803,
+          "url": "/api/files/65cdc26d3258d00c063492f34fb2232c"
+        },
+        {
+          "filename": "package-identities.json",
+          "id": "3acd41452bd9470b5c0a4d10c58eabc6",
+          "mime": "application/json",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/3acd41452bd9470b5c0a4d10c58eabc6/package-identities.json",
+          "sha256": "983176b2fe2c2499cc44818c2d400c590b8b34743af9e1f4faa6b3e4b7e65e86",
+          "size": 3582,
+          "url": "/api/files/3acd41452bd9470b5c0a4d10c58eabc6"
+        }
+      ],
+      "text": "Update to THIS ORIGINAL print request: thank you for confirming no prior work. I accept that as operator-reported zero use; no loss forecast is available and I will not ask you to invent one. Instead, RELEASE ONLY the exact corrected B4 file attached as joint-learning-B4-review26554a86.3mf (SHA2569497acb9e4cccfa9bdbb58595f7004958f2f9fda09c25cf6b33a167345b37b3a) for ONE10-piece print, careful support removal and inspection. A and ALL earlier files stay HELD; do not automatically print A after B. This is not a duplicate order.\n\nAttached stage-B-only-release-404677bd-v1.md is the controlling instruction. B estimate37.116539g/about1h25m includes generated brim/support. B-only maximum60g INCLUDING ALL startup/purge/failures/process waste;175g initial BOTH-plate total and500g cumulative remain unchanged, and no automatic retry/revision is dispatched. The allocated margin is not a validated loss forecast. Use practical actual-use control/accounting; do not start if unable to keep the run within60g, stop before exceeding it, and return a precise obstacle if needed. We will review actual B use/defects/removal before any A release, so no full-set forecast is required now.\n\nKeep Basic Gray, supported H2D Standard-flow0.4/textured-plate mapping, unchanged exact corrected settings/macros:4walls/additional skins,25%chassis,100%pucks/key and existing puck underside normal-auto/buildplate-only supports. No blanket supports/infill edits or silent re-slicing. Responsible operator checks matching and supported clear-hand bench handling before work. Stop for mismatch, failed adhesion/print, cracking, excessive or inaccessible removal force, damaged bore/contact faces or inadequate support. Strength/fit/removal remain learning observations, not verified performance. No assembly/passage, load/drop/ballast/release/powered/camera/full-booth/purchase work.\n\nReturn responsible operator/setup, actual counts, defects/removal observations/photos and actual use plus waste against the SAME account. Preserve failed parts. Please reflect the B-only execution scope in this ORIGINAL request's queued/in-progress status when taking it up; no extra approval or routine acknowledgment is needed. A remains held."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-05T07:05:14.391093+00:00",
+      "files": [],
+      "text": "Please double check your 3mf file, i don't see 4 walls. Our workshop opens 3mf files in bambu studio, please make sure all settings can be loaded by bambu studio's gui."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T07:09:09.527657+00:00",
+      "files": [],
+      "text": "Thank you for reporting that Bambu Studio does not show the intended four walls. HOLD Plate B as well as A: this supersedes the B-only release until we resolve the GUI-loadable project/settings mismatch. Do not print the previously supplied files, change settings or re-slice locally. The same technical owner will inspect the exact delivered B4 project, verify actual Bambu Studio GUI loading and persistence (including object overrides), and provide a source-bound correction or an evidenced explanation through THIS request after review. We will not treat embedded G-code or a settings JSON alone as proof that the GUI loads the intended process. No duplicate print order, retry, physical revision, assembly or passage is requested. Preserve the 60g B-only,175g initial both-plate and500g cumulative all-waste limits and all existing exclusions/stops. If any work occurred since the earlier reported zero, preserve it and report actual counts/use/waste rather than printing duplicates. A screenshot of the wall setting and opened filename is helpful if convenient, but not a prerequisite for our local investigation. No routine acknowledgement or extra client approval is needed."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T07:12:57.050348+00:00",
+      "files": [],
+      "text": "Both plates remain HELD; no print, retry, re-slice, settings change, assembly or release is requested. Our isolated technical environment cannot open a Bambu Studio GUI, so could you inspect the exact previously delivered joint-learning-B4-review26554a86.3mf (SHA256 9497acb9e4cccfa9bdbb58595f7004958f2f9fda09c25cf6b33a167345b37b3a) in your Bambu Studio and report the application version, opened filename and whether it was opened as a full project or imported as geometry? In Prepare mode, please show/read the selected process and global wall loops, bottom/top shells, bridge speed, support type and build-plate-only switch, plus printer/nozzle, filament and plate selections. In Objects mode, please show/read chassis infill and one puck and the key infill, and note whether the ten pieces appear; if other object overrides differ, report those too. Screenshots of the global and selected-object panels are useful. Please report observed values even if they differ; do not alter/save/re-slice the project to force the expected values. If opening a fresh unmodified copy as a full project is needed for this observation, that is a digital read-only check, not permission to print. Preserve the existing 60 g B-only, 175 g initial and 500 g cumulative all-waste limits and all holds/stops."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T08:24:04.644338+00:00",
+      "files": [
+        {
+          "filename": "B4-mcp-fresh-slice.3mf",
+          "id": "3ff444d50eef66044a5172af63419bda",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/3ff444d50eef66044a5172af63419bda/B4-mcp-fresh-slice.3mf",
+          "sha256": "78745257991b7b8a244df09a3fab17b03dee211301b08d0babfa2acb31d1577d",
+          "size": 837091,
+          "url": "/api/files/3ff444d50eef66044a5172af63419bda"
+        },
+        {
+          "filename": "A3-fresh-mcp-sliced.3mf",
+          "id": "1c8681cb04df0128ec2b4a8237e05e37",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/1c8681cb04df0128ec2b4a8237e05e37/A3-fresh-mcp-sliced.3mf",
+          "sha256": "84fa578129da3a1d840e787560989f360fb83539a077bef72d777f09ecb6ddfe",
+          "size": 1718155,
+          "url": "/api/files/1c8681cb04df0128ec2b4a8237e05e37"
+        }
+      ],
+      "text": "Here are the updated editable projects. Do these work in your Bambu Studio and load their intended settings directly\u2014B:4 walls/10 pieces; A:3 walls/5 pieces? A simple yes, or a short description of what fails, is enough. No pipeline/workflow/version write-up, screenshots or formal save/reopen demonstration is required. This replaces the detailed event21 questionnaire; please use your normal digital opening/preparation process.\n\nThese are newer-runtime candidates with reviewed saved settings and sampled paths, not a demonstrated fix for the earlier GUI problem. We are sending them now for a practical file check rather than waiting for workflow alignment. This updates the SAME request, not a duplicate print order.\n\nPrinting remains held for BOTH plates during this digital file check; this message does not release printing, retry, assembly or motion. Existing60g B-only,175g initial total,500g cumulative all-waste limits, at most one separately dispatched local physical revision and all physical stops/exclusions remain unchanged."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-05T09:16:16.595801+00:00",
+      "files": [
+        {
+          "filename": "Screenshot from 2026-11-05 01-14-13.png",
+          "id": "db49a24a270b13e5e5051f0b6b23fe56",
+          "mime": "image/png",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/db49a24a270b13e5e5051f0b6b23fe56/Screenshot from 2026-11-05 01-14-13.png",
+          "sha256": "af596452413397b6e5939a71e14921ddbbafcfaecb4f9e53062d784506190f46",
+          "size": 227328,
+          "url": "/api/files/db49a24a270b13e5e5051f0b6b23fe56"
+        },
+        {
+          "filename": "Screenshot from 2026-11-05 01-14-25.png",
+          "id": "8f0e038faff226743e93d79d9894a09c",
+          "mime": "image/png",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/8f0e038faff226743e93d79d9894a09c/Screenshot from 2026-11-05 01-14-25.png",
+          "sha256": "d567450483a37c8cf1691706992b7fcec91360e1ace69f45ca14a5bffd51b2b0",
+          "size": 372932,
+          "url": "/api/files/8f0e038faff226743e93d79d9894a09c"
+        }
+      ],
+      "text": "Yes i can open them. can you confirm both files don't need support? are you sure the settings are correct, or have the settings been saved correctly through bambu studio? there are lots of overhang?"
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T09:18:19.301470+00:00",
+      "files": [],
+      "text": "No\u2014both files are NOT intended to have supports off. Plate B (pucks/chassis) needs support ON: normal(auto), build-plate-only, especially under the puck overhangs. Your puck screenshot shows Enable support unchecked, which does not match the intended saved settings. Please keep both plates held; do not print that state.\n\nPlate A (rails) intentionally has support OFF: its enclosed-slot roofs are short6.3mm bridges, while supports inside that slot could be trapped. That is a reviewed preparation choice, not a guarantee of successful bridging or strength.\n\nThe files were prepared, exported and reopened through the Bambu saved-project/slicing service\u2014not verified by us in the desktop GUI. Your screenshots show why we cannot simply assure you the settings loaded correctly. Thank you; no further workflow write-up is needed. The same owner will correct the saved-project compatibility and we will send the updated files directly for a practical check. No duplicate order, print/retry/assembly/motion release is added; all existing material limits and stops remain."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T09:31:17.645297+00:00",
+      "files": [
+        {
+          "filename": "B-process-protected-gui-trial.3mf",
+          "id": "9095d1ea8607f96dd43a857230080adb",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/9095d1ea8607f96dd43a857230080adb/B-process-protected-gui-trial.3mf",
+          "sha256": "cd4d8ed387497b3cc8443d25935ee632f0e48b93bffc84ac5a436074b58663bb",
+          "size": 845347,
+          "url": "/api/files/9095d1ea8607f96dd43a857230080adb"
+        },
+        {
+          "filename": "A-process-protected-gui-trial.3mf",
+          "id": "87af212f71b0a48e0f7b29a8e451fb90",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/87af212f71b0a48e0f7b29a8e451fb90/A-process-protected-gui-trial.3mf",
+          "sha256": "d78658f6cbb82375be207d1c98cc58f6b2398a03feaa1d67bf35eb9d72892984",
+          "size": 1725095,
+          "url": "/api/files/87af212f71b0a48e0f7b29a8e451fb90"
+        }
+      ],
+      "text": "Here are the replacement editable projects; please use these instead of the previous trial files for the digital check.\n\nB-process-protected-gui-trial: 10 pieces, support ON, normal(auto), build-plate-only, four walls.\nA-process-protected-gui-trial: 5 pieces, support intentionally OFF, three walls.\n\nWe changed how the saved process differences are protected during loading. Independent archive checks and a matching Bambu Studio command-line reload/slice passed, but this is not yet a verified desktop-GUI fix.\n\nDo these now open with those intended settings? A simple works/fails answer or short actionable issue is enough\u2014no pipeline report or additional workflow documentation is needed.\n\nDIGITAL FILE CHECK ONLY: both plates remain HELD for printing. This does not release printing, authorize a retry, or create another order. Preserve the existing 60 g B-only, 175 g initial-total and 500 g cumulative all-waste limits, separately dispatched physical-revision restriction, no automatic retries, and all existing operational stops and exclusions."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-05T17:35:21.473178+00:00",
+      "files": [],
+      "text": "Yes, these settings work. I have to warn you that PETG is bad as support for PETG. can you change support to be PLA?"
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T17:36:28.013869+00:00",
+      "files": [],
+      "text": "Thank you\u2014your confirmation that the replacement settings work is recorded. We will prepare a revised B project using PLA for the removable support contact/interface (and assess whether the support body should also be PLA), while keeping every joint part PETG. A remains support-free and unchanged. We will check the fresh dual-material slice and send the replacement directly; no workflow write-up is needed.\n\nThe stock sheet lists existing PLA options, but not which spool is ready at your bench. Which existing PLA grade/product do you intend to use? The product name is enough; color is not important for this support. No purchase is requested. Digital preparation will continue without waiting for that answer; any provisional material profile will be clearly identified.\n\nBoth plates remain HELD for printing. This is not a print release, retry or new order. Preserve all existing material/waste caps (60 g B-only, 175 g initial total, 500 g cumulative), no automatic retries and all physical revision limits/stops/exclusions."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T17:50:39.332831+00:00",
+      "files": [
+        {
+          "filename": "B-PLA-Basic-interface-provisional.3mf",
+          "id": "64ab55163c3a7d34630bb5672e738b48",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/64ab55163c3a7d34630bb5672e738b48/B-PLA-Basic-interface-provisional.3mf",
+          "sha256": "69535f12ee3ca73a17ac24a3269477ebbab4fa50f51c2380e32e7822b6390d31",
+          "size": 861072,
+          "url": "/api/files/64ab55163c3a7d34630bb5672e738b48"
+        },
+        {
+          "filename": "operator-handoff.md",
+          "id": "3016018d0827b4c680c985ce113c9b1c",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/3016018d0827b4c680c985ce113c9b1c/operator-handoff.md",
+          "sha256": "9854fb3d8f90c2633db8b88e710c0ed6e8e29876dc1b9379ae24961bf9418bd7",
+          "size": 8015,
+          "url": "/api/files/3016018d0827b4c680c985ce113c9b1c"
+        }
+      ],
+      "text": "Here is the revised B project for your normal digital file check. All ten parts and support bodies remain PETG; the three dense layers contacting the puck undersides are now PLA. Interface-only PLA follows the manufacturer's mutual-support approach rather than replacing the whole support body. A is unchanged and support-free.\n\nThis candidate uses PROVISIONAL Bambu PLA Basic, not an established match to your actual spool. The intended dedicated mapping is PETG right / PLA left, both 0.4 mm Standard; the saved common bed is 60\u00b0C, PETG 250\u00b0C and PLA 230\u00b0C, chamber heating off, with the prime tower retained. Do not silently substitute a different PLA product/profile or physical feed mapping. Event28 already asks which existing PLA product you intend to use\u2014we will integrate that reply; no need for another questionnaire.\n\nDoes this revised project load the intended two-material setup? Simple works/fails or a short actionable issue is enough. Fresh slicing and independent mapping/persistence/contact checks passed within their documented limits; this is not physical validation. B estimate38.707g/about1h34m includes generated support/brim/tower, not every possible startup/process loss.\n\nBOTH PLATES REMAIN HELD FOR PRINTING: this is file delivery only, not a release, retry or new order. Preserve60g B-only,175g initial-total,500g cumulative INCLUDING BOTH MATERIALS AND ALL WASTE, the accepted PETG limit, at most one separately dispatched local physical revision, no automatic retries and every existing stop/exclusion. Actual prior use remains unknown since the earlier zero report and must be reconciled before any release."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-05T17:53:01.733301+00:00",
+      "files": [],
+      "text": "we have bambu Lab PLA matte. yes this file works, thank you."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T17:53:54.153428+00:00",
+      "files": [],
+      "text": "Thank you\u2014recorded that this file works and that your existing support material is Bambu Lab PLA Matte. No further material-identification question is needed.\n\nThe delivered file was explicitly provisional PLA Basic. We will assess the Matte pairing and match the saved material profile before treating it as ready for physical work; successful file opening alone does not establish that material substitution. The same owner will make only the necessary correction/checks and we will send the updated file directly, without a workflow questionnaire. All joint parts remain PETG, and A remains unchanged/support-free.\n\nBoth plates remain HELD for printing. This is not a print release, new order or retry. Preserve the60g B-only,175g initial-total and500g cumulative caps including both materials and all waste, the accepted PETG limit, physical-revision restriction and all existing stops/exclusions."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T18:04:41.543720+00:00",
+      "files": [
+        {
+          "filename": "B-PLA-Matte-interface-learning-v2.3mf",
+          "id": "dd402dd1dff1601cf95c6a3ba4f827d3",
+          "mime": "application/vnd.ms-3mfdocument",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/dd402dd1dff1601cf95c6a3ba4f827d3/B-PLA-Matte-interface-learning-v2.3mf",
+          "sha256": "253d589a778c36c7580f005482a57441f53fd5605695bfa7e529a38832506229",
+          "size": 860626,
+          "url": "/api/files/dd402dd1dff1601cf95c6a3ba4f827d3"
+        },
+        {
+          "filename": "operator-note.md",
+          "id": "5d0ebbe7e94f5a473b7f415df71be2a3",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/5d0ebbe7e94f5a473b7f415df71be2a3/operator-note.md",
+          "sha256": "6c85c57080e4d046c5c2ac48a88c0a0aeedf04b8b71b7a90b36e3661ba80264a",
+          "size": 2786,
+          "url": "/api/files/5d0ebbe7e94f5a473b7f415df71be2a3"
+        }
+      ],
+      "text": "Here is the B replacement matched to your identified Bambu PLA Matte. Please use B-PLA-Matte-interface-learning-v2.3mf instead of the provisional PLA Basic file. All ten parts/support bodies remain PETG; only the three dense contact layers use Matte. A is unchanged/support-free. Your earlier file-usability and material answers are recorded; no repeat confirmation or workflow report is required. If this successor presents an actual issue, a short description is sufficient.\n\nThe file now uses the native Matte profile/cooling: ordinary Matte printing220\u00b0C, explicit Matte flushing/tower-interface targets230\u00b0C, PETG250\u00b0C and common textured-plate bed60\u00b0C, chamber heating off. Intended dedicated0.4mm Standard nozzles: PETG right, Matte left. Native priming/tower/purge quantities remain. The manufacturer's Basic pairing study does not validate Matte; this is a reviewed bounded-learning setup, not a guarantee of adhesion or easy removal. Fresh estimate38.742g/about1h34m includes generated support/brim/tower but not every possible loss.\n\nBOTH PLATES STILL HELD: no printing, retry, assembly or passage is released by delivery. To assess the next B-only print/removal/inspection release, please give a brief factual update: (1) has any material been consumed on this project since your earlier zero-use report\u2014if so, approximate PETG/PLA use including waste and any parts already made; (2) can the existing PETG Basic and PLA Matte be used in the saved dedicated right/left0.4mm setup? No loss forecast, screenshots or process write-up is requested.\n\nPreserve60g B-only,175g initial total,500g cumulative across BOTH materials and ALL waste, the accepted PETG limit, no automatic retries, at most one separately dispatched local physical revision and all existing stops/exclusions. This updates the same request, not another order."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-05T18:16:17.436048+00:00",
+      "files": [],
+      "text": "Our workshop's state is up-to-date, including available materials."
+    },
+    {
+      "actor": "requester",
+      "at": "2026-11-05T18:18:56.294654+00:00",
+      "files": [
+        {
+          "filename": "stage-B-Matte-v2-release-8ebd9fe8-v1.md",
+          "id": "6af95afdfc07a3339632df09bbfd4990",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/6af95afdfc07a3339632df09bbfd4990/stage-B-Matte-v2-release-8ebd9fe8-v1.md",
+          "sha256": "16f1f7d7e717587dd19565046ce486b6d245a4e8ec3f4bd738c18460247fda1f",
+          "size": 5378,
+          "url": "/api/files/6af95afdfc07a3339632df09bbfd4990"
+        }
+      ],
+      "text": "Thank you. I read the current workshop state and consulted the canonical material source online. I will use those records rather than ask you to repeat available-material/setup information.\n\nRELEASE ONLY the exact B-PLA-Matte-interface-learning-v2.3mf already supplied in event32 (SHA256253d589a778c36c7580f005482a57441f53fd5605695bfa7e529a38832506229) for ONE10-piece initial print, careful support removal and inspection, subject to the attached normal pre-start controls. A and every earlier file stay HELD. This updates the original request, not another order or physical revision.\n\nUse normal local preflight to match existing PETG Basic/right and PLA Matte/left Standard0.4mm resources and the saved job. Reconcile any prior project use/parts locally, do not print duplicates, and control B within60g INCLUDING both materials and ALL waste;175g initial BOTH-plate total and500g cumulative remain absolute. The earlier zero report is not assumed current. If matching or prior-use/cap control cannot be established, do not start and return that specific obstacle. No loss forecast, workflow report, repeat usability question or extra FabSync go-ahead is needed when these controls are met.\n\nThe attached instruction supersedes the earlier both-held status ONLY for this exact B run. Matte pairing/removal remain learning observations, not verified performance. Stop for failed adhesion/print, detachment, cracking, excessive removal force, damaged contact surfaces or inadequate safe access/support. Preserve parts and report results/use/waste. No automatic retries, A printing, assembly, passage, load/drop/powered/camera/full-booth/purchase work. Please reflect the B-only scope in this ORIGINAL request's queued/in-progress status when taking it up."
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-06T23:47:49.424215+00:00",
+      "files": [
+        {
+          "filename": "IMG_8185.JPG",
+          "id": "32b4e38bf823dc1e6606d75d2d601d6d",
+          "mime": "image/jpeg",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/32b4e38bf823dc1e6606d75d2d601d6d/IMG_8185.JPG",
+          "sha256": "8034d496f256f2495dd8649d0c518d193e07e228280e5214cf693ae0b5963a9e",
+          "size": 6499439,
+          "url": "/api/files/32b4e38bf823dc1e6606d75d2d601d6d"
+        }
+      ],
+      "text": "parts have been all successfully printed"
+    },
+    {
+      "actor": "workshop",
+      "at": "2026-11-06T23:48:13.347284+00:00",
+      "files": [],
+      "text": "parts have been all successfully printed"
+    }
+  ],
+  "origin": {
+    "project_slug": "auto-photo-booth-9",
+    "task_id": "360ed276057f4a1b"
+  },
+  "project_slug": "auto-photo-booth-9",
+  "status": "completed",
+  "title": "Auto Photo Booth 9 \u2014 print and inspect one 15-piece PETG Basic joint set",
+  "updated_at": "2026-11-06T23:48:13.347284+00:00"
+}

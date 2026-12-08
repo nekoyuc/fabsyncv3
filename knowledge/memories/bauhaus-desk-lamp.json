@@ -1,0 +1,37 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+  "path_base": "knowledge/",
+  "memories": [
+    {
+      "memory_id": "BH-M001",
+      "version": 1,
+      "title": "Reviewed Bauhaus lamp remains a digital design case",
+      "statement": "The saved first and second plan reviews request revision. The second review challenges render proxies, cable routing and slice assertions. These reports cannot authorize fabrication or establish tested lighting performance.",
+      "scope": "bauhaus-desk-lamp",
+      "memory_type": "dated_project_context",
+      "recorded_at": "2026-09-18T22:38:02.805659+00:00",
+      "status": "documentary_extraction",
+      "source_references": [
+        {
+          "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+          "source_id": "BH-S002",
+          "sha256": "dd9b41abddfaced6295f054963d785f8f6e87c3c49ca81305722a861a1b724fc"
+        },
+        {
+          "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+          "source_id": "BH-S003",
+          "sha256": "5774dd4f6a3c12585a4ae6caa5b78eb60dbcd6ad3a47b3b53f1904d913a827ec"
+        },
+        {
+          "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+          "source_id": "BH-S004",
+          "sha256": "d60d11c8c364e3278e697d8abb199956977e8095c58a55bce3dbab4df6de9b77"
+        }
+      ],
+      "physical_result": false,
+      "use": "Interpret related evidence and match future cases; obtain the current project brief before acting.",
+      "review_trigger": "New project issue, changed source, contradictory evidence or proposed use outside this scope."
+    }
+  ]
+}

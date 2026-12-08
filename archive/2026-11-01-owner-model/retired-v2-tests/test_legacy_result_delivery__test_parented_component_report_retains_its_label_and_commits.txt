@@ -1,0 +1,10 @@
+Parented departmental tasks without an outcome are not a supported V3 contract.
+
+    def test_parented_component_report_retains_its_label_and_commits(self):
+        runtime=self.runtime(lambda *args:response(decisions=[],status='complete'))
+        job=runtime.submit('lamp','owner','Finish the previously assigned sample.',parent='saved-parent',depth=1)
+        s=self.wait_for(lambda s:s['jobs'][0]['status'] in {'complete','failed'})
+        self.assertEqual(s['jobs'][0]['status'],'complete',s['jobs'][0].get('error'))
+        self.assertEqual(s['jobs'][0]['id'],job['id'])
+        self.assertEqual(len([a for a in s['activity'] if a['title']=='Designing reported back']),1)
+

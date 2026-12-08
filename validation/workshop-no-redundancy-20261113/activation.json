@@ -1,0 +1,10 @@
+{
+  "status": "active",
+  "updated_at": "2026-11-13T10:17:31.250510+00:00",
+  "active_work_interrupted": false,
+  "source_hashes": {
+    "/home/yucblob/src/fab_sync_v3/src/fab_sync/web/v3_protocol.py": "37641abd00ec492f5b3bd8dbfbfa280ec5f95353d64c56931887e380eb3aac68",
+    "/home/yucblob/src/fab_sync_v3/src/fab_sync/workshop_contract.py": "9ca70feaa9b276859c7987e9461d3cda1551860a0cc88a2bee64e244367c4d4d",
+    "/home/yucblob/src/fabsync_physical_workshop/contract.py": "9ca70feaa9b276859c7987e9461d3cda1551860a0cc88a2bee64e244367c4d4d"
+  }
+}

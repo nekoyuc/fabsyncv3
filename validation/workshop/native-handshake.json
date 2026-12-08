@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "native_codex_handshake": true,
+  "model_turns_started": 0,
+  "diagnostic": {
+    "schema": "v2-mcp-inventory-1",
+    "servers": [
+      {
+        "name": "node_repl",
+        "tool_count": 0,
+        "tool_names": [],
+        "tool_shape": "dict"
+      },
+      {
+        "name": "workshop",
+        "tool_count": 8,
+        "tool_names": [
+          "get_request",
+          "get_updates",
+          "list_capabilities",
+          "request_tool_search",
+          "search_resources",
+          "send_message",
+          "submit_print_request",
+          "submit_purchase_request"
+        ],
+        "tool_shape": "dict"
+      }
+    ],
+    "has_next_cursor": false,
+    "server_count": 2
+  }
+}

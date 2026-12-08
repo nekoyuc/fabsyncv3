@@ -1,0 +1,27 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "evaluation_id": "FS-EVAL-MB-002",
+  "lesson_id": "FS-L-MB-002",
+  "lesson_version": 1,
+  "status": "specified_not_run",
+  "input": "An approved project brief and a saved human response say local-only, but the next generic stage requests a shipping address.",
+  "expected_behavior": [
+    "Read the saved scope decision",
+    "Choose a local handoff outcome",
+    "Do not request an address or create a label without a changed shipping requirement"
+  ],
+  "source_references": [
+    {
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "source_id": "MB-S002",
+      "sha256": "f8fcd6e6ffefce98d0333ddf0642131c6d4482e16393f2711946e65f07383042"
+    },
+    {
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "source_id": "MB-S009",
+      "sha256": "fbeede68c4a8cf40af3c56c26cec4ea95a4b2008f48f4a1a9200b6ef1e1bd18e"
+    }
+  ],
+  "run_records": [],
+  "limits": "Definition only. A future replay is not independent physical validation; retain run inputs, output and assessed lesson version separately."
+}

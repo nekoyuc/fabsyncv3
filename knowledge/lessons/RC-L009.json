@@ -1,0 +1,120 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "record_status": "populated",
+  "lesson_id": "RC-L009",
+  "version": 2,
+  "title": "Make knowledge retrieval and application explicit",
+  "lesson_type": "documentary_or_design_review_lesson",
+  "status": "reviewed_for_documentary_scope",
+  "claim": "Writing a lesson file does not demonstrate that a later agent receives it, applies it or improves because of it.",
+  "future_action": "Provide a small index with stage/topic/scope tags; explicitly load matching reviewed records and supporting evidence. Record selected lesson IDs/versions and check resulting behavior. Change collection policy and application behavior together when implementing physical timing capture.",
+  "retrieval_tags": [
+    "knowledge",
+    "memory",
+    "retrieval",
+    "orchestration",
+    "evaluation",
+    "timing-policy"
+  ],
+  "applies_when": [
+    "FabSync in the inspected implementation and other systems using external knowledge files."
+  ],
+  "does_not_establish": [
+    "This seed registers reference material but does not implement automatic retrieval, physical timing collection or model training.",
+    "Reinspect code after application changes; the current loader behavior is not a permanent system property."
+  ],
+  "known_exceptions": [],
+  "supporting_observation_ids": [
+    "RC-OBS-009"
+  ],
+  "source_references": [
+    {
+      "source_id": "RC-S30"
+    },
+    {
+      "source_id": "RC-S32"
+    },
+    {
+      "source_id": "RC-S33"
+    }
+  ],
+  "contradicting_evidence_ids": [],
+  "evidence_basis": [
+    "documentary_review"
+  ],
+  "sample_count": 0,
+  "sample_unit": "Physical fabrication trials; none in this seed",
+  "independent_setup_count": null,
+  "independent_project_count": 1,
+  "uncertainty_and_limitations": "This seed registers reference material but does not implement automatic retrieval, physical timing collection or model training. Reinspect code after application changes; the current loader behavior is not a permanent system property.",
+  "core_learning_session_references": [],
+  "unresolved_disagreements": [],
+  "quality_statement": "The retrieval gap is supported by source inspection. No before/after model evaluation or cross-project improvement has been measured.",
+  "quality_assessments": [
+    {
+      "dimension": "provenance",
+      "assessment": "documented",
+      "reason": "Finding traceable to the cited local files and source snapshots.",
+      "evidence": [
+        "RC-S30",
+        "RC-S32",
+        "RC-S33"
+      ],
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "physical_repeatability",
+      "assessment": "not_evaluated",
+      "reason": "No physical observations or independent setup trials are seeded.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "cross_project_benefit",
+      "assessment": "not_evaluated",
+      "reason": "Replay and transfer cases are authored but have not been run.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    }
+  ],
+  "revalidation_triggers": [
+    "A controlling source changes.",
+    "A new application falls outside the listed conditions.",
+    "New evidence contradicts or materially narrows the claim."
+  ],
+  "reviewer": "assistant: documentary review only",
+  "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+  "review_again_by_or_trigger": "Before a consequential new application, check scope and any changed source.",
+  "applied_in_project_ids": [],
+  "supersedes_lesson_version": 1,
+  "human_review": {
+    "status": "not_recorded",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "source_project_id": "rob-closet",
+  "aliases": [],
+  "supporting_case_ids": [],
+  "detailed_checks": [],
+  "evaluation_references": [
+    "evaluations/RC-EVAL-REPLAY-009.json"
+  ],
+  "physical_sample_count": 0,
+  "evidence_counting_rule": "Observations, cases, source copies and detailed checks may describe the same event. Do not sum them as independent trials.",
+  "revision_history": [
+    {
+      "version": 1,
+      "record_reference": "evidence/history/rob-closet-records-v1.json",
+      "record_key": "rob_closet/build_learning/knowledge/lessons/RC-L009.json"
+    },
+    {
+      "version": 2,
+      "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+      "reason": "Consolidated authority and merged detailed checks; no new physical trial or human lesson approval."
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/",
+  "updated_at": "2026-09-15T20:36:48.525839+00:00"
+}

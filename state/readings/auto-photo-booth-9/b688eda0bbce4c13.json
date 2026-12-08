@@ -1,0 +1,1317 @@
+{
+  "snapshot": {
+    "project": "Auto Photo Booth 9",
+    "slug": "auto-photo-booth-9",
+    "as_of": "2026-11-03T02:30:10.125493+00:00",
+    "project_version": 3198,
+    "project_fingerprint": "97cc2857bf1eac1f7c191d409d1a7f8feb0df8c2d2f9437c6af414b62c28d13f",
+    "question": "Explain the current design, the alternatives considered, the evidence behind the choices, and what remains uncertain. Use existing illustrations where available.",
+    "sources": {
+      "framework": {
+        "id": "framework",
+        "kind": "framework",
+        "target": "current",
+        "label": "Project intent",
+        "record": {
+          "revision": 1,
+          "aligned": true,
+          "purpose": "Reduce manual effort in producing publishing-quality photographs of the client's 3D prints.",
+          "scope": "A freestanding, unanchored photo booth that automatically photographs prints from different angles, adjusts built-in lighting, and uses lightweight collapsible shields against external light. Photos go first to the portable macOS laptop for automated processing and assessment. Inadequate batches trigger supplemental photography; publishing-quality results then transfer to the desktop hosting this app. Reuse purchased camera, lighting and wiring where compatible, and exploit in-house printing, filament and suitable PETG mechanical parts. Product capacity, publishing-quality benchmarks and delivery formats remain to be established from evidence and client outcome/preferences decisions. This proposal does not authorize purchases, fabrication, hardware operation, or social-platform posting.",
+          "priorities": "Finish quickly and inexpensively; favor existing equipment, stock and simple maintainable mechanisms. A few hundred dollars including existing purchases is a soft planning preference, not a hard cap or spending authorization."
+        },
+        "reference": null
+      },
+      "goal:G1": {
+        "id": "goal:G1",
+        "kind": "goal",
+        "target": "G1",
+        "label": "Freestanding adjustable-light multi-angle booth",
+        "record": {
+          "id": "G1",
+          "title": "Freestanding adjustable-light multi-angle booth",
+          "outcome": "Photograph the agreed representative prints automatically from different angles using adjustable lighting and lightweight collapsible external-light shields, without anchors.",
+          "validation": "Review design evidence, then actual representative-object trials covering fit, stability, angle coverage, lighting adjustment and shielding. Capacity and test conditions must be established explicitly; renders alone are insufficient.",
+          "requirement_ids": []
+        },
+        "reference": null
+      },
+      "goal:G2": {
+        "id": "goal:G2",
+        "kind": "goal",
+        "target": "G2",
+        "label": "Quality-driven local photography workflow",
+        "record": {
+          "id": "G2",
+          "title": "Quality-driven local photography workflow",
+          "outcome": "Process photographs on macOS, identify inadequate batches, acquire supplemental views, and produce publishing-quality results.",
+          "validation": "Demonstrate real capture-to-processing batches and an inadequate-batch supplemental cycle against agreed technical and visual benchmarks. Separate automated checks from client aesthetic evaluation.",
+          "requirement_ids": []
+        },
+        "reference": null
+      },
+      "goal:G3": {
+        "id": "goal:G3",
+        "kind": "goal",
+        "target": "G3",
+        "label": "Reliable desktop delivery and economical implementation",
+        "record": {
+          "id": "G3",
+          "title": "Reliable desktop delivery and economical implementation",
+          "outcome": "Deliver qualifying results from macOS to the desktop while maximizing suitable existing resources and tracking total project cost.",
+          "validation": "Verify received files and transfer recovery with actual endpoints; reconcile evidenced existing spend and proposed additions, retaining unknown costs explicitly.",
+          "requirement_ids": []
+        },
+        "reference": null
+      },
+      "result:e3252f23035841dd": {
+        "id": "result:e3252f23035841dd",
+        "kind": "result",
+        "target": "e3252f23035841dd",
+        "label": "Offline image workflow checkpoint — provisional",
+        "record": {
+          "title": "Offline image workflow checkpoint — provisional",
+          "summary": "A saved local prototype preserves originals, processes separate derivatives, assesses technical quality and coverage, requests bounded supplemental captures, and demonstrates integrity-checked retryable delivery to a filesystem fixture. Final saved logs report 38 passing checks, including independent regressions and corrections. This package does not claim real photographic quality, actual macOS/desktop operation, client aesthetic acceptance or full outcome achievement.",
+          "at": "2026-11-02T18:59:16.664632+00:00",
+          "limitations": [
+            "Native independent review evidence is included, but no completed separate-outcome application check qualifies for a verified publication criterion; assessments therefore remain provisional or unverified.",
+            "The owner response failed application scope validation. Saved evidence is retained, but no current-bound technical handoff or full outcome acceptance is claimed.",
+            "Synthetic bitmaps and trusted-local Linux tests do not prove camera compatibility, physical performance, actual lighting control, macOS/SSH delivery or power-loss durability.",
+            "Capture's older image-consumer snapshot is historical and must not be relabeled as testing these latest image files.",
+            "Final photographic criteria, formats, visual treatment and retention preferences remain unresolved.",
+            "Historical effort-account bindings currently block further owner dispatch; no replacement account or budget reset is authorized."
+          ]
+        },
+        "reference": null
+      },
+      "outcome:physical-booth": {
+        "id": "outcome:physical-booth",
+        "kind": "outcome",
+        "target": "physical-booth",
+        "label": "Freestanding booth hardware",
+        "record": {
+          "key": "physical-booth",
+          "title": "Freestanding booth hardware",
+          "purpose": "Resolve the mechanical, optical and resource tradeoffs without assuming purchased-part specifications or print sizes.",
+          "success_criteria": "Source-backed comparative feasibility and a coherent design direction covering multi-angle access, adjustable-light placement, collapsible shielding, unanchored stability, fabrication resources, cost and measurable physical test needs. Assumptions and unverified performance remain explicit.",
+          "goal_ids": [],
+          "requirement_ids": [],
+          "status": "active",
+          "exists": "Conditional feasibility evidence now includes an integrated independent second-reader review and corrected evaluation diagrams.",
+          "changed": "Neutralized the unsupported hole count and labeled aperture outlines as conservative rectangular bounds. Validated only these annotation changes and inspected both corrected PNGs. Preserved calculations, original files, passing checks and both automatic-view branches.",
+          "uncertainties": [
+            "The 350/250 and larger arbitrary-orientation alternatives remain conditional planning reservations, not final capacity.",
+            "Required automatic viewpoints remain pending under request 0b5fe0337a14425d; neither branch was selected here.",
+            "Actual lens behavior, mounting contacts, mass/CG, thermal behavior, stability and photographic performance remain unverified.",
+            "Elevated/top-down mechanisms remain unpriced; existing cost exclusions and applicable physical-integration gates remain unchanged."
+          ],
+          "next_step": "Compare at least two credible automatic elevated/top-down camera arrangements before recommending a design. Develop conditional travel, aiming, shielding, cable, collision, support and total-footprint evidence with sourced added costs. Preserve corrected v5 evidence and unresolved mounting, actual-lens and physical-performance limits. Do not repeat completed checks or substitute manual repositioning for required automatic viewpoints.",
+          "goal_attainment": "progress"
+        },
+        "reference": null
+      },
+      "outcome:capture-control": {
+        "id": "outcome:capture-control",
+        "kind": "outcome",
+        "target": "capture-control",
+        "label": "Automatic capture and supplemental acquisition",
+        "record": {
+          "key": "capture-control",
+          "title": "Automatic capture and supplemental acquisition",
+          "purpose": "Own camera, lighting and angle-control feasibility plus macOS operator coordination as one coherent acquisition result.",
+          "success_criteria": "Saved acquisition manifest and adapter contract, bounded supplemental-capture behavior demonstrated offline, equipment compatibility evidence where available, and a precise operator/hardware validation path with unknowns preserved.",
+          "goal_ids": [],
+          "requirement_ids": [],
+          "status": "deferred",
+          "exists": "Retained acquisition contracts/controller and accepted offline quality interface, plus updated power/control documentary readiness and a bounded return contract for the established Mac operator.",
+          "changed": "Visually inspected and bound all three supplied document versions. Recorded that neither charger label lists 12V, without inferring negotiated output or adapter suitability. Integrated manual version 2 and current Adafruit non-arrival. No code changes, test reruns, hardware operations or remote changes occurred.",
+          "uncertainties": [
+            "No compatible 12V load supply, negotiated USB output, cable/connector suitability, thermal behavior or default-off behavior is verified.",
+            "Adafruit components remain client-reported not arrived; arrival alone would not establish operational readiness.",
+            "This owner has no direct operator messaging/activation or remote-access tool. The handoff is retrieval-ready, but no new delivery, execution or camera-connection result is evidenced.",
+            "Actual camera capture/control, automated VL49 dimming, physical performance and photographic quality remain unverified."
+          ],
+          "next_step": "Retain the completed documentary-readiness contribution as progress. Resume affected work on receipt of macos-current-camera-connection-facts or the promised Adafruit arrival notification. Preserve supply, connector, thermal, default-off and actual-control unknowns. Do not repeat inspections, passing suites, introductions or the arrival question; do not infer operation authority from the synthetic transfer approval.",
+          "goal_attainment": "progress"
+        },
+        "reference": null
+      },
+      "outcome:image-delivery": {
+        "id": "outcome:image-delivery",
+        "kind": "outcome",
+        "target": "image-delivery",
+        "label": "Publishing-quality processing and desktop delivery",
+        "record": {
+          "key": "image-delivery",
+          "title": "Publishing-quality processing and desktop delivery",
+          "purpose": "Keep processing, batch assessment and reliable delivery under the owner responsible for usable output photographs.",
+          "success_criteria": "Reproducible offline evidence for preserved originals, separate derivatives, explicit quality/coverage outcomes, bounded supplemental requests, and integrity-checked retryable desktop delivery; live and aesthetic verification limits are stated.",
+          "goal_ids": [],
+          "requirement_ids": [],
+          "status": "deferred",
+          "exists": "The accepted offline result remains preserved. A bounded receiver helper, invocation contract and fresh empty actual-trial run are now prepared under endpoint-validation-v1.",
+          "changed": "Checked only newly introduced helper behavior: 12 local checks passed. Recorded desktop identity and exclusive run-root creation; confirmed retained pipeline, payload and original hashes. No fixtures were regenerated, originals transferred, historical receipts reused or reviewed pipeline sources changed.",
+          "uncertainties": [
+            "No available tool activates or directly messages the Mac operator; saved retrieval readiness does not prove delivery or activation.",
+            "Current Mac authenticated transfer and receiver-invocation access remain unobserved.",
+            "The actual trial run contains no received payload or endpoint receipt; all transfer and recovery cases remain pending.",
+            "Helper checks are local evidence only. Real photographs, publishing quality, physical operation, client aesthetics and power-loss durability remain unverified."
+          ],
+          "next_step": "Retain completed receiver preparation and the accepted offline result. Resume actual-endpoint-delivery-validation when macos-actual-endpoint-trial-evidence returns actual records or a concrete access/interface failure. Do not repeat helper checks, the 38/27 suites or preparation. Current authenticated Mac access and all actual transfer cases remain unverified; no additional trial approval is needed.",
+          "goal_attainment": "progress"
+        },
+        "reference": null
+      },
+      "decision:ca42f5928ef9453b": {
+        "id": "decision:ca42f5928ef9453b",
+        "kind": "decision",
+        "target": "ca42f5928ef9453b",
+        "label": "Camera setup and two named-product records",
+        "record": {
+          "id": "ca42f5928ef9453b",
+          "headline": "Camera setup and two named-product records",
+          "summary": "Please supply available existing facts or records; unknown/unavailable is a useful answer. (1) Without connecting, powering, installing or changing anything: is the Waveshare camera already connected to the Mac, through which existing cable/adapter; has the Adafruit order arrived; and is a candidate 12V supply label available showing voltage, current, polarity and connector? (2) For camera mounting: any readable manufacturer drawing or existing unpowered measurement record showing hole centres/diameters and datum, front/rear/connector clearances and cable service needs; bare camera/harness mass and documented support/fastener restrictions if already known. The six existing photographs are retained—do not resend them. (3) For provisional planning candidates Blue Orange Botanical Wall Art, Didiga ID a4f397da-a3db-4e51-8e9c-ed66bc1f9492, and Cool Kid, ID 57448335-2135-4887-92b6-8d5f9a4eed8b: can you point to existing product/model/slicer or specimen records identifying the exact variant, print scale, W/D/H axis order and any included base/support? Include specimen mass/contact information only if already recorded. If those variants are unavailable, say so. We found published numbers, but their axis order and actual print applicability remain unknown; no broad catalog measurement exercise is requested. No camera trials, wiring, electrical measurements, disassembly, new fabrication or hardware changes are requested. These current-state/private-record facts are absent from the inspected project evidence.",
+          "detail": "",
+          "status": "answered",
+          "answer": "(1) Please coordinate with the Mac operator on this. The Adafruit products have not arrived, I will notify you when they arrive. See attached photos of charger heads. (2) Re:camera attachment, please try internet search to find information. (3) I don't know why you need anymore information besides the website's product pages. The pages have sizes and images of final products, they are the best final examples of what will be put into the photo booth for photo taking."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "ca42f5928ef9453b",
+          "label": "Camera setup and two named-product records"
+        }
+      },
+      "decision:0b5fe0337a14425d": {
+        "id": "decision:0b5fe0337a14425d",
+        "kind": "decision",
+        "target": "0b5fe0337a14425d",
+        "label": "Must elevated photographs be automatic?",
+        "record": {
+          "id": "0b5fe0337a14425d",
+          "headline": "Must elevated photographs be automatic?",
+          "summary": "Are automatic views around each print at one preset low camera angle sufficient for the first version, with initial setup per item, or must elevated/top-down views also be automatic?",
+          "detail": "The corrected comparison preserves both branches. Low-angle azimuth does not establish elevated/top-down coverage. Both branches still require publishing-quality validation; no manual substitute for required automatic views is assumed. This is an outcome decision, not execution-plan approval.",
+          "status": "answered",
+          "answer": "Automatic elevated/top-down views are also required; compare the added mechanism, footprint and cost before selecting the design."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "0b5fe0337a14425d",
+          "label": "Must elevated photographs be automatic?"
+        }
+      },
+      "decision:9867509f82ce4433": {
+        "id": "decision:9867509f82ce4433",
+        "kind": "decision",
+        "target": "9867509f82ce4433",
+        "label": "Remaining printer, stock and power/wiring observations",
+        "record": {
+          "id": "9867509f82ce4433",
+          "headline": "Remaining printer, stock and power/wiring observations",
+          "summary": "Thank you—the camera/light invoices and six measurement photos are saved. At your next access, please share the printer model/build volume, available filament/stock information, and any existing power-supply, driver or wiring labels/records not covered by those invoices. No need to resend camera photos, purchase totals, or the paid/arrival information already supplied. Screw lookup can wait until a particular fastener is needed.",
+          "detail": "Identified purchases are the Waveshare OV5693 camera, Ulanzi VL49, and the Adafruit controller/driver/strip/wiring order. The Adafruit order is recorded as not yet arrived at upload time. Electrical compatibility, actual supplies, automated lighting control and final mechanical dimensions remain unverified. These observations gate only applicable hardware-specific work; they do not approve fabrication or device operation.",
+          "status": "answered",
+          "answer": "Please check the existing inventory for available printer and stock. We have access to normal house power supply, and low voltage charger heads."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "9867509f82ce4433",
+          "label": "Remaining printer, stock and power/wiring observations"
+        }
+      },
+      "decision:9e67d389c3fe4945": {
+        "id": "decision:9e67d389c3fe4945",
+        "kind": "decision",
+        "target": "9e67d389c3fe4945",
+        "label": "Connect the existing macOS operator",
+        "record": {
+          "id": "9e67d389c3fe4945",
+          "headline": "Connect the existing macOS operator",
+          "summary": "Please provide the existing operator contact/relay route or introduce the capture-control owner. No operator route is present in the supplied records or available communication tools. Do not post credentials; the operator can independently choose discovery and setup methods under their existing authority.",
+          "detail": "",
+          "status": "answered",
+          "answer": "The macos operator will contact you shortly and give you instructions for coordination. The operator has autonomy over setup, operations and verifications on the macos machine, you just need to send task goals and do not need to micromanage its process."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "9e67d389c3fe4945",
+          "label": "Connect the existing macOS operator"
+        }
+      },
+      "decision:29c9be7b607c49ef": {
+        "id": "decision:29c9be7b607c49ef",
+        "kind": "decision",
+        "target": "29c9be7b607c49ef",
+        "label": "Measure representative and largest usual prints",
+        "record": {
+          "id": "29c9be7b607c49ef",
+          "headline": "Measure representative and largest usual prints",
+          "summary": "Please provide width, depth, height and mass for representative prints, including the largest you usually photograph, or point us to existing model/measurement records. Catalog images do not establish scale; missing masses may remain unknown pending measurement.",
+          "detail": "",
+          "status": "answered",
+          "answer": "As our project brief mentioned, please check the didiga products page for typical product types and sizes."
+        },
+        "reference": {
+          "kind": "decision",
+          "target": "29c9be7b607c49ef",
+          "label": "Measure representative and largest usual prints"
+        }
+      },
+      "file:d6fc134960f4da85": {
+        "id": "file:d6fc134960f4da85",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/15288b9091fb11ad73c8155dbc4432c2a79f28dfe65eac764fd09245d323e6c4/checkpoint-v1.md",
+        "label": "Readable checkpoint and reproducible evidence",
+        "record": {
+          "path": "artifacts/webui/published/15288b9091fb11ad73c8155dbc4432c2a79f28dfe65eac764fd09245d323e6c4/checkpoint-v1.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/15288b9091fb11ad73c8155dbc4432c2a79f28dfe65eac764fd09245d323e6c4/checkpoint-v1.md",
+          "label": "Readable checkpoint and reproducible evidence"
+        },
+        "file": {
+          "path": "artifacts/webui/published/15288b9091fb11ad73c8155dbc4432c2a79f28dfe65eac764fd09245d323e6c4/checkpoint-v1.md",
+          "bytes": 7019,
+          "mtime_ns": 1793645956626178766,
+          "sha256": "15288b9091fb11ad73c8155dbc4432c2a79f28dfe65eac764fd09245d323e6c4",
+          "state": "fingerprinted"
+        }
+      },
+      "file:4c6512627266b85a": {
+        "id": "file:4c6512627266b85a",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/d4f1872b32e45132dd2bd06058e6998a3cda6cca20592d4e2add93c8d0c96707/quality-recapture-v1.md",
+        "label": "Candidate quality and supplemental contract",
+        "record": {
+          "path": "artifacts/webui/published/d4f1872b32e45132dd2bd06058e6998a3cda6cca20592d4e2add93c8d0c96707/quality-recapture-v1.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/d4f1872b32e45132dd2bd06058e6998a3cda6cca20592d4e2add93c8d0c96707/quality-recapture-v1.md",
+          "label": "Candidate quality and supplemental contract"
+        },
+        "file": {
+          "path": "artifacts/webui/published/d4f1872b32e45132dd2bd06058e6998a3cda6cca20592d4e2add93c8d0c96707/quality-recapture-v1.md",
+          "bytes": 8514,
+          "mtime_ns": 1793645956631178826,
+          "sha256": "d4f1872b32e45132dd2bd06058e6998a3cda6cca20592d4e2add93c8d0c96707",
+          "state": "fingerprinted"
+        }
+      },
+      "file:5ff76ad4842a1671": {
+        "id": "file:5ff76ad4842a1671",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/170cfd26902707acf9fce0860dedc39f442754fbe972c00a1725036ab23aeb80/reconciliation-v1.md",
+        "label": "Exact capture-release integration boundaries",
+        "record": {
+          "path": "artifacts/webui/published/170cfd26902707acf9fce0860dedc39f442754fbe972c00a1725036ab23aeb80/reconciliation-v1.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/170cfd26902707acf9fce0860dedc39f442754fbe972c00a1725036ab23aeb80/reconciliation-v1.md",
+          "label": "Exact capture-release integration boundaries"
+        },
+        "file": {
+          "path": "artifacts/webui/published/170cfd26902707acf9fce0860dedc39f442754fbe972c00a1725036ab23aeb80/reconciliation-v1.md",
+          "bytes": 5283,
+          "mtime_ns": 1793645956637178897,
+          "sha256": "170cfd26902707acf9fce0860dedc39f442754fbe972c00a1725036ab23aeb80",
+          "state": "fingerprinted"
+        }
+      },
+      "file:7f1ed9febb55ffd4": {
+        "id": "file:7f1ed9febb55ffd4",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/2841a975e4d482c6429924703a53961d2ad37be585f4c224b755c7ddc78b626e/independent-review-v1.md",
+        "label": "Native independent findings and correction rechecks",
+        "record": {
+          "path": "artifacts/webui/published/2841a975e4d482c6429924703a53961d2ad37be585f4c224b755c7ddc78b626e/independent-review-v1.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/2841a975e4d482c6429924703a53961d2ad37be585f4c224b755c7ddc78b626e/independent-review-v1.md",
+          "label": "Native independent findings and correction rechecks"
+        },
+        "file": {
+          "path": "artifacts/webui/published/2841a975e4d482c6429924703a53961d2ad37be585f4c224b755c7ddc78b626e/independent-review-v1.md",
+          "bytes": 9512,
+          "mtime_ns": 1793645956642178957,
+          "sha256": "2841a975e4d482c6429924703a53961d2ad37be585f4c224b755c7ddc78b626e",
+          "state": "fingerprinted"
+        }
+      },
+      "file:1b4be089caad174c": {
+        "id": "file:1b4be089caad174c",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/ca32a09716956847021c10e692bee54475ed691c939a93690975badf441b6bc5/validation-final.txt",
+        "label": "Saved final 38-check execution log",
+        "record": {
+          "path": "artifacts/webui/published/ca32a09716956847021c10e692bee54475ed691c939a93690975badf441b6bc5/validation-final.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/ca32a09716956847021c10e692bee54475ed691c939a93690975badf441b6bc5/validation-final.txt",
+          "label": "Saved final 38-check execution log"
+        },
+        "file": {
+          "path": "artifacts/webui/published/ca32a09716956847021c10e692bee54475ed691c939a93690975badf441b6bc5/validation-final.txt",
+          "bytes": 5977,
+          "mtime_ns": 1793645956647179016,
+          "sha256": "ca32a09716956847021c10e692bee54475ed691c939a93690975badf441b6bc5",
+          "state": "fingerprinted"
+        }
+      },
+      "file:a649c70880061182": {
+        "id": "file:a649c70880061182",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/2b7ef313762a99ead14e8068804d4f5cc6847a3dcd9467d3f3e2ca6d021386c6/release-sha256.txt",
+        "label": "207-file release integrity bindings",
+        "record": {
+          "path": "artifacts/webui/published/2b7ef313762a99ead14e8068804d4f5cc6847a3dcd9467d3f3e2ca6d021386c6/release-sha256.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/2b7ef313762a99ead14e8068804d4f5cc6847a3dcd9467d3f3e2ca6d021386c6/release-sha256.txt",
+          "label": "207-file release integrity bindings"
+        },
+        "file": {
+          "path": "artifacts/webui/published/2b7ef313762a99ead14e8068804d4f5cc6847a3dcd9467d3f3e2ca6d021386c6/release-sha256.txt",
+          "bytes": 32731,
+          "mtime_ns": 1793645956652179075,
+          "sha256": "2b7ef313762a99ead14e8068804d4f5cc6847a3dcd9467d3f3e2ca6d021386c6",
+          "state": "fingerprinted"
+        }
+      },
+      "file:db7140d3211711fe": {
+        "id": "file:db7140d3211711fe",
+        "kind": "artifact",
+        "target": "artifacts/webui/published/b26e1ec5b5ed9b5d8183ead63698e4baf4429266cfae7e5bcc8deffda3cc76d7/benchmark-proposal-v1.md",
+        "label": "Unaccepted photographic benchmark proposal",
+        "record": {
+          "path": "artifacts/webui/published/b26e1ec5b5ed9b5d8183ead63698e4baf4429266cfae7e5bcc8deffda3cc76d7/benchmark-proposal-v1.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/webui/published/b26e1ec5b5ed9b5d8183ead63698e4baf4429266cfae7e5bcc8deffda3cc76d7/benchmark-proposal-v1.md",
+          "label": "Unaccepted photographic benchmark proposal"
+        },
+        "file": {
+          "path": "artifacts/webui/published/b26e1ec5b5ed9b5d8183ead63698e4baf4429266cfae7e5bcc8deffda3cc76d7/benchmark-proposal-v1.md",
+          "bytes": 7017,
+          "mtime_ns": 1793645956657179134,
+          "sha256": "b26e1ec5b5ed9b5d8183ead63698e4baf4429266cfae7e5bcc8deffda3cc76d7",
+          "state": "fingerprinted"
+        }
+      },
+      "file:81c44c5842a29114": {
+        "id": "file:81c44c5842a29114",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/physical-booth/continuation-v5/integrated-review.md",
+        "label": "Integrated findings and dispositions",
+        "record": {
+          "title": "Integrated independent design review",
+          "summary": "Records the native review, two accepted findings, corrected figures and affected-only validation.",
+          "role": "evidence"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/continuation-v5/integrated-review.md",
+          "label": "Integrated findings and dispositions"
+        },
+        "file": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/integrated-review.md",
+          "bytes": 4624,
+          "mtime_ns": 1793668233227731161,
+          "sha256": "8483f45c6d4e4a4931a5131822d5ac6be48bab6f8963b857dac6322df2be91fe",
+          "state": "fingerprinted"
+        }
+      },
+      "file:ab0addd142f999ad": {
+        "id": "file:ab0addd142f999ad",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/physical-booth/continuation-v5/reviewer/independent-review.md",
+        "label": "Native reviewer /root/v4_second_reader",
+        "record": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/reviewer/independent-review.md"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/continuation-v5/reviewer/independent-review.md",
+          "label": "Native reviewer /root/v4_second_reader"
+        },
+        "file": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/reviewer/independent-review.md",
+          "bytes": 2979,
+          "mtime_ns": 1793668178809684841,
+          "sha256": "9f1982480c69410bae40880ca5ae51f4e077caa1fb51746fcce8b679dff71405",
+          "state": "fingerprinted"
+        }
+      },
+      "file:dae618b4db1908ae": {
+        "id": "file:dae618b4db1908ae",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/physical-booth/continuation-v5/planning-evaluation.md",
+        "label": "Readable branch comparison",
+        "record": {
+          "title": "Conditional capacity and automatic-view evaluation",
+          "summary": "Separates planning envelopes, shield body versus total footprint, and low-angle versus elevated automatic views. Preserves costs and names later geometry changes.",
+          "role": "working"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/continuation-v5/planning-evaluation.md",
+          "label": "Readable branch comparison"
+        },
+        "file": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/planning-evaluation.md",
+          "bytes": 5377,
+          "mtime_ns": 1793668150325134412,
+          "sha256": "257d0969b818b3a7a795629e3ed658f319ece65539745bfdf9a7a3240fc8131e",
+          "state": "fingerprinted"
+        }
+      },
+      "file:0775f2687c62215d": {
+        "id": "file:0775f2687c62215d",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/physical-booth/continuation-v5/affected-change-validation.json",
+        "label": "Affected-only validation",
+        "record": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/affected-change-validation.json"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/continuation-v5/affected-change-validation.json",
+          "label": "Affected-only validation"
+        },
+        "file": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/affected-change-validation.json",
+          "bytes": 747,
+          "mtime_ns": 1793668233244731487,
+          "sha256": "4eb5ec845ba6accb4ced3cc32cd5cc5739bb90dcc65c59bca3e91791553d53d7",
+          "state": "fingerprinted"
+        }
+      },
+      "file:46263af445edb33f": {
+        "id": "file:46263af445edb33f",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/physical-booth/continuation-v5/SHA256SUMS",
+        "label": "New output bindings",
+        "record": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/SHA256SUMS"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/continuation-v5/SHA256SUMS",
+          "label": "New output bindings"
+        },
+        "file": {
+          "path": "artifacts/outcomes/physical-booth/continuation-v5/SHA256SUMS",
+          "bytes": 818,
+          "mtime_ns": 1793668233245731505,
+          "sha256": "7ea070dc6e6a66e655c078841abfc5f6464fee1347142ca65ef4c02a444bb5a4",
+          "state": "fingerprinted"
+        }
+      },
+      "file:88fcd2380a76b4dc": {
+        "id": "file:88fcd2380a76b4dc",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v3/documentary-readiness.md",
+        "label": "Changed readiness evidence and activity-specific boundaries",
+        "record": {
+          "title": "Updated documentary power/control readiness",
+          "summary": "Separates charger ratings, negotiated output, load-supply compatibility and verified performance; retains arrival, connector, thermal and default-off gates.",
+          "role": "working"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v3/documentary-readiness.md",
+          "label": "Changed readiness evidence and activity-specific boundaries"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v3/documentary-readiness.md",
+          "bytes": 10736,
+          "mtime_ns": 1793667122257542690,
+          "sha256": "5f597f04fbaf561abbca68e70b7b672430bc66b290982a3ed3e9d9ec556089f9",
+          "state": "fingerprinted"
+        }
+      },
+      "file:9b943cb22f430875": {
+        "id": "file:9b943cb22f430875",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v3/source-bindings.json",
+        "label": "Exact document versions, source hashes and routing status",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/continuation-v3/source-bindings.json"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v3/source-bindings.json",
+          "label": "Exact document versions, source hashes and routing status"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v3/source-bindings.json",
+          "bytes": 3539,
+          "mtime_ns": 1793667122257542690,
+          "sha256": "c4cd65c3bb96bd12084050e98af6b508e9bafa3e4754954ad62088435adeca8c",
+          "state": "fingerprinted"
+        }
+      },
+      "file:87e6c31d7d9aea96": {
+        "id": "file:87e6c31d7d9aea96",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v3/SHA256SUMS",
+        "label": "Saved output bindings",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/continuation-v3/SHA256SUMS"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v3/SHA256SUMS",
+          "label": "Saved output bindings"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v3/SHA256SUMS",
+          "bytes": 321,
+          "mtime_ns": 1793667122258542707,
+          "sha256": "5bf309076a6ef59c7386fcebd5b8e5eb70cccb1ede5e7feb55250483faea38fe",
+          "state": "fingerprinted"
+        }
+      },
+      "file:bb10052373ec8581": {
+        "id": "file:bb10052373ec8581",
+        "kind": "artifact",
+        "target": "artifacts/coordination/macos-authorized-trial-handoff-v1.md",
+        "label": "Established Result B inquiry and unchanged exclusions",
+        "record": {
+          "title": "Authorized Mac endpoint trial and connection-facts handoff",
+          "summary": "Retrieval-ready instructions for the existing operator: exact synthetic trial, receiver prerequisites, evidence requirements and independently obtainable camera-connection facts. No delivery or execution claimed.",
+          "role": "working"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/coordination/macos-authorized-trial-handoff-v1.md",
+          "label": "Established Result B inquiry and unchanged exclusions"
+        },
+        "file": {
+          "path": "artifacts/coordination/macos-authorized-trial-handoff-v1.md",
+          "bytes": 5199,
+          "mtime_ns": 1793666790069840105,
+          "sha256": "c6161828706c2e097af817e808ff5397a36b155cb92823e23d03fd2ba7d34f86",
+          "state": "fingerprinted"
+        }
+      },
+      "file:3d2e52e84804ea7b": {
+        "id": "file:3d2e52e84804ea7b",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/operator-contract-v1.md",
+        "label": "Retrieval-ready contract and exact helper pin",
+        "record": {
+          "title": "Authorized endpoint trial receiver contract",
+          "summary": "Retrieval-ready helper path/hash, exact invocation surface, prepared run identity, isolated case sequences and required operator evidence. No pushed delivery or activation claimed.",
+          "role": "working"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/operator-contract-v1.md",
+          "label": "Retrieval-ready contract and exact helper pin"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/operator-contract-v1.md",
+          "bytes": 11490,
+          "mtime_ns": 1793667304916694079,
+          "sha256": "7f26c8436911de902f15cd0a2b8566ffec419064a44d88adb979390ea3e00081",
+          "state": "fingerprinted"
+        }
+      },
+      "file:8337077dfe589812": {
+        "id": "file:8337077dfe589812",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/receiver-readiness-v1.md",
+        "label": "Completed preparation and precise external gap",
+        "record": {
+          "title": "Desktop receiver readiness and execution gap",
+          "summary": "Records 12 passing helper checks, actual local desktop preparation, preserved source hashes and the precise pending manual operator contribution. Separates preparation from endpoint validation.",
+          "role": "evidence"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/receiver-readiness-v1.md",
+          "label": "Completed preparation and precise external gap"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/receiver-readiness-v1.md",
+          "bytes": 5342,
+          "mtime_ns": 1793667304917694096,
+          "sha256": "1f6f545f95ab80becf76d9255d5509826a1a01663f6221294466a35a510a4b84",
+          "state": "fingerprinted"
+        }
+      },
+      "file:67c78a843f1463a5": {
+        "id": "file:67c78a843f1463a5",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/helper-check-results-v1.txt",
+        "label": "12 passing new-helper-only local checks",
+        "record": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/helper-check-results-v1.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/helper-check-results-v1.txt",
+          "label": "12 passing new-helper-only local checks"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/helper-check-results-v1.txt",
+          "bytes": 1719,
+          "mtime_ns": 1793667137983813668,
+          "sha256": "9191dfd4ff7e7f7e56ce63151f25063fad26eb3160ec2de273b638e474c8ab01",
+          "state": "fingerprinted"
+        }
+      },
+      "file:192a886e6812c522": {
+        "id": "file:192a886e6812c522",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/desktop-preparation-v1.json",
+        "label": "Actual local endpoint identity and fresh run creation",
+        "record": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/desktop-preparation-v1.json"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/desktop-preparation-v1.json",
+          "label": "Actual local endpoint identity and fresh run creation"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/desktop-preparation-v1.json",
+          "bytes": 1112,
+          "mtime_ns": 1793667163103246662,
+          "sha256": "2c8b2ba37fb581f06990e0717ac7885bbb92bd2e33904f57233299e976a18151",
+          "state": "fingerprinted"
+        }
+      },
+      "file:e438f1a1b78806c9": {
+        "id": "file:e438f1a1b78806c9",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/SHA256SUMS",
+        "label": "Exact helper, contract and preparation evidence bindings",
+        "record": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/SHA256SUMS"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/endpoint-validation-v1/SHA256SUMS",
+          "label": "Exact helper, contract and preparation evidence bindings"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/endpoint-validation-v1/SHA256SUMS",
+          "bytes": 1220,
+          "mtime_ns": 1793667304932694355,
+          "sha256": "398bddd69a62afe036ffc1ccfc00b1ce8af54882a20cfc2351051fe9d7b52bf4",
+          "state": "fingerprinted"
+        }
+      },
+      "file:2c2f22923e64a1a0": {
+        "id": "file:2c2f22923e64a1a0",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/inspect_bindings.py",
+        "label": "inspect_bindings.py",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/inspect_bindings.py"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/inspect_bindings.py",
+          "label": "inspect_bindings.py"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/inspect_bindings.py",
+          "bytes": 5874,
+          "mtime_ns": 1793656532086083971,
+          "sha256": "8da9c81fd96f8a7386714aa939f6006db6a58d84175d16a60060e37e3dd7a234",
+          "state": "fingerprinted"
+        }
+      },
+      "file:68b0e6d587b8d73c": {
+        "id": "file:68b0e6d587b8d73c",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-access-limitations.json",
+        "label": "primary-access-limitations.json",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-access-limitations.json"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-access-limitations.json",
+          "label": "primary-access-limitations.json"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-access-limitations.json",
+          "bytes": 1107,
+          "mtime_ns": 1793656640374909767,
+          "sha256": "6bb748ec48b6c09c3ecfc4af03b8b0157988cc130673841495e6801e39708fab",
+          "state": "fingerprinted"
+        }
+      },
+      "file:3f121887d72a8d2f": {
+        "id": "file:3f121887d72a8d2f",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-source-bindings.json",
+        "label": "primary-source-bindings.json",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-source-bindings.json"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-source-bindings.json",
+          "label": "primary-source-bindings.json"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/primary-source-bindings.json",
+          "bytes": 6596,
+          "mtime_ns": 1793656640375909784,
+          "sha256": "153fc1f1525ca670e3bf72c9dba188827bac40d3bfbfe1f6f2e3eaa72a5d8672",
+          "state": "fingerprinted"
+        }
+      },
+      "file:ffd8e3d836a2af8d": {
+        "id": "file:ffd8e3d836a2af8d",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/source-bindings.json",
+        "label": "source-bindings.json",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/source-bindings.json"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v2/evidence/source-bindings.json",
+          "label": "source-bindings.json"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/evidence/source-bindings.json",
+          "bytes": 17177,
+          "mtime_ns": 1793656532143084929,
+          "sha256": "744cf9e37dc8bbc8730cff2e2b58684b62b521a868be3abec759f64a91f58fa8",
+          "state": "fingerprinted"
+        }
+      },
+      "file:d3e248017772e991": {
+        "id": "file:d3e248017772e991",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/v1/evidence/demo.txt",
+        "label": "demo.txt",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/demo.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/v1/evidence/demo.txt",
+          "label": "demo.txt"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/demo.txt",
+          "bytes": 290,
+          "mtime_ns": 1793644845500155007,
+          "sha256": "c29cbfdee03ac80b9b08c0d6ee10a27342bdf4ac36aebe1d2eec57dc8fc975b4",
+          "state": "fingerprinted"
+        }
+      },
+      "file:cfe306765a8fc2e1": {
+        "id": "file:cfe306765a8fc2e1",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/v1/evidence/environment.txt",
+        "label": "environment.txt",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/environment.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/v1/evidence/environment.txt",
+          "label": "environment.txt"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/environment.txt",
+          "bytes": 148,
+          "mtime_ns": 1793644995420722671,
+          "sha256": "96ac8b3c855990dbfc5d8c989ed1e24392da7cfce86f4b3e846a127c7e6a813e",
+          "state": "fingerprinted"
+        }
+      },
+      "file:0e2e468b77c40c7e": {
+        "id": "file:0e2e468b77c40c7e",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/v1/evidence/quality-demo.txt",
+        "label": "quality-demo.txt",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/quality-demo.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/v1/evidence/quality-demo.txt",
+          "label": "quality-demo.txt"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/quality-demo.txt",
+          "bytes": 218,
+          "mtime_ns": 1793644995373722801,
+          "sha256": "27fec2efd8ff9ff69907f306e4e6aa336f3739d565f69d4f68cbf315e19f475c",
+          "state": "fingerprinted"
+        }
+      },
+      "file:c4c1512b62f7461f": {
+        "id": "file:c4c1512b62f7461f",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/v1/evidence/quality-integration-tests.txt",
+        "label": "quality-integration-tests.txt",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/quality-integration-tests.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/v1/evidence/quality-integration-tests.txt",
+          "label": "quality-integration-tests.txt"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/quality-integration-tests.txt",
+          "bytes": 859,
+          "mtime_ns": 1793644964564823812,
+          "sha256": "91687648be69f392c2f58b54ab38364162ff5e97e821a0c696b35331d2181a1f",
+          "state": "fingerprinted"
+        }
+      },
+      "file:bb16e7533175b09f": {
+        "id": "file:bb16e7533175b09f",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/v1/evidence/release-verification.txt",
+        "label": "release-verification.txt",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/release-verification.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/v1/evidence/release-verification.txt",
+          "label": "release-verification.txt"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/release-verification.txt",
+          "bytes": 3963,
+          "mtime_ns": 1793645038196635115,
+          "sha256": "0d583842839edd17c6139e0b1cc5165acc42826e22eaa9aaab43578dffdbe0b5",
+          "state": "fingerprinted"
+        }
+      },
+      "file:f9dfd4bd9d927e36": {
+        "id": "file:f9dfd4bd9d927e36",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/v1/evidence/unit-tests.txt",
+        "label": "unit-tests.txt",
+        "record": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/unit-tests.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/v1/evidence/unit-tests.txt",
+          "label": "unit-tests.txt"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/v1/evidence/unit-tests.txt",
+          "bytes": 3354,
+          "mtime_ns": 1793644907047104970,
+          "sha256": "6a6daf12521c3b72c6a57c8a62ad3fae556e8b147d4a59073fd7fcb072cd067c",
+          "state": "fingerprinted"
+        }
+      },
+      "file:9b816b023ce8018d": {
+        "id": "file:9b816b023ce8018d",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/evidence/demo-v1-console.txt",
+        "label": "demo-v1-console.txt",
+        "record": {
+          "path": "artifacts/outcomes/image-delivery/evidence/demo-v1-console.txt"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/evidence/demo-v1-console.txt",
+          "label": "demo-v1-console.txt"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/evidence/demo-v1-console.txt",
+          "bytes": 789,
+          "mtime_ns": 1793645219433841617,
+          "sha256": "50871a18a2e8609007d7b9246cd20e922bbe90ddd05613472cf30648714eb580",
+          "state": "fingerprinted"
+        }
+      },
+      "file:514d53d5c33f7f67": {
+        "id": "file:514d53d5c33f7f67",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/evidence/demo-v1/always-inadequate/capture-filesystem-fixture/fixture-job/batch-0/READY.json",
+        "label": "READY.json",
+        "record": {
+          "path": "artifacts/outcomes/image-delivery/evidence/demo-v1/always-inadequate/capture-filesystem-fixture/fixture-job/batch-0/READY.json"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/evidence/demo-v1/always-inadequate/capture-filesystem-fixture/fixture-job/batch-0/READY.json",
+          "label": "READY.json"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/evidence/demo-v1/always-inadequate/capture-filesystem-fixture/fixture-job/batch-0/READY.json",
+          "bytes": 112,
+          "mtime_ns": 1793645219218840892,
+          "sha256": "7f89ad6bf4c1891d15ccd9f180102159565d906c92ac02668bb9ed628f2a0a3f",
+          "state": "fingerprinted"
+        }
+      },
+      "file:6c093f69edea68b5": {
+        "id": "file:6c093f69edea68b5",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/v1/integration/reconciliation-v1.md",
+        "label": "Pinned quality/recapture integration evidence",
+        "record": {
+          "title": "Pinned quality/recapture integration evidence",
+          "summary": "Five saved fixture tests against an exact older provider snapshot, including fail-closed telemetry mismatch. Current provider files differ; these results do not verify the updated interface.",
+          "role": "evidence"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/v1/integration/reconciliation-v1.md",
+          "label": "Pinned quality/recapture integration evidence"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/v1/integration/reconciliation-v1.md",
+          "bytes": 4219,
+          "mtime_ns": 1793644995383722773,
+          "sha256": "6b86e06ac1fc5aa553637e9765e6ca8ce75ce9ad9c7254aeb561185049c77683",
+          "state": "fingerprinted"
+        }
+      },
+      "file:3a97e9fa70d541a1": {
+        "id": "file:3a97e9fa70d541a1",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/physical-booth/feasibility-v1.md",
+        "label": "Physical booth feasibility — first checkpoint",
+        "record": {
+          "title": "Physical booth feasibility — first checkpoint",
+          "summary": "Three architectures, provisional direction, parametric assumptions, cost anchors and physical test needs. Discovery remains applicable under framework revision 1; inventory statements and estimates predate recovered purchase evidence.",
+          "role": "working"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/feasibility-v1.md",
+          "label": "Physical booth feasibility — first checkpoint"
+        },
+        "file": {
+          "path": "artifacts/outcomes/physical-booth/feasibility-v1.md",
+          "bytes": 18787,
+          "mtime_ns": 1793645488912415766,
+          "sha256": "e8fa6017c961939d978a290426801c892baa452872d7c6deedea7edf225182a0",
+          "state": "fingerprinted"
+        }
+      },
+      "file:8da93074d6a492e1": {
+        "id": "file:8da93074d6a492e1",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/image-delivery/continuation-v1/endpoint-validation-proposal-v1.md",
+        "label": "Actual-endpoint delivery evaluation proposal",
+        "record": {
+          "title": "Actual-endpoint delivery evaluation proposal",
+          "summary": "Pins the existing synthetic bundle, proposes isolated destinations without assuming write permission, and specifies preservation, interruption, retry, duplicate, tamper and recovery evidence.",
+          "role": "working"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/image-delivery/continuation-v1/endpoint-validation-proposal-v1.md",
+          "label": "Actual-endpoint delivery evaluation proposal"
+        },
+        "file": {
+          "path": "artifacts/outcomes/image-delivery/continuation-v1/endpoint-validation-proposal-v1.md",
+          "bytes": 10795,
+          "mtime_ns": 1793656383198592383,
+          "sha256": "78369226c53181fa3196f172bea7b89deb6c63863766771c7c1007fe7049b142",
+          "state": "fingerprinted"
+        }
+      },
+      "file:2a8b5e3779d45cb5": {
+        "id": "file:2a8b5e3779d45cb5",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v2/criterion-assessment.md",
+        "label": "Current capture-control criterion assessment",
+        "record": {
+          "title": "Current capture-control criterion assessment",
+          "summary": "Assesses every unchanged exploration criterion, retained evidence, remaining activity-specific gates and technical handoff boundaries.",
+          "role": "working"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v2/criterion-assessment.md",
+          "label": "Current capture-control criterion assessment"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/criterion-assessment.md",
+          "bytes": 7224,
+          "mtime_ns": 1793656578194860155,
+          "sha256": "5c2e9855b3f2f1d4d0e19624706564a1a49504a1622656722196c7815b566149",
+          "state": "fingerprinted"
+        }
+      },
+      "file:3126a6ffe3a42872": {
+        "id": "file:3126a6ffe3a42872",
+        "kind": "artifact",
+        "target": "artifacts/outcomes/capture-control/continuation-v2/current-interface-reconciliation.md",
+        "label": "Current acquisition/image interface reconciliation",
+        "record": {
+          "title": "Current acquisition/image interface reconciliation",
+          "summary": "Pins final consumer/provider sources, closes settled historical seams, integrates separate reported Mac results and records remaining conservative interface limits.",
+          "role": "evidence"
+        },
+        "reference": {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/capture-control/continuation-v2/current-interface-reconciliation.md",
+          "label": "Current acquisition/image interface reconciliation"
+        },
+        "file": {
+          "path": "artifacts/outcomes/capture-control/continuation-v2/current-interface-reconciliation.md",
+          "bytes": 8891,
+          "mtime_ns": 1793656532167085332,
+          "sha256": "dbd7da6bcb7306e4dcdc8b30772c809ffd5845d57ee6af2102646cca5c11b04b",
+          "state": "fingerprinted"
+        }
+      }
+    },
+    "recorded_relations": [
+      {
+        "from": "result:e3252f23035841dd",
+        "to": "file:d6fc134960f4da85",
+        "label": "supported by"
+      },
+      {
+        "from": "result:e3252f23035841dd",
+        "to": "file:4c6512627266b85a",
+        "label": "supported by"
+      },
+      {
+        "from": "result:e3252f23035841dd",
+        "to": "file:5ff76ad4842a1671",
+        "label": "supported by"
+      },
+      {
+        "from": "result:e3252f23035841dd",
+        "to": "file:7f1ed9febb55ffd4",
+        "label": "supported by"
+      },
+      {
+        "from": "result:e3252f23035841dd",
+        "to": "file:1b4be089caad174c",
+        "label": "supported by"
+      },
+      {
+        "from": "result:e3252f23035841dd",
+        "to": "file:a649c70880061182",
+        "label": "supported by"
+      },
+      {
+        "from": "result:e3252f23035841dd",
+        "to": "file:db7140d3211711fe",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:physical-booth",
+        "to": "file:81c44c5842a29114",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:physical-booth",
+        "to": "file:ab0addd142f999ad",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:physical-booth",
+        "to": "file:dae618b4db1908ae",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:physical-booth",
+        "to": "file:0775f2687c62215d",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:physical-booth",
+        "to": "file:46263af445edb33f",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:capture-control",
+        "to": "file:88fcd2380a76b4dc",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:capture-control",
+        "to": "file:9b943cb22f430875",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:capture-control",
+        "to": "file:87e6c31d7d9aea96",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:capture-control",
+        "to": "file:bb10052373ec8581",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:image-delivery",
+        "to": "file:3d2e52e84804ea7b",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:image-delivery",
+        "to": "file:8337077dfe589812",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:image-delivery",
+        "to": "file:67c78a843f1463a5",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:image-delivery",
+        "to": "file:192a886e6812c522",
+        "label": "supported by"
+      },
+      {
+        "from": "outcome:image-delivery",
+        "to": "file:e438f1a1b78806c9",
+        "label": "supported by"
+      }
+    ],
+    "omitted_records": 5,
+    "selection": "Selected current records; absence is not evidence of missing work."
+  },
+  "document": {
+    "title": "Auto Photo Booth 9 — design direction and evidence",
+    "summary": "Snapshot: 2026-11-03T02:30:10.125493+00:00, project version 3198. The booth remains a conditional design, not a validated build. Automatic elevated/top-down photography is now explicitly required; its mechanism, footprint and added cost remain undecided.",
+    "blocks": [
+      {
+        "kind": "text",
+        "heading": "Current design direction",
+        "body": "The intended system is a freestanding, unanchored booth with automatic multi-angle capture, adjustable built-in lighting and lightweight collapsible shields against room light. Photographs go first to a portable Mac for processing and assessment; inadequate batches prompt supplemental capture, and qualifying results transfer to the desktop.\n\nThe resource strategy favors compatible purchased equipment, existing stock and suitable printed PETG parts. Finishing quickly and inexpensively is a priority. A few hundred dollars, including existing purchases, is a soft preference—not an approved budget or spending authority.",
+        "source_ids": [
+          "framework",
+          "goal:G1",
+          "goal:G2",
+          "goal:G3"
+        ]
+      },
+      {
+        "kind": "table",
+        "heading": "Alternatives considered and their current standing",
+        "columns": [
+          "Alternative",
+          "Captured evidence",
+          "Current standing"
+        ],
+        "rows": [
+          [
+            "Automatic azimuth views at one preset low angle",
+            "The recorded comparison distinguishes this from elevated/top-down coverage.",
+            "Insufficient by itself: the client explicitly requires automatic elevated/top-down views too."
+          ],
+          [
+            "Automatic elevated/top-down coverage",
+            "The client requested comparison of added mechanism, footprint and cost before selection.",
+            "Required capability; no mechanism is selected in the supplied records. Elevated mechanisms remain unpriced."
+          ],
+          [
+            "350/250 planning reservation versus larger arbitrary-orientation alternatives",
+            "The physical outcome preserves both as conditional planning reservations.",
+            "Neither establishes final product capacity. The supplied excerpt does not define the 350/250 dimensions."
+          ],
+          [
+            "Three earlier physical architectures",
+            "The first feasibility checkpoint records three architectures and a provisional direction.",
+            "Their specific configurations and comparative calculations are not included in the supplied excerpts, so a reliable detailed ranking is unavailable."
+          ]
+        ],
+        "source_ids": [
+          "decision:0b5fe0337a14425d",
+          "outcome:physical-booth",
+          "file:dae618b4db1908ae",
+          "file:3a97e9fa70d541a1"
+        ]
+      },
+      {
+        "kind": "text",
+        "heading": "Why the direction is still provisional",
+        "body": "The strongest settled choice is the client's requirement for automatic elevated/top-down views. It supersedes the physical outcome's older wording that the viewpoint decision was pending. Manual repositioning is not an accepted substitute.\n\nThe physical team reports an integrated independent second-reader review and two accepted annotation corrections: removing an unsupported camera-hole count and labeling aperture outlines as conservative rectangular bounds. These improve the accuracy of the planning evidence; they do not verify mounting geometry, lens performance, stability or photographic results. The comparison also separates shield-body dimensions from total system footprint—an important distinction while elevated mechanisms remain unresolved.",
+        "source_ids": [
+          "decision:0b5fe0337a14425d",
+          "outcome:physical-booth",
+          "file:81c44c5842a29114",
+          "file:dae618b4db1908ae"
+        ]
+      },
+      {
+        "kind": "table",
+        "heading": "What the evidence supports—and what it does not",
+        "columns": [
+          "Area",
+          "Recorded evidence",
+          "Limit"
+        ],
+        "rows": [
+          [
+            "Image processing and supplemental capture",
+            "The saved prototype preserves originals, creates separate derivatives, assesses technical quality/coverage and bounds supplemental requests. Final logs reportedly contain 38 passing checks, including independent regressions and corrections.",
+            "Synthetic images and trusted-local Linux tests do not establish real photographic quality, actual Mac operation or client aesthetic acceptance. The checkpoint remains provisional."
+          ],
+          [
+            "Desktop delivery",
+            "A receiver helper and fresh trial location are prepared; 12 new-helper local checks reportedly passed.",
+            "The actual trial contains no received payload or endpoint receipt. Authenticated Mac transfer and recovery remain unobserved."
+          ],
+          [
+            "Power and lighting control",
+            "Document versions were reportedly inspected; neither supplied charger label lists 12V. The client reports that the Adafruit order has not arrived.",
+            "No compatible 12V load supply, negotiated USB output, connector suitability, thermal behavior, default-off behavior or automated VL49 dimming is verified."
+          ],
+          [
+            "Camera and mounting",
+            "Purchase records identify a Waveshare OV5693 camera; retained acquisition contracts and controller work are recorded.",
+            "Actual capture/control, mounting contacts, clearances and camera connection remain unverified."
+          ]
+        ],
+        "source_ids": [
+          "result:e3252f23035841dd",
+          "outcome:image-delivery",
+          "file:8337077dfe589812",
+          "outcome:capture-control",
+          "decision:9867509f82ce4433",
+          "outcome:physical-booth"
+        ]
+      },
+      {
+        "kind": "text",
+        "heading": "Remaining uncertainty",
+        "body": "Capacity and fit: the client identifies Didiga product pages as the best examples of intended products. The record nevertheless leaves exact variant applicability, axis interpretation, specimen mass and contact conditions unresolved; planning envelopes are not demonstrated capacity.\n\nPhysical performance: actual lens behavior, camera mounting, mass/centre of gravity, unanchored stability, shielding effectiveness, collision/cable clearances and thermal behavior remain unverified. Automatic elevated coverage adds unresolved support, travel and total-footprint questions.\n\nOutput acceptance: publishing-quality benchmarks, final formats, visual treatment and retention preferences are not settled. Technical checks and client aesthetic acceptance remain distinct.\n\nDelivery and coordination: operator handoffs are retrieval-ready, but readiness is not evidence of delivery, activation or a successful end-to-end run. My reading is that the main gap is integrated physical and actual-endpoint validation—not merely more local software checks.",
+        "source_ids": [
+          "decision:ca42f5928ef9453b",
+          "decision:29c9be7b607c49ef",
+          "outcome:physical-booth",
+          "result:e3252f23035841dd",
+          "outcome:capture-control",
+          "outcome:image-delivery"
+        ]
+      },
+      {
+        "kind": "text",
+        "heading": "Illustrations and scope of this explanation",
+        "body": "The records refer to corrected evaluation PNGs and retained equipment photographs, but no captured images or available_image sources were attached here. Consequently, none can be shown or visually assessed in this explanation. Artifact paths and fingerprints alone do not expose their full contents; missing selected evidence does not prove missing project work.\n\nThis is a private, read-only interpretation. It authorizes no purchases, fabrication, hardware operation or project changes; any requested change requires explicit client feedback or a work request.",
+        "source_ids": [
+          "outcome:physical-booth",
+          "decision:ca42f5928ef9453b",
+          "framework"
+        ]
+      }
+    ]
+  }
+}

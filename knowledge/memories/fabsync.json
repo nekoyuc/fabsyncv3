@@ -1,0 +1,130 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "scope": "fabsync",
+  "path_base": "knowledge/",
+  "evidence_register": "sources/rob-closet.json",
+  "memories": [
+    {
+      "memory_id": "RC-M07",
+      "version": 2,
+      "title": "Shared learning-session direction",
+      "memory_type": "user_workflow_intent",
+      "statement": "The user proposed a core learning session where human and agent study evidence together, discuss successes/failures, and record scoped lessons with quality assessments.",
+      "scope": "FabSync learning-workflow design; proposed methods require evaluation in use.",
+      "source_references": [
+        {
+          "source_id": "RC-S24",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S20",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S26"
+        },
+        {
+          "source_id": "RC-S20"
+        },
+        {
+          "source_id": "RC-S36"
+        }
+      ],
+      "recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "status": "documented_context",
+      "physical_result": false,
+      "review_trigger": "New user instruction, design issue, source change or contradictory evidence",
+      "aliases": [
+        "RC-M005"
+      ],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    },
+    {
+      "memory_id": "RC-M08",
+      "version": 2,
+      "title": "Project and reusable knowledge ownership",
+      "memory_type": "project_organization",
+      "statement": "The user directed that the original closet archive and build-serving records remain in rob_closet, while reusable learning and its supporting cases, sources and evaluations live in fab_sync/knowledge. The closet build_learning folder and the FabSync closet project folder are superseded by this consolidation.",
+      "scope": "FabSync information ownership convention; source-project names describe provenance, not a requirement for a runtime project folder.",
+      "source_references": [
+        {
+          "source_id": "RC-S36"
+        }
+      ],
+      "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+      "status": "user_directed",
+      "physical_result": false,
+      "review_trigger": "The user changes information ownership or the source archive is relocated.",
+      "aliases": [
+        "RC-M006"
+      ],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "updated_at": "2026-09-15T20:36:48.525839+00:00",
+      "original_record_created_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "memory_id": "FS-M001",
+      "version": 2,
+      "record_type": "software_state",
+      "status": "source_inspected",
+      "title": "FabSync implementation inspected during closet extraction",
+      "statement": "The inspected shop service uses simulated fixture results without physical measurements. start_thread loads timing.md; the architecture reports no general knowledge retrieval. Real timing-data collection remains deferred by current policy.",
+      "source_references": [
+        {
+          "source_id": "RC-S30"
+        },
+        {
+          "source_id": "RC-S31"
+        },
+        {
+          "source_id": "RC-S32"
+        },
+        {
+          "source_id": "RC-S33"
+        }
+      ],
+      "scope": "The inspected application snapshot; recheck after code or policy changes.",
+      "use": "Historical implementation context; inspect current code before relying on it.",
+      "revalidate_when": "Changes to adapters, knowledge loading, continuation or timing policy.",
+      "recorded_at": "2026-09-15T04:53:37.624303+00:00",
+      "recorded_by": "assistant",
+      "inference_limit": "A context record is not a physical result or approval.",
+      "aliases": [
+        "RC-M004"
+      ],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Moved FabSync-specific context out of closet records."
+        }
+      ],
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    }
+  ]
+}

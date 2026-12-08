@@ -1,0 +1,39 @@
+{
+  "task_id": "2416377dfb79439d",
+  "outcome_key": "integrated-rack-purchase-review",
+  "activity": "d5-bought-items-supplier-return",
+  "request_id": "01a16718313d4a15",
+  "originating_task_id": "c2e8cb46944b4992",
+  "incoming": {
+    "event_id": 925,
+    "actor": "workshop",
+    "at": "2026-12-06T05:07:35.997096+00:00",
+    "files": [],
+    "text": "Your brief is all text, very unclear what you are asking for. provide spec/rendering if you have."
+  },
+  "attachment": "artifacts/coordination/controller-rack-D5P1-hold-down-and-caster-quote.pdf",
+  "checked_sha256": "3f62448f3e35e15348a0c56dfa85c7c170e6b4923acd1720ec9fcc220574e728",
+  "verified": "Read the final rendered page; the two quote lines and interfaces match the current D5-P1 quote basis. Captive ends are shown as unselected, and the caster photo does not establish removability. Attachment receipt matches the PDF bytes.",
+  "basis": [
+    "artifacts/coordination/bought-items-remaining-4a0ff0.json",
+    "artifacts/outcomes/integrated-rack-purchase-review/bought-work/pan-eye-check.md",
+    "artifacts/outcomes/rack-buildability/d5-caster-pad-bound-r1.md"
+  ],
+  "outgoing": {
+    "message": "Use this one-page sheet for the supplier check. It shows where the hold-down ends need to fit and how the caster screws clamp to the plate.",
+    "receipt": {
+      "attachments": [
+        {
+          "filename": "controller-rack-D5P1-hold-down-and-caster-quote.pdf",
+          "id": "0f08ec64f6bb6c70fe65b671ac026a8c",
+          "sha256": "3f62448f3e35e15348a0c56dfa85c7c170e6b4923acd1720ec9fcc220574e728",
+          "size": 223548
+        }
+      ],
+      "event_id": 927,
+      "request_id": "01a16718313d4a15",
+      "status": "needs_information"
+    }
+  },
+  "next": "Reconcile a compatible rated end or no-fit answer, plus exact C3 terms and actual screw form, on the same thread. No change to the purchase list; strip and replacement clips remain excluded. Check December 6 and flag any blocker by noon Pacific December 7."
+}

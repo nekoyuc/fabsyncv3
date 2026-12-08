@@ -1,0 +1,3 @@
+interface:
+  display_name: "Bambu Studio Model Prep"
+  short_description: "Scale, support, and slice models in Bambu Studio"

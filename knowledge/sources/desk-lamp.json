@@ -1,0 +1,155 @@
+{
+  "schema_version": "fabsync-sources-3",
+  "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+  "path_base": "knowledge/",
+  "sources": [
+    {
+      "source_id": "DL-S001",
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "category": "project_brief",
+      "description": "Low-voltage desk lamp brief",
+      "versions": [
+        {
+          "version_id": "a65d155975b0d4cbb8b48a769d3dc0a0548afdd985d1996ed4b4ee0b2bad486d",
+          "sha256": "a65d155975b0d4cbb8b48a769d3dc0a0548afdd985d1996ed4b4ee0b2bad486d",
+          "byte_size": 395,
+          "captured_at": "2026-09-18T22:38:02.868032+00:00",
+          "path_at_capture": "request.txt",
+          "snapshot_path": "evidence/imports/desk-lamp/a65d155975b0d4cbb8b48a769d3dc0a0548afdd985d1996ed4b4ee0b2bad486d/request.txt"
+        }
+      ],
+      "origin": "project",
+      "current_path": "request.txt",
+      "latest_observed_sha256": "a65d155975b0d4cbb8b48a769d3dc0a0548afdd985d1996ed4b4ee0b2bad486d",
+      "last_checked_at": "2026-09-18T22:38:02.868274+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "DL-S002",
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "category": "recorded_human_feedback",
+      "description": "Revision instruction to retain the preview direction and complete artifacts",
+      "versions": [
+        {
+          "version_id": "af0e5f64a00858cbbcd0df49c1f6fe838e6e5c779a37799ada3822c15f339d47",
+          "sha256": "af0e5f64a00858cbbcd0df49c1f6fe838e6e5c779a37799ada3822c15f339d47",
+          "byte_size": 424,
+          "captured_at": "2026-09-18T22:38:02.873585+00:00",
+          "path_at_capture": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/client-review-r1.json",
+          "snapshot_path": "evidence/imports/desk-lamp/af0e5f64a00858cbbcd0df49c1f6fe838e6e5c779a37799ada3822c15f339d47/client-review-r1.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/client-review-r1.json",
+      "latest_observed_sha256": "af0e5f64a00858cbbcd0df49c1f6fe838e6e5c779a37799ada3822c15f339d47",
+      "last_checked_at": "2026-09-18T22:38:02.873803+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "DL-S003",
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "category": "recorded_human_feedback",
+      "description": "Requested integrated circle/light visual relationship and accessible review information",
+      "versions": [
+        {
+          "version_id": "86915a6e00caf75361ccade11815d7f6127591254305810a6d9326f50f358ce1",
+          "sha256": "86915a6e00caf75361ccade11815d7f6127591254305810a6d9326f50f358ce1",
+          "byte_size": 524,
+          "captured_at": "2026-09-18T22:38:02.879266+00:00",
+          "path_at_capture": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/client-review-r2.json",
+          "snapshot_path": "evidence/imports/desk-lamp/86915a6e00caf75361ccade11815d7f6127591254305810a6d9326f50f358ce1/client-review-r2.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/client-review-r2.json",
+      "latest_observed_sha256": "86915a6e00caf75361ccade11815d7f6127591254305810a6d9326f50f358ce1",
+      "last_checked_at": "2026-09-18T22:38:02.879490+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "DL-S004",
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "category": "recorded_human_decision",
+      "description": "Recorded design approval for revision 3",
+      "versions": [
+        {
+          "version_id": "fe311c4daf0932edd202da01645ce6221f98948da6edf4fc1e8cff91a1ef421c",
+          "sha256": "fe311c4daf0932edd202da01645ce6221f98948da6edf4fc1e8cff91a1ef421c",
+          "byte_size": 149,
+          "captured_at": "2026-09-18T22:38:02.885057+00:00",
+          "path_at_capture": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/client-review-r3.json",
+          "snapshot_path": "evidence/imports/desk-lamp/fe311c4daf0932edd202da01645ce6221f98948da6edf4fc1e8cff91a1ef421c/client-review-r3.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/client-review-r3.json",
+      "latest_observed_sha256": "fe311c4daf0932edd202da01645ce6221f98948da6edf4fc1e8cff91a1ef421c",
+      "last_checked_at": "2026-09-18T22:38:02.885267+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "DL-S005",
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "category": "workflow_outcome",
+      "description": "Completed simulated run with physical fulfillment false",
+      "versions": [
+        {
+          "version_id": "a211d83b79593c36cc0857a1d0dd26845cd66731c9fb6dea588688b9fd800aee",
+          "sha256": "a211d83b79593c36cc0857a1d0dd26845cd66731c9fb6dea588688b9fd800aee",
+          "byte_size": 4638,
+          "captured_at": "2026-09-18T22:38:02.890741+00:00",
+          "path_at_capture": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/run-manifest.json",
+          "snapshot_path": "evidence/imports/desk-lamp/a211d83b79593c36cc0857a1d0dd26845cd66731c9fb6dea588688b9fd800aee/run-manifest.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/run-manifest.json",
+      "latest_observed_sha256": "a211d83b79593c36cc0857a1d0dd26845cd66731c9fb6dea588688b9fd800aee",
+      "last_checked_at": "2026-09-18T22:38:02.890958+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "DL-S006",
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "category": "documentary_final_review",
+      "description": "Saved digital review and physical limits",
+      "versions": [
+        {
+          "version_id": "96df98fd324297e64852d8f527cfc84a01b80bdc3ca7fd3299f97d5e02b2e58d",
+          "sha256": "96df98fd324297e64852d8f527cfc84a01b80bdc3ca7fd3299f97d5e02b2e58d",
+          "byte_size": 2796,
+          "captured_at": "2026-09-18T22:38:02.896459+00:00",
+          "path_at_capture": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/final-review-cycle-1.json",
+          "snapshot_path": "evidence/imports/desk-lamp/96df98fd324297e64852d8f527cfc84a01b80bdc3ca7fd3299f97d5e02b2e58d/final-review-cycle-1.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/final-review-cycle-1.json",
+      "latest_observed_sha256": "96df98fd324297e64852d8f527cfc84a01b80bdc3ca7fd3299f97d5e02b2e58d",
+      "last_checked_at": "2026-09-18T22:38:02.896678+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "DL-S007",
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "category": "fulfillment_record",
+      "description": "Simulated packing and no shipment",
+      "versions": [
+        {
+          "version_id": "d67b7b8339140a0b90cee9ab9919baf82053cce519973f4af1279924284d107c",
+          "sha256": "d67b7b8339140a0b90cee9ab9919baf82053cce519973f4af1279924284d107c",
+          "byte_size": 6211,
+          "captured_at": "2026-09-18T22:38:02.902176+00:00",
+          "path_at_capture": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/fulfillment-r3/fulfillment-outcome.md",
+          "snapshot_path": "evidence/imports/desk-lamp/d67b7b8339140a0b90cee9ab9919baf82053cce519973f4af1279924284d107c/fulfillment-outcome.md"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260909-165115-316491-design-a-low-voltage-desk-lamp-it-is-powered/fulfillment-r3/fulfillment-outcome.md",
+      "latest_observed_sha256": "d67b7b8339140a0b90cee9ab9919baf82053cce519973f4af1279924284d107c",
+      "last_checked_at": "2026-09-18T22:38:02.902397+00:00",
+      "availability": "available"
+    }
+  ],
+  "updated_at": "2026-09-18T22:38:02.902401+00:00"
+}

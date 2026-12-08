@@ -1,0 +1,1 @@
+{"passed":true,"checks":["status before catalog","navigation response guards","modal preservation","deferred rendering","no full reload for progress","activity deduplication","file freshness updates","coalesced forced refresh","catalog error isolation and retry","editing preservation"],"requests":13}

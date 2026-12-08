@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-11-02T09:43:22.566185+00:00",
+  "project_control": {
+    "last_action": "pause",
+    "at": "2026-11-02T09:07:42.788973+00:00",
+    "paused_at": "2026-11-02T09:09:13.676981+00:00"
+  },
+  "fully_paused": true,
+  "active_jobs": [],
+  "held_jobs": [
+    "8a6730782f5f430b"
+  ],
+  "state_sha256": "d2dc24c6029b7ea8bd655e1566156dee0fd9204a269248cb91af72102ec6777f",
+  "unchanged_project_state": true,
+  "changed_fields": [],
+  "added_fields": [],
+  "unchanged_owner_files": true,
+  "owner_file_count": 610,
+  "v2_project_count": 4,
+  "final_verified_at": "2026-11-02T09:45:31.634816+00:00",
+  "service": "fabsync-v3-3a81d8705803.service",
+  "service_restart_at": "2026-11-02T09:43:02+00:00",
+  "service_pid": 190124,
+  "port": 8767
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fabsync-v3"
+version = "3.0.0"
+description = "FabSync's full project workspace with outcome-based execution"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fabsync-v3 = "fabsync_v3:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fab_sync", "src/fabsync_v3"]

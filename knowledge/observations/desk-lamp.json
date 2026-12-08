@@ -1,0 +1,82 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+  "path_base": "knowledge/",
+  "observations": [
+    {
+      "observation_id": "DL-OBS-001",
+      "version": 1,
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-18T22:38:02.805659+00:00",
+      "observed_by": "assistant: source review",
+      "physical_work_performed": false,
+      "independent_physical_trials": 0,
+      "finding": "R1 feedback says keep the approved preview direction; R2 feedback objects to separating the bottom light from the circle; R3 records approval.",
+      "conditions": {
+        "stage": "design revisions 1 through 3",
+        "review_channel": "saved client-review records"
+      },
+      "interpretation": "Technical development should track which visible relationships the client intends to preserve.",
+      "source_references": [
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S002",
+          "sha256": "af0e5f64a00858cbbcd0df49c1f6fe838e6e5c779a37799ada3822c15f339d47"
+        },
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S003",
+          "sha256": "86915a6e00caf75361ccade11815d7f6127591254305810a6d9326f50f358ce1"
+        },
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S004",
+          "sha256": "fe311c4daf0932edd202da01645ce6221f98948da6edf4fc1e8cff91a1ef421c"
+        }
+      ],
+      "limitations": [
+        "Approval does not measure assembly ease, cost savings or physical function.",
+        "The images were not independently compared during this extraction."
+      ],
+      "review_status": "human_cross_check_pending",
+      "counting_note": "Snapshots, summaries, reviews and event records may describe the same episode; do not count them as independent trials."
+    },
+    {
+      "observation_id": "DL-OBS-002",
+      "version": 1,
+      "record_type": "documentary_finding",
+      "recorded_at": "2026-09-18T22:38:02.805659+00:00",
+      "observed_by": "assistant: source review",
+      "physical_work_performed": false,
+      "independent_physical_trials": 0,
+      "finding": "The run manifest marks fabrication simulated and physical fulfillment false; the saved outcome says packing was simulated and shipment was not performed.",
+      "conditions": {
+        "stage": "completed demonstration workflow",
+        "physical_setup": "not observed"
+      },
+      "interpretation": "A completed orchestration state and approved design have narrower meaning than a built and delivered lamp.",
+      "source_references": [
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S005",
+          "sha256": "a211d83b79593c36cc0857a1d0dd26845cd66731c9fb6dea588688b9fd800aee"
+        },
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S006",
+          "sha256": "96df98fd324297e64852d8f527cfc84a01b80bdc3ca7fd3299f97d5e02b2e58d"
+        },
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S007",
+          "sha256": "d67b7b8339140a0b90cee9ab9919baf82053cce519973f4af1279924284d107c"
+        }
+      ],
+      "limitations": [
+        "No new physical outcome or current product pricing is established."
+      ],
+      "review_status": "human_cross_check_pending",
+      "counting_note": "Snapshots, summaries, reviews and event records may describe the same episode; do not count them as independent trials."
+    }
+  ]
+}

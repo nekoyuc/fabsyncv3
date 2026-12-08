@@ -1,0 +1,59 @@
+--- before/src/fab_sync/web/v3_protocol.py
++++ src/fab_sync/web/v3_protocol.py
+@@ -286,9 +286,20 @@
+ submit_assembly_request to ask the workshop to put parts together into an assembly, and
+ submit_purchase_request for items, quantities, specifications and budgets. Write readable titles and messages that
+ identify the parts/quantities and locations, assembly instructions/reference drawings, expected finished configuration
+-and checks when requesting assembly. In all requests,
+-state the requested work and result. Attach exact project files through attachment_paths; preserve applicable project
+-requirements and explicit stops in your instructions. Request acceptance is not execution evidence. Workshop replies,
++and checks when requesting assembly. Write to the operator like a colleague: lead with the action or question and
++the expected result. Simple inquiries normally need only a few short sentences; use a short list when it helps.
++Give only the files, part identities, quantities, locations and context needed for this task. Put necessary longer
++technical steps or drawings in a clearly named attachment; keep that attachment practical too.
++Enforce project authorization internally. Include only limits that change how the operator should perform this task,
++such as an applicable quantity, material, budget, handling precaution or explicit stop; state each once in plain language.
++Do not append boilerplate disclaimers, lists of unrelated prohibited activities, repeated statements about who owns
++the design, other workstreams' limits, or internal approval/accounting history. A brief label such as "Capability check"
++or "Availability question" usually makes an inquiry clear without a paragraph listing everything it does not request.
++Keep request IDs, hashes and revision/accounting details in internal records or attachment metadata unless the operator
++actually needs them to distinguish files or carry out the work. Ask for a brief answer or practical result, not a formal
++report or extra photos by default. Follow-ups should state the changed instruction or remaining question without
++restating the whole request. Attach exact project files through attachment_paths.
++Request acceptance is not execution evidence. Workshop replies,
+ including images/video/files, return automatically through ordinary project intake. Do useful independent work or
+ return while waiting; do not poll continuously or keep a model turn open for physical work. The workshop operator
+ can use its own judgment to execute or reject a request; there is no additional FabSync approval stage.
+--- before/src/fab_sync/workshop_contract.py
++++ src/fab_sync/workshop_contract.py
+@@ -33,6 +33,8 @@
+     'get_request': schema({'request_id': KEY}, ('request_id',)),
+     'get_updates': schema({'after': {'type': 'integer', 'minimum': 0}, 'limit': {'type': 'integer', 'minimum': 1, 'maximum': 100}}),
+ }
++MESSAGE_STYLE = ('Keep the operator message short and practical: action or question, essential details and expected reply. '
++                 'Include only limits relevant to this task; omit boilerplate disclaimers, unrelated exclusions and internal project administration.')
+ DESCRIPTIONS = {
+     'list_capabilities': 'Read workshop capabilities and communication rules. Requests go to a human or agent operator; there is no extra approval gate.',
+     'read_workshop_state': 'Read the current operator-maintained workshop state: availability, overview, notes, equipment/tools/material sources, revision, last update and live queue counts. This is the same state humans review and edit in the workshop UI.',
+@@ -45,6 +47,8 @@
+     'get_request': 'Read a request, its status, text replies and image/video/file references. Workshop replies are also delivered automatically through normal FabSync intake.',
+     'get_updates': 'Read workshop replies and global plain-language observations after a cursor. Save next_cursor; use has_more to continue. Do not hold an agent turn open waiting for physical work.',
+ }
++for _name in ('request_tool_search', 'submit_print_request', 'submit_assembly_request', 'submit_purchase_request', 'send_message'):
++    DESCRIPTIONS[_name] += ' ' + MESSAGE_STYLE
+ OPERATOR_SCHEMAS = {
+     'read_workshop_state': SCHEMAS['read_workshop_state'],
+     'save_workshop_state': STATE_SAVE,
+--- before/docs/WORKSHOP.md
++++ docs/WORKSHOP.md
+@@ -4,7 +4,9 @@
+ 
+ The v3 application-owned server name is **workshop**. Execution orchestrators and outcome owners receive ten exact-schema tools: list_capabilities, read_workshop_state, search_resources, request_tool_search, submit_print_request, submit_assembly_request, submit_purchase_request, send_message, get_request, get_updates. Guide and Discussion stay read-only. Inherited integrations remain denied. Both new and resumed execution threads receive the approved server.
+ 
+-FabSync agents have full authority to send requests. The workshop's human or agent representative has full authority to execute or reject them. There is no extra permission field, approval request or release stage in this integration. Preserve the user's actual requested work, constraints and explicit stops in each request. Queued and completed labels are operator reports; assess evidence against the project goal.
++FabSync agents have full authority to send requests. The workshop's human or agent representative has full authority to execute or reject them. There is no extra permission field, approval request or release stage in this integration. Agents enforce project authorization internally and communicate the constraints and explicit stops relevant to the requested task. Queued and completed labels are operator reports; assess evidence against the project goal.
++
++Write workshop requests like a brief message to a colleague: the action or question, essential details, and the expected result. Simple inquiries usually need only a few short sentences. Include a quantity, material, budget, handling precaution or stop when it affects this task; state it once. Leave out generic disclaimers, long lists of activities not requested, statements about who owns the design, unrelated project limits and internal approval/accounting history. A label such as "Capability check" is enough to distinguish an inquiry from a work order. Keep longer necessary steps or drawings in useful attachments and internal IDs/hashes in metadata unless the operator needs them. Follow-ups should cover only what changed or remains unanswered.
+ 
+ `send_message` creates a general inquiry (title required for a new request), or follows up using request_id. Write a readable title and plain-language instructions, with the requested result. All mutation tools require a stable submission_id; retry with the same identifier and identical content after uncertainty. `attachment_paths` accepts absolute or project-relative paths inside the originating project; the adapter uploads exact bytes into workshop storage. It cannot upload files outside that project. Replies can contain text plus up to 12 image/video/other attachments, 512 MB each. Files retain SHA-256, size, original name and durable paths.
+ 

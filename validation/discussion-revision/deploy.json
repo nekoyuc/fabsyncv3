@@ -1,0 +1,35 @@
+{
+  "live": true,
+  "port": 8767,
+  "project_workspaces": [
+    {
+      "slug": "auto-photo-booth-8",
+      "unchanged": true
+    },
+    {
+      "slug": "auto-photo-booth-9",
+      "unchanged": true
+    }
+  ],
+  "private_discussions": [
+    {
+      "id": "a88e23a854372672",
+      "unchanged": true,
+      "reports": [
+        {
+          "version": 1,
+          "status": "draft"
+        }
+      ]
+    }
+  ],
+  "explicit_revision_control": true,
+  "native": true,
+  "browser": true,
+  "backend": {
+    "tests": 538,
+    "skipped": 46,
+    "passed": true
+  },
+  "current_draft_not_automatically_revised": true
+}

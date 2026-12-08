@@ -1,0 +1,248 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "project_id": "rob-closet",
+  "interpretation": "Retrospective documentary cases; related documents are not independent physical repetitions.",
+  "cases": [
+    {
+      "case_id": "RC-C01",
+      "title": "R25 review pass challenged by user comprehension feedback",
+      "evidence_type": "human_feedback_and_documented_revision",
+      "observation": "An agent review reported readable, locally bound drawing information. User markups still asked what parts meant, where they were, and where dimensions belonged. R26 records a communication revision; fresh builder acceptance is not recorded.",
+      "source_references": [
+        {
+          "source_id": "RC-S05",
+          "locator": "Result and Meaning and coordination checks"
+        },
+        {
+          "source_id": "RC-S18",
+          "locator": "D-102 through D-113; especially D-110"
+        },
+        {
+          "source_id": "RC-S19",
+          "locator": "PDF page 11 / D-110"
+        },
+        {
+          "source_id": "RC-S06",
+          "locator": "What the markups establish"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": [
+        "RC-OBS-001"
+      ]
+    },
+    {
+      "case_id": "RC-C02",
+      "title": "R16 annotation gate failed despite other passes",
+      "evidence_type": "agent_review_report",
+      "observation": "The saved-model, appearance and constructibility-study categories passed in the report while leader binding and dimension depiction failed. This is a historical review finding, not a new physical or visual audit.",
+      "source_references": [
+        {
+          "source_id": "RC-S13",
+          "locator": "Frozen evaluation state and R16-PX-01 through R16-PX-04"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": []
+    },
+    {
+      "case_id": "RC-C03",
+      "title": "R19 projections and requirement fulfillment needed correction",
+      "evidence_type": "agent_review_report",
+      "observation": "A fresh critique identified the missing second base-joint station, reversed joint depiction, mixed projection conventions and rear-view handedness. The R22 critique later reported six actual joint pairs, with physical performance still untested.",
+      "source_references": [
+        {
+          "source_id": "RC-S16",
+          "locator": "R1-02 through R1-09"
+        },
+        {
+          "source_id": "RC-S17",
+          "locator": "Confirmed design strengths and focused geometry checks"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": [
+        "RC-OBS-007"
+      ]
+    },
+    {
+      "case_id": "RC-C04",
+      "title": "R10 drawer assembly correction and limited digital verification",
+      "evidence_type": "digital_audit_report",
+      "observation": "The iteration record changed a colliding captured-bottom/closure arrangement to an open insertion path with the rear closure fitted afterward. The saved report records 20 sampled sweep groups without collision and retains physical holds. The audit was read, not rerun.",
+      "source_references": [
+        {
+          "source_id": "RC-S11",
+          "locator": "Drawer master interface and Final saved-solid audit result"
+        },
+        {
+          "source_id": "RC-S12",
+          "locator": "/summary"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": []
+    },
+    {
+      "case_id": "RC-C05",
+      "title": "Concept R14 stopped at aesthetic rejection",
+      "evidence_type": "agent_aesthetic_review_report",
+      "observation": "The reviewer interpreted the intended clasp as arrow/bow-tie-like forms. The record retained a concept-only failure with no model or full drawing package. This is an agent judgment under that brief; no measured time saving or broad human aesthetic preference is established.",
+      "source_references": [
+        {
+          "source_id": "RC-S14",
+          "locator": "Finding and Consequence"
+        },
+        {
+          "source_id": "RC-S15",
+          "locator": "Closure"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": []
+    },
+    {
+      "case_id": "RC-C06",
+      "title": "R26 preserved geometry while changing drawing units and clarity",
+      "evidence_type": "documented_digital_preservation",
+      "observation": "R26 records unchanged R25 geometry, decimal-inch presentation and a separate converted coordinate table. R25 explicitly warns that editing design.json does not reshape its saved model seed.",
+      "source_references": [
+        {
+          "source_id": "RC-S01",
+          "locator": "Package files and Review and handoff limits"
+        },
+        {
+          "source_id": "RC-S04",
+          "locator": "Editing and rebuilding"
+        },
+        {
+          "source_id": "RC-S08",
+          "locator": "Coordinate conversion and preservation paragraphs"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": [
+        "RC-OBS-007"
+      ]
+    },
+    {
+      "case_id": "RC-C07",
+      "title": "Quantity audit exposed stock and facing gaps",
+      "evidence_type": "analytical_audit_not_physical_result",
+      "observation": "The audit distinguishes a geometric cutting layout from area totals, identifies missing whole-case oak coverage, contrasts nominal stock with finished caliper, and reconciles prototype and alternative-route allowances. None of its yields or costs is a measured build result.",
+      "source_references": [
+        {
+          "source_id": "RC-S09",
+          "locator": "Structural plywood; Oak appearance and veneer/backer coverage gap; Adhesive, samples and double counting"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": [
+        "RC-OBS-003",
+        "RC-OBS-004",
+        "RC-OBS-005",
+        "RC-OBS-006"
+      ]
+    },
+    {
+      "case_id": "RC-C08",
+      "title": "Candidate hardware matched function but conflicted with space",
+      "evidence_type": "dated_product_research_not_purchase",
+      "observation": "The project research reports that the Accuride interlock candidate needs more side space and height than R26 reserves, and that a retailer order unit is ambiguous. This preserves a dated sourcing episode; current compatibility, price and availability require rechecking.",
+      "source_references": [
+        {
+          "source_id": "RC-S10",
+          "locator": "Cost basis and principal finding; Slides: priced candidates and clear substitutions"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": [
+        "RC-OBS-002"
+      ]
+    },
+    {
+      "case_id": "RC-C09",
+      "title": "Performance brief required clarification despite digital passes",
+      "evidence_type": "agent_review_and_design_requirement",
+      "observation": "The later critique required an explicit load/use basis without inventing ratings. Current design records still leave hardware, load agreement, coupons, field retention and installation verification open.",
+      "source_references": [
+        {
+          "source_id": "RC-S17",
+          "locator": "R3-01"
+        },
+        {
+          "source_id": "RC-S22",
+          "locator": "d118"
+        },
+        {
+          "source_id": "RC-S07",
+          "locator": "Remaining review boundary"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": [
+        "RC-OBS-008"
+      ]
+    },
+    {
+      "case_id": "RC-C10",
+      "title": "User proposed a joint learning workflow",
+      "evidence_type": "user_request_and_workflow_proposal",
+      "observation": "The user confirmed makerspace DIY and proposed shared learning sessions, detailed conditions and quality assessments. The workflow document elaborates a proposal; templates are blank and no physical session result is present in the inspected learning kit.",
+      "source_references": [
+        {
+          "source_id": "RC-S24",
+          "locator": "Relevant user statements"
+        },
+        {
+          "source_id": "RC-S20",
+          "locator": "The core learning session; Initial implementation boundary"
+        }
+      ],
+      "physical_work_observed": false,
+      "prospective_prediction_available": false,
+      "chronology_precision": "revision_order_only; not physical timing",
+      "assessed_by": "Codex document review",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00",
+      "related_observation_ids": []
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/"
+}

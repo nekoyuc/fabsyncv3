@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "native": true,
+  "disposable_project": true,
+  "started_at": 1793863311.7566526,
+  "actual": {
+    "runtime_version": "02.08.04.57",
+    "compatible": true,
+    "wall_loops": 5,
+    "slice_status": "succeeded",
+    "configured_path": "/tmp/fabsync-native-bambu-nv5gdldk/projects/bambu-probe/artifacts/outcomes/digital-cube/configured.3mf",
+    "sliced_path": "/tmp/fabsync-native-bambu-nv5gdldk/projects/bambu-probe/artifacts/outcomes/digital-cube/bambu/workspace/slices/d878fb543b4043babed377168557bd25/sliced.3mf",
+    "project_id": "ce78cbf8126d4836af3bf793bb46c696",
+    "revision": "4ea8ebf509f64321b7a7139af141a356",
+    "slice_id": "d878fb543b4043babed377168557bd25"
+  },
+  "native_model_tasks": 1,
+  "client_questions": 0,
+  "model": "gpt-6.1-sol",
+  "finished_at": 1793863377.2648945
+}

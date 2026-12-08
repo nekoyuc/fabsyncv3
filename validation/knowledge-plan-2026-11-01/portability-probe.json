@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "scope": "An isolated copy; provenance uses the source catalog, with no executable project import.",
+  "validator_exit": 1,
+  "errors": [
+    "active record: unknown qualified source ('da82f50c-5134-491d-806d-4682883bfc3a', 'DL-S002')"
+  ]
+}

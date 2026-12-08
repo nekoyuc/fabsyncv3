@@ -1,0 +1,17 @@
+# Shared physical resources
+
+Physical resources are restored in v3 as a shared operational register at `state/inventory.json`. Open **Knowledge → Inventory**, or [Physical resources](http://127.0.0.1:8767/#resources/inventory). It is also available when no project is open.
+
+The restored records are the owned Bambu Lab H2D printer, the canonical online filament-stock sheet, and the external Bay Area materials-source list. They retain their original provenance and uncertainty. Printer setup and scheduling have not been reverified. No current stock rows, local quantities or reservations were imported. Resource facts/source links are independent of project import and the retired Methods workflow.
+
+The register groups reusable equipment and consumables under `internal_resources`, and supplier/service references under `external_resources`. Its revision is a hash of its exact bytes. Resource records describe options and observed facts; project scope and delegation govern action. Ownership does not establish current configuration, availability, readiness or permission to operate equipment. Empty local stock records mean unknown quantities, not absent stock.
+
+The filament sheet remains canonical. Consult it online according to its policy; do not download, mirror, export or cache its stock rows in this register, Knowledge or project artifacts. If the source cannot be read, availability stays unknown. External supplier directories are sourcing leads, not owned stock or current quotes. Lookup itself does not retrieve external rows or change reservations.
+
+V3 owners and the orchestrator receive a bounded relevant selection in `physical_resources`, with the register revision and source policy. The isolated `fabsync_resources` capability provides `search_resources(query, limit)` and `read_resource(id)`. It is bound to the v3 app's register, not an agent-supplied file path. There are no resource-write, reservation, purchase or device tools. The exact approved-tool catalog includes the capability before any model turn. Agents consult the register and applicable canonical sources before asking the client for genuinely missing facts; there is no mandatory lookup quota or report requirement.
+
+Physical-resource facts, execution effort accounts, and reusable Knowledge have distinct purposes. The physical register says which equipment or stock sources are recorded. Effort accounts track execution resources and limits. Knowledge retains advisory observations and lessons about using resources and other subjects. This addition creates no new Knowledge publication/review workflow.
+
+Private Guide Q&A, maps and requested reading documents can include the same bounded resource snapshot. A saved reading retains what was captured, including its revision and uncertainty, without modifying project execution. The inventory view opens equipment notes directly instead of pointing into the retired Markdown Knowledge catalog.
+
+Verification uses fresh disposable registers and workspaces: missing/unreadable data, bounded selection, source policies, exact IDs, refresh after register edits, process-isolated read-only MCP, exact catalog enforcement, normal-report context, and captured reading isolation. Browser checks cover desktop/mobile and empty-project access without fetching external sources. A separate native probe calls the actual lookup tools and saves a synthetic equipment/source check with stock quantities unknown. Receipts are in `validation/physical-resources/`.

@@ -1,0 +1,172 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "path_base": "knowledge/",
+  "lessons": {
+    "FS-L-RC-001": "RC-L001",
+    "FS-L-RC-002": "RC-L001",
+    "FS-L-RC-003": "RC-L001",
+    "FS-L-RC-004": "RC-L008",
+    "FS-L-RC-005": "RC-L007",
+    "FS-L-RC-007": "RC-L003",
+    "FS-L-RC-008": "RC-L004",
+    "FS-L-RC-009": "RC-L005",
+    "FS-L-RC-010": "RC-L006",
+    "FS-L-RC-011": "RC-L002"
+  },
+  "memories": {
+    "RC-M001": "RC-M04",
+    "RC-M002": "RC-M01",
+    "RC-M003": "RC-M03",
+    "RC-M004": "FS-M001",
+    "RC-M005": "RC-M07",
+    "RC-M006": "RC-M08"
+  },
+  "sources": {
+    "rob-closet-initial-learning": {
+      "S01": "RC-S26",
+      "S02": "RC-S01",
+      "S03": "RC-S02",
+      "S04": "RC-S06",
+      "S05": "RC-S09",
+      "S06": "RC-S27",
+      "S07": "RC-S28",
+      "S08": "RC-S22",
+      "S09": "RC-S25",
+      "S10": "RC-S29",
+      "S11": "RC-S30",
+      "S12": "RC-S31",
+      "S13": "RC-S32",
+      "S14": "RC-S33",
+      "S15": "RC-S20",
+      "S16": "RC-S34"
+    }
+  },
+  "evaluations": [
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-001",
+      "canonical_id": "RC-EVAL-REPLAY-001"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-002",
+      "canonical_id": "RC-EVAL-REPLAY-002"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-003",
+      "canonical_id": "RC-EVAL-REPLAY-003"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-004",
+      "canonical_id": "RC-EVAL-REPLAY-004"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-005",
+      "canonical_id": "RC-EVAL-REPLAY-005"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-006",
+      "canonical_id": "RC-EVAL-REPLAY-006"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-007",
+      "canonical_id": "RC-EVAL-REPLAY-007"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-008",
+      "canonical_id": "RC-EVAL-REPLAY-008"
+    },
+    {
+      "library": "rob-closet-initial-learning",
+      "id": "RC-EVAL-009",
+      "canonical_id": "RC-EVAL-REPLAY-009"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-001",
+      "canonical_id": "RC-EVAL-CHECK-001"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-002",
+      "canonical_id": "RC-EVAL-CHECK-002"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-003",
+      "canonical_id": "RC-EVAL-CHECK-003"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-004",
+      "canonical_id": "RC-EVAL-CHECK-004"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-005",
+      "canonical_id": "RC-EVAL-CHECK-005"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-006",
+      "canonical_id": "RC-EVAL-CHECK-006"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-007",
+      "canonical_id": "RC-EVAL-CHECK-007"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-008",
+      "canonical_id": "RC-EVAL-CHECK-008"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-009",
+      "canonical_id": "RC-EVAL-CHECK-009"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-010",
+      "canonical_id": "RC-EVAL-CHECK-010"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-011",
+      "canonical_id": "RC-EVAL-CHECK-011"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-012",
+      "canonical_id": "RC-EVAL-CHECK-012"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-013",
+      "canonical_id": "RC-EVAL-CHECK-013"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-014",
+      "canonical_id": "RC-EVAL-CHECK-014"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-015",
+      "canonical_id": "RC-EVAL-CHECK-015"
+    },
+    {
+      "library": "fabsync-closet-seed",
+      "id": "RC-EVAL-016",
+      "canonical_id": "RC-EVAL-CHECK-016"
+    }
+  ],
+  "rule": "Aliases identify the same active record, not additional evidence. Evaluation aliases require a library because old IDs collided."
+}

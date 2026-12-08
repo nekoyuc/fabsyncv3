@@ -1,0 +1,107 @@
+{
+  "lesson_id": "FS-L-RC-016",
+  "version": 2,
+  "title": "Preserve quotation basis, order units and uncertainty",
+  "lesson_type": "sourcing_evidence",
+  "status": "document_reviewed",
+  "claim": "The hardware research contained ambiguous retailer order units and distinguished search/price observations from quotations and approved purchases.",
+  "future_action": "Record source/date, currency, pack contents, order unit, inclusions, delivery and quote status. Keep conditional totals conditional until the supplier or checkout resolves them.",
+  "retrieval_tags": [
+    "sourcing",
+    "prices",
+    "quotes",
+    "order_units",
+    "cost"
+  ],
+  "applies_when": [
+    "Purchasing depends on web listings, bundled items or price allowances"
+  ],
+  "does_not_establish": [
+    "No historical price, stock figure or lead time is a current promise",
+    "Research records are not evidence of purchases"
+  ],
+  "known_exceptions": [],
+  "supporting_case_ids": [
+    "RC-C08"
+  ],
+  "source_references": [
+    {
+      "source_id": "RC-S10",
+      "locator": "Cost basis and principal finding; Slides: priced candidates and clear substitutions"
+    }
+  ],
+  "contradicting_evidence_ids": [],
+  "contradiction_search_scope": "Selected closet records only; absence of a listed counterexample is not universal confirmation.",
+  "evidence_case_count": 1,
+  "physical_sample_count": 0,
+  "independent_setup_count": null,
+  "independent_project_count": 1,
+  "core_learning_session_references": [],
+  "human_review_status": "pending_core_learning_session",
+  "reviewer": "Codex: documentary extraction and source checks",
+  "reviewed_at": "2026-09-15T04:55:48.599172+00:00",
+  "quality_statement": "The dated sourcing record explicitly preserves ambiguous order units and conditional totals. It supports retaining uncertainty; prices, stock, fulfillment and actual purchase outcomes remain unverified.",
+  "quality_assessments": {
+    "provenance": {
+      "assessment": "traceable",
+      "basis": "Version-bound local source snapshots and explicit documentary case IDs."
+    },
+    "conditions": {
+      "assessment": "stated_for_planning_use",
+      "basis": [
+        "Purchasing depends on web listings, bundled items or price allowances"
+      ]
+    },
+    "causal_support": {
+      "assessment": "limited",
+      "basis": "Retrospective records; no controlled physical comparison."
+    },
+    "repeatability": {
+      "assessment": "not_measured",
+      "basis": "No physical trials in this seed; related review reports are not independent runs."
+    },
+    "transfer": {
+      "assessment": "untested",
+      "basis": "One source project; example check has not been run on another project."
+    },
+    "actionability": {
+      "assessment": "specified",
+      "basis": "Record source/date, currency, pack contents, order unit, inclusions, delivery and quote status. Keep conditional totals conditional until the supplier or checkout resolves them."
+    },
+    "demonstrated_benefit": {
+      "assessment": "unmeasured",
+      "basis": "No before/after labor, waste or outcome experiment has been performed."
+    }
+  },
+  "revalidation_triggers": [
+    "New source revision or contradicting observation",
+    "Proposed use outside stated scope",
+    "Human core-session review"
+  ],
+  "allowed_use": "Advisory planning and review check; never a physical calibration, load rating, machine-start instruction or approval.",
+  "applied_in_project_ids": [],
+  "supersedes_lesson_version": 1,
+  "schema_version": "fabsync-learning-2",
+  "source_project_id": "rob-closet",
+  "aliases": [],
+  "supporting_observation_ids": [],
+  "evaluation_references": [
+    "evaluations/RC-EVAL-CHECK-016.json"
+  ],
+  "revision_history": [
+    {
+      "version": 1,
+      "record_reference": "evidence/history/rob-closet-records-v1.json",
+      "record_key": "fab_sync/knowledge/lessons/rob-closet.json",
+      "lesson_id": "FS-L-RC-016"
+    },
+    {
+      "version": 2,
+      "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+      "reason": "Moved to one canonical file and linked separate evaluation definition; claim and evidence unchanged."
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/",
+  "updated_at": "2026-09-15T20:36:48.525839+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "132c5d5f-9d78-4533-a8c2-b693771c7a9a",
+  "path_base": "knowledge/",
+  "memories": [
+    {
+      "memory_id": "CB-M001",
+      "version": 1,
+      "title": "Nesting-box prototype scope",
+      "statement": "The saved batch log reports making and shipping a nesting box. It does not supply independently verified physical inspection, outdoor performance or species suitability evidence.",
+      "scope": "chickadee-nesting-box",
+      "memory_type": "dated_project_context",
+      "recorded_at": "2026-09-18T22:38:02.805659+00:00",
+      "status": "documentary_extraction",
+      "source_references": [
+        {
+          "project_id": "132c5d5f-9d78-4533-a8c2-b693771c7a9a",
+          "source_id": "CB-S001",
+          "sha256": "8d8b1e46dc99c7f73233ac41b62b682304e447b5a4dfa538f41fcec49dcfcf80"
+        }
+      ],
+      "physical_result": false,
+      "use": "Interpret related evidence and match future cases; obtain the current project brief before acting.",
+      "review_trigger": "New project issue, changed source, contradictory evidence or proposed use outside this scope."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "version": "0.167.1",
+    "model_turns_started": 0,
+    "passed": false,
+    "error": "Project file access failed for /home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/coordination. No agent turn was started. bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted"
+  }
+]

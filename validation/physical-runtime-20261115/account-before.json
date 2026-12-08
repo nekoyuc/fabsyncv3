@@ -1,0 +1,491 @@
+{
+  "id": "b40dd683929045b8",
+  "outcome_key": "physical-booth",
+  "scope_revision": 1,
+  "framework_revision": 2,
+  "assigned_boundary": {
+    "title": "Freestanding booth hardware",
+    "purpose": "Resolve the mechanical, optical and resource tradeoffs without assuming purchased-part specifications or print sizes.",
+    "success_criteria": "Source-backed comparative feasibility and a coherent design direction covering multi-angle access, adjustable-light placement, collapsible shielding, unanchored stability, fabrication resources, cost and measurable physical test needs. Assumptions and unverified performance remain explicit.",
+    "owner": "Physical booth outcome owner",
+    "work_kind": "exploration",
+    "goal_ids": [],
+    "requirement_ids": [],
+    "constraints": "Discovery and digital design only. No purchase, fabrication or device operation. Final sizing and hardware-specific design wait for the applicable observations. Do not treat CAD or renders as physical verification.",
+    "interfaces": "Consume capture owner's measured/sourced mounting and control requirements only when available; provide mechanical, lighting-clearance and physical-readiness evidence for later integration."
+  },
+  "requirement_tokens": {},
+  "scope_binding": {
+    "project": {
+      "purpose": "Reduce manual effort in producing publishing-quality photographs of the client's 3D prints.",
+      "scope": "A freestanding, unanchored photo booth that automatically photographs prints from different angles, adjusts built-in lighting, and uses lightweight collapsible shields against external light. Photos go first to the portable macOS laptop for automated processing and assessment. Inadequate batches trigger supplemental photography; publishing-quality results then transfer to the desktop hosting this app. Reuse purchased camera, lighting and wiring where compatible, and exploit in-house printing, filament and suitable PETG mechanical parts. Product capacity, publishing-quality benchmarks and delivery formats remain to be established from evidence and client outcome/preferences decisions. Proposed limited extension: after explicit client acceptance, permit fabrication preparation and fabrication/assembly of one small supported joint-learning set\u2014two short PETG segments, backer/key, one shared bogie/keepers and suitable simple fixture\u2014and controlled unpowered manual joint-passage observations. Use existing suitable resources only, with no purchases or external commitments. Limit PETG consumption to 0.50kg including at most one local revision. The client is the responsible on-site operator unless another person is identified before operation; that operator must confirm actual printer/material/hardware readiness and a suitable guarded, positively supported bench fixture with clear hand access outside contacts. Keep the guide plane horizontal, retain manual control and use no added ballast or intentional release. Stop for binding, cracking, loosening or inadequate support. This extension does not authorize end-region/drop experiments, dummy-load release, elevated/overhead camera or valuable-product use, motor energizing, powered motion, full-track/booth fabrication, new camera capture/transfer, supplier communication, purchases or social-platform posting. Existing unrelated delegation is unchanged. No physical activity is authorized until this proposal is accepted."
+    },
+    "goals": {}
+  },
+  "revision": 52,
+  "authorized_total_seconds": 172800,
+  "policy": {
+    "purpose": "initial_allowance",
+    "reason": "Internal working allocation; the orchestrator may revise it toward the unchanged goal.",
+    "estimate": {
+      "remaining_min_seconds": 0,
+      "remaining_max_seconds": 2700,
+      "confidence": "low",
+      "basis": "Initial allocation; replace with an evidence-based estimate as work develops."
+    },
+    "revision_ceiling_seconds": 172800,
+    "review_after_seconds": 0
+  },
+  "created_at": "2026-11-02T18:37:05.888816+00:00",
+  "scope_reconciliations": [
+    {
+      "at": "2026-11-02T20:42:38.406105+00:00",
+      "by": "b135913888b64f8b",
+      "reason": "Repair the stale framework-0 project binding against accepted/reviewed framework 1 while preserving the unchanged physical-booth owner boundary, selected goals and requirements. Retain the 2700-second allowance and ceiling, including 979.374372 seconds consumed.",
+      "compatibility_review": "The retained comparative digital booth feasibility remains compatible with the accepted freestanding, unanchored, adjustable-light and collapsible-shield intent. Outcome scope revision 1 is unchanged. Capacity, stability, fabrication readiness and actual physical performance remain unresolved. Discovery/digital-design restrictions remain intact: no purchase, fabrication or device operation, and no render-based physical verification. This reconciliation neither continues work nor grants authority.",
+      "previous_account_revision": 1,
+      "account_revision": 2,
+      "framework_revision": 1,
+      "latest_task_id": "b40dd683929045b8",
+      "consumed_seconds": 979.374372,
+      "remaining_seconds": 1720.625628,
+      "references": [
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/effort-scope-compatibility-2026-11-02.json",
+          "label": "Physical-booth retained-work compatibility assessment",
+          "file_key": "FILE-269",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Effort scope compatibility"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/kickoff-evidence-v1.md",
+          "label": "Original ownership, delivery intent and exclusions",
+          "file_key": "DOC-001",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Kickoff evidence and shared interface seed"
+        }
+      ],
+      "evidence_pins": [
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/effort-scope-compatibility-2026-11-02.json",
+          "sha256": "7f90223276431600e6a7d490361d5b5ba8e81045793de4d366257d363f0bb61c",
+          "file_key": "FILE-269",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Effort scope compatibility"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/kickoff-evidence-v1.md",
+          "sha256": "2e3c8c814bde63bec1aeac34250df770c8b2598ad7c687ddf7080bd6b03e81ae",
+          "file_key": "DOC-001",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Kickoff evidence and shared interface seed"
+        }
+      ],
+      "funding_changed": false,
+      "dispatch_created": false,
+      "restrictions_changed": false
+    },
+    {
+      "at": "2026-11-04T18:37:28.560824+00:00",
+      "by": "aef7cabd19164917",
+      "reason": "Bind retained physical-booth effort to accepted framework2 without resetting funding, consumption or history.",
+      "compatibility_review": "The latest settled task88ac67bc54414890 supplies seven provisional exports, a source-bound handoff and explicit material accounting. Earlier comparison, geometry corrections and passing checks remain compatible with unchanged goals and validation methods. Owner boundary, scope1, selected goals and requirements are unchanged. The owner remains digital-only; framework2 separately permits the bounded client-operated joint stage subject to actual readiness, existing resources, cumulative500g PETG and at most one local revision. No purchase, powered motion, ballast/release/drop or full-booth authority is inferred. New stock observations justify only affected preflight/adaptation, not replaying retained work.",
+      "previous_account_revision": 11,
+      "account_revision": 12,
+      "framework_revision": 2,
+      "latest_task_id": "88ac67bc54414890",
+      "consumed_seconds": 15208.088932,
+      "remaining_seconds": 391.91106799999943,
+      "references": [
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/framework2-retained-work-review-v1.md",
+          "label": "Accepted scope and retained compatibility",
+          "file_key": "DOC-236",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Accepted framework2 retained-work review"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/setup-response-22d76ee5-assessment-v1.md",
+          "label": "Current evidence and preserved exclusions",
+          "file_key": "DOC-237",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Setup response and stock-constrained continuation"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/joint-stage-prep-v1/first-stage-handoff.md",
+          "label": "Retained contribution and limitations",
+          "file_key": "DOC-234",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "First-stage joint-learning handoff"
+        }
+      ],
+      "evidence_pins": [
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/framework2-retained-work-review-v1.md",
+          "sha256": "4452eaf45556b0823c7c4d7a7fab36e258dd4be2a86c3bba3bc2f37b148fbc86",
+          "file_key": "DOC-236",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Accepted framework2 retained-work review"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/coordination/setup-response-22d76ee5-assessment-v1.md",
+          "sha256": "a7e3b42556ed663f48930b1c9a447ff1708932eb5c6040b8b597b2eb38881e52",
+          "file_key": "DOC-237",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "Setup response and stock-constrained continuation"
+        },
+        {
+          "kind": "artifact",
+          "target": "artifacts/outcomes/physical-booth/joint-stage-prep-v1/first-stage-handoff.md",
+          "sha256": "901a5847920930a3f8d1346c9743e65752e8fc4f1638e642b9df1a6081c12c6f",
+          "file_key": "DOC-234",
+          "document_id": null,
+          "document_version": null,
+          "canonical_title": "First-stage joint-learning handoff"
+        }
+      ],
+      "funding_changed": false,
+      "dispatch_created": false,
+      "restrictions_changed": false
+    }
+  ],
+  "internal_ceiling_history": [
+    {
+      "at": "2026-11-03T00:49:12.494405+00:00",
+      "from": 2700,
+      "to": 3900,
+      "by": "2ddc838e45434aec"
+    },
+    {
+      "at": "2026-11-03T02:07:35.712528+00:00",
+      "from": 3900,
+      "to": 5400,
+      "by": "0c23845dca544a00"
+    },
+    {
+      "at": "2026-11-03T02:51:38.036750+00:00",
+      "from": 5400,
+      "to": 6300,
+      "by": "0b1d95055c414f72"
+    },
+    {
+      "at": "2026-11-03T17:22:58.154688+00:00",
+      "from": 6300,
+      "to": 7200,
+      "by": "6c9a4dd322c94ec6"
+    },
+    {
+      "at": "2026-11-03T17:59:10.536644+00:00",
+      "from": 7200,
+      "to": 9000,
+      "by": "88907e350a154dc4"
+    },
+    {
+      "at": "2026-11-04T00:46:33.604673+00:00",
+      "from": 9000,
+      "to": 12000,
+      "by": "c4573c58502942d2"
+    },
+    {
+      "at": "2026-11-04T02:02:45.944896+00:00",
+      "from": 12000,
+      "to": 13800,
+      "by": "5763d28e7bd0468f"
+    },
+    {
+      "at": "2026-11-04T02:37:29.106095+00:00",
+      "from": 13800,
+      "to": 14700,
+      "by": "a8c3b454ca944b43"
+    },
+    {
+      "at": "2026-11-04T09:11:45.939979+00:00",
+      "from": 14700,
+      "to": 15600,
+      "by": "8e42419d50a44025"
+    },
+    {
+      "at": "2026-11-04T18:37:28.561244+00:00",
+      "from": 15600,
+      "to": 16800,
+      "by": "aef7cabd19164917"
+    },
+    {
+      "at": "2026-11-04T19:47:14.854755+00:00",
+      "from": 16800,
+      "to": 18600,
+      "by": "40c93a1e5e49490c"
+    },
+    {
+      "at": "2026-11-04T20:51:11.008276+00:00",
+      "from": 18600,
+      "to": 20400,
+      "by": "7773a2349cf84a4f"
+    },
+    {
+      "at": "2026-11-05T05:58:39.167360+00:00",
+      "from": 20400,
+      "to": 22800,
+      "by": "ab1c1d5918f94d1e"
+    },
+    {
+      "at": "2026-11-05T07:10:43.637195+00:00",
+      "from": 22800,
+      "to": 24600,
+      "by": "19b63ea53dd34a96"
+    },
+    {
+      "at": "2026-11-05T09:20:31.035891+00:00",
+      "from": 24600,
+      "to": 26400,
+      "by": "2e2ff74c40fa40d5"
+    },
+    {
+      "at": "2026-11-07T00:39:57.808485+00:00",
+      "from": 26400,
+      "to": 28800,
+      "by": "1067333379e5442c"
+    },
+    {
+      "at": "2026-11-08T07:50:28.992615+00:00",
+      "from": 28800,
+      "to": 32400,
+      "by": "24491374b2d0445c"
+    },
+    {
+      "at": "2026-11-10T23:03:56.380241+00:00",
+      "from": 32400,
+      "to": 36000,
+      "by": "c724d7b27806408e"
+    },
+    {
+      "at": "2026-11-11T10:51:23.577605+00:00",
+      "from": 36000,
+      "to": 39000,
+      "by": "69aa1ef1f79048e7"
+    },
+    {
+      "at": "2026-11-11T12:13:38.983813+00:00",
+      "from": 39000,
+      "to": 40200,
+      "by": "0a9ea1c545e542bf"
+    },
+    {
+      "at": "2026-11-11T12:32:45.239817+00:00",
+      "from": 40200,
+      "to": 41400,
+      "by": "6faf546dd01046a8"
+    },
+    {
+      "at": "2026-11-11T13:06:03.306202+00:00",
+      "from": 41400,
+      "to": 42000,
+      "by": "3d43723972dc45e0"
+    },
+    {
+      "at": "2026-11-11T18:19:15.916453+00:00",
+      "from": 42000,
+      "to": 43800,
+      "by": "6e0fa6621d76489f"
+    },
+    {
+      "at": "2026-11-11T18:45:30.437231+00:00",
+      "from": 43800,
+      "to": 45600,
+      "by": "6ccfc2d634d64ede"
+    },
+    {
+      "at": "2026-11-12T00:09:57.255005+00:00",
+      "from": 45600,
+      "to": 46800,
+      "by": "47d5a8ff25774937"
+    },
+    {
+      "at": "2026-11-12T00:33:27.173694+00:00",
+      "from": 46800,
+      "to": 48600,
+      "by": "4fdc61d2933149c3"
+    },
+    {
+      "at": "2026-11-12T01:19:48.988943+00:00",
+      "from": 48600,
+      "to": 49800,
+      "by": "59b39955421f4916"
+    },
+    {
+      "at": "2026-11-12T09:23:37.569902+00:00",
+      "from": 49800,
+      "to": 51000,
+      "by": "a021b357912e4072"
+    },
+    {
+      "at": "2026-11-12T09:39:19.569690+00:00",
+      "from": 51000,
+      "to": 51600,
+      "by": "4d37d6f8b9bb4b36"
+    },
+    {
+      "at": "2026-11-12T19:41:06.244381+00:00",
+      "from": 51600,
+      "to": 52200,
+      "by": "ae32b9b6d13d42ef"
+    },
+    {
+      "at": "2026-11-12T19:51:02.369295+00:00",
+      "from": 52200,
+      "to": 52800,
+      "by": "c56edc5b228046d2"
+    },
+    {
+      "at": "2026-11-13T07:02:25.481154+00:00",
+      "from": 52800,
+      "to": 55200,
+      "by": "081cb08ed5f04d1c"
+    },
+    {
+      "at": "2026-11-13T08:01:41.246946+00:00",
+      "from": 55200,
+      "to": 56400,
+      "by": "736aeb5f8d574664"
+    },
+    {
+      "at": "2026-11-13T18:36:08.947214+00:00",
+      "from": 56400,
+      "to": 57600,
+      "by": "9102e590e55140ae"
+    },
+    {
+      "at": "2026-11-13T19:00:58.505550+00:00",
+      "from": 57600,
+      "to": 58500,
+      "by": "8a5b0383bd4544dc"
+    },
+    {
+      "at": "2026-11-13T19:15:44.085519+00:00",
+      "from": 58500,
+      "to": 59700,
+      "by": "d11b5ed7c4df40aa"
+    },
+    {
+      "at": "2026-11-13T20:06:14.017267+00:00",
+      "from": 59700,
+      "to": 60600,
+      "by": "dbbae4a5b89249ed"
+    },
+    {
+      "at": "2026-11-13T20:26:17.949018+00:00",
+      "from": 60600,
+      "to": 61500,
+      "by": "decb6dc6c13649f7"
+    },
+    {
+      "at": "2026-11-13T21:06:33.427725+00:00",
+      "from": 61500,
+      "to": 62100,
+      "by": "a69a14f684bf49a8"
+    },
+    {
+      "at": "2026-11-13T21:16:56.840997+00:00",
+      "from": 62100,
+      "to": 62700,
+      "by": "6991bf94ea494076"
+    },
+    {
+      "at": "2026-11-13T21:31:22.548072+00:00",
+      "from": 62700,
+      "to": 63900,
+      "by": "aa63c568fa3b40d2"
+    },
+    {
+      "at": "2026-11-13T21:44:40.966228+00:00",
+      "from": 63900,
+      "to": 69300,
+      "by": "b57a50ab9078493f"
+    },
+    {
+      "at": "2026-11-13T22:56:31.227317+00:00",
+      "from": 69300,
+      "to": 72900,
+      "by": "06634357d12245ca"
+    },
+    {
+      "at": "2026-11-14T06:15:34.899711+00:00",
+      "from": 72900,
+      "to": 74700,
+      "by": "4171b7147cfa47e6"
+    },
+    {
+      "at": "2026-11-14T06:51:29.854432+00:00",
+      "from": 74700,
+      "to": 76500,
+      "by": "5cecc056ba744f14"
+    },
+    {
+      "at": "2026-11-14T07:38:23.442644+00:00",
+      "from": 76500,
+      "to": 81900,
+      "by": "06ad4adf94524755"
+    },
+    {
+      "at": "2026-11-14T09:15:14.573265+00:00",
+      "from": 81900,
+      "to": 83700,
+      "by": "bb6edc50032846b6"
+    },
+    {
+      "at": "2026-11-14T10:28:35.033390+00:00",
+      "from": 83700,
+      "to": 86400,
+      "by": "ec35dc215c35465b"
+    },
+    {
+      "at": "2026-11-14T21:24:25.268116+00:00",
+      "from": 86400,
+      "to": 172800,
+      "by": "b1da7bc0bbb1457a"
+    }
+  ],
+  "reason": "Apply the explicitly authorized additional 86400 seconds to existing account b40dd683929045b8. The running maximum is confirmed as 172800. Preserve approximately 86399.889882 seconds consumed and the existing owner/session and scope.",
+  "remaining_work": "Resume from recovered foot evidence and the latest nominal-geometry assessment. First allocate 7200 seconds to a coherent base/support integration and cost milestone, preserving completed research and checks.",
+  "decided_by": "b1da7bc0bbb1457a",
+  "decided_at": "2026-11-14T21:24:25.268389+00:00",
+  "consumed_at_decision": 86399.88988199997,
+  "references": [
+    {
+      "kind": "artifact",
+      "target": "artifacts/coordination/physical-resumption-b1da7bc0-v1/allocation-and-reconciliation.json",
+      "label": "Exact authorization and preserved account/session bindings",
+      "file_key": "FILE-32540",
+      "document_id": null,
+      "document_version": null,
+      "canonical_title": "Allocation and reconciliation"
+    },
+    {
+      "kind": "artifact",
+      "target": "artifacts/coordination/physical-resumption-b1da7bc0-v1/resumption-and-next-result.md",
+      "label": "Reconciled starting point and next result",
+      "file_key": "DOC-1563",
+      "document_id": null,
+      "document_version": null,
+      "canonical_title": "Resume the preserved physical-booth result with the extended account"
+    }
+  ]
+}

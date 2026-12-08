@@ -1,0 +1,41 @@
+{
+  "live": true,
+  "port": 8767,
+  "discussion_slots": 3,
+  "work_slots": 6,
+  "project_work_slots": 3,
+  "private_store_present": true,
+  "workspaces": [
+    {
+      "slug": "auto-photo-booth-8",
+      "workspace_unchanged": true,
+      "control": "pause",
+      "discussions": 0,
+      "pool": {
+        "limit": 3,
+        "running": 0,
+        "queued": 0,
+        "independent_from": "project execution and Project Guide"
+      }
+    },
+    {
+      "slug": "auto-photo-booth-9",
+      "workspace_unchanged": true,
+      "control": "message",
+      "discussions": 0,
+      "pool": {
+        "limit": 3,
+        "running": 0,
+        "queued": 0,
+        "independent_from": "project execution and Project Guide"
+      }
+    }
+  ],
+  "native": true,
+  "browser": true,
+  "regression": {
+    "tests": 535,
+    "skipped": 46,
+    "passed": true
+  }
+}

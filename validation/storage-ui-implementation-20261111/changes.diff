@@ -1,0 +1,516 @@
+--- validation/storage-ui-implementation-20261111/before/src/fab_sync/web/agents.py
++++ src/fab_sync/web/agents.py
+@@ -1219,6 +1219,13 @@
+                 from .v3_policy import digest
+                 path=self.workspace.location(slug)/'artifacts/webui/reports/raw'/(job['id']+'-native-'+digest(data['turn_id'])[:20]+'.json')
+                 write_json(path,{'job_id':job['id'],'turn_id':data['turn_id'],'raw_text':data['text'],'at':now()})
++                return
++            from .live_store import HOT_FIELDS
++            if kind in {'heartbeat', 'activity'} or kind == 'phase' and data and set(data) <= HOT_FIELDS:
++                with self.lock:
++                    if not stop.is_set():
++                        self.workspace.record_progress(slug, job, data if kind == 'phase' else None,
++                                                       data if kind == 'activity' else None)
+                 return
+             def write(s):
+                 update_job(s, last_activity=now())
+--- validation/storage-ui-implementation-20261111/before/src/fab_sync/web/design.py
++++ src/fab_sync/web/design.py
+@@ -44,55 +44,46 @@
+     return value[:1].upper() + value[1:] if value else 'Untitled artifact'
+ 
+ 
+-def catalog(workspace, slug):
++def catalog(workspace, slug, *, state=None):
+     root = workspace.location(slug)
+-    state = workspace.snapshot(slug)
++    state = state if state is not None else workspace.read_projection(slug)[0]['catalog']
+     metadata = state.get('artifact_metadata', {})
+     organization = state.get('artifact_organization', {})
+     cache = getattr(workspace, '_artifact_titles', {})
+     from .documents import catalog_fields
+     managed = catalog_fields(state)
+     files, live = [], set()
+-    for base in (root / 'artifacts', root / 'renders'):
+-        if not base.is_dir():
++    from .catalog_cache import candidates
++    for relative, path, stat in candidates(root, state):
++        name = path.name
++        try:
++            key = (str(path), stat.st_mtime_ns, stat.st_ctime_ns, stat.st_size)
++            live.add(key)
++            if key not in cache:
++                heading = ''
++                if path.suffix.lower() == '.md':
++                    with path.open(errors='replace') as f:
++                        match = re.search(r'^#\s+(.+)$', f.read(65536), re.M)
++                        heading = match[1].strip()[:300] if match else ''
++                fallback = readable(path.stem)
++                if path.stem.lower() in {'readme', 'checkpoint', 'report', 'results', 'manifest'}:
++                    fallback = f'{readable(path.parent.name)} — {fallback}'
++                    if heading:
++                        heading = f'{readable(path.parent.name)} — {heading}'
++                cache[key] = heading or fallback
++        except (OSError, ValueError):
+             continue
+-        for directory, dirs, names in os.walk(base, followlinks=False):
+-            dirs[:] = [d for d in dirs if not d.startswith('.') and not (Path(directory) / d).is_symlink()]
+-            for name in names:
+-                path = Path(directory) / name
+-                if path.suffix.lower() not in ARTIFACT_EXTENSIONS:
+-                    continue
+-                relative = path.relative_to(root).as_posix()
+-                try:
+-                    path = safe_file(root, relative)
+-                    stat = path.stat()
+-                    key = (str(path), stat.st_mtime_ns, stat.st_size)
+-                    live.add(key)
+-                    if key not in cache:
+-                        heading = ''
+-                        if path.suffix.lower() == '.md':
+-                            with path.open(errors='replace') as f:
+-                                match = re.search(r'^#\s+(.+)$', f.read(65536), re.M)
+-                                heading = match[1].strip()[:300] if match else ''
+-                        fallback = readable(path.stem)
+-                        if path.stem.lower() in {'readme', 'checkpoint', 'report', 'results', 'manifest'}:
+-                            fallback = f'{readable(path.parent.name)} — {fallback}'
+-                            if heading:
+-                                heading = f'{readable(path.parent.name)} — {heading}'
+-                        cache[key] = heading or fallback
+-                except (OSError, ValueError):
+-                    continue
+-                info = metadata.get(relative, {})
+-                files.append({'path': relative, 'name': name, 'type': path.suffix.lower()[1:],
+-                              'size': stat.st_size, 'modified': stat.st_mtime,
+-                              'title': info.get('title') or cache[key], 'summary': info.get('summary', ''),
+-                              'collections': info.get('collections') or [],
+-                              'design_set': info.get('design_set', ''),
+-                              'labels': info.get('labels', []), 'relationships': info.get('relationships', []),
+-                              **managed.get(relative, {}),
+-                              'report_job_id': info.get('report_job_id'), 'described_by': info.get('updated_by'),
+-                              'metadata_revision': info.get('revision', 0),
+-                              'description_source': 'human' if info.get('human_fields') else 'manager' if info else 'file'})
++        info = metadata.get(relative, {})
++        files.append({'path': relative, 'name': name, 'type': path.suffix.lower()[1:],
++                      'size': stat.st_size, 'modified': stat.st_mtime,
++                      'title': info.get('title') or cache[key], 'summary': info.get('summary', ''),
++                      'collections': info.get('collections') or [],
++                      'design_set': info.get('design_set', ''),
++                      'labels': info.get('labels', []), 'relationships': info.get('relationships', []),
++                      **managed.get(relative, {}),
++                      'report_job_id': info.get('report_job_id'), 'described_by': info.get('updated_by'),
++                      'metadata_revision': info.get('revision', 0),
++                      'description_source': 'human' if info.get('human_fields') else 'manager' if info else 'file'})
+     # Keep other projects' entries, but evict obsolete revisions for this project.
+     workspace._artifact_titles = {k: v for k, v in cache.items() if k in live or not Path(k[0]).is_relative_to(root)}
+     dates = workspace.artifact_dates(slug, [f['path'] for f in files])
+--- validation/storage-ui-implementation-20261111/before/src/fab_sync/web/file_keys.py
++++ src/fab_sync/web/file_keys.py
+@@ -69,8 +69,17 @@
+     try:
+         _schema(db)
+         # Ordinary snapshots are reads. Allocate identities only when the known set changes.
+-        paths={p:{'file_key':k,'document_id':d,'document_version':v} for p,k,d,v in db.execute('SELECT path,file_key,document_id,version FROM file_key_paths')}
+-        identities=dict(db.execute('SELECT identity,file_key FROM file_keys'))
++        paths={}
++        needed=sorted(wanted)
++        for offset in range(0,len(needed),400):
++            batch=needed[offset:offset+400]
++            paths.update({p:{'file_key':k,'document_id':d,'document_version':v} for p,k,d,v in db.execute(
++                'SELECT path,file_key,document_id,version FROM file_key_paths WHERE path IN ('+','.join('?' for _ in batch)+')',batch)})
++        identities={}
++        needed=['document:'+d['id'] for d in docs.values() if d.get('versions')]
++        for offset in range(0,len(needed),400):
++            batch=needed[offset:offset+400]
++            identities.update(db.execute('SELECT identity,file_key FROM file_keys WHERE identity IN ('+','.join('?' for _ in batch)+')',batch))
+         settled=valid<=paths.keys() and all('document:'+d['id'] in identities and all(
+             paths.get(v['path'])=={'file_key':identities['document:'+d['id']],'document_id':d['id'],'document_version':v['version']}
+             for v in d.get('versions',[])) for d in docs.values() if d.get('versions'))
+--- validation/storage-ui-implementation-20261111/before/src/fab_sync/web/guide.py
++++ src/fab_sync/web/guide.py
+@@ -220,7 +220,12 @@
+         def emit(kind, data):
+             with self.lock:
+                 if not stop.is_set() and kind in {'phase', 'assignment'}:
++                    from .live_store import HOT_FIELDS
++                    if kind == 'phase' and data and set(data) <= HOT_FIELDS:
++                        self.workspace.record_progress(slug, job, data, channel='guide_jobs')
++                        return
+                     self.workspace.mutate(slug, lambda s: update(s, **data))
++                    job.update(data)
+         try:
+             with self.lock:
+                 if stop.is_set():
+--- validation/storage-ui-implementation-20261111/before/src/fab_sync/web/server.py
++++ src/fab_sync/web/server.py
+@@ -299,6 +299,16 @@
+                         snapshot['work_pool']=self.server.runtime.work_pool()
+                         snapshot['result_views']=listing(snapshot,w.location(slug))
+                     self._send(200,snapshot)
++                elif parts[3:]==['updates'] and not write:
++                    query=parse_qs(url.query)
++                    def integer(name, default):
++                        try:return int(query.get(name,[default])[0])
++                        except (ValueError,TypeError):raise ValueError('Invalid update cursor')
++                    update=w.updates(slug,version=integer('version',-1),after_activity=max(0,integer('after_activity',0)))
++                    update['work_pool']=self.server.runtime.work_pool()
++                    self._send(200,update)
++                elif parts[3:]==['catalog'] and not write:
++                    self._send(200,w.catalog_cache.get(slug,force=parse_qs(url.query).get('force')==['1']))
+                 elif parts[3:]==['intake'] and not write:
+                     if not w.v3:raise ValueError('Project intake requires v3.')
+                     from .project_intake import status
+--- validation/storage-ui-implementation-20261111/before/src/fab_sync/web/static/app.js
++++ src/fab_sync/web/static/app.js
+@@ -48,6 +48,8 @@
+ let projects = [], state = null, artifacts = [], resources = null, token = '', route = 'overview', chatChannel = 'guide';
+ let connected = true, agentAvailable = true, pollBusy = false, loadSequence = 0, disposePreview = null;
+ let projectLoading = false;
++let catalogState = {slug:null,revision:null,loading:false,error:'',pendingRender:false};
++const catalogFlights = new Map();
+ let guideQueueAvailable = false;
+ const chatSends = new Set();
+ let resourceTab = 'knowledge', designTab = 'evidence';
+@@ -407,15 +409,18 @@
+   $('#app').inert = true;
+   $('#app').setAttribute('aria-busy','true');
+   try {
+-    const [next, files] = await Promise.all([api(`/api/projects/${slug}`),api(`/api/projects/${slug}/artifacts`)]);
++    const next = await api(`/api/projects/${slug}`);
+     if (sequence !== loadSequence) return;
+     const projectChanged=state && state.slug!==slug;
+     const url=new URL(location.href);
+     if(url.searchParams.has('project'))url.searchParams.set('project',slug);
+     if(projectChanged && documentRoute){documentRoute=null;url.hash='#files';}if(projectChanged&&externalRoute){externalRoute=null;url.hash='#costs';}
+     history.replaceState(null,'',url);
+-    reconcileAnswerDrafts(next); state = next; artifacts = files; localStorage.setItem('fabsync-project', slug);
++    reconcileAnswerDrafts(next); state = next;
++    artifacts = []; catalogState = {slug,revision:null,loading:true,error:'',pendingRender:false};
++    localStorage.setItem('fabsync-project', slug);
+     render();
++    requestCatalog().catch(()=>{});
+   } catch(error) {
+     if (sequence === loadSequence) throw error;
+   } finally {
+@@ -431,6 +436,65 @@
+   }
+ }
+ let resultViewRefreshPending=false;
++function editingProject() {
++  return Boolean(document.querySelector('[data-knowledge-form="record"]')) ||
++    document.activeElement?.id !== 'chat-input' && ['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
++}
++function catalogNotice() {
++  if(catalogState.slug!==state?.slug) return '';
++  const message=catalogState.error || (catalogState.loading?'Loading project files…':'');
++  return message?`<p class="notice" role="status">${esc(message)}</p>`:'';
++}
++async function requestCatalog(force=false) {
++  const slug=state?.slug, sequence=loadSequence;
++  if(!slug) return;
++  catalogState.loading=true;
++  let flight=catalogFlights.get(slug);
++  if(flight) {
++    flight.force ||= force;
++  } else {
++    flight={force:false,promise:null};
++    flight.promise=(async()=>{
++      let result=await api(`/api/projects/${slug}/catalog${force?'?force=1':''}`);
++      while(flight.force) {flight.force=false;result=await api(`/api/projects/${slug}/catalog?force=1`);}
++      return result;
++    })();
++    catalogFlights.set(slug,flight);
++    flight.promise.finally(()=>{if(catalogFlights.get(slug)===flight)catalogFlights.delete(slug);}).catch(()=>{});
++  }
++  try {
++    const result=await flight.promise;
++    if(state?.slug!==slug || sequence!==loadSequence) return;
++    artifacts=result.files;
++    catalogState={slug,revision:result.revision,loading:false,error:'',pendingRender:true};
++    if(!editingProject()&&!$('#modal').open) {rememberDraft();render();catalogState.pendingRender=false;}
++  } catch(error) {
++    if(state?.slug===slug && sequence===loadSequence) {
++      catalogState.loading=false;catalogState.error='Project files could not be refreshed. Retrying shortly.';
++      catalogState.pendingRender=true;
++      if(!editingProject()&&!$('#modal').open){rememberDraft();render();catalogState.pendingRender=false;}
++    }
++    throw error;
++  }
++}
++function applyProgress(update) {
++  for(const patch of update.progress||[]) {
++    const job=state[patch.channel]?.find(j=>j.id===patch.id);
++    if(!job) continue;
++    const {turn_usage,...fields}=patch.fields;
++    Object.assign(job,fields);
++    if(turn_usage)job.turn_usage={...job.turn_usage,...turn_usage};
++  }
++  if(update.activity?.length) {
++    const seen=new Set(state.activity.map(a=>a.id));
++    state.activity=[...state.activity,...update.activity.filter(a=>!seen.has(a.id))].slice(-1000);
++  }
++  for(const result of update.result_freshness||[]) {
++    const row=state.result_views?.find(r=>r.id===result.id);
++    if(row&&row.stale_reason!==result.stale_reason){row.stale_reason=result.stale_reason;resultViewRefreshPending=true;}
++  }
++  for(const key of ['project_status','channel_status','v3_resources','work_pool','sync'])if(update[key])state[key]=update[key];
++}
+ async function refresh(force=false) {
+   if(route==='discussion')discussionUI.poll();
+   if(route==='resources'&&resourceTab==='knowledge')knowledgeUI.poll();
+@@ -439,21 +503,22 @@
+   const slug = state.slug, sequence = loadSequence;
+   try {
+     if(!connected) applyBootstrap(await api('/api/bootstrap'));
+-    const next = await api(`/api/projects/${slug}`);
++    const update = await api(`/api/projects/${slug}/updates?version=${state.version}&after_activity=${state.sync?.activity_cursor||0}`);
+     if (state.slug !== slug || sequence !== loadSequence) return;
+     connected = true;
+-    const resultViewsChanged=JSON.stringify(next.result_views?.map(r=>[r.id,r.stale_reason]))!==JSON.stringify(state.result_views?.map(r=>[r.id,r.stale_reason]));
+-    resultViewRefreshPending ||= resultViewsChanged;
+-    const changed = resultViewRefreshPending || next.version !== state.version || renderedVersion !== next.version
+-      || JSON.stringify(next.work_pool)!==JSON.stringify(state.work_pool);
+-    if (changed || force) {
+-      const newEvidence=JSON.stringify(next.external_records)!==JSON.stringify(state.external_records) || JSON.stringify(next.documents)!==JSON.stringify(state.documents) || JSON.stringify(next.artifact_organization)!==JSON.stringify(state.artifact_organization) || JSON.stringify(next.artifact_metadata)!==JSON.stringify(state.artifact_metadata) || JSON.stringify(next.jobs.map(j=>[j.id,j.status]))!==JSON.stringify(state.jobs.map(j=>[j.id,j.status]));
+-      if(newEvidence) { const files=await api(`/api/projects/${slug}/artifacts`); if(state.slug!==slug || sequence!==loadSequence) return; artifacts=files; }
+-      rememberDraft(); reconcileAnswerDrafts(next); state = next;
+-      const editing = Boolean(document.querySelector('[data-knowledge-form="record"]')) || document.activeElement?.id !== 'chat-input' && ['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
+-      if ((!editing && !$('#modal').open) || force) render();
+-      else { if(route==='activity' && document.activeElement?.closest('.activity-toolbar')) activityUI.refresh(); if(route==='coordination' && document.activeElement?.closest('.workstream-toolbar')) coordinationUI.refresh(); renderIndicators(); }
+-    } else renderIndicators();
++    const contentChanged=update.version!==state.version || update.sync?.epoch!==state.sync?.epoch;
++    const progressChanged=update.sync?.progress_revision!==state.sync?.progress_revision;
++    const poolChanged=JSON.stringify(update.work_pool)!==JSON.stringify(state.work_pool);
++    if(contentChanged||force) {
++      const next=await api(`/api/projects/${slug}`);
++      if(state.slug!==slug||sequence!==loadSequence)return;
++      rememberDraft();reconcileAnswerDrafts(next);state=next;
++    } else applyProgress(update);
++    if(update.catalog_revision!==catalogState.revision&&!catalogFlights.has(slug))requestCatalog().catch(()=>{});
++    const changed=contentChanged||force||renderedVersion!==state.version||resultViewRefreshPending||poolChanged||catalogState.pendingRender||
++      progressChanged&&route==='activity'||route==='autonomy';
++    if(changed&&(!editingProject()&&!$('#modal').open||force)) {render();catalogState.pendingRender=false;}
++    else {if(route==='activity')activityUI.refresh();renderIndicators();}
+   } catch { connected = false; renderIndicators(); }
+   finally { pollBusy = false; if(route==='resources'&&resourceTab==='knowledge')knowledgeUI.poll(); }
+ }
+@@ -576,7 +641,7 @@
+   if (route === 'decisions') return outcomeUI.reviews(decisions());
+   if (route === 'resources') return resourcesPage();
+   if (route === 'activity') return executionUI.panel()+activityUI.page();
+-  if (route === 'files') return `<div class="project-file-tools"><button class="button quiet" data-route="sketchbook">${icon('designing')} Sketchbook</button></div>`+filesUI.page();
++  if (route === 'files') return catalogNotice()+`<div class="project-file-tools"><button class="button quiet" data-route="sketchbook">${icon('designing')} Sketchbook</button><button class="button quiet" data-action="refresh-artifacts">Refresh files</button></div>`+filesUI.page();
+   if (route === 'costs') return partsPage();
+   if (route === 'sketchbook') return designUI.page('sketchbook');
+   return outcomeUI.page();
+@@ -1234,7 +1299,7 @@
+       case 'close-modal': closeModal(); break;
+       case 'context-back': if(contextTrail.length>1) await openContext(contextTrail.at(-2).ref,true); break;
+       case 'retry-context': if(contextTrail.length) await openContext(contextTrail.at(-1).ref,false,true); break;
+-      case 'refresh-artifacts': artifacts=await api(`/api/projects/${state.slug}/artifacts`); render(); toast('Project artifacts refreshed'); break;
++      case 'refresh-artifacts': await requestCatalog(true); toast('Project artifacts refreshed'); break;
+       case 'new-project': formModal('Start a project','project-form',`${input('Project name','slug','','text','required pattern="[a-z0-9]+(-[a-z0-9]+)*" maxlength="80" placeholder="e.g. reading-lamp"')}<p class="field-hint">Lowercase letters, numbers, and hyphens. Stored in your configured external projects folder.</p><label>What would you like to make?<textarea name="brief" rows="5" required maxlength="12000" placeholder="A rough idea is a perfectly good starting point…"></textarea></label>`,'Create project'); break;
+       case 'edit-metrics': { const m=state.metrics; formModal('Cost & schedule','metrics-form',`<div class="form-grid">${input('Budget','budget',m.budget,'number','min="0" step="0.01"')}${input('Latest estimate','estimate',m.estimate,'number','min="0" step="0.01"')}${input(m.actual_source==='external_records'?'Separately reported spend (may overlap payments)':'Actual spend','actual',m.actual_source==='external_records'?m.reported_actual:m.actual,'number','min="0" step="0.01"')}${input('Currency','currency',m.currency,'text','required pattern="[A-Za-z]{3}" maxlength="3"')}${input('Target date','target_date',m.target_date,'date')}</div><label>Estimate scope & assumptions<textarea name="estimate_note" rows="3">${esc(m.estimate_note)}</textarea></label><p class="field-hint">Leave unknown amounts blank. Zero means a recorded amount of zero.</p>`); break; }
+       case 'new-part': formModal('Add a sourcing option','part-form',`${input('Part name','name','','text','required maxlength="500"')}${input('Supplier URL (optional)','url','','url')}<div class="form-grid">${input('Quantity','quantity','1','number','required min="0.001" step="any"')}${input('Unit price (leave unknown blank)','unit_price','','number','min="0" step="0.01"')}${input('Currency','currency',state.metrics.currency,'text','required pattern="[A-Za-z]{3}"')}</div><label>Specification<textarea name="specification" rows="3"></textarea></label>`,'Add part'); break;
+@@ -1655,7 +1720,7 @@
+   state:()=>state,artifacts:()=>artifacts,resources:()=>resources,records:recordReferences,fileURL,
+   available:()=>designLearningAvailable,collectionsAvailable:()=>artifactCollectionsAvailable,render,refresh,loadResources,closeModal,
+   mutate:async(action,data)=>(await mutate(action,data)).result,
+-  reloadArtifacts:async()=>{const slug=state.slug,files=await api(`/api/projects/${slug}/artifacts`);if(state.slug===slug){artifacts=files;render();}}
++  reloadArtifacts:async()=>{await requestCatalog(true);}
+ });
+ 
+ // Project-wide file intake shares the existing artifact and context views.
+--- validation/storage-ui-implementation-20261111/before/src/fab_sync/web/workspace.py
++++ src/fab_sync/web/workspace.py
+@@ -196,12 +196,29 @@
+             'report_at': report.get('at'), 'last_task_at': latest.get('finished_at') or latest.get('created_at')}
+ 
+ 
++def status_fields(state):
++    # Accounting/repair operations can encounter older incomplete job records.
++    # A display projection must not prevent those authoritative writes.
++    if any('status' not in j or 'channel' not in j for j in state['jobs']):
++        state = {**state, 'jobs': [{'status': 'unknown', 'channel': 'orchestrator', **j} for j in state['jobs']]}
++    status = project_status(state)
++    if state.get('app_version') == 3 and not any(j['status'] in {'running','stopping'} for j in state['jobs']) and any(j.get('client_bound_reached') and j['status']=='held' for j in state['jobs']):
++        status.update(state='waiting',label='Client resource boundary reached',can_start=False,can_resume=False,can_pause=False,
++            detail='Saved work is held by your explicit session-time limit or stop time. Adjust Delegation & resources to permit more work, or keep it held.')
++    if state.get('app_version') == 3 and state.get('is_example'):
++        status.update(label='Read-only frozen sample',detail='Explore the evidence and Project Guide. Create a new project to execute work or record client decisions.',can_start=False,can_resume=False,can_pause=False,can_stop=False)
++    return {'project_status': status, 'channel_status': {c: channel_status(state, c) for c in CHANNELS}}
++
++
+ class Workspace:
+     def __init__(self, root: Path, skills_root=None):
+         self.root = root.resolve()
++        self.epoch = identifier()
+         self.v3 = (self.root / 'state/v3.json').is_file()
+         from .skills import SkillCatalog
+         self.skills = SkillCatalog(self.root, skills_root)
++        from .catalog_cache import CatalogCache
++        self.catalog_cache = CatalogCache(self)
+ 
+     def projects(self):
+         result = []
+@@ -237,6 +254,9 @@
+         db = sqlite3.connect(directory / 'workspace.sqlite3', timeout=15)
+         db.execute('PRAGMA journal_mode=WAL')
+         db.execute('CREATE TABLE IF NOT EXISTS workspace (id INTEGER PRIMARY KEY CHECK (id=1), body TEXT NOT NULL)')
++        from .live_store import schema
++        with db:
++            schema(db)
+         return db, project
+ 
+     def mutate(self, slug, operation):
+@@ -246,6 +266,8 @@
+                 db.execute('BEGIN IMMEDIATE')
+                 row = db.execute('SELECT body FROM workspace WHERE id=1').fetchone()
+                 state = json.loads(row[0]) if row else self._initial(slug, project)
++                from .live_store import overlay, save_views
++                overlay(db, state)
+                 if row and state.get('owner_model_version')!=1:
+                     raise ValueError('This is not an owner-model v3 workspace. V2 and earlier project states are not imported.')
+                 if self.v3:
+@@ -258,6 +280,7 @@
+                 state['version'] += 1
+                 state['updated_at'] = now()
+                 db.execute('INSERT OR REPLACE INTO workspace VALUES (1, ?)', (json.dumps(state, allow_nan=False),))
++                save_views(db, state, flush=True)
+             return result
+         finally:
+             db.close()
+@@ -274,8 +297,15 @@
+         try:
+             db.execute('CREATE TABLE IF NOT EXISTS artifact_dates '
+                        '(path TEXT PRIMARY KEY, first_indexed_at TEXT NOT NULL, added_at TEXT)')
+-            rows = {p: (first, added) for p, first, added in
+-                    db.execute('SELECT path, first_indexed_at, added_at FROM artifact_dates')}
++            def selected():
++                rows = {}
++                wanted = sorted(paths | {''})
++                for offset in range(0, len(wanted), 400):
++                    batch = wanted[offset:offset+400]
++                    rows.update({p: (first, added) for p, first, added in db.execute(
++                        'SELECT path,first_indexed_at,added_at FROM artifact_dates WHERE path IN ('+','.join('?' for _ in batch)+')', batch)})
++                return rows
++            rows = selected()
+             if '' not in rows or paths - rows.keys():
+                 with db:
+                     db.execute('BEGIN IMMEDIATE')
+@@ -284,8 +314,7 @@
+                     db.executemany('INSERT OR IGNORE INTO artifact_dates VALUES (?, ?, ?)',
+                                    [(p, at, at if initialized else None) for p in paths])
+                     db.execute('INSERT OR IGNORE INTO artifact_dates VALUES (?, ?, NULL)', ('', at))
+-                rows = {p: (first, added) for p, first, added in
+-                        db.execute('SELECT path, first_indexed_at, added_at FROM artifact_dates')}
++                rows = selected()
+             return {p: {'first_indexed_at': first, 'added_at': added,
+                         'added_basis': 'catalog_registration' if added else None}
+                     for p, (first, added) in rows.items() if p in paths}
+@@ -295,13 +324,18 @@
+     def snapshot(self, slug, *, include_reading_data=False):
+         db, project = self._connect(slug)
+         try:
++            db.execute('BEGIN')
+             row = db.execute('SELECT body FROM workspace WHERE id=1').fetchone()
++            if row:
++                state = json.loads(row[0])
++                from .live_store import overlay, stamps
++                overlay(db, state)
++                state['sync'] = {**stamps(db), 'epoch': self.epoch, 'slug': slug}
+         finally:
+             db.close()
+         if not row:
+             self.mutate(slug, lambda state: None)
+             return self.snapshot(slug)
+-        state = json.loads(row[0])
+         if state.get('owner_model_version')!=1:raise ValueError('This is not an owner-model v3 workspace. Create a fresh project.')
+         state['chats'].setdefault('guide', [])
+         state.setdefault('guide_jobs', [])
+@@ -340,13 +374,7 @@
+             from .v3_policy import enrich
+             enrich(state)
+             state['app_root']=str(self.root)
+-        state['project_status'] = project_status(state)
+-        if self.v3 and not any(j['status'] in {'running','stopping'} for j in state['jobs']) and any(j.get('client_bound_reached') and j['status']=='held' for j in state['jobs']):
+-            state['project_status'].update(state='waiting',label='Client resource boundary reached',can_start=False,can_resume=False,can_pause=False,
+-                detail='Saved work is held by your explicit session-time limit or stop time. Adjust Delegation & resources to permit more work, or keep it held.')
+-        if self.v3 and state.get('is_example'):
+-            state['project_status'].update(label='Read-only frozen sample',detail='Explore the evidence and Project Guide. Create a new project to execute work or record client decisions.',can_start=False,can_resume=False,can_pause=False,can_stop=False)
+-        state['channel_status'] = {c: channel_status(state, c) for c in CHANNELS}
++        state.update(status_fields(state))
+         access = next((a for a in reversed(state['activity']) if a['title'] == 'Project file access verified'), None)
+         failures = [j for j in state['jobs'] if (j.get('error') or '').startswith('Project file access failed')]
+         failure = failures[-1] if failures else None
+@@ -360,6 +388,60 @@
+                 snap=j.pop('reading_snapshot',None)
+                 if snap:j.update(reading_as_of=snap['as_of'],reading_fingerprint=snap['project_fingerprint'])
+         return state
++
++    def read_projection(self, slug, *, after_activity=0, include_live=False, version=None):
++        """Coherent small reads; only the first legacy read builds a projection."""
++        from .live_store import ensure_views, stamps
++        db, _ = self._connect(slug)
++        try:
++            db.execute('BEGIN')
++            row = db.execute('SELECT body FROM workspace_views WHERE id=1').fetchone()
++            if not row:
++                db.rollback()
++                with db:
++                    db.execute('BEGIN IMMEDIATE')
++                    view = ensure_views(db)
++                if view is None:
++                    db.close()
++                    self.mutate(slug, lambda state: None)
++                    return self.read_projection(slug, after_activity=after_activity, include_live=include_live, version=version)
++                db.execute('BEGIN')
++                row = db.execute('SELECT body FROM workspace_views WHERE id=1').fetchone()
++            view = json.loads(row[0])
++            sync = {**stamps(db), 'epoch': self.epoch, 'slug': slug}
++            patches, activity = [], []
++            if include_live and version == view['version']:
++                patches = [{'channel': c, 'id': identity, 'fields': json.loads(body)} for c, identity, body in
++                           db.execute('SELECT channel,job_id,body FROM workspace_progress')]
++                activity = [json.loads(body) for body, in db.execute('SELECT body FROM workspace_activity WHERE seq>? ORDER BY seq', (after_activity,))]
++            return view, sync, patches, activity
++        finally:
++            db.close()
++
++    def updates(self, slug, *, version=None, after_activity=0):
++        from .v3_policy import resources
++        from .v3_results import stale_reason
++        view, sync, patches, activity = self.read_projection(slug, after_activity=after_activity, include_live=True, version=version)
++        result = {'version': view['version'], 'sync': sync,
++                  'catalog_revision': self.catalog_cache.peek_revision(slug, view['catalog'])}
++        if version != view['version']:
++            return result
++        resource_state = view['resources']
++        for patch in patches:
++            target = next((j for j in resource_state[patch['channel']] if j['id'] == patch['id']), None)
++            if target is not None:
++                fields = dict(patch['fields'])
++                target.setdefault('turn_usage', {}).update(fields.pop('turn_usage', {}))
++                target.update(fields)
++        result.update(project_status=view['project_status'], channel_status=view['channel_status'],
++                      v3_resources=resources(resource_state), progress=patches, activity=activity,
++                      result_freshness=[{'id': row['id'], 'stale_reason': stale_reason(view['evidence'], row, self.location(slug), display_cache=True)}
++                                        for row in view['evidence'].get('result_packages', {}).values()])
++        return result
++
++    def record_progress(self, slug, job, fields=None, activity=None, *, channel='jobs'):
++        from .live_store import record
++        return record(self, slug, job, fields, activity, channel=channel)
+ 
+     def _initial(self, slug, project):
+         brief = ''
+@@ -528,8 +610,7 @@
+         return self.mutate(slug, change)
+ 
+     def artifacts(self, slug):
+-        from .design import catalog
+-        return catalog(self, slug)
++        return self.catalog_cache.get(slug, force=True)['files']
+ 
+     def method_publication(self, slug, record_id, data=None, *, candidate_id=None):
+         from .design import MAX_KNOWLEDGE_NOTE_CHARS, publication_draft, get_method, method_digest

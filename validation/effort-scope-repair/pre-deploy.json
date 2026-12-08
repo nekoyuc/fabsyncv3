@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-11-02T20:40:21.616674+00:00",
+  "backup_directory": "/tmp/fabsync-effort-scope-repair-20261102",
+  "projects": {
+    "auto-photo-booth-8": {
+      "body_sha256": "331caa004fa639ae3ba2ab3d34aa16f7701c9a558af8f78f2094ceea51525851",
+      "control": {
+        "last_action": "pause",
+        "at": "2026-11-02T09:07:42.788973+00:00",
+        "paused_at": "2026-11-02T09:09:13.676981+00:00"
+      },
+      "busy_tasks": []
+    },
+    "auto-photo-booth-9": {
+      "body_sha256": "78a8aeca63681600593f5e23ff2755fa38c25758e5f8750178e150f1047982f1",
+      "control": {
+        "last_action": "resume",
+        "at": "2026-11-02T20:01:44.279906+00:00"
+      },
+      "busy_tasks": []
+    }
+  }
+}

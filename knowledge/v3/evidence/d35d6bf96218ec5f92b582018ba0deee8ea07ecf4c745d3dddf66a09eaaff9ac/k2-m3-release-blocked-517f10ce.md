@@ -1,0 +1,7 @@
+# K2: spare hardware confirmed, print package not queued
+
+Workshop request `fdbd4d9bf4684b1e`, event 761, answered yes to the specific loose M3 × 12 screw and matching plain nut question. That settles availability for the one authorized test. Actual thread form and tool fit remain point-of-use checks, not stock questions.
+
+The [staged print submission](k2-m3-release-dabf1ae5.json) was rejected before queueing: **“The 3MF does not retain the required process preset override for layer_height.”** No queue receipt or print start. Direct inspection of the exact archive shows `layer_height` and `initial_layer_print_height` saved at 0.125 while `different_settings_to_system` is `["", "", ""]` against `0.16mm Standard @BBL H2D`. The successful digital slice verified effective heights locally, not override persistence at handoff. The earlier 0.16 mm digital control missed the target gap. Do not suppress the required override check.
+
+The local correction is limited to making the intentional process departures persist in an editable copy. Give it a distinct filename, preserve the source and shapes, and fresh-slice the exact outgoing archive. Verify both heights, wall and support settings, exact source hash and consequential layers against the accepted geometry and 20 g all-in cap before any new submission. Do not re-run the rejected request or use another attempt allowance. The separate plug-end view still has its existing request. No camera fit or other fabrication follows.

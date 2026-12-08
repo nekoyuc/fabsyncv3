@@ -1,0 +1,571 @@
+--- validation/execution-supervisor-implementation-20261111/before/src/fab_sync/web/agents.py
++++ src/fab_sync/web/agents.py
+@@ -799,7 +799,7 @@
+     def start_project(self, slug):
+         """Start one coordination round, reusing saved project context."""
+         with self.lock:
+-            state = self.workspace.snapshot(slug)
++            state = self.workspace.state_snapshot(slug)
+             if not project_status(state)['can_start']:
+                 raise ValueError('This project already has active or queued work. Stop it before starting again.')
+             return self.submit(slug, 'orchestrator',
+@@ -1080,7 +1080,7 @@
+ 
+     def continue_task(self, slug, job_id):
+         with self.lock:
+-            state = self.workspace.snapshot(slug)
++            state = self.workspace.state_snapshot(slug)
+             original = next((j for j in state['jobs'] if j['id'] == job_id), None)
+             if not original or original['status'] not in {'failed', 'interrupted'}:
+                 raise ValueError('Only unfinished failed or interrupted tasks can be continued.')
+@@ -1280,7 +1280,12 @@
+                 from .framework import aligned
+                 record = next(j for j in s['jobs'] if j['id'] == job['id'])
+                 if record['status'] != 'queued':
+-                    raise ValueError('Task is no longer queued')
++                    return dict(record)
++                control=s.get('project_control',{}).get('last_action')
++                if record.get('v3') and control in {'pause','stop'}:
++                    record.update(status='held' if control=='pause' else 'cancelled')
++                    record['held_at' if control=='pause' else 'finished_at']=now()
++                    return dict(record)
+                 if c != 'orchestrator' and not job.get('outcome_key') and not aligned(s):
+                     raise ValueError('Project framework alignment is required before channel work can run.')
+                 record['framework_revision'] = s.get('framework', {}).get('revision', 0)
+@@ -1292,7 +1297,8 @@
+                 if stop.is_set():
+                     return
+                 job.update(self.workspace.mutate(slug, start))
+-            starting_state = self.workspace.snapshot(slug)
++            if job['status']!='running':return
++            starting_state = self.workspace.execution_snapshot(slug) if job.get('v3') else self.workspace.snapshot(slug)
+             starting_state['published_methods'] = self.workspace.published_methods()
+             result = self._produce_result(starting_state, job, emit, stop)
+             if stop.is_set():
+@@ -1599,7 +1605,7 @@
+             text(a['model_reason'], 'Model selection reason')
+ 
+     def cancel(self, slug, job_id):
+-        if any(j['id'] == job_id for j in self.workspace.snapshot(slug).get('guide_jobs', [])):
++        if any(j['id'] == job_id for j in self.workspace.state_snapshot(slug).get('guide_jobs', [])):
+             return self.guide.cancel(slug, job_id)
+         with self.lock:
+             def mark(s):
+--- validation/execution-supervisor-implementation-20261111/before/src/fab_sync/web/communications.py
++++ src/fab_sync/web/communications.py
+@@ -445,13 +445,17 @@
+     return None
+ 
+ 
+-def check_deadlines(state):
++def overdue_jobs(state):
+     moment=datetime.now(timezone.utc)
+     for j in state.get('external_owner_jobs',{}).values():
+         if j['status'] not in {'awaiting_receipt','received','running'}:continue
+         at=datetime.fromisoformat(j.get('received_at') or j['created_at'])
+         limit=j['receipt_timeout_seconds'] if j['status']=='awaiting_receipt' else j['return_timeout_seconds']
+-        if (moment-at).total_seconds()<limit:continue
++        if (moment-at).total_seconds()>=limit:yield j
++
++
++def check_deadlines(state):
++    for j in overdue_jobs(state):
+         prior=j['status'];j.update(status='status_unknown',updated_at=now())
+         publish(state,'external:'+j['task_id']+':overdue-'+digest([prior,j.get('received_at')])[:12],task_id=j['task_id'],outcome_key=j['outcome_key'],owner=j['owner'],
+             terminal_state='status_unknown',summary='External '+('assignment receipt' if prior=='awaiting_receipt' else 'return')+
+--- validation/execution-supervisor-implementation-20261111/before/src/fab_sync/web/knowledge_actions.py
++++ src/fab_sync/web/knowledge_actions.py
+@@ -17,23 +17,35 @@
+                 'scope_revision':job.get('outcome_scope_revision')},'status':'pending','attempts':0,'at':now()}
+ 
+ 
+-def deliver(workspace,slug):
+-    state=workspace.snapshot(slug)
++def deliver(workspace,slug,*,reads=None):
++    reads=reads or workspace.read_pass(slug)
++    state=reads.view('knowledge_outbox',job_fields=('id','status'))
+     rows=[r for r in state.get('knowledge_outbox',{}).values() if r['status']=='pending']
+     if not rows:return 0
+     library=KnowledgeLibrary(workspace.root);count=0
+     for item in rows:
+         source=next((j for j in state['jobs'] if j['id']==item['task_id']),{})
+         if source.get('status') not in {'complete','failed','interrupted','cancelled','rejected'}:continue
++        # The pass selects candidates only. Re-read actual intents/evidence before
++        # applying to the other database; its durable receipt handles crash replay.
++        current=workspace.state_snapshot(slug)
++        item=current.get('knowledge_outbox',{}).get(item['id'])
++        if not item or item['status']!='pending':continue
++        source=next((j for j in current['jobs'] if j['id']==item['task_id']),{})
++        if source.get('status') not in {'complete','failed','interrupted','cancelled','rejected'}:continue
++        signature=digest({k:item[k] for k in ('task_id','kind','value','origin')})
++        saved=False
+         try:
+-            receipt=library.apply(item['kind'],item['value'],item['origin'],item['id'],state=state,project=workspace.location(slug))
+-            fields={'status':'saved','receipt':receipt,'saved_at':now()};count+=1
++            receipt=library.apply(item['kind'],item['value'],item['origin'],item['id'],state=current,project=workspace.location(slug))
++            fields={'status':'saved','receipt':receipt,'saved_at':now()};saved=True
+         except (ValueError,KeyError,TypeError,FileNotFoundError) as exc:
+             fields={'status':'needs_revision','error':str(exc)[:2000]}
+         except Exception as exc:
+             fields={'status':'blocked' if item['attempts']>=2 else 'pending','error':str(exc)[:2000]}
+         def acknowledge(s):
+-            row=s['knowledge_outbox'][item['id']]
++            row=s.get('knowledge_outbox',{}).get(item['id'])
++            if not row or row['status']!='pending' or digest({k:row[k] for k in ('task_id','kind','value','origin')})!=signature:return False
+             row.update(fields);row['attempts']+=1
+-        workspace.mutate(slug,acknowledge)
++            return True
++        if workspace.mutate(slug,acknowledge) and saved:count+=1
+     return count
+--- validation/execution-supervisor-implementation-20261111/before/src/fab_sync/web/outcome_runtime.py
++++ src/fab_sync/web/outcome_runtime.py
+@@ -7,11 +7,15 @@
+ import threading
+ 
+ from .agents import AgentRuntime
+-from .workspace import channel, event, identifier, now, text, safe_file
++from .workspace import channel, event, identifier, now, text, safe_file, status_fields
+ from . import outcomes, completion, communications
+ 
+ DEFAULT_MAX_WORK_SESSIONS=6
+ DEFAULT_MAX_PROJECT_SESSIONS=3
++
++
++class FollowupChanged(ValueError):
++    """A monitor hint changed before its canonical dispatch transaction."""
+ 
+ 
+ class OutcomeRuntime(AgentRuntime):
+@@ -51,7 +55,7 @@
+ 
+     def _queue_runtime_wait(self,slug,job):
+         from .runtime_wait import waiting
+-        record=next(j for j in self.workspace.snapshot(slug)['jobs'] if j['id']==job['id'])
++        record=next(j for j in self.workspace.state_snapshot(slug)['jobs'] if j['id']==job['id'])
+         if self.closed or record['status']!='queued' or not waiting(record):return
+         stop=threading.Event()
+         self.stops[record['id']]=stop
+@@ -64,19 +68,17 @@
+         if not waiting(job):return True
+         wait=job['runtime_wait']
+         if wait['state']=='attention' or (wait.get('retry_at') and wait['retry_at']>now()):return False
+-        state=self.workspace.snapshot(slug)
++        state=self.workspace.state_snapshot(slug)
+         return (state.get('project_control',{}).get('last_action') not in {'pause','stop'}
+                 and not state.get('communication_control',{}).get('resume_required'))
+ 
+-    def check_communications(self,slug):
+-        state=self.workspace.snapshot(slug)
+-        from copy import deepcopy
+-        candidate=deepcopy(state)
+-        communications.check_deadlines(candidate)
++    def check_communications(self,slug,*,reads=None):
++        reads=reads or self.workspace.read_pass(slug)
++        state=reads.view('outcome_outbox','owner_returns','external_owner_jobs')
+         pending=any(d['status']=='pending' and (d.get('communication_version') or d.get('return_message_ids')
+                     or d.get('trigger')=='communication_repair') for d in state.get('outcome_outbox',[]))
+         unassigned=any(m['status']=='pending' and not m.get('review_delivery_id') for m in state.get('owner_returns',{}).values())
+-        if candidate.get('owner_returns')!=state.get('owner_returns') or pending or unassigned:
++        if next(communications.overdue_jobs(state),None) is not None or pending or unassigned:
+             with self.lock:
+                 self.workspace.mutate(slug,lambda s:(communications.check_deadlines(s),communications.reconcile(s)))
+                 self._deliver_outcome_followups(slug)
+@@ -127,7 +129,7 @@
+                 communications.record_returns(s)
+                 if not interrupted:completion.reconcile(s)
+             self.workspace.mutate(slug,recover)
+-            s=self.workspace.snapshot(slug)
++            s=self.workspace.state_snapshot(slug)
+             for j in s['jobs']:
+                 if j['status']=='queued' and s.get('project_control',{}).get('last_action') not in {'pause','stop'} and not s.get('communication_control',{}).get('resume_required'):self._dispatch(slug,dict(j))
+             self.communication_projects.add(slug)
+@@ -206,7 +208,7 @@
+                saved_report_job_id=None,saved_report_sha256=None,on_completion=None,expected_scope_revision=None,
+                review_for=None,checkpoint_repair=False,reconcile_outcome_keys=None,review_context=None,
+                effort_limit_seconds=None,return_message_ids=None,budget_from_task_id=None,effort_plan=None,turn_limit_seconds=None,
+-               intake_submission_id=None,intake_attachments=None,context_failure_ids=None):
++               intake_submission_id=None,intake_attachments=None,context_failure_ids=None,expected_delivery_token=None):
+         destination=channel
+         from .workspace import channel as validate_channel
+         channel=validate_channel(destination);prompt=text(prompt,'Message',64000)
+@@ -225,6 +227,17 @@
+         with self.lock:
+             if self.closed:raise ValueError('The server is shutting down; saved instructions remain.')
+             def enqueue(s):
++                if expected_delivery_token is not None:
++                    current=next((d for d in s.get('outcome_outbox',[]) if d['id']==delivery_id),None)
++                    existing=any(j.get('delivery_id')==delivery_id or delivery_id in j.get('delivery_ids',[]) for j in s['jobs'])
++                    if (not current or current['status']!='pending'
++                            or hashlib.sha256(json.dumps(current,sort_keys=True).encode()).hexdigest()!=expected_delivery_token
++                            or current.get('retry_at') and datetime.fromisoformat(current['retry_at'])>datetime.fromisoformat(now())
++                            or s.get('communication_control',{}).get('resume_required')
++                            or s.get('project_control',{}).get('last_action')=='stop'
++                            or any(j['status']=='stopping' for j in s['jobs'])
++                            or not existing and sum(j['status'] in {'queued','running','held'} for j in s['jobs'])>=32):
++                        raise FollowupChanged('The saved follow-up or dispatch conditions changed; re-read it on the next pass.')
+                 if intake_submission_id is not None:
+                     previous=s.get('message_submissions',{}).get(intake_submission_id)
+                     if previous:
+@@ -353,13 +366,13 @@
+         with self.lock:
+             self.submit(slug,'orchestrator',prompt,trigger='project_intake',intake_submission_id=identity,
+                         intake_attachments=data.get('attachments',[]))
+-            return deepcopy(self.workspace.snapshot(slug)['message_submissions'][identity]['receipt'])
++            return deepcopy(self.workspace.state_snapshot(slug)['message_submissions'][identity]['receipt'])
+ 
+     def record_runtime_observation(self,slug,data):
+         from .runtime_wait import record_observation
+         with self.lock:
+             record=self.workspace.mutate(slug,lambda s:record_observation(s,data))
+-            current=next(j for j in self.workspace.snapshot(slug)['jobs'] if j['id']==record['task_id'])
++            current=next(j for j in self.workspace.state_snapshot(slug)['jobs'] if j['id']==record['task_id'])
+             for project,job,stop in self.pending:
+                 if project==slug and job['id']==current['id']:job['runtime_wait']=deepcopy(current['runtime_wait'])
+             return record
+@@ -557,16 +570,23 @@
+ 
+     def _deliver_outcome_followups(self,slug):
+         with self.lock:
+-            state=self.workspace.snapshot(slug)
++            reads=self.workspace.read_pass(slug)
++            state=reads.view('outcome_outbox','communication_control','project_control',job_fields=('id','status'))
+             if (state.get('communication_control',{}).get('resume_required')
+                     or state.get('project_control',{}).get('last_action')=='stop'
+                     or any(j['status']=='stopping' for j in state['jobs'])):return
+             for delivery in state.get('outcome_outbox',[]):
+                 if delivery['status']!='pending':continue
++                current=reads.view('outcomes','outcome_outbox','communication_control','project_control',job_fields=('id','status'))
++                if (current.get('communication_control',{}).get('resume_required') or current.get('project_control',{}).get('last_action')=='stop'
++                        or any(j['status']=='stopping' for j in current['jobs'])):return
++                delivery=next((d for d in current.get('outcome_outbox',[]) if d['id']==delivery['id']),None)
++                if not delivery or delivery['status']!='pending':continue
+                 if delivery.get('retry_at') and datetime.fromisoformat(delivery['retry_at'])>datetime.fromisoformat(now()):continue
+-                if sum(j['status'] in {'queued','running','held'} for j in self.workspace.snapshot(slug)['jobs'])>=32:break
++                if sum(j['status'] in {'queued','running','held'} for j in current['jobs'])>=32:break
++                delivery_token=hashlib.sha256(json.dumps(delivery,sort_keys=True).encode()).hexdigest()
+                 try:
+-                    row=self.workspace.snapshot(slug).get('outcomes',{}).get(delivery['outcome_key'])
++                    row=current.get('outcomes',{}).get(delivery['outcome_key'])
+                     job=self.submit(slug,'owner' if row else 'orchestrator',delivery['prompt'],
+                         outcome_key=delivery['outcome_key'],model=delivery['model'],model_reason=delivery['model_reason'],
+                         parent=delivery['parent'],depth=1,trigger=delivery['trigger'],delivery_id=delivery['id'],
+@@ -577,11 +597,15 @@
+                         context_failure_ids=delivery.get('context_failure_ids'),
+                         effort_limit_seconds=delivery.get('effort_limit_seconds'),return_message_ids=delivery.get('return_message_ids'),
+                         budget_from_task_id=delivery.get('budget_from_task_id'),effort_plan=delivery.get('effort_plan'),
+-                        turn_limit_seconds=delivery.get('turn_limit_seconds'))
++                        turn_limit_seconds=delivery.get('turn_limit_seconds'),
++                        expected_delivery_token=delivery_token)
++                except FollowupChanged:
++                    continue
+                 except (ValueError,OSError) as exc:
+                     message=str(exc)
+                     def failed(s):
+-                        d=next(d for d in s['outcome_outbox'] if d['id']==delivery['id'])
++                        d=next((d for d in s['outcome_outbox'] if d['id']==delivery['id']),None)
++                        if not d or d['status']!='pending' or hashlib.sha256(json.dumps(d,sort_keys=True).encode()).hexdigest()!=delivery_token:return
+                         if d.get('error')!=message:event(s,'orchestrator','Saved follow-up is waiting',message,'error')
+                         d['error']=message
+                         if d.get('communication_version') or d.get('return_message_ids') or d.get('trigger')=='communication_repair':
+@@ -598,7 +622,11 @@
+                             communications.reconcile(s)
+                     self.workspace.mutate(slug,failed)
+                 else:
+-                    self.workspace.mutate(slug,lambda s:next(d for d in s['outcome_outbox'] if d['id']==delivery['id']).update(status='delivered',job_id=job['id'],error=''))
++                    def delivered(s):
++                        d=next((d for d in s['outcome_outbox'] if d['id']==delivery['id']),None)
++                        if d and d['status']=='pending' and hashlib.sha256(json.dumps(d,sort_keys=True).encode()).hexdigest()==delivery_token:
++                            d.update(status='delivered',job_id=job['id'],error='')
++                    self.workspace.mutate(slug,delivered)
+ 
+     def answer_decisions(self,slug,answers,request_id,*,preserve_control=False):
+         request_id=text(request_id,'Submission identifier',100)
+@@ -709,10 +737,10 @@
+                 return identity
+             identity=self.workspace.mutate(slug,stage)
+             self._deliver_outcome_followups(slug)
+-            return next(d for d in self.workspace.snapshot(slug)['outcome_outbox'] if d['id']==identity)
++            return next(d for d in self.workspace.state_snapshot(slug)['outcome_outbox'] if d['id']==identity)
+ 
+     def continue_task(self,slug,job_id):
+-        s=self.workspace.snapshot(slug);j=next((j for j in s['jobs'] if j['id']==job_id),None)
++        s=self.workspace.state_snapshot(slug);j=next((j for j in s['jobs'] if j['id']==job_id),None)
+         if j and j['status']=='queued' and j.get('runtime_wait',{}).get('state')=='attention':
+             with self.lock:
+                 def retry(state):
+@@ -736,7 +764,7 @@
+             except ValueError:
+                 delivery=self.reassess_checkpoint(slug,j['review_for'],resumes_job_id=job_id)
+                 if not delivery.get('job_id'):raise ValueError(delivery.get('error') or 'The current-scope assessment awaits delivery.')
+-                return next(j for j in self.workspace.snapshot(slug)['jobs'] if j['id']==delivery['job_id'])
++                return next(j for j in self.workspace.state_snapshot(slug)['jobs'] if j['id']==delivery['job_id'])
+         extra={k:j[k] for k in ('on_completion','review_for','checkpoint_repair','reconcile_outcome_keys','review_context') if k in j}
+         report=None
+         from .requirement_amendments import changed_since
+@@ -757,7 +785,7 @@
+             trigger='task_continue',resumes_job_id=job_id,budget_from_task_id=job_id if j.get('effort_limit_seconds') and j.get('outcome_key') else None,**extra)
+ 
+     def start_project(self,slug):
+-        if self.workspace.snapshot(slug).get('communication_control',{}).get('resume_required'):
++        if self.workspace.state_snapshot(slug).get('communication_control',{}).get('resume_required'):
+             return self.submit(slug,'orchestrator','Resume coordination after interruption. Inspect preserved outputs and exact external-owner receipts. '
+                 'Review restart-held queued tasks through review_framework.value.held_tasks; release only still-useful, authorized work. '
+                 'Do not replay interrupted or completed operations. Choose and record the next project action.',trigger='project_start')
+@@ -780,8 +808,8 @@
+ 
+     def resume_project(self,slug):
+         with self.lock:
+-            s=self.workspace.snapshot(slug)
+-            if s['project_status']['state']!='paused':raise ValueError('Wait until current tasks finish before resuming.')
++            s=self.workspace.state_snapshot(slug)
++            if status_fields(s)['project_status']['state']!='paused':raise ValueError('Wait until current tasks finish before resuming.')
+             def release(state):
+                 state.pop('communication_control',None)
+                 state['project_control']={'last_action':'resume','at':now()}
+--- validation/execution-supervisor-implementation-20261111/before/src/fab_sync/web/v3_runtime.py
++++ src/fab_sync/web/v3_runtime.py
+@@ -22,34 +22,35 @@
+                 self._recover_local(p['slug'])
+ 
+     def check_communications(self, slug):
+-        self._recover_local(slug)
+-        self.workspace.deliver_knowledge(slug)
+-        return super().check_communications(slug)
+-
+-    def _recover_local(self, slug):
++        reads=self.workspace.read_pass(slug)
++        self._recover_local(slug,reads=reads)
++        self.workspace.deliver_knowledge(slug,reads=reads)
++        return super().check_communications(slug,reads=reads)
++
++    def _recover_local(self, slug, *, reads=None):
+         """Reconcile confirmed local exits autonomously; never replay uncertain work."""
+         with self.lock:
+-            state=self.workspace.snapshot(slug)
++            reads=reads or self.workspace.read_pass(slug)
++            state=reads.view('v3_recovery','project_control')
+             recovery=state.get('v3_recovery')
+             if not recovery or recovery['status']=='dispatched' or state.get('project_control',{}).get('last_action') in {'pause','stop'}:
+                 return
+-            uncertain=[]
+-            for j in state['jobs']:
+-                if j['status']!='interrupted':continue
+-                release=j.get('runtime_release',{})
+-                if release.get('process_exit_confirmed'):continue
+-                instance=j.get('runtime_instance',{})
+-                pid=instance.get('pid')
+-                if not instance and not j.get('turn_started_at'):continue
+-                if type(pid) is int and pid>0:
+-                    try:os.kill(pid,0)
+-                    except ProcessLookupError:continue
+-                    except PermissionError:pass
+-                uncertain.append(j['id'])
+             def reconcile(s):
+-                record=s['v3_recovery']
++                record=s.get('v3_recovery')
++                if not record or record['status']=='dispatched' or s.get('project_control',{}).get('last_action') in {'pause','stop'}:
++                    return False
++                uncertain=[]
++                for j in s['jobs']:
++                    if j['status']!='interrupted' or j.get('runtime_release',{}).get('process_exit_confirmed'):continue
++                    instance=j.get('runtime_instance',{});pid=instance.get('pid')
++                    if not instance and not j.get('turn_started_at'):continue
++                    if type(pid) is int and pid>0:
++                        try:os.kill(pid,0)
++                        except ProcessLookupError:continue
++                        except PermissionError:pass
++                    uncertain.append(j['id'])
+                 record.update(status='custody_unknown' if uncertain else 'quiescent',uncertain_task_ids=uncertain,checked_at=now())
+-                if uncertain:return
++                if uncertain:return False
+                 s.pop('communication_control',None)
+                 from .outcomes import stage
+                 delivery=stage(s,'The app restarted. Prior local model processes are confirmed exited or never reached model start. '
+@@ -58,8 +59,8 @@
+                     'Do not replay completed work or infer external commitments. No client execution-plan or internal funding approval is required.',
+                     trigger='restart_reconciliation',identity='restart:'+record['id'])
+                 record.update(status='dispatched',delivery_id=delivery['id'])
+-            self.workspace.mutate(slug,reconcile)
+-            if not uncertain:self._deliver_outcome_followups(slug)
++                return True
++            if self.workspace.mutate(slug,reconcile):self._deliver_outcome_followups(slug)
+ 
+     def _queue_manager_review(self, state):
+         super()._queue_manager_review(state)
+@@ -124,6 +125,12 @@
+         with self.lock:
+             def reserve(s):
+                 j = next(j for j in s['jobs'] if j['id'] == job['id'])
++                if j['status']!='queued':return deepcopy(j)
++                control=s.get('project_control',{}).get('last_action')
++                if control in {'pause','stop'}:
++                    j.update(status='held' if control=='pause' else 'cancelled')
++                    j['held_at' if control=='pause' else 'finished_at']=now()
++                    return deepcopy(j)
+                 self._rebase(s, j)
+                 internal = super(V3Runtime, self)._remaining_allowance(j)
+                 client = available_effort(s, exclude_task_id=j['id'])
+@@ -154,7 +161,7 @@
+                     self._queue_manager_review(s)
+                     return deepcopy(j)
+                 job.update(self.workspace.mutate(slug,reject))
+-            if job['status'] in {'held', 'failed'}:
++            if job['status']!='queued':
+                 self.stops.pop(job['id'], None)
+                 self.active_owners.discard(self._slot(slug, job))
+                 self.running_jobs.pop(job['id'], None)
+@@ -214,7 +221,7 @@
+                 if stop.is_set():raise InterruptedError('Report delivery stopped.')
+                 with self.lock:
+                     central,conflicts=self.workspace.mutate(state['slug'],lambda s:partition(s,raw,job,self.workspace.location(state['slug'])))
+-                    state=self.workspace.snapshot(state['slug'])
++                    state=self.workspace.execution_snapshot(state['slug'])
+                 if conflicts and attempt==0:
+                     raise ValueError('Correct the conflicting independent actions locally: '+'; '.join(conflicts)+
+                         '. Re-emit the still-needed dependent actions. Already committed actions have receipts; preserve them.')
+@@ -231,7 +238,7 @@
+                 remaining=original_limit-(time.monotonic()-began)
+                 if attempt or remaining<=1 or stop.is_set():raise
+                 emit('activity',{'title':'Owner correcting its report','detail':str(exc)[:2000]})
+-                state=self.workspace.snapshot(state['slug'])
++                state=self.workspace.execution_snapshot(state['slug'])
+                 job={**job,'prompt':job['prompt']+'\nYour action report was rejected: '+str(exc)[:2000]+
+                     '\nCorrect only the report against saved evidence. Check action_receipts: only actions with saved receipts have committed. Re-emit omitted independent actions that have no receipt, and preserve committed actions, files, scope and consumed effort.',
+                     'task_time_limit':remaining}
+@@ -345,7 +352,7 @@
+         with self.lock:
+             result = self.workspace.mutate(slug, lambda s: save_authority(s, data))
+             # Tightening a client bound takes effect immediately, including live turns.
+-            state = self.workspace.snapshot(slug)
++            state = self.workspace.state_snapshot(slug)
+             a=state['authority']
+             reserved=sum(max(elapsed(j),j.get('v3_reserved_seconds',0)) for j in state['jobs'])
+             over_budget=a.get('hard_effort_seconds') is not None and reserved>a['hard_effort_seconds']
+--- validation/execution-supervisor-implementation-20261111/before/src/fab_sync/web/workspace.py
++++ src/fab_sync/web/workspace.py
+@@ -321,7 +321,8 @@
+         finally:
+             db.close()
+ 
+-    def snapshot(self, slug, *, include_reading_data=False):
++    def state_snapshot(self, slug):
++        """One coherent canonical read plus durable progress; no view enrichment."""
+         db, project = self._connect(slug)
+         try:
+             db.execute('BEGIN')
+@@ -335,8 +336,34 @@
+             db.close()
+         if not row:
+             self.mutate(slug, lambda state: None)
+-            return self.snapshot(slug)
++            return self.state_snapshot(slug)
+         if state.get('owner_model_version')!=1:raise ValueError('This is not an owner-model v3 workspace. Create a fresh project.')
++        return state
++
++    def state_revision(self, slug):
++        db, _ = self._connect(slug)
++        try:
++            row = db.execute("SELECT json_extract(v.body,'$.version'),s.revision FROM workspace_views v CROSS JOIN workspace_sync s WHERE v.id=1 AND s.id=1").fetchone()
++        finally:
++            db.close()
++        if row is None:
++            view, sync, _, _ = self.read_projection(slug)
++            return view['version'], sync['progress_revision']
++        return row
++
++    def read_pass(self, slug):
++        from .state_reads import StateReadPass
++        return StateReadPass(self, slug)
++
++    def execution_snapshot(self, slug):
++        return self._prepare_snapshot(self.state_snapshot(slug), execution=True)
++
++    def snapshot(self, slug, *, include_reading_data=False):
++        return self._prepare_snapshot(self.state_snapshot(slug), include_reading_data=include_reading_data)
++
++    def _prepare_snapshot(self, state, *, execution=False, include_reading_data=False):
++        slug = state['slug']
++        project = self.location(slug)
+         state['chats'].setdefault('guide', [])
+         state.setdefault('guide_jobs', [])
+         from .framework import initial, snapshot_metadata
+@@ -345,14 +372,16 @@
+         from .requests import view as request_view
+         for row in state['decisions']:
+             row.setdefault('request_revision', 1)
+-            row['request_view'] = request_view(state, row)
+-            if row.get('review_target'):
++            if not execution:
++                row['request_view'] = request_view(state, row)
++            if not execution and row.get('review_target'):
+                 from .framework import target_status
+                 row['review_target_status'] = target_status(state, row['review_target'])
+         from .external import enrich_costs
+         enrich_costs(state)
+-        from .file_keys import enrich
+-        enrich(self, slug, state)
++        if not execution:
++            from .file_keys import enrich
++            enrich(self, slug, state)
+         state['path'] = str(project)
+         if self.v3:
+             from .administrative_actions import project_assessments, enrich_requests
+@@ -362,14 +391,17 @@
+             amendment_snapshot(state)
+             from .outcomes import snapshot as outcome_snapshot
+             from .framework import working_baseline
+-            state['outcome_views'] = outcome_snapshot(state)
+-            state['framework_baseline'] = working_baseline(state)
++            if not execution:
++                state['outcome_views'] = outcome_snapshot(state)
++                state['framework_baseline'] = working_baseline(state)
+             state['execution_model'] = 'outcomes'
+             from .delegation import context as delegation_context, metrics as delivery_metrics
+-            state['delegation_status'] = delegation_context(state)
+-            state['delivery_metrics'] = delivery_metrics(state)
++            if not execution:
++                state['delegation_status'] = delegation_context(state)
++                state['delivery_metrics'] = delivery_metrics(state)
+             from .effort import context as effort_context
+-            state['effort_status'] = effort_context(state)
++            if not execution:
++                state['effort_status'] = effort_context(state)
+         if self.v3:
+             from .v3_policy import enrich
+             enrich(state)
+@@ -715,9 +747,9 @@
+                 row.update(status=status,error=error)
+             self.mutate(slug, acknowledge)
+ 
+-    def deliver_knowledge(self,slug):
++    def deliver_knowledge(self,slug,*,reads=None):
+         from .knowledge_actions import deliver
+-        try:return deliver(self,slug)
++        try:return deliver(self,slug,reads=reads)
+         except Exception as exc:
+             self.__dict__.setdefault('knowledge_delivery_errors',{})[slug]=str(exc)[:2000]
+             return 0
+--- /dev/null
++++ src/fab_sync/web/state_reads.py
+@@ -0,0 +1,21 @@
++"""Owned, pass-local state with private projections and revision revalidation."""
++from copy import deepcopy
++
++
++class StateReadPass:
++    def __init__(self, workspace, slug):
++        self.workspace, self.slug = workspace, slug
++        self.__state = None
++        self.__stamp = None
++
++    def view(self, *fields, job_fields=None):
++        # Never reuse across passes, projects or Workspace/server instances.
++        if self.__state is None or self.workspace.state_revision(self.slug) != self.__stamp:
++            self.__state = self.workspace.state_snapshot(self.slug)
++            self.__stamp = (self.__state['version'], self.__state['sync']['progress_revision'])
++        state = self.__state
++        result = {key: deepcopy(state[key]) for key in fields if key in state}
++        if job_fields is not None:
++            result['jobs'] = [{key: deepcopy(job[key]) for key in job_fields if key in job}
++                              for job in state['jobs']]
++        return result

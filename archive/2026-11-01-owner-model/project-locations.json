@@ -1,0 +1,10 @@
+{
+  "schema_version": "fabsync-locations-1",
+  "default_projects_root": "/home/yucblob/src/fab_sync_v3_projects",
+  "projects": {
+    "b6236c2d-220a-40db-94a9-371c3cc86573": {
+      "path": "/home/yucblob/src/fab_sync_v3_projects/example-stage-1",
+      "bound_at": "2026-11-01T07:14:59.181872+00:00"
+    }
+  }
+}

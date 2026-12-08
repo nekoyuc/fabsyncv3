@@ -1,0 +1,29 @@
+[
+  {
+    "job_id": "a25fde6785a24141",
+    "original_error": "Coordination plan contains 17 prerequisites; maximum is 16",
+    "base_revision": 38,
+    "retained_total": 17,
+    "open_count": 3,
+    "new_coordination_validation": "passed",
+    "live_state_modified": false
+  },
+  {
+    "job_id": "70f9600e0add4e8f",
+    "original_error": "Coordination plan contains 17 prerequisites; maximum is 16",
+    "base_revision": 92,
+    "retained_total": 17,
+    "open_count": 3,
+    "new_coordination_validation": "passed",
+    "live_state_modified": false
+  },
+  {
+    "job_id": "dd90dfe3275140c5",
+    "original_error": "Coordination plan contains 17 prerequisites; maximum is 16",
+    "base_revision": 131,
+    "retained_total": 17,
+    "open_count": 3,
+    "new_coordination_validation": "passed",
+    "live_state_modified": false
+  }
+]

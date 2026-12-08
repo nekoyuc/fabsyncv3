@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-11-03T07:17:16.747999+00:00",
+  "backup_directory": "/tmp/fabsync-context-delivery-repair-20261102",
+  "projects": {
+    "auto-photo-booth-8": {
+      "project_id": "66af036e-0db1-4059-b7b7-c7f92c65174e",
+      "body_sha256": "331caa004fa639ae3ba2ab3d34aa16f7701c9a558af8f78f2094ceea51525851",
+      "control": {
+        "last_action": "pause",
+        "at": "2026-11-02T09:07:42.788973+00:00",
+        "paused_at": "2026-11-02T09:09:13.676981+00:00"
+      },
+      "job_count": 10
+    },
+    "auto-photo-booth-9": {
+      "project_id": "312ed434-0f8f-466b-9e3b-4bf2b9b77618",
+      "body_sha256": "9c2af6a21489f98582e9eac0bd7696109ed6ae863a14e800d5c2a12335c55218",
+      "control": {
+        "last_action": "message",
+        "at": "2026-11-03T06:44:07.350767+00:00"
+      },
+      "job_count": 91
+    }
+  }
+}

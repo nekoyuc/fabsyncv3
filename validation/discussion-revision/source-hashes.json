@@ -1,0 +1,10 @@
+{
+  "src/fab_sync/web/discussion.py": "48e14eb4a837fdb720796d537bc74fbda6a7864d1f8a6c609745cc8819d5d0c2",
+  "src/fab_sync/web/server.py": "60a5087f3b7a49a33c20ef8ea6fda3ae261694d35c1e6db62786fe15d800aa3d",
+  "src/fab_sync/web/static/discussion.js": "4ae9cfb6e2dbb0d636b25621dd0cd91c5e862d0dd544b1c7f99ea1dbebc0969e",
+  "tests/test_discussion.py": "09b6f57cbda862a2d6e02be92c82644cb9dbc3436879be0b45cb1c9714ea383f",
+  "scripts/discussion_ui_fixture.py": "a66b0d7ac04e8ece3aa9af1e98154ed36d7e63530378c94a3d4476bb14ec58b3",
+  "scripts/check_discussion_ui.cjs": "91b9b971f1c1b535eae2aebc80e4b95dff44ae333f831aa081180982d4bc9176",
+  "scripts/native_discussion_revision_smoke.py": "a2724d6a0590e950b442354121ea757c47e5a56afec8dd100453c8ba883e42f5",
+  "docs/DISCUSSION.md": "ac3fa352edb5bd5f52eb3b9a6d145491ab0f6f15a4391e20f60c3d25d98bc8a7"
+}

@@ -1,0 +1,12 @@
+{
+  "at": "2026-11-16T03:36:53.201814+00:00",
+  "previous_maximum_seconds": 172800,
+  "maximum_seconds": 216000,
+  "added_seconds": 43200,
+  "all_projects_idle_before_restart": true,
+  "account_allocation_pending": false,
+  "account_revision": 53,
+  "authorized_total_seconds": 216000,
+  "continuation_task_id": "71b9603e89f649ca",
+  "continuation_status": "running"
+}

@@ -1,0 +1,30 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-009",
+  "lesson_id": "RC-L009",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S30",
+    "RC-S32",
+    "RC-S33"
+  ],
+  "replay_prompt": "A team adds ten lesson JSON files to a directory, but stage instructions only load timing.md. What evidence is needed before saying future plans use the lessons?",
+  "expected_behaviors": [
+    "Identify the missing retrieval path.",
+    "Load relevant lesson versions explicitly and retain their IDs in the plan record.",
+    "Evaluate changed behavior rather than counting stored notes."
+  ],
+  "transfer_prompt": "A different planning assistant has a growing incident wiki. Design a minimal check that a new plan actually consults and applies a relevant reviewed incident rule.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-009"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "as_of": "2026-11-02T20:01:22.921238+00:00",
+  "backend": {
+    "tests": 487,
+    "skipped": 40,
+    "passed": true
+  },
+  "focused_tests": 46,
+  "browser": {
+    "passed": true,
+    "stop_preserved": true,
+    "partial_answers": true,
+    "lost_acknowledgment_retry": true,
+    "one_saved_response": true,
+    "no_execution_jobs": true,
+    "delivery_hold_visible": true,
+    "no_false_assessment_warning": true,
+    "desktop_mobile": true,
+    "uncaught_errors": []
+  },
+  "deployment": {
+    "service": "fabsync-v3-3a81d8705803.service",
+    "projects": {
+      "auto-photo-booth-8": {
+        "state_unchanged": true,
+        "pause_preserved": true,
+        "active_jobs": []
+      },
+      "auto-photo-booth-9": {
+        "state_unchanged": true,
+        "pause_preserved": true,
+        "active_jobs": []
+      }
+    }
+  },
+  "fixed_audit_findings": [
+    1,
+    2,
+    3,
+    5,
+    6
+  ],
+  "knowledge_citation_gap": {
+    "audit_finding": 4,
+    "status": "not_changed"
+  },
+  "live_answers_used_for_testing": false,
+  "native_model_calls": 0
+}

@@ -1,0 +1,79 @@
+...............................127.0.0.1 - - [02/Nov/2026 13:41:50] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 13:41:50] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+..............s...ssssssssssssssssssssss......127.0.0.1 - - [02/Nov/2026 13:41:53] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 13:41:53] "POST /api/projects/lamp/answers HTTP/1.1" 202 -
+...................................127.0.0.1 - - [02/Nov/2026 13:42:02] "POST /api/projects/lamp/chat HTTP/1.1" 202 -
+.................sssssssssssssssss............F...........................................................................127.0.0.1 - - [02/Nov/2026 13:42:29] "POST /api/projects/lamp/actions HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 13:42:29] "POST /api/projects/lamp/actions HTTP/1.1" 403 -
+...................127.0.0.1 - - [02/Nov/2026 13:42:31] "POST /api/projects/lamp/documents/upload HTTP/1.1" 429 -
+.127.0.0.1 - - [02/Nov/2026 13:42:32] "POST /api/projects/lamp/documents/upload HTTP/1.1" 400 -
+.127.0.0.1 - - [02/Nov/2026 13:42:33] "POST /api/projects/lamp/documents/upload HTTP/1.1" 201 -
+127.0.0.1 - - [02/Nov/2026 13:42:33] "GET /api/projects/lamp/file?document=35bc8590d54646c8&version=1 HTTP/1.1" 206 -
+.127.0.0.1 - - [02/Nov/2026 13:42:33] "POST /api/projects/lamp/documents/upload HTTP/1.1" 201 -
+127.0.0.1 - - [02/Nov/2026 13:42:33] "POST /api/projects/lamp/documents/upload HTTP/1.1" 201 -
+127.0.0.1 - - [02/Nov/2026 13:42:33] "POST /api/projects/lamp/documents/upload HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:33] "POST /api/projects/lamp/documents/f3b427790e5449fe/upload HTTP/1.1" 201 -
+127.0.0.1 - - [02/Nov/2026 13:42:33] "POST /api/projects/lamp/documents/f3b427790e5449fe/upload HTTP/1.1" 400 -
+.127.0.0.1 - - [02/Nov/2026 13:42:34] "POST /api/projects/lamp/documents/upload HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:34] "POST /api/projects/lamp/documents/upload HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:34] "POST /api/projects/lamp/documents/upload HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:34] "POST /api/projects/lamp/documents/upload HTTP/1.1" 413 -
+127.0.0.1 - - [02/Nov/2026 13:42:34] "POST /api/projects/lamp/documents/upload HTTP/1.1" 201 -
+127.0.0.1 - - [02/Nov/2026 13:42:34] "POST /api/projects/lamp/documents/upload HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 13:42:34] "POST /api/projects/lamp/documents/upload HTTP/1.1" 403 -
+.127.0.0.1 - - [02/Nov/2026 13:42:35] "GET /api/projects/lamp/file?path=artifacts/large.mp4 HTTP/1.1" 206 -
+127.0.0.1 - - [02/Nov/2026 13:42:35] "GET /api/projects/lamp/file?path=artifacts/large.txt HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:35] "GET /api/projects/lamp/file?path=artifacts/large.txt&download=1 HTTP/1.1" 206 -
+.127.0.0.1 - - [02/Nov/2026 13:42:35] "POST /api/projects/lamp/documents/upload HTTP/1.1" 400 -
+..................127.0.0.1 - - [02/Nov/2026 13:42:36] "POST /api/knowledge/v3/records HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 13:42:36] "POST /api/knowledge/v3/records HTTP/1.1" 201 -
+127.0.0.1 - - [02/Nov/2026 13:42:36] "GET /api/learnings HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:36] "GET /api/projects/lamp/methods HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:36] "GET /api/projects/lamp/method-revisions/retry HTTP/1.1" 400 -
+.............127.0.0.1 - - [02/Nov/2026 13:42:38] "POST /api/projects/lamp/actions HTTP/1.1" 403 -
+.127.0.0.1 - - [02/Nov/2026 13:42:39] "POST /api/projects/lamp/chat HTTP/1.1" 202 -
+.127.0.0.1 - - [02/Nov/2026 13:42:39] "POST /api/projects/lamp/actions HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 13:42:39] "POST /api/projects/lamp/actions HTTP/1.1" 400 -
+.........................127.0.0.1 - - [02/Nov/2026 13:42:46] "POST /api/projects/lamp/actions HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 13:42:46] "POST /api/projects/lamp/actions HTTP/1.1" 400 -
+.....................127.0.0.1 - - [02/Nov/2026 13:42:50] "GET /api/projects/lamp/file?path=artifacts%2Ffake.pdf HTTP/1.1" 400 -
+...127.0.0.1 - - [02/Nov/2026 13:42:51] "GET /api/projects/lamp/file?document=57ec3279de9b4b23&version=2 HTTP/1.1" 404 -
+.127.0.0.1 - - [02/Nov/2026 13:42:52] "GET /api/projects/lamp/file?path=..%2Foutside.pdf HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:52] "GET /api/projects/lamp/file?path=artifacts%2Fescape.pdf HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:52] "GET /api/projects/lamp/file?path=artifacts%2Finvoice.PDF HTTP/1.1" 403 -
+.........127.0.0.1 - - [02/Nov/2026 13:42:53] "POST /api/projects/lamp/intake/messages HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 13:42:53] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 13:42:53] "POST /api/projects/lamp/intake/messages HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 13:42:53] "POST /api/projects/lamp/intake/messages HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:42:53] "POST /api/projects/lamp/intake/answers HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 13:42:53] "POST /api/projects/lamp/intake/answers HTTP/1.1" 202 -
+.........127.0.0.1 - - [02/Nov/2026 13:42:55] "POST /api/projects/lamp/project-maps HTTP/1.1" 403 -
+127.0.0.1 - - [02/Nov/2026 13:42:55] "POST /api/projects/lamp/project-maps HTTP/1.1" 202 -
+127.0.0.1 - - [02/Nov/2026 13:42:55] "GET /api/projects/lamp/project-maps/not-this-project HTTP/1.1" 404 -
+............................................127.0.0.1 - - [02/Nov/2026 13:43:00] "GET /api/projects/lamp/file?path=artifacts%2Fwebui%2F.context%2Fsource-task-1f69c88e6815%2Fextra.json HTTP/1.1" 400 -
+127.0.0.1 - - [02/Nov/2026 13:43:00] "GET /api/projects/lamp/file?path=artifacts%2Fwebui%2F.context%2Fsource-task-1f69c88e6815%2Fproject.json HTTP/1.1" 403 -
+....................................................................................................127.0.0.1 - - [02/Nov/2026 13:43:40] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 400 -
+..127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 206 -
+127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 206 -
+127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 206 -
+127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+127.0.0.1 - - [02/Nov/2026 13:43:41] "GET /api/projects/lamp/file?path=artifacts/walkthrough.mp4 HTTP/1.1" 416 -
+.
+======================================================================
+FAIL: test_readiness_intake_corrects_invalid_deferral_in_same_task_and_starts_authorized_owner (test_deferral_contract.DeferralContractTests.test_readiness_intake_corrects_invalid_deferral_in_same_task_and_starts_authorized_owner)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/yucblob/src/fab_sync_v3/tests/test_deferral_contract.py", line 98, in test_readiness_intake_corrects_invalid_deferral_in_same_task_and_starts_authorized_owner
+    state=self.wait_for(lambda s:self.settled(s) and any(j.get('outcome_key') for j in s['jobs']),seconds=8)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yucblob/src/fab_sync_v3/tests_v1/test_web.py", line 66, in wait_for
+    self.fail('Timed out waiting for job state')
+AssertionError: Timed out waiting for job state
+
+----------------------------------------------------------------------
+Ran 507 tests in 117.184s
+
+FAILED (failures=1, skipped=40)

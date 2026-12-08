@@ -1,0 +1,6 @@
+record: 7a1234bd704b4b4f98aa499fa160fbc7 source: c828a6a6e95ddfe171a37c5ee6098f9425674c4b818e989b17e5e689409098c7
+Local deposition Z at probes (mm): {'rail seat': 3.04, 'rail left cheek': 4.8, 'rail right cheek': 4.8, 'ear clamp face': 1.6, 'ear witness': 1.6, 'shoe flange': 3.04, 'shoe witness': 4.8}
+reconstructed axial witness gap 1.280 mm
+record: aa3a95b28997451abfd7650f26be68b2 source: 8e044a4fdf235caf997ddab7383c0263cdcb46806c89a6c6f1dfae7e72ffed07
+Local deposition Z at probes (mm): {'rail seat': 3.0, 'rail left cheek': 4.75, 'rail right cheek': 4.75, 'ear clamp face': 1.625, 'ear witness': 1.625, 'shoe flange': 3.0, 'shoe witness': 4.875}
+reconstructed axial witness gap 1.125 mm

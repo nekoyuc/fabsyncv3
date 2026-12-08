@@ -1,0 +1,113 @@
+[
+  {
+    "probe": "internal_failure_becomes_client_request",
+    "provider_attempts": 2,
+    "job_status": "failed",
+    "format_invalid_report_saved": false,
+    "client_requests": [
+      {
+        "headline": "Project coordination needs attention",
+        "action_type": "input",
+        "authority_area": null,
+        "status": "pending",
+        "summary": "The orchestrator could not finish coordinating: V3 responses contain status, headline, summary and actions only."
+      }
+    ]
+  },
+  {
+    "probe": "mature_context_growth",
+    "baseline_characters": 18334,
+    "with_requirement_history": 260335,
+    "raw_superseded_text_present": true,
+    "with_unrelated_answered_requests": 268342,
+    "default_context_guard": 200000,
+    "skill_catalog_characters": 13798,
+    "skill_count": 18
+  },
+  {
+    "probe": "unrelated_framework_change_invalidates_account",
+    "owner_boundary_unchanged": true,
+    "requirements_unchanged": true,
+    "before_revision": 1,
+    "after_revision": 2,
+    "continuation_scope_error": "The effort account boundary or framework changed; reconcile scope before further funding."
+  },
+  {
+    "probe": "legacy_continuation_cap_on_fresh_v3",
+    "account_total": 60,
+    "turn_limit_seconds": 20,
+    "turn_limit_source": "legacy_assignment"
+  },
+  {
+    "probe": "inconsistent_resource_limits",
+    "accepted_account_total": 90000,
+    "configured_account_maximum": 86400,
+    "assignment_error": "Declare a positive cumulative effort limit within the configured account limit.",
+    "note": "Using null for the continuation allowance can carry the larger account; the declared-number path is inconsistent."
+  },
+  {
+    "probe": "result_evidence_not_version_preserved",
+    "old_result_link_status": 400,
+    "response": "{\"error\": \"The evidence file changed. This result refers to its earlier hash.\"}",
+    "stale_reason": "A referenced file changed; this evaluation belongs to its earlier hash.",
+    "original_bytes_found_in_project": false
+  },
+  {
+    "probe": "read_and_working_file_administration",
+    "snapshot_write_transactions": 1,
+    "scratch_files": 120,
+    "visible_files": 122,
+    "readable_keys": 122,
+    "manually_described_files": 0
+  },
+  {
+    "probe": "orchestrator_schema_runtime_disagreement",
+    "schema_advertises_continue": true,
+    "runtime_error": "Orchestrators wait for causal inputs or assign owners; they cannot schedule idle self-continuations."
+  },
+  {
+    "probe": "unfiltered_skill_policy",
+    "catalog_count": 18,
+    "catalog_characters": 13798,
+    "fixed_quota_skill": {
+      "name": "explore-design-options",
+      "scope": "shared",
+      "source_path": "/home/yucblob/src/fab_sync_v3/skills/explore-design-options/SKILL.md",
+      "source_hash": "af3f3bd5ad5b4d1ccf3dc5109ec4264baaa7370ff49a91de101c259e81568149",
+      "description": "Orchestrate broad visual design exploration from a requirements brief by producing 20 distinct ideas with 20 separate workers, then assigning three additional independent workers to create a rendered design set for every idea. Use for product, industrial, spatial, graphic, UI, packaging, furniture, electronics, or other design requests that ask to brainstorm, explore, visualize, compare, or render multiple concepts. Require 60 accepted sets with at least one realistic raster image created through native image generation in each set; SVG, vector, code-drawn, or rasterized-vector substitutes never count. Actively manage novelty and visual quality, and archive every temporary Codex task after capturing its work."
+    },
+    "owner_policy": "# FabSync outcome-owner execution policy\n\nThe user requests parallel subagent work for useful independent parts of an\nauthorized outcome stage. Delegate independent investigations, implementation or\nchecks to native subagents when this materially improves progress or quality.\nThis is a standing delegation request; choose the decomposition yourself.\nFor a short or tightly dependent task, finish directly instead of creating busywork.\n\nKeep the assigned goal, criteria, constraints and interfaces stable. Choose and\nadapt your own workflow; save intermediate activities separately from the goal.\nResolve routine problems and check results locally within the original authority.\nPropose a goal amendment to your assigner only after viable options within the\nagreed constraints are exhausted and saved evidence supports infeasibility.\nReport blockers earlier without changing the goal. Name the particular input\nand activity it blocks, and deliberately attempt unaffected independent work.\n\nKeep one accountable outcome owner. Give each subagent the current agreed scope,\nrelevant evidence, an explicit expected result and a separate output path when\nediting. Choose suitable available models. Supervise, reconcile assumptions and\nintegrate required results before returning. Stay inside the original stage's\ntime and effort budget; subagents do not create a fresh authorization or budget.\nOrdinary internal iterations can continue within that stage. Return for a named\ncheckpoint, a consequential scope/resource decision or a real dependency.\n\nSubagents inherit the owner's sandbox and approved capabilities. They may write\nonly inside this owner's writable directory. They cannot modify another owner's\noutputs, app records, these instructions or the application database. Existing\npurchase, physical-operation, network and other authorization limits still apply.\n"
+  },
+  {
+    "probe": "whole_report_failure_rolls_back_independent_action",
+    "provider_attempts": 1,
+    "error": "The effort account changed; review its latest revision.",
+    "independent_requirement_committed": false,
+    "adapted_report_retained": true,
+    "client_requests": 1
+  },
+  {
+    "probe": "editorial_requirement_correction_becomes_client_request",
+    "headline": "Review a requirement correction",
+    "authority_area": null,
+    "client_action": {
+      "action": "Review the exact amendment",
+      "completion": "Accept revised wording or retain the current requirement."
+    }
+  },
+  {
+    "probe": "reading_model_does_not_see_images",
+    "captured_images": 1,
+    "image_flags_sent": 1,
+    "pixel_payloads_sent": 0,
+    "native_input_type": "text only (guide.py:155)"
+  },
+  {
+    "probe": "legacy_http_routes_disabled",
+    "statuses": {
+      "platform/connector-route": 400,
+      "administrative-actions": 400,
+      "owner-communications": 400
+    }
+  }
+]

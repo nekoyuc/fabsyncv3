@@ -1,0 +1,7 @@
+{
+  "probe": "result_ui_document_and_staleness",
+  "document_reference_displayed": true,
+  "document_links": 0,
+  "stale_notice_displayed": false,
+  "accept_option_still_present": true
+}

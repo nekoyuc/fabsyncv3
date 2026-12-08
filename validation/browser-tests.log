@@ -1,0 +1,6 @@
+127.0.0.1 - - [01/Nov/2026 13:11:17] "POST /api/projects/ui-proof/result-feedback HTTP/1.1" 202 -
+127.0.0.1 - - [01/Nov/2026 13:11:17] "POST /api/projects/ui-proof/result-feedback HTTP/1.1" 202 -
+127.0.0.1 - - [01/Nov/2026 13:11:17] "POST /api/projects/ui-proof/readings HTTP/1.1" 202 -
+127.0.0.1 - - [01/Nov/2026 13:11:20] "GET /favicon.ico HTTP/1.1" 403 -
+127.0.0.1 - - [01/Nov/2026 13:11:20] "GET /favicon.ico HTTP/1.1" 403 -
+Browser checks passed.

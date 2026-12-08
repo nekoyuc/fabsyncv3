@@ -1,0 +1,29 @@
+{
+  "schema_version": "fabsync-sources-3",
+  "project_id": "dd5ec463-8537-48ce-810d-b8afaf3db8b8",
+  "path_base": "knowledge/",
+  "sources": [
+    {
+      "source_id": "SN-S001",
+      "project_id": "dd5ec463-8537-48ce-810d-b8afaf3db8b8",
+      "category": "prototype_execution_log",
+      "description": "Legacy tool calls and reported completion; physical outcome unverified",
+      "versions": [
+        {
+          "version_id": "d836cd01e63b78551682bfa6a3dcdaa3df0f212ad62074c949b6dabba0eb8741",
+          "sha256": "d836cd01e63b78551682bfa6a3dcdaa3df0f212ad62074c949b6dabba0eb8741",
+          "byte_size": 9075,
+          "captured_at": "2026-09-18T22:38:02.816792+00:00",
+          "path_at_capture": "logs/batch-20260825-01-snowman.log",
+          "snapshot_path": "evidence/imports/snowman/d836cd01e63b78551682bfa6a3dcdaa3df0f212ad62074c949b6dabba0eb8741/batch-20260825-01-snowman.log"
+        }
+      ],
+      "origin": "project",
+      "current_path": "logs/batch-20260825-01-snowman.log",
+      "latest_observed_sha256": "d836cd01e63b78551682bfa6a3dcdaa3df0f212ad62074c949b6dabba0eb8741",
+      "last_checked_at": "2026-09-18T22:38:02.817110+00:00",
+      "availability": "available"
+    }
+  ],
+  "updated_at": "2026-09-18T22:38:02.817114+00:00"
+}

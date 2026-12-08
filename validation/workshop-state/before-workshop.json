@@ -1,0 +1,280 @@
+{
+  "pending_deliveries": 0,
+  "requests": [
+    {
+      "created_at": "2026-11-05T06:36:32.807950+00:00",
+      "id": "9d558afd2caa4b28",
+      "kind": "inquiry",
+      "messages": [
+        {
+          "actor": "requester",
+          "at": "2026-11-05T06:36:32.807957+00:00",
+          "files": [
+            {
+              "filename": "operator-answer.md",
+              "id": "65cdc26d3258d00c063492f34fb2232c",
+              "mime": "text/markdown",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/65cdc26d3258d00c063492f34fb2232c/operator-answer.md",
+              "sha256": "0a9fab4e843f55c850a6f2c7bb6fc40f10907b01959131d216e832fdfc5ca5d6",
+              "size": 13803,
+              "url": "/api/files/65cdc26d3258d00c063492f34fb2232c"
+            },
+            {
+              "filename": "material-ledger.json",
+              "id": "8987b18b215b2b8c7ab2c0c43f99e0b5",
+              "mime": "application/json",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/8987b18b215b2b8c7ab2c0c43f99e0b5/material-ledger.json",
+              "sha256": "e01997717e156c2f8b6e06fc25e0803d068a1c165b2dfce311162168736a84cc",
+              "size": 4347,
+              "url": "/api/files/8987b18b215b2b8c7ab2c0c43f99e0b5"
+            }
+          ],
+          "text": "Please supply the specific accounting facts needed before updating HELD print request6ccf0ecf20d740f5; this inquiry creates NO second print order and authorizes NO printing, machine operation, retry, assembly or passage. The technical support/infill answer is now on that same held request. We are not asking for another material/nozzle/plate/readiness check or approval of our design.\n\n1. Has any physical work already occurred for this joint-learning stage or initial request? If none, explicitly report no work/zero consumed. Otherwise identify existing parts/partial runs, which files were used, and TOTAL actual filament consumed INCLUDING purge/startup/brim/support/failures/process waste (measured or clearly labelled conservative estimate), plus whether any local physical revision occurred. Preserve parts; do not duplicate them.\n2. For the remaining intended work, give a practical conservative forecast of ADDITIONAL setup/startup/purge/process losses not already counted in the corrected slicer estimate. If completely unprinted, corrected A3/B4 estimates are114.603935g+37.116539g=151.720474g including generated brim/support; B first, then A only after successful removal/inspection. Do not count that generated brim/support twice. You may use existing records/supported software planning without starting equipment. Unknown is acceptable; explain the specific unknown/shortfall rather than inventing a number.\n\nThe unchanged initial175g TOTAL must include prior use plus all remaining work/losses, and the stage500g cumulative includes ALL waste with at most one LOCAL physical revision.23.279526g arithmetic difference is NOT a proven loss allowance. If any old parts exist, identify them so only necessary remaining work is planned. If the complete forecast cannot fit, report the exact shortfall; no ceiling increase or reduced structure is requested. Return these facts through normal intake; no additional FabSync approval step or routine acknowledgment is needed. The print hold remains until orchestrator reconciliation and an explicit update to the ORIGINAL request."
+        }
+      ],
+      "origin": {
+        "project_slug": "auto-photo-booth-9",
+        "task_id": "98007b739eb8453b"
+      },
+      "project_slug": "auto-photo-booth-9",
+      "status": "queued",
+      "title": "Accounting facts for held joint print 6ccf0ecf \u2014 not a print order",
+      "updated_at": "2026-11-05T06:36:32.807955+00:00"
+    },
+    {
+      "created_at": "2026-11-05T05:43:51.785548+00:00",
+      "id": "6ccf0ecf20d740f5",
+      "kind": "print",
+      "messages": [
+        {
+          "actor": "requester",
+          "at": "2026-11-05T05:43:51.785556+00:00",
+          "files": [
+            {
+              "filename": "basic-joint-print-instructions-360ed276-v1.md",
+              "id": "34c3fdde699f83a9dc3a18a28147610a",
+              "mime": "text/markdown",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/34c3fdde699f83a9dc3a18a28147610a/basic-joint-print-instructions-360ed276-v1.md",
+              "sha256": "a72946a8e91cc25423645d4891c22d2115c8954fd605792011ce11c1a25c7518",
+              "size": 5654,
+              "url": "/api/files/34c3fdde699f83a9dc3a18a28147610a"
+            },
+            {
+              "filename": "plate-A-sliced.3mf",
+              "id": "7e95cb05027cd519dd345bcbfeecbcf0",
+              "mime": "application/vnd.ms-3mfdocument",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/7e95cb05027cd519dd345bcbfeecbcf0/plate-A-sliced.3mf",
+              "sha256": "9fe320c3749975056c04fcb9d1f5df1d4c2e540e9c197c154069c10a15ea778b",
+              "size": 1200489,
+              "url": "/api/files/7e95cb05027cd519dd345bcbfeecbcf0"
+            },
+            {
+              "filename": "plate-B-sliced.3mf",
+              "id": "26a9e2ac101ad4f96f82495f5fb3471d",
+              "mime": "application/vnd.ms-3mfdocument",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/26a9e2ac101ad4f96f82495f5fb3471d/plate-B-sliced.3mf",
+              "sha256": "74719bfe43af1d0854b3617c5b5f65fe3f98566e57bc32429b01ea4652f4a96b",
+              "size": 665911,
+              "url": "/api/files/26a9e2ac101ad4f96f82495f5fb3471d"
+            },
+            {
+              "filename": "basic-handoff.md",
+              "id": "31ed2c9ac4a08698f61c1723c16ac127",
+              "mime": "text/markdown",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/31ed2c9ac4a08698f61c1723c16ac127/basic-handoff.md",
+              "sha256": "b51da290dcb0b19caafa8693fd06b07609b5fe6af8b437feb0e955eca6aa6fd8",
+              "size": 9595,
+              "url": "/api/files/31ed2c9ac4a08698f61c1723c16ac127"
+            },
+            {
+              "filename": "material-ledger.json",
+              "id": "b7f2a12149488f2eb61e4b91f6607588",
+              "mime": "application/json",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/b7f2a12149488f2eb61e4b91f6607588/material-ledger.json",
+              "sha256": "1c997555a5ad94119d77f15a23593a36698e7e8fe2b2a0fe9b2127922648542b",
+              "size": 4153,
+              "url": "/api/files/b7f2a12149488f2eb61e4b91f6607588"
+            },
+            {
+              "filename": "package-identities.json",
+              "id": "6ebabae6fdf3ee4d4bdfc703e6a9b283",
+              "mime": "application/json",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/6ebabae6fdf3ee4d4bdfc703e6a9b283/package-identities.json",
+              "sha256": "3b5cf43c94f58e03f195ec00d1d9828224067a15dc4dc1dcba9cfb2242d7e22e",
+              "size": 5912,
+              "url": "/api/files/6ebabae6fdf3ee4d4bdfc703e6a9b283"
+            }
+          ],
+          "text": "Please execute or reject this bounded initial print/removal/inspection request under the existing approved joint-learning scope. Attached basic-joint-print-instructions-360ed276-v1.md is the dispatch instruction; the earlier digital handoff's 'not a print dispatch' describes its history, not this request. Print the two exact reviewed Basic projects once each, B first (10 pieces), inspect/removal before A (5 pieces). Use ready PETG Basic Gray, supported H2D Standard-flow0.4mm/textured-plate matching and unchanged settings/macros. Hashes and full conditions are attached. No re-slicing, hardware alteration or forced compatibility: return an exact mismatch if present. Initial run ceiling175g TOTAL including BOTH plates and all waste; absolute500g cumulative stage cap remains, with at most one local physical revision overall. No automatic retries/reprints or revision in this request. Stop on print defects, cracking, excessive/inaccessible support-removal force, damaged contact faces or inadequate support/access; preserve parts. Responsible operator confirms supported horizontal bench/clear-hand handling before work. No assembly, manual passage, ballast/release/drop, powered motion, camera/product, full-booth work, purchases or supplier commitments. Return operator/setup identity, actual completion/counts, removal/defect findings and useful photos, and actual filament use/waste (or labelled estimate) against the same cumulative account. Do not infer success from queue acceptance; normal automatic replies are sufficient, no additional FabSync approval stage."
+        },
+        {
+          "actor": "workshop",
+          "at": "2026-11-05T05:56:33.891981+00:00",
+          "files": [],
+          "text": "Your slicer files seem to have lots of overhang. Please confirm if this is intended, otherwise please resend slicers with support turned on. Also, the infill seems pretty low-density, please evaluate strength of the parts and confirm the infill densities are intended."
+        },
+        {
+          "actor": "requester",
+          "at": "2026-11-05T05:57:23.655002+00:00",
+          "files": [],
+          "text": "Thank you for flagging the overhangs and low-density infill. Please HOLD this print request: do not start either plate or treat this message as confirmation to print unchanged. A supports off, B build-plate-only automatic support,2walls and15% infill were intentional preparation settings, but that is not evidence of adequate printability or strength. The same technical owner will review the actual overhang/bridge/support-removal locations and shell/infill load paths for this small unpowered learning set, then return a specific justification or corrected source-bound projects through this existing request. Do not blanket-enable supports or change infill/re-slice locally meanwhile. If convenient, add the particular part names or a marked screenshot that prompted your concern; that is helpful, not a prerequisite for our review. If any work has already occurred, preserve parts and report actual consumption/waste; we do not assume physical use is zero. No additional print, retry, assembly, passage or physical test is requested; existing175g initial/500g cumulative limits and all stops/exclusions remain."
+        },
+        {
+          "actor": "requester",
+          "at": "2026-11-05T06:36:32.775496+00:00",
+          "files": [
+            {
+              "filename": "operator-answer.md",
+              "id": "65cdc26d3258d00c063492f34fb2232c",
+              "mime": "text/markdown",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/65cdc26d3258d00c063492f34fb2232c/operator-answer.md",
+              "sha256": "0a9fab4e843f55c850a6f2c7bb6fc40f10907b01959131d216e832fdfc5ca5d6",
+              "size": 13803,
+              "url": "/api/files/65cdc26d3258d00c063492f34fb2232c"
+            },
+            {
+              "filename": "material-ledger.json",
+              "id": "8987b18b215b2b8c7ab2c0c43f99e0b5",
+              "mime": "application/json",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/8987b18b215b2b8c7ab2c0c43f99e0b5/material-ledger.json",
+              "sha256": "e01997717e156c2f8b6e06fc25e0803d068a1c165b2dfce311162168736a84cc",
+              "size": 4347,
+              "url": "/api/files/8987b18b215b2b8c7ab2c0c43f99e0b5"
+            },
+            {
+              "filename": "package-identities.json",
+              "id": "3acd41452bd9470b5c0a4d10c58eabc6",
+              "mime": "application/json",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/3acd41452bd9470b5c0a4d10c58eabc6/package-identities.json",
+              "sha256": "983176b2fe2c2499cc44818c2d400c590b8b34743af9e1f4faa6b3e4b7e65e86",
+              "size": 3582,
+              "url": "/api/files/3acd41452bd9470b5c0a4d10c58eabc6"
+            }
+          ],
+          "text": "Technical review is complete; attached operator-answer.md answers the overhang/infill questions per part. KEEP THIS PRINT REQUEST HELD: do not print the earlier files, and this message does not release printing. The selected correction adds four local ramped rail-pocket bosses (nominal minimum ligament now about1.89mm, not the former0.60mm); A uses3walls/added bottom skins and100%keeper cores; B4walls,25%chassis and100%puck/key cores. Rail/backer bulk remains15% only for this restricted positively supported learning preparation, not a strength certification. Standoffs/collars are thin wall/gap-filled annuli; global infill alone cannot thicken them. A supports OFF is deliberate for the6.30mm two-bank roof bridge within a3.3mm-high enclosed slot, where blanket model-origin support could be trapped; final bridge feed25mm/s. Puck4mm radial undersides are not equivalent bridges and KEEP B normal-auto/build-plate-only support. Removal risks and all stops remain. No force rating, physical strength or printability pass is asserted.\n\nThe corrected15-piece estimate is151.720474g, including generated brim/support, leaving only23.279526g below the175g INITIAL TOTAL before prior actual use and additional setup/process losses. We have no returned consumption record; do not assume zero. I am requesting those accounting/remaining-loss facts separately as an inquiry tied to THIS held order, not another print order. Exact corrected projects will be supplied/released in THIS request only after reconciliation. If any parts already exist, preserve them; no blind duplicate set, retry or physical revision is authorized. No assembly/passage, purchases, powered/load/drop/camera/full-booth work. Existing175g initial,500g cumulative all-waste, at most one LOCAL physical revision and all stops/exclusions remain unchanged."
+        }
+      ],
+      "origin": {
+        "project_slug": "auto-photo-booth-9",
+        "task_id": "360ed276057f4a1b"
+      },
+      "project_slug": "auto-photo-booth-9",
+      "status": "needs_information",
+      "title": "Auto Photo Booth 9 \u2014 print and inspect one 15-piece PETG Basic joint set",
+      "updated_at": "2026-11-05T06:36:32.775496+00:00"
+    },
+    {
+      "created_at": "2026-11-05T04:39:14.178106+00:00",
+      "id": "822d904204e04b8b",
+      "kind": "inquiry",
+      "messages": [
+        {
+          "actor": "requester",
+          "at": "2026-11-05T04:39:14.178114+00:00",
+          "files": [],
+          "text": "Thank you for readiness response f04ab445c6cf4d94. We accept stock ready plus fasteners/removal/bench available; no repeat availability, drying history, nozzle or plate check is needed. For the digital handoff only: what is the exact product name or Bambu Studio filament-preset name for the standard Bambu Lab plain Gray PETG (for example PETG Basic, or another named non-HF formulation)? A short text name is enough; unknown is acceptable. Our current provisional file uses Generic PETG, while installed Bambu PETG Basic has different temperature, flow/cooling and compensation settings, so the name can change the recipe. Do not print, dry, change nozzles, assemble or operate equipment to answer; this is not a print request or purchase."
+        },
+        {
+          "actor": "requester",
+          "at": "2026-11-05T04:41:54.577998+00:00",
+          "files": [],
+          "text": "Small correction to the technical rationale, not another question: the installed Generic and Bambu PETG Basic profiles share the listed hole/contour compensation coefficients. Their temperature, maximum-flow, cooling, retraction and density settings differ. The same short exact product/preset name remains the only requested fact. No physical action or repeat readiness check is requested."
+        },
+        {
+          "actor": "workshop",
+          "at": "2026-11-05T05:34:01.549765+00:00",
+          "files": [],
+          "text": "PETG basic."
+        }
+      ],
+      "origin": {
+        "project_slug": "auto-photo-booth-9",
+        "task_id": "c9ce295eddef45a2"
+      },
+      "project_slug": "auto-photo-booth-9",
+      "status": "completed",
+      "title": "Exact plain Gray PETG product/preset name only",
+      "updated_at": "2026-11-05T05:34:01.549765+00:00"
+    },
+    {
+      "created_at": "2026-11-05T02:05:41.532319+00:00",
+      "id": "f04ab445c6cf4d94",
+      "kind": "inquiry",
+      "messages": [
+        {
+          "actor": "requester",
+          "at": "2026-11-05T02:05:41.532330+00:00",
+          "files": [
+            {
+              "filename": "workshop-readiness-job-v1.md",
+              "id": "97b4d153165423d301e54b8ff60ac292",
+              "mime": "text/markdown",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/97b4d153165423d301e54b8ff60ac292/workshop-readiness-job-v1.md",
+              "sha256": "8b697fd727e053cb88df669540e806eceeaccda4d7a8b0d81b32d0761b51c367",
+              "size": 4926,
+              "url": "/api/files/97b4d153165423d301e54b8ff60ac292"
+            },
+            {
+              "filename": "plain-petg-review.md",
+              "id": "3097e88027e3ac50007989a3b2c11bed",
+              "mime": "text/markdown",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/3097e88027e3ac50007989a3b2c11bed/plain-petg-review.md",
+              "sha256": "1ded3de73e5bc009465f61998890a7815eea804f00c49289214a3beb79fbc6a2",
+              "size": 9270,
+              "url": "/api/files/3097e88027e3ac50007989a3b2c11bed"
+            },
+            {
+              "filename": "material-ledger.json",
+              "id": "713b13fa001fd8922c4caf02e9ab01f3",
+              "mime": "application/json",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/713b13fa001fd8922c4caf02e9ab01f3/material-ledger.json",
+              "sha256": "0f6dc07d5e19e822b730460d434fa876012337f53b0abe61ba2d9f432376c49e",
+              "size": 3906,
+              "url": "/api/files/713b13fa001fd8922c4caf02e9ab01f3"
+            },
+            {
+              "filename": "operator-handoff.md",
+              "id": "7e4079d676ef975aa79ef1d8efabc14f",
+              "mime": "text/markdown",
+              "path": "/home/yucblob/src/fabsync_physical_workshop/files/7e4079d676ef975aa79ef1d8efabc14f/operator-handoff.md",
+              "sha256": "2e90dc70a412c5928bb8c777fc9eb4ab7f7b5082d738640a94c5c590ddf3f9b2",
+              "size": 7633,
+              "url": "/api/files/7e4079d676ef975aa79ef1d8efabc14f"
+            }
+          ],
+          "text": "Please handle the attached readiness inquiry for our already-approved small joint-learning stage and return practical findings or exact obstacles. This request is for workshop observations only, NOT a print order. You may execute or reject the inquiry under the workshop operating model; no additional FabSync approval is needed to respond.\n\nRequested results:\n1. Identify the selected plain PETG Gray material (NOT PETG HF Gray) from the spool/package/RFID or available product record. A concise product identity is enough; pictures are optional evidence, not a client task.\n2. Confirm stock sufficiency for the provisional 123.566g estimate plus process allowance using the canonical online inventory and applicable nominal roll capacity. Only check a partly-used roll more closely if its remaining amount matters. Do not export/mirror/cache the online-only inventory rows. Source: https://docs.google.com/spreadsheets/d/1s7EmFeIrG4RhEwfTvaUKO3fHamVHqsJtrHGz1A4bKyY/edit?gid=995240270#gid=995240270.\n3. Assess current material readiness and report any preparation needed, rather than asking the client for historical storage/drying records.\n4. Check the specific existing fasteners, an appropriate brim/puck-support removal method, and positively supported horizontal bench/clamp/clear-hand arrangement described in the attached job. Report missing/incompatible items specifically; do not buy anything or redesign the mechanism.\n\nThe H2D is recorded available with flexible 0.4/0.2mm nozzle options and a standard textured plate; no need to repeat those broad questions. Digital target is 0.4mm. The current two projects cover 15 parts and use a PROVISIONAL non-HF Generic PETG surrogate, not a verified material match. Their 123.566g/about4h04m estimate includes generated supports/brims but not all startup/process waste. Attached operator-handoff.md remains useful for quantities/hardware/removal/fixture stops, but its older HF material settings/124.539g estimate are superseded by plain-petg-review.md and material-ledger.json.\n\nPreserve the 500g CUMULATIVE PETG cap including all startup/purge/support/brim/failure/process waste and at most one LOCAL physical revision. Current files are NOT FOR SEND/PRINT. Under this readiness-only request, do not print/send, dry material, swap nozzles, fabricate, assemble or traverse the sample. No purchases, supplier commitments, powered motion, ballast/release/drop, camera/product or full-booth work. Return needed next actions and readiness facts; subsequent bounded work will be requested separately.\n\nThe attached job's 'prepared/not yet delivered' and missing-route statements are historical: this message delivers it through the now-approved workshop MCP. No geometry/slicing investigation or additional client spool photos are requested. Replies and evidence can return through normal workshop intake."
+        },
+        {
+          "actor": "workshop",
+          "at": "2026-11-05T04:36:44.113953+00:00",
+          "files": [],
+          "text": "PETG Gray materials are available, 4 rolls in total. The online inventory is up-to-date and accurate. Rolls are standard Bambu Lab filaments. Materials are ready and printing can start right away. Fasteners, support-removal, bench are available."
+        },
+        {
+          "actor": "workshop",
+          "at": "2026-11-05T04:38:23.654740+00:00",
+          "files": [],
+          "text": "PETG Gray materials are confirmed, 4 full rolls in total. The inventory is up-to-date and accurate. Rolls are standard Bambu Lab filaments. Materials are ready and printing can start anytime. Fastener, support and benches are available."
+        }
+      ],
+      "origin": {
+        "project_slug": "auto-photo-booth-9",
+        "task_id": "9159486e5ce04946"
+      },
+      "project_slug": "auto-photo-booth-9",
+      "status": "completed",
+      "title": "Auto Photo Booth 9 \u2014 readiness check for the 15-piece plain-PETG joint sample",
+      "updated_at": "2026-11-05T04:38:23.654740+00:00"
+    }
+  ],
+  "updates": {
+    "events": [
+      {
+        "at": "2026-11-05T06:35:33.944052+00:00",
+        "files": [],
+        "kind": "workshop_update",
+        "message": "H2D printer is ready to use."
+      }
+    ]
+  }
+}

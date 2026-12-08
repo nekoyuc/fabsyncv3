@@ -1,0 +1,55 @@
+{
+  "as_of": "2026-11-02T21:50:21.920813+00:00",
+  "job": {
+    "id": "e32e1ea69ae94645",
+    "status": "complete",
+    "started_at": "2026-11-02T21:46:02.001804+00:00",
+    "turn_started_at": "2026-11-02T21:46:03.199414+00:00",
+    "finished_at": "2026-11-02T21:49:57.755926+00:00",
+    "headline": "Correcting the deferral and resuming three focused digital continuations",
+    "error_kind": null,
+    "error": null
+  },
+  "new_jobs": [
+    {
+      "id": "404d40b54d9e4570",
+      "parent": "e32e1ea69ae94645",
+      "outcome_key": "physical-booth",
+      "status": "running",
+      "trigger": "outcome_followup",
+      "started_at": "2026-11-02T21:49:58.294191+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.669634+00:00",
+      "finished_at": null,
+      "error": null
+    },
+    {
+      "id": "d3971b7559014afa",
+      "parent": "e32e1ea69ae94645",
+      "outcome_key": "capture-control",
+      "status": "running",
+      "trigger": "outcome_followup",
+      "started_at": "2026-11-02T21:49:58.257391+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.702483+00:00",
+      "finished_at": null,
+      "error": null
+    },
+    {
+      "id": "e52931d64e874dd3",
+      "parent": "e32e1ea69ae94645",
+      "outcome_key": "image-delivery",
+      "status": "running",
+      "trigger": "outcome_followup",
+      "started_at": "2026-11-02T21:49:58.382916+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.735165+00:00",
+      "finished_at": null,
+      "error": null
+    }
+  ],
+  "pending_requests": [],
+  "current_disposition": {
+    "state": "working",
+    "job_id": "e32e1ea69ae94645",
+    "wait_for": [],
+    "economic_stop": null
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "as_of": "2026-11-03T07:18:14.798006+00:00",
+  "service": "fabsync-v3-3a81d8705803.service",
+  "backend": {
+    "tests": 516,
+    "passed": 476,
+    "skipped": 40
+  },
+  "focused_tests": 29,
+  "disposable_native_tasks": 1,
+  "native_context_chars": 20989,
+  "native_context_cap": 24000,
+  "native_required_read_and_pinned_attachment_verified": true,
+  "live_state_preserved_across_restart": {
+    "auto-photo-booth-8": true,
+    "auto-photo-booth-9": true
+  },
+  "attachment_route_advertised": true,
+  "default_context_cap_unchanged": 200000,
+  "read_only_booth9_context_chars": 56662,
+  "eight_queued_large_inputs_chars": 84611,
+  "historical_failures_retained": true,
+  "no_live_project_model_turns_started": true,
+  "booth8_pause_preserved": true,
+  "booth6_or_twin_accessed": false,
+  "denied_actions": [],
+  "changed_files": [
+    "src/fab_sync/web/context.py",
+    "src/fab_sync/web/v3_context.py",
+    "src/fab_sync/web/v3_protocol.py",
+    "src/fab_sync/web/project_intake.py",
+    "src/fab_sync/web/outcome_runtime.py",
+    "src/fab_sync/web/v3_runtime.py",
+    "src/fab_sync/web/agents.py",
+    "src/fab_sync/web/communications.py",
+    "src/fab_sync/web/server.py",
+    "src/fab_sync/intake_mcp.py",
+    "tests/test_context_delivery.py",
+    "tests/test_project_intake.py",
+    "scripts/native_context_smoke.py",
+    "docs/CONTEXT_DELIVERY.md"
+  ]
+}

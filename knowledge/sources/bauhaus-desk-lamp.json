@@ -1,0 +1,113 @@
+{
+  "schema_version": "fabsync-sources-3",
+  "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+  "path_base": "knowledge/",
+  "sources": [
+    {
+      "source_id": "BH-S001",
+      "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+      "category": "runtime_failure",
+      "description": "Structured output schema rejection before planning completion",
+      "versions": [
+        {
+          "version_id": "654ca797304d6cfe1d864d1f802dffd2e7945d5294c542f7a4ef85ad6242c615",
+          "sha256": "654ca797304d6cfe1d864d1f802dffd2e7945d5294c542f7a4ef85ad6242c615",
+          "byte_size": 1041,
+          "captured_at": "2026-09-18T22:38:02.839488+00:00",
+          "path_at_capture": "logs/batch-20260825-05-reviewed-bauhaus-lamp.log",
+          "snapshot_path": "evidence/imports/bauhaus-desk-lamp/654ca797304d6cfe1d864d1f802dffd2e7945d5294c542f7a4ef85ad6242c615/batch-20260825-05-reviewed-bauhaus-lamp.log"
+        }
+      ],
+      "origin": "project",
+      "current_path": "logs/batch-20260825-05-reviewed-bauhaus-lamp.log",
+      "latest_observed_sha256": "654ca797304d6cfe1d864d1f802dffd2e7945d5294c542f7a4ef85ad6242c615",
+      "last_checked_at": "2026-09-18T22:38:02.839730+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "BH-S002",
+      "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+      "category": "project_brief",
+      "description": "Governing request for the reviewed lamp attempt",
+      "versions": [
+        {
+          "version_id": "dd9b41abddfaced6295f054963d785f8f6e87c3c49ca81305722a861a1b724fc",
+          "sha256": "dd9b41abddfaced6295f054963d785f8f6e87c3c49ca81305722a861a1b724fc",
+          "byte_size": 256,
+          "captured_at": "2026-09-18T22:38:02.845066+00:00",
+          "path_at_capture": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/request.txt",
+          "snapshot_path": "evidence/imports/bauhaus-desk-lamp/dd9b41abddfaced6295f054963d785f8f6e87c3c49ca81305722a861a1b724fc/request.txt"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/request.txt",
+      "latest_observed_sha256": "dd9b41abddfaced6295f054963d785f8f6e87c3c49ca81305722a861a1b724fc",
+      "last_checked_at": "2026-09-18T22:38:02.845277+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "BH-S003",
+      "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+      "category": "documentary_design_review",
+      "description": "First saved review reports digital and assembly blockers",
+      "versions": [
+        {
+          "version_id": "5774dd4f6a3c12585a4ae6caa5b78eb60dbcd6ad3a47b3b53f1904d913a827ec",
+          "sha256": "5774dd4f6a3c12585a4ae6caa5b78eb60dbcd6ad3a47b3b53f1904d913a827ec",
+          "byte_size": 6850,
+          "captured_at": "2026-09-18T22:38:02.850858+00:00",
+          "path_at_capture": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/plan-review-r1.json",
+          "snapshot_path": "evidence/imports/bauhaus-desk-lamp/5774dd4f6a3c12585a4ae6caa5b78eb60dbcd6ad3a47b3b53f1904d913a827ec/plan-review-r1.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/plan-review-r1.json",
+      "latest_observed_sha256": "5774dd4f6a3c12585a4ae6caa5b78eb60dbcd6ad3a47b3b53f1904d913a827ec",
+      "last_checked_at": "2026-09-18T22:38:02.851124+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "BH-S004",
+      "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+      "category": "documentary_design_review",
+      "description": "Second review identifies production geometry versus render proxies and unsupported slice IDs",
+      "versions": [
+        {
+          "version_id": "d60d11c8c364e3278e697d8abb199956977e8095c58a55bce3dbab4df6de9b77",
+          "sha256": "d60d11c8c364e3278e697d8abb199956977e8095c58a55bce3dbab4df6de9b77",
+          "byte_size": 8188,
+          "captured_at": "2026-09-18T22:38:02.856724+00:00",
+          "path_at_capture": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/plan-review-r2.json",
+          "snapshot_path": "evidence/imports/bauhaus-desk-lamp/d60d11c8c364e3278e697d8abb199956977e8095c58a55bce3dbab4df6de9b77/plan-review-r2.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/plan-review-r2.json",
+      "latest_observed_sha256": "d60d11c8c364e3278e697d8abb199956977e8095c58a55bce3dbab4df6de9b77",
+      "last_checked_at": "2026-09-18T22:38:02.857018+00:00",
+      "availability": "available"
+    },
+    {
+      "source_id": "BH-S005",
+      "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+      "category": "agent_validation_claim",
+      "description": "Validation assertions challenged by the saved second review",
+      "versions": [
+        {
+          "version_id": "9633e44b112b0e5b4c2aaf319b079060b3ab84d2626a9fc236cf01d5cb447b8c",
+          "sha256": "9633e44b112b0e5b4c2aaf319b079060b3ab84d2626a9fc236cf01d5cb447b8c",
+          "byte_size": 2202,
+          "captured_at": "2026-09-18T22:38:02.862419+00:00",
+          "path_at_capture": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/r3_fabrication_validation.json",
+          "snapshot_path": "evidence/imports/bauhaus-desk-lamp/9633e44b112b0e5b4c2aaf319b079060b3ab84d2626a9fc236cf01d5cb447b8c/r3_fabrication_validation.json"
+        }
+      ],
+      "origin": "project",
+      "current_path": "artifacts/runs/20260825-222659-004791-produce-a-working-bauhaus-style-desk-lamp-that-i/r3_fabrication_validation.json",
+      "latest_observed_sha256": "9633e44b112b0e5b4c2aaf319b079060b3ab84d2626a9fc236cf01d5cb447b8c",
+      "last_checked_at": "2026-09-18T22:38:02.862665+00:00",
+      "availability": "available"
+    }
+  ],
+  "updated_at": "2026-09-18T22:38:02.862671+00:00"
+}

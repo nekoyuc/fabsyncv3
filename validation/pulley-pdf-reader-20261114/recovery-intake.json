@@ -1,0 +1,8 @@
+{
+  "submission_id": "pulley-reader-recovery-4bdcada2-cbed25ed-v1",
+  "message": "Reader repair for workshop request 4bdcada2d4b844ed (Pulley drawing page): the HTTPS connection inherited HTTP default port 80, causing Host: download.lulzbot.com:443 and a redirect back to the same URL. Setting its HTTPS default to 443 fixes retrieval. The exact 255808-byte PDF now returns HTTP 200 in one fetch; the actual MCP tool renders page 1 and returns its image. All 26 transport and isolated PDF tests pass. The active reader started after this repair, so no restart is needed.\n\nThe attached source PDF and rendered page include the full variant table and drawing. Have physical-booth inspect the 40T row and drawing association, retire the obsolete screenshot dependency, and tell the workshop the manual copy is no longer needed.\n\nSource: https://download.lulzbot.com/AO-101/hardware/mechanical/spec_sheets/A_6Z51M036DF0605.PDF\nSHA-256: cbed25edf8d755fbbd273e38fe7ad7284a116b58c3e5932013fcda342977a42e",
+  "attachments": [
+    "95debc6f5f5e4569@1",
+    "4529d09525354604@1"
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "execution_mode": "local",
+  "external_effect": false,
+  "slicer": "Official BambuStudio 02.08.02.61 AppImage, SHA verified against official release",
+  "return_code": 0,
+  "business_result": "Success.",
+  "geometry_qa": [
+    {
+      "plate": 1,
+      "sha256": "84ee22280f099e1e0489f2d2d8edbfe3f6d9ac8848d02f789d5155c8c5680499",
+      "source_triangle_count": 404558,
+      "expected_triangle_count": 404558,
+      "triangle_count_matches": true,
+      "part_names": [
+        "Tree.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          88.23400115966797,
+          104.86799621582031,
+          0.20000000298023224
+        ],
+        [
+          265.8659973144531,
+          209.27099609375,
+          242.60000610351562
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Brim",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Top surface"
+      ],
+      "extrusion_segments": 2018268,
+      "slicer_warning": "",
+      "total_estimated_seconds": 17407.982421875,
+      "filament_g": 141.07476806640625
+    },
+    {
+      "plate": 2,
+      "sha256": "bb94e8b1a3f06200a667b3140c7532cf4428e190ee5413c01c37ea39df22564d",
+      "source_triangle_count": 1814914,
+      "expected_triangle_count": 1814914,
+      "triangle_count_matches": true,
+      "part_names": [
+        "Leaves v9_Leaves v9_Leaves_03.stl",
+        "Leaves_Watch.stl",
+        "Leaves_MS_Top_25W.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          57.9097900390625,
+          61.61000061035156,
+          0.20000000298023224
+        ],
+        [
+          292.5737609863281,
+          263.8940124511719,
+          59.400001525878906
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Support",
+        "Support interface",
+        "Support transition",
+        "Top surface"
+      ],
+      "extrusion_segments": 1760640,
+      "slicer_warning": "",
+      "total_estimated_seconds": 23642.533203125,
+      "filament_g": 194.91310119628906
+    },
+    {
+      "plate": 3,
+      "sha256": "c4768ff9665f90f063638c941bf7abc6366faf2649bf227ecbf0b3b82d35c3c5",
+      "source_triangle_count": 11416,
+      "expected_triangle_count": 11416,
+      "triangle_count_matches": true,
+      "part_names": [
+        "Pot_Top.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          50.00862503051758,
+          65.0097885131836,
+          0.20000000298023224
+        ],
+        [
+          299.99169921875,
+          254.99000549316406,
+          43.0
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Support",
+        "Support interface",
+        "Top surface"
+      ],
+      "extrusion_segments": 555901,
+      "slicer_warning": "",
+      "total_estimated_seconds": 13987.4892578125,
+      "filament_g": 131.58432006835938
+    },
+    {
+      "plate": 4,
+      "sha256": "571ff3b6fd175fa56046949ddd8e0a1cbc88cdf3628ceacc76de9551b5866e8d",
+      "source_triangle_count": 56800,
+      "expected_triangle_count": 56800,
+      "triangle_count_matches": true,
+      "part_names": [
+        "Pot_Bottom",
+        "Large Bonsai_Unbenannt v32_Pot_1_Lid_1_Lid.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          57.008846282958984,
+          38.18000030517578,
+          0.20000000298023224
+        ],
+        [
+          292.989990234375,
+          282.30999755859375,
+          31.0
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Top surface"
+      ],
+      "extrusion_segments": 430588,
+      "slicer_warning": "",
+      "total_estimated_seconds": 10685.41015625,
+      "filament_g": 118.12347412109375
+    },
+    {
+      "plate": 5,
+      "sha256": "bb236f03ccd8dd0c0ae286968ffe888231c01881ebf7188b21dc965b505bd976",
+      "source_triangle_count": 159980,
+      "expected_triangle_count": 159980,
+      "triangle_count_matches": true,
+      "part_names": [
+        "ZenGarden.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          60.209999084472656,
+          75.20999908447266,
+          0.20000000298023224
+        ],
+        [
+          289.3900146484375,
+          244.38999938964844,
+          19.51099967956543
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Sparse infill",
+        "Top surface"
+      ],
+      "extrusion_segments": 598687,
+      "slicer_warning": "",
+      "total_estimated_seconds": 13243.689453125,
+      "filament_g": 171.99444580078125
+    },
+    {
+      "plate": 6,
+      "sha256": "4e1f63afba2a570ed54a695bc5f34cad448a9038c472a3d11ac87f98f933ac67",
+      "source_triangle_count": 206376,
+      "expected_triangle_count": 206376,
+      "triangle_count_matches": true,
+      "part_names": [
+        "Lantern_Bottom.stl",
+        "Large Bonsai_Unbenannt v32_Soil_1_Tori-Gate_1_Tori_Bottom.stl",
+        "Lantern_Top.stl",
+        "Pebble.stl",
+        "Large Bonsai_Unbenannt v32_Soil_1_Tori-Gate_1_Tori_Top.stl",
+        "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+        "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+        "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+        "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl",
+        "Large Bonsai_Unbenannt v32_Soil_1_StepStones_1_StepStone.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          105.33300018310547,
+          84.22599792480469,
+          0.20000000298023224
+        ],
+        [
+          256.55450439453125,
+          235.90699768066406,
+          46.400001525878906
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Brim",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Support",
+        "Support interface",
+        "Top surface"
+      ],
+      "extrusion_segments": 312570,
+      "slicer_warning": "",
+      "total_estimated_seconds": 4540.3564453125,
+      "filament_g": 27.01034927368164
+    },
+    {
+      "plate": 7,
+      "sha256": "e646f0a0ef0d2bd84ed9013c1c1359eec6f213596e6ed033b48eabf8f37ce75a",
+      "source_triangle_count": 2670,
+      "expected_triangle_count": 2670,
+      "triangle_count_matches": true,
+      "part_names": [
+        "Reflector_Top.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          60.810001373291016,
+          73.30599975585938,
+          0.20000000298023224
+        ],
+        [
+          289.989990234375,
+          242.48599243164062,
+          3.0
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Sparse infill",
+        "Top surface"
+      ],
+      "extrusion_segments": 34413,
+      "slicer_warning": "",
+      "total_estimated_seconds": 6920.5166015625,
+      "filament_g": 108.0666732788086
+    },
+    {
+      "plate": 8,
+      "sha256": "f3298e77a679eca910cb894bec83c3c05843c5b6627ae57a0e3eb5aab14719d7",
+      "source_triangle_count": 4242,
+      "expected_triangle_count": 4242,
+      "triangle_count_matches": true,
+      "part_names": [
+        "Reflector_Bottom.stl"
+      ],
+      "extrusion_bounds_mm": [
+        [
+          62.40999984741211,
+          77.61000061035156,
+          0.20000000298023224
+        ],
+        [
+          287.5899963378906,
+          242.7899932861328,
+          8.800000190734863
+        ]
+      ],
+      "within_common_H2D_nozzle_area_25_to_325_by_320_by_325": true,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Sparse infill",
+        "Top surface"
+      ],
+      "extrusion_segments": 116302,
+      "slicer_warning": "",
+      "total_estimated_seconds": 8893.3740234375,
+      "filament_g": 123.94293212890625
+    }
+  ],
+  "total_estimated_seconds": 99321.3515625,
+  "total_material_g": 1016.7100639343262,
+  "cautions": [
+    "CLI log reports unrecognized H2D T1001/T65535/T65279 commands and ZFiller clipping diagnostics although result.json returns Success and no plate warning. Preserve log; these are NOT a clean production G-code release.",
+    "Displayed paths are parsed actual local G-code; chart is not the Bambu Studio GUI.",
+    "Reopen the supplied working 3MF on the actual H2D in the installed Bambu Studio GUI, map the AMS-connected 0.4 mm standard-flow nozzle, reslice and inspect every layer before any approved print. Do not send these planning G-code files directly.",
+    "No physical dimensions, charging, temperatures, cable passage or stability have been measured."
+  ]
+}

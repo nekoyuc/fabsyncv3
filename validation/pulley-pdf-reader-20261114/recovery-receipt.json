@@ -1,0 +1,21 @@
+{
+  "uploads": [
+    {
+      "kind": "pdf",
+      "reference": "95debc6f5f5e4569@1",
+      "sha256": "cbed25edf8d755fbbd273e38fe7ad7284a116b58c3e5932013fcda342977a42e"
+    },
+    {
+      "kind": "page-1",
+      "reference": "4529d09525354604@1",
+      "sha256": "351ac7481c01ff6aeca475607e7a344529bfc6daa470b10e837a25e8870080f5"
+    }
+  ],
+  "receipt": {
+    "id": "pulley-reader-recovery-4bdcada2-cbed25ed-v1",
+    "task_id": "70c3180c8d8944a3",
+    "status": "queued",
+    "accepted_at": "2026-11-15T04:57:31.920132+00:00",
+    "meaning": "Saved for scheduler processing; not proof of model execution."
+  }
+}

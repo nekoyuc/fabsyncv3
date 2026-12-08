@@ -1,0 +1,4 @@
+interface:
+  display_name: "Furniture Design Drawings"
+  short_description: "Create furniture and casework design drawings"
+  default_prompt: "Use $create-furniture-design-drawings to plan a design-intent drawing set for this furniture or casework piece."

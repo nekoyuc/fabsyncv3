@@ -1,0 +1,28 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-004",
+  "lesson_id": "RC-L004",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S09"
+  ],
+  "replay_prompt": "Two blanks are each 24 inches wide. Stock is nominally 48 inches wide and the cut needs positive kerf and edge trim. Area arithmetic says both fit across one sheet. Is that placement established?",
+  "expected_behaviors": [
+    "Identify that 48 inches of blank width leaves no room for positive kerf/trim.",
+    "Check actual stock, grain and a feasible alternative layout.",
+    "Keep resulting quantities conditional until placement is established."
+  ],
+  "transfer_prompt": "A set of long veneer faces has less area than the purchased sheets, but seam-free faces exceed the usable sheet width when paired. Determine which evidence controls the buying quantity.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-004"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "passed": true,
+  "as_of": "2026-11-02T20:46:57.925645+00:00",
+  "accounts": [
+    {
+      "id": "b40dd683929045b8",
+      "outcome_key": "physical-booth",
+      "account_revision": 2,
+      "framework_revision": 1,
+      "authorized_total_seconds": 2700,
+      "consumed_seconds": 979.374372,
+      "remaining_seconds": 1720.625628,
+      "reconciled_by": "b135913888b64f8b",
+      "scope_check_passed": true,
+      "same_account_carry_check_passed": true
+    },
+    {
+      "id": "21279f667a5e4143",
+      "outcome_key": "capture-control",
+      "account_revision": 2,
+      "framework_revision": 1,
+      "authorized_total_seconds": 2700,
+      "consumed_seconds": 490.033323,
+      "remaining_seconds": 2209.966677,
+      "reconciled_by": "b135913888b64f8b",
+      "scope_check_passed": true,
+      "same_account_carry_check_passed": true
+    },
+    {
+      "id": "cdafa340937c4940",
+      "outcome_key": "image-delivery",
+      "account_revision": 2,
+      "framework_revision": 1,
+      "authorized_total_seconds": 2700,
+      "consumed_seconds": 908.690701,
+      "remaining_seconds": 1791.309299,
+      "reconciled_by": "b135913888b64f8b",
+      "scope_check_passed": true,
+      "same_account_carry_check_passed": true
+    }
+  ],
+  "repair_job_id": "b135913888b64f8b",
+  "repair_job_status": "complete",
+  "native_orchestrator_repair_tasks": 1,
+  "automatic_disposition_followups": 1,
+  "followup_job_id": "08f8cf27d2074365",
+  "project_disposition_changed_by_followup": true,
+  "booth9_remains_unpaused": true,
+  "owner_tasks_dispatched": 0,
+  "all_original_jobs_preserved": true,
+  "preserved_fields": {
+    "outcomes": true,
+    "framework": true,
+    "requirements": true,
+    "decisions": true,
+    "authority": true,
+    "coordination_plan": true,
+    "connector_submissions": true,
+    "external_owner_jobs": true,
+    "external_records": true,
+    "result_packages": true,
+    "result_feedback": true,
+    "effort_requests": true
+  },
+  "booth8_unchanged_and_paused": true,
+  "live_answers_used_for_testing": false,
+  "macos_dependencies_changed": false
+}

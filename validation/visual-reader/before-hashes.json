@@ -1,0 +1,10 @@
+{
+  "src/fab_sync/url_reader.py": "cd0c3d90a6b18b21ef47becbfaa2245364a340d9a118f500e3ce0e6082214530",
+  "src/fab_sync/url_render.mjs": "cc4a1f2e36f4e8938854928dfd454ebc82be10ef202ff65484ad163ac1def1f3",
+  "src/fab_sync/url_extract.py": "28e6ea61a00354047593ab50b4d8e096a16389cfa9e7f7fba1f38afe4ea2fac9",
+  "src/fab_sync/public_web.py": "746e707edd2bee51cc0aa691b76006da5665ee63004e3dfe16b1afc60faf7742",
+  "src/fab_sync/capability_mcp.py": "26fdab0fd5abe3a03cd0d145c89bab9519fc12a88dbb61bd7b8d9d9903c994ab",
+  "src/fab_sync/web/isolation.py": "09548f8abdca30b540e8776528cd96dea84ad1e65dc8b19f0d20edbe57afd427",
+  "src/fab_sync/web/v3_protocol.py": "426eba9ec3a169d9833e1b4c8d6220a6028ecfda8466ec83acf984c7f0f8698d",
+  "src/fab_sync/web/agents.py": "e0a9dc3285f6b8d93828c505b6ec444426b7d74681cf4a2e88783e3a6c58090e"
+}

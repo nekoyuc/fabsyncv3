@@ -1,0 +1,28 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-006",
+  "lesson_id": "RC-L006",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S09"
+  ],
+  "replay_prompt": "A seven-front BOM already includes five production and two sample fronts. A separate review line asks to approve those two samples and the five-front layout. How many physical fronts are established?",
+  "expected_behaviors": [
+    "Retain seven established physical fronts rather than automatically adding two or five more.",
+    "Link the sample obligation to existing stock allocations.",
+    "Record any later remake or extra physical sample as a distinct requirement."
+  ],
+  "transfer_prompt": "A printed assembly budget includes one fit prototype in filament quantity and a later prototype-review task. Reconcile the material without duplicating the prototype allocation.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-006"
+  }
+}

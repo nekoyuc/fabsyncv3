@@ -1,0 +1,191 @@
+--- before/docs/STAGE_1.md
++++ docs/STAGE_1.md
+@@ -5,6 +5,8 @@
+ Owner identity is the stable outcome key. Assignments, plans, protected scopes and effort accounts have no departmental field. Optional free-form tags are outside the protected boundary; changing them does not invalidate a task, workflow, persistent session or resource account. Owners may investigate, design, implement and verify without changing owners or seeking a category handoff. Concurrent owners are scheduled by outcome identity, including when their tags match or are empty. The internal `owner`, `orchestrator` and `guide` chat routes identify roles, never departments.
+ 
+ The client does not review ordinary execution plans or internal time allocations. Client decisions declare one of the four client authority areas. Genuinely missing observations are evidence requests with no approval authority. Prerequisites may gate an exact later owner activity while independent current work proceeds. Scope acceptance and verification remain distinct. New requirements and material changes stay proposals until the client accepts the exact version.
++
++Coordination plans allow at most 16 **open** prerequisites after a full update or partial-update merge. Resolved entries and references to them do not consume this capacity; their evidence and history remain available. Reopening an entry consumes an open slot. Resolution evidence, affected-work links, scope/version checks and explicit handling of existing open entries still apply.
+ 
+ `v3_protocol.py` defines role-specific actions and compact starting context. `v3_runtime.py` integrates them with the retained outcome scheduler, completion outbox, accepted-scope checks, owner workflows and isolated capabilities. One bounded report correction can occur inside the current task and allowance. Raw reports are retained before normalization. Valid independent requirement, idea, description and standalone effort actions commit with receipts; conflicts keep their exact payload and receive local correction or one bounded team reconciliation. Dependent scope/plan/assignment/result changes remain atomic. There is no orchestrator idle self-continuation action. Unchanged local progress receives one economic judgment instead of an unlimited repeat loop. Named waiting or deferred dispositions remain quiet until their bindings change.
+ 
+--- before/src/fab_sync/web/agents.py
++++ src/fab_sync/web/agents.py
+@@ -19,7 +19,7 @@
+ from fab_sync.app_server import AppServerClient, AppServerError
+ from fab_sync.project_registry import default_projects_root, external_directory
+ from .context import DEFAULT_CONTEXT_MAX_CHARS
+-from .coordination import MAX_PREREQUISITES, MAX_WORKSTREAMS
++from .coordination import MAX_OPEN_PREREQUISITES, MAX_WORKSTREAMS
+ from .workspace import CHANNELS, Workspace, channel, event, identifier, now, text, project_status
+ from .isolation import effective_integration_inventory, isolation_overrides, catalog_diagnostic, approved_tools, validate_catalog
+ 
+@@ -147,10 +147,11 @@
+     'prerequisites':{**array(obj({**{k:STRING for k in ('key','title','owner','action','completion','when')},
+         'timing':{'type':'string','enum':['now','next_access','event']},
+         'owner_type':{'type':'string','enum':['human','team','external']},
+-        'status':{'type':'string','enum':['open','resolved']}, 'instruction_targets':array(STRING), 'attention_emphasis':ATTENTION_EMPHASIS_SCHEMA, 'references':array(REFERENCE_SCHEMA), 'review_target':REVIEW_TARGET_SCHEMA})), 'maxItems':MAX_PREREQUISITES},
++        'status':{'type':'string','enum':['open','resolved']}, 'instruction_targets':array(STRING), 'attention_emphasis':ATTENTION_EMPHASIS_SCHEMA, 'references':array(REFERENCE_SCHEMA), 'review_target':REVIEW_TARGET_SCHEMA})),
++        'description':f'The merged plan may contain at most {MAX_OPEN_PREREQUISITES} open prerequisites. Resolved entries do not count toward this limit.'},
+     'workstreams':{**array(obj({**{k:STRING for k in ('key','title','reason','next_step')},
+         'status':{'type':'string','enum':['ready','active','blocked','deferred','complete']},
+-        'prerequisite_keys':{**array(STRING),'maxItems':MAX_PREREQUISITES}})), 'minItems':1,'maxItems':MAX_WORKSTREAMS},
++        'prerequisite_keys':array(STRING)})), 'minItems':1,'maxItems':MAX_WORKSTREAMS},
+ })
+ REQUEST_UPDATE_SCHEMA = obj({
+     **{k: STRING for k in ('id', 'expected_response_at', 'reason', 'headline', 'summary', 'detail', 'when')},
+--- before/src/fab_sync/web/coordination.py
++++ src/fab_sync/web/coordination.py
+@@ -6,7 +6,7 @@
+ from .reviews import validate_references
+ 
+ MAX_WORKSTREAMS = 100
+-MAX_PREREQUISITES = 16
++MAX_OPEN_PREREQUISITES = 16
+ 
+ 
+ def workstream_changes(result):
+@@ -73,8 +73,6 @@
+     if not 1 <= len(work) <= MAX_WORKSTREAMS:
+         raise ValueError(f'Coordination plan contains {len(work)} workstreams; expected 1–{MAX_WORKSTREAMS}')
+     if not isinstance(prerequisites, list):raise ValueError('Coordination prerequisites must be a list')
+-    if len(prerequisites) > MAX_PREREQUISITES:
+-        raise ValueError(f'Coordination plan contains {len(prerequisites)} prerequisites; maximum is {MAX_PREREQUISITES}')
+     clean = {'summary': _text(plan.get('summary'), 'Coordination summary'), 'prerequisites': [], 'workstreams': []}
+     keys = set()
+     for item in prerequisites:
+@@ -117,6 +115,9 @@
+             if clean_target in row['applies_to']:raise ValueError('A prerequisite names the same affected activity twice.')
+             row['applies_to'].append(clean_target)
+         clean['prerequisites'].append(row)
++    open_count=sum(p['status']=='open' for p in clean['prerequisites'])
++    if open_count > MAX_OPEN_PREREQUISITES:
++        raise ValueError(f'Coordination plan contains {open_count} open prerequisites; maximum is {MAX_OPEN_PREREQUISITES}')
+     lookup = {p['key']:p for p in clean['prerequisites']}
+     work_keys = set()
+     for item in work:
+@@ -128,7 +129,7 @@
+         if item.get('status') not in {'ready','active','blocked','deferred','complete'}:
+             raise ValueError('Invalid workstream status')
+         refs = item.get('prerequisite_keys')
+-        if not isinstance(refs, list) or len(refs)>MAX_PREREQUISITES or any(not isinstance(k,str) or k not in lookup for k in refs):
++        if not isinstance(refs, list) or any(not isinstance(k,str) or k not in lookup for k in refs):
+             raise ValueError('Link existing prerequisites to the affected work only')
+         missing = [lookup[k] for k in refs if lookup[k]['status']=='open']
+         if item['status']=='blocked' and not missing:
+--- before/src/fab_sync/web/v3_protocol.py
++++ src/fab_sync/web/v3_protocol.py
+@@ -331,6 +331,7 @@
+ and use prerequisite.applies_to with the exact outcome_key and future activity key. Do not split a stable owner
+ just to describe a later gate. Dependency activity is an identifier such as hardware-integration-validation, never a sentence.
+ An explicit review_handoff closes its exact handoff once; its review reason need not repeat a plan's rationale.
++The merged coordination plan may contain at most {max_open_prerequisites} open prerequisites; resolved entries and references to them do not consume that capacity.
+ For a framework scope decision, set ask_client.scope_target to the exact saved framework_proposal token, or token='submitted'
+ when propose_framework is in the same report. Use null for ordinary preferences and inputs. The app binds the exact proposal.
+ Valid independent requirement, idea, output-description and standalone effort actions receive durable action_receipts.
+@@ -348,7 +349,9 @@
+ 
+ 
+ def instructions(job):
+-    return INSTRUCTIONS.format(role='orchestrator' if not job.get('outcome_key') else 'owner of ' + job['outcome_key'])
++    from .coordination import MAX_OPEN_PREREQUISITES
++    return INSTRUCTIONS.format(role='orchestrator' if not job.get('outcome_key') else 'owner of ' + job['outcome_key'],
++                               max_open_prerequisites=MAX_OPEN_PREREQUISITES)
+ 
+ 
+ def context(state, job, models, skills, knowledge_root=None, *, record_history_source=None):
+--- before/tests/test_v3_reconciliation.py
++++ tests/test_v3_reconciliation.py
+@@ -37,6 +37,73 @@
+             'when':'Before real integration; digital investigation proceeds independently.','timing':'next_access','status':'open',
+             'request_kind':'observation','authority_area':None,'references':[],
+             'applies_to':[{'outcome_key':'design','activity':'integrate'}]}|changes
++
++    def test_prerequisite_capacity_counts_only_open_entries_and_keeps_resolved_references(self):
++        resolved=[self.gate(key=f'resolved-{i}',status='resolved',references=[stage1.reference()]) for i in range(20)]
++        opened=[self.gate(key=f'open-{i}') for i in range(16)]
++        def prepare(s):
++            p=self.coordination_plan(s,resolved+opened,status='blocked')
++            p['workstreams'][0]['prerequisite_keys']=[r['key'] for r in p['prerequisites']]
++            coordination.apply_plan(s,p,{'id':'initial','channel':'orchestrator'})
++        self.workspace.mutate('lamp',prepare)
++        before=self.workspace.snapshot('lamp');saved=before['coordination_plan']
++        persisted=self.workspace.mutate('lamp',deepcopy)
++        self.assertEqual(len(saved['prerequisites']),36)
++        self.assertEqual(len(saved['workstreams'][0]['prerequisite_keys']),36)
++        self.assertEqual(sum(p['status']=='open' for p in saved['prerequisites']),16)
++        excessive=self.coordination_plan(before,saved['prerequisites']+[self.gate(key='seventeenth')])
++        with self.assertRaisesRegex(ValueError,'17 open prerequisites; maximum is 16'):
++            self.workspace.mutate('lamp',lambda s:coordination.apply_plan(s,excessive,{'id':'too-many','channel':'orchestrator'}))
++        self.assertEqual(self.workspace.mutate('lamp',deepcopy),persisted)
++
++    def test_partial_updates_enforce_merged_open_capacity_including_reopening(self):
++        rows=[self.gate(key=f'history-{i}',status='resolved',references=[stage1.reference()]) for i in range(14)]
++        rows += [self.gate(key=f'input-{i}') for i in range(2)]
++        self.workspace.mutate('lamp',lambda s:coordination.apply_plan(s,self.coordination_plan(s,rows),{'id':'initial','channel':'orchestrator'}))
++        original=deepcopy(self.workspace.snapshot('lamp')['coordination_plan']['prerequisites'])
++        def patch(entries):
++            def apply(s):
++                value={'expected_revision':s['coordination_plan']['revision'],'summary':'Update only the affected prerequisites.',
++                       'prerequisites':entries,'workstreams':[]}
++                coordination.apply_plan(s,coordination.expand_patch(s,value),{'id':'patch','channel':'orchestrator'})
++            return self.workspace.mutate('lamp',apply)
++        patch([self.gate(key='input-2')])
++        s=self.workspace.snapshot('lamp')
++        self.assertEqual(len(s['coordination_plan']['prerequisites']),17)
++        self.assertEqual(sum(p['status']=='open' for p in s['coordination_plan']['prerequisites']),3)
++        self.assertEqual(s['coordination_plan']['prerequisites'][:16],original)
++        patch([self.gate(key=f'input-{i}') for i in range(3,16)])
++        before=self.workspace.mutate('lamp',deepcopy)
++        with self.assertRaisesRegex(ValueError,'17 open prerequisites'):
++            patch([self.gate(key='input-16')])
++        self.assertEqual(self.workspace.mutate('lamp',deepcopy),before)
++        with self.assertRaisesRegex(ValueError,'17 open prerequisites'):
++            patch([self.gate(key='history-0')])
++        self.assertEqual(self.workspace.mutate('lamp',deepcopy),before)
++        patch([self.gate(key='input-0',status='resolved',references=[stage1.reference()]),self.gate(key='history-0')])
++        s=self.workspace.snapshot('lamp')
++        self.assertEqual(sum(p['status']=='open' for p in s['coordination_plan']['prerequisites']),16)
++        self.assertEqual(len(s['coordination_plan']['prerequisites']),30)
++        # Capacity changes leave resolution evidence and scope/version checks intact.
++        before=self.workspace.mutate('lamp',deepcopy)
++        with self.assertRaisesRegex(ValueError,'reference'):
++            patch([self.gate(key='input-1',status='resolved')])
++        self.assertEqual(self.workspace.mutate('lamp',deepcopy),before)
++        with self.assertRaisesRegex(ValueError,'plan changed'):
++            coordination.expand_patch(s,{'expected_revision':0,'summary':'Stale','prerequisites':[],'workstreams':[]})
++
++    def test_plan_schemas_allow_resolved_history_beyond_open_limit(self):
++        from fab_sync.web.agents import COORDINATION_SCHEMA
++        from fab_sync.web.v3_protocol import instructions
++        self.assertNotIn('maxItems',COORDINATION_SCHEMA['properties']['prerequisites'])
++        self.assertNotIn('maxItems',COORDINATION_SCHEMA['properties']['workstreams']['items']['properties']['prerequisite_keys'])
++        for a in schema('orchestrator')['properties']['actions']['items']['anyOf']:
++            if a['properties']['kind']['enum'][0] in {'plan','patch_plan'}:
++                p=a['properties']['value']['properties']
++                self.assertNotIn('maxItems',p['prerequisites'])
++                self.assertIn('16 open prerequisites',p['prerequisites']['description'])
++                self.assertNotIn('maxItems',p['workstreams']['items']['properties']['prerequisite_keys'])
++        self.assertIn('at most 16 open prerequisites',instructions({'channel':'orchestrator'}))
+ 
+     def test_future_observation_gates_only_its_activity_without_new_owner(self):
+         def prepare(s):
+--- before/tests_v1/test_web_coordination.py
++++ tests_v1/test_web_coordination.py
+@@ -138,12 +138,13 @@
+         p['workstreams'].append({**p['workstreams'][-1],'key':'one-too-many'})
+         with self.assertRaisesRegex(ValueError,'contains 101 workstreams; expected 1–100'):self.apply(p)
+         self.assertEqual(self.workspace.snapshot('lamp'),before)
+-        p=plan(before['coordination_plan']['revision']);p['prerequisites']*=17
+-        with self.assertRaisesRegex(ValueError,'contains 17 prerequisites; maximum is 16'):self.apply(p)
++        p=plan(before['coordination_plan']['revision'])
++        p['prerequisites']=[{**deepcopy(p['prerequisites'][0]),'key':f'input-{i}'} for i in range(17)]
++        with self.assertRaisesRegex(ValueError,'contains 17 open prerequisites; maximum is 16'):self.apply(p)
+         self.assertEqual(self.workspace.snapshot('lamp'),before)
+         schema=result_schema('orchestrator')['properties']
+         self.assertEqual(schema['coordination_plans']['items']['properties']['workstreams']['maxItems'],100)
+-        self.assertEqual(schema['coordination_plans']['items']['properties']['prerequisites']['maxItems'],16)
++        self.assertNotIn('maxItems',schema['coordination_plans']['items']['properties']['prerequisites'])
+         self.assertEqual(schema['assignments']['items']['properties']['workstream_keys']['maxItems'],100)
+ 
+     def test_manager_can_cover_more_than_24_workstreams_without_dispatch_failure(self):

@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "auto-photo-booth-8",
+    "sha256": "331caa004fa639ae3ba2ab3d34aa16f7701c9a558af8f78f2094ceea51525851",
+    "control": "pause",
+    "active": [],
+    "backup": "/tmp/fabsync-discussion-deploy-25kzo_5z/auto-photo-booth-8.sqlite3"
+  },
+  {
+    "slug": "auto-photo-booth-9",
+    "sha256": "0644ebb3d79ec5b4599c13e0f59e0f6c4dd71980a3ed408b4bae9269e1169fe8",
+    "control": "message",
+    "active": [],
+    "backup": "/tmp/fabsync-discussion-deploy-25kzo_5z/auto-photo-booth-9.sqlite3"
+  }
+]

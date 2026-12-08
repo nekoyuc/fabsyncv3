@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-11-03T07:16:33.221784+00:00",
+  "pure_in_memory_only": true,
+  "saved_snapshot_chars": 127713,
+  "current_task_with_new_selection_chars": 56662,
+  "externalized_sections": [
+    "plan",
+    "dependencies",
+    "local_skills",
+    "parts"
+  ],
+  "eight_queued_60000_character_messages_chars": 84611,
+  "limit_chars": 200000,
+  "live_state_hash_unchanged": true,
+  "actual_client_answer_text_exported": false,
+  "project_snapshots_created": false
+}

@@ -1,0 +1,38 @@
+const {chromium}=require('../runtime/browser/node_modules/playwright-core');
+const {spawn}=require('node:child_process');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'validation/physical-resources');fs.mkdirSync(out,{recursive:true});
+const server=spawn('python3',[path.join(__dirname,'knowledge_ui_fixture.py'),'--inventory'],{cwd:root,stdio:['ignore','pipe','pipe']});
+const ready=new Promise((resolve,reject)=>{let text='';server.stdout.on('data',b=>{text+=b;try{resolve(JSON.parse(text.split('\n')[0]));}catch{}});server.on('exit',c=>reject(new Error('Fixture exited '+c)));server.stderr.on('data',b=>process.stderr.write(b));});
+let browser;
+(async()=>{
+ const fixture=await ready;browser=await chromium.launch({executablePath:'/opt/google/chrome/chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+ const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage(),errors=[],external=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ page.on('request',r=>{if(!r.url().startsWith(fixture.url)&&!r.url().startsWith('data:'))external.push(r.url());});
+ await page.goto(fixture.url+'/#resources/inventory');
+ await page.getByRole('heading',{name:'Bambu Lab H2D',exact:true}).waitFor();
+ assert.equal(await page.locator('[data-resource-kind="equipment"]').count(),1);
+ assert.equal(await page.locator('[data-resource-kind="consumable"]').count(),1);
+ assert.equal(await page.locator('[data-resource-kind="external"]').count(),1);
+ await page.getByText('1 owned · Current availability unverified',{exact:true}).waitFor();
+ const stock=page.locator('[data-resource-kind="consumable"]');await stock.locator('summary').click();
+ await stock.getByText(/Do not download, export, mirror, or cache/).waitFor();
+ const stockURL=await page.getByRole('link',{name:/Open stock inventory/}).getAttribute('href');assert(stockURL.includes('docs.google.com/spreadsheets/'));
+ assert.equal(await page.locator('[data-knowledge="resources.md"]').count(),0,'Equipment details cannot route to retired Knowledge files');
+ await page.screenshot({path:path.join(out,'desktop.png'),fullPage:true});
+ await page.setViewportSize({width:390,height:844});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+ await page.screenshot({path:path.join(out,'mobile.png'),fullPage:true});
+ await page.getByRole('button',{name:'Knowledge',exact:true}).click();
+ await page.getByRole('heading',{name:'No matching knowledge yet'}).waitFor();
+ await page.getByRole('button',{name:'Inventory',exact:true}).click();
+ await page.getByRole('heading',{name:'Bambu Lab H2D',exact:true}).waitFor();
+ const bootstrap=await (await context.request.get(fixture.url+'/api/bootstrap')).json();assert.deepEqual(bootstrap.projects,[]);
+ const resource=await (await context.request.get(fixture.url+'/api/resources')).json();assert(resource.inventory_status.available);
+ assert.deepEqual(resource.inventory.internal_resources.consumables.items,{});
+ assert.deepEqual(errors,[]);assert.deepEqual(external,[],'Displaying source references must not fetch linked stock or supplier data');
+ fs.writeFileSync(path.join(out,'browser.json'),JSON.stringify({passed:true,blank_project_access:true,equipment_stock_external:true,uncertainty_visible:true,
+  source_policy_visible:true,no_retired_knowledge_link:true,no_external_fetch:true,desktop_mobile:true,projects_created:0,uncaught_errors:errors},null,2)+'\n');
+ console.log('Physical-resource browser checks passed.');
+})().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{if(browser)await browser.close();server.kill('SIGINT');});

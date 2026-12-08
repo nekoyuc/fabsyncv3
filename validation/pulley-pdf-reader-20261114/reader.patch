@@ -1,0 +1,12 @@
+--- before/public_web.py
++++ src/fab_sync/public_web.py
+@@ -113,6 +113,9 @@
+ 
+ 
+ class PinnedHTTPSConnection(PinnedHTTPConnection):
++    # HTTPConnection uses this to serialize Host, even with an explicit port.
++    default_port=443
++
+     def connect(self):
+         super().connect()
+         self.sock=ssl.create_default_context().wrap_socket(self.sock,server_hostname=self.host)

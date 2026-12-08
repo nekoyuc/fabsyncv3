@@ -1,0 +1,33 @@
+V2 project maintenance API is outside V3 Stage 1; Stage 1 verifies disabled routes.
+
+    def test_http_guard_get_readback_and_apply_on_disposable_project(self):
+        runtime=self.runtime();runtime.pause_project('lamp')
+        server=WebServer(('127.0.0.1',0),self.workspace,runtime)
+        thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
+        self.addCleanup(server.server_close);self.addCleanup(server.shutdown)
+        base='http://127.0.0.1:'+str(server.server_address[1])+'/api/projects/lamp/administrative-actions'
+        bootstrap=json.load(urlopen('http://127.0.0.1:'+str(server.server_address[1])+'/api/bootstrap'))
+        self.assertTrue(bootstrap['features']['separate_account_turn_limits'])
+        self.assertEqual(bootstrap['model_turn_limit_seconds'],10800)
+        self.assertEqual(bootstrap['max_account_effort_seconds'],86400)
+        payload={'request_id':self.request_id,'expected_request_revision':2,'operation':self.operation()}
+        def post(url,data,token=None):
+            req=Request(url,data=json.dumps(data).encode(),headers={'Content-Type':'application/json','X-FabSync-Token':token or ''})
+            return json.load(urlopen(req))
+        with self.assertRaises(HTTPError) as caught:post(base,payload)
+        self.assertEqual(caught.exception.code,403)
+        action=post(base,payload,server.token)
+        self.assertEqual(json.load(urlopen(base+'/'+action['id']))['status'],'proposed')
+        result=post(base+'/'+action['id']+'/apply',{'proposal_digest':action['proposal_digest']},server.token)
+        current=json.load(urlopen(base+'/'+action['id']))
+        self.assertEqual(current['receipt']['id'],result['receipt']['id'])
+        self.assertEqual(current['receipt'],result['receipt'])
+        self.assertEqual(current['current_readback']['authorized_total_seconds'],180)
+        extra=self.workspace.mutate('lamp',lambda s:requests.create(s,{'headline':'Reconcile received evidence',
+            'summary':'Retain the source owner report.','detail':'Evidence-only assessment.','options':[]},'orchestrator'))
+        assessment=post(base,{'request_id':extra['id'],'expected_request_revision':1,
+            'operation':self.operation('outcome_assessment')},server.token)
+        result=post(base+'/'+assessment['id']+'/apply',{'proposal_digest':assessment['proposal_digest'],'respond':False},server.token)
+        current=json.load(urlopen(base+'/'+assessment['id']))
+        self.assertEqual(current['receipt'],result['receipt'])
+

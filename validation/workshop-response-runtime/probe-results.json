@@ -1,0 +1,15 @@
+[
+  {
+    "version": "0.167.0",
+    "model_turns_started": 0,
+    "passed": false,
+    "error": "Project file access failed for /home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/coordination. No agent turn was started. bwrap: loopback: Failed RTM_NEWADDR: Operation not permitted"
+  },
+  {
+    "version": "0.166.0",
+    "model_turns_started": 0,
+    "access": "Read/write access verified: /home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9/artifacts/coordination",
+    "boundary": "Shared project context readable; writes outside the owner directory denied.",
+    "passed": true
+  }
+]

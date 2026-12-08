@@ -1,0 +1,18 @@
+{
+  "schema_version": "fabsync-locations-1",
+  "default_projects_root": "/home/yucblob/src/fab_sync_v3_projects",
+  "projects": {
+    "66af036e-0db1-4059-b7b7-c7f92c65174e": {
+      "path": "/home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-8",
+      "bound_at": "2026-11-02T08:13:57.293120+00:00"
+    },
+    "312ed434-0f8f-466b-9e3b-4bf2b9b77618": {
+      "path": "/home/yucblob/src/fab_sync_v3_projects/auto-photo-booth-9",
+      "bound_at": "2026-11-02T18:31:48.165403+00:00"
+    },
+    "5203caf7-76ba-4f65-bdb1-ab3206dacedc": {
+      "path": "/home/yucblob/src/fab_sync_v3_projects/controller-rack",
+      "bound_at": "2026-12-05T19:49:41.148338+00:00"
+    }
+  }
+}

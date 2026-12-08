@@ -1,0 +1,37 @@
+{
+  "observed_at": "2026-11-11T00:25:06.183444+00:00",
+  "project": "auto-photo-booth-9",
+  "workshop_request": "d066db64e2944550",
+  "workshop_event": 63,
+  "delivery_succeeded": true,
+  "failed_intake_task": "9fa997ec4b264a00",
+  "failed_automatic_recovery": "76879407c2d1462f",
+  "agent_turns_started_for_failed_intake": 0,
+  "cause": "Updater removed Codex 0.166.0; FabSync service still pins that deleted release executable.",
+  "installed_runtime": "0.167.1",
+  "secondary_blocker": "Current Codex cannot initialize its sandbox because the existing AppArmor profile attaches only to releases 0.165.0 and 0.166.0.",
+  "photo_count": 3,
+  "photo_hashes_verified": true,
+  "prepared_repair": {
+    "host_rule": "Codex-specific attachment covers installed release directories for this user.",
+    "runtime": "Use /home/yucblob/.local/bin/codex stable launcher.",
+    "verification": "Actual write access, outside-write denial, approved MCP catalog, no model turn.",
+    "resume": "One idempotent normal intake recovery referencing the same saved three documents.",
+    "requires_administrator_authentication": true
+  },
+  "status": "recovery_running",
+  "host_policy_installed": true,
+  "service_changed": true,
+  "project_state_changed": true,
+  "workshop_changed": false,
+  "probe_script_missing_root_fixed": true,
+  "recovery": {
+    "id": "0d7c2ba5ee2844e8",
+    "status": "running",
+    "error": null,
+    "model": "gpt-6.1-sol",
+    "turn_started_at": "2026-11-11T00:27:13.597162+00:00",
+    "codex_turn_id": "01a1c800-6c26-72b3-9dd8-b8dd22ae40a8",
+    "session_id": "01a19d88-3a9b-7191-99b2-f0205eb5d247"
+  }
+}

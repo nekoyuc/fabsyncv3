@@ -1,0 +1,45 @@
+// Human handoff and independent work visibility; isolated state, no live agents.
+import {createRequire} from 'node:module';
+import {spawn} from 'node:child_process';
+import {mkdir} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url),{chromium}=require(process.env.PLAYWRIGHT_PATH||'playwright');
+const fixture=spawn('python3',['tests/web_fixture.py'],{env:{...process.env,PYTHONPATH:'src',FABSYNC_COORDINATION_FIXTURE:'1'},stdio:['ignore','pipe','inherit']});
+let browser;
+try {
+  const url=await new Promise((resolve,reject)=>{let output='';fixture.stdout.on('data',c=>{output+=c;if(output.includes('\n'))resolve(output.split('\n')[0]);});fixture.on('exit',c=>reject(Error('Fixture exit '+c)));});
+  browser=await chromium.launch({headless:true,executablePath:process.env.CHROME_PATH||'/usr/bin/google-chrome'});
+  const page=await browser.newPage({viewport:{width:1440,height:1050}}),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));page.setDefaultTimeout(12000);
+  await page.goto(url+'/?project=studio-lamp#coordination');
+  const owner=page.locator('.prerequisite-card');
+  await owner.getByText('Camera recipient — human team',{exact:true}).waitFor();
+  await owner.getByText(/When the shipment arrives/).waitFor();
+  assert.ok((await owner.innerText()).includes('supplied data cable'));
+  const work=page.locator('.workstream-card');
+  assert.equal(await work.count(),3);
+  await work.filter({has:page.getByRole('heading',{name:'Booth material and background comparison',exact:true})}).getByText('Ready · awaiting assignment',{exact:true}).waitFor();
+  await work.filter({has:page.getByRole('heading',{name:'Actual camera imaging baseline',exact:true})}).getByText('Blocked by named input',{exact:true}).waitFor();
+  await work.filter({has:page.getByRole('heading',{name:'Support stability concept',exact:true})}).getByText('Deferred by priority decision',{exact:true}).waitFor();
+  await page.locator('#project-status').getByText('Ready work awaits assignment',{exact:true}).waitFor();
+  await mkdir('/tmp/fabsync-web-qa',{recursive:true});
+  await page.screenshot({path:'/tmp/fabsync-web-qa/coordination-desktop.png',animations:'disabled'});
+  await owner.getByRole('button',{name:'Report an update',exact:true}).click();
+  const card=page.locator('.decision-card').filter({has:page.getByRole('heading',{name:'Report camera arrival and connection details',exact:true})});
+  await card.locator('.human-assignment').getByText('Assignment for Camera recipient — human team',{exact:true}).waitFor();
+  assert.equal(await page.evaluate(()=>document.activeElement?.tagName),'TEXTAREA');
+  await card.locator('textarea').fill('Camera arrived. Supplied cable is shown in the attached description; Mac adapter remains unknown.');
+  await page.getByRole('button',{name:'Save answers & continue',exact:true}).click();
+  await card.locator('.recorded-answer').getByText(/Camera arrived\. Supplied cable/).waitFor();
+  await page.getByRole('button',{name:'Next actions & work',exact:true}).click();
+  await page.locator('.prerequisite-card').getByText('Response submitted; awaiting team assessment',{exact:true}).waitFor();
+  const state=await (await page.request.get(url+'/api/projects/studio-lamp')).json();
+  assert.equal(state.coordination_plan.prerequisites[0].status,'open','A human reply is not automatically proof of resolution');
+  assert.equal(state.decisions.filter(d=>d.coordination_key==='camera-arrival').length,1);
+  assert.equal(state.jobs.filter(j=>j.trigger==='decision_batch').length,1);
+  await page.setViewportSize({width:390,height:844});await page.waitForTimeout(400);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await page.screenshot({path:'/tmp/fabsync-web-qa/coordination-mobile.png',animations:'disabled'});
+  assert.deepEqual(errors,[]);
+  console.log('Coordination browser checks passed: owned human actions, exact inbox navigation, report submission, no premature resolution, ready/blocked/deferred visibility, desktop/mobile.');
+} finally {await browser?.close();fixture.kill('SIGINT');}

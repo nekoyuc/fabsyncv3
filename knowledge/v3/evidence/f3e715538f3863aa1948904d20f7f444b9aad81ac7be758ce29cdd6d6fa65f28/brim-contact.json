@@ -1,0 +1,241 @@
+{
+  "P01": {
+    "gcode_archive_sha256": "25de5118f5ebe3dd85101efe20b7284eba85faf60fe160d72889a589f51fff75",
+    "sides": {
+      "M306": {
+        "L": {
+          "part_center_radius": 17.099999999999994,
+          "brim_center_radius": 17.829000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "R": {
+          "part_center_radius": 17.099999999999994,
+          "brim_center_radius": 17.829000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "D": {
+          "part_center_radius": 21.599999999999994,
+          "brim_center_radius": 22.329000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "U": {
+          "part_center_radius": 21.599999999999994,
+          "brim_center_radius": 22.329000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        }
+      },
+      "T301": {
+        "L": {
+          "part_center_radius": 17.099999999999994,
+          "brim_center_radius": 17.829000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "R": {
+          "part_center_radius": 17.099999999999994,
+          "brim_center_radius": 17.829000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "D": {
+          "part_center_radius": 21.599999999999994,
+          "brim_center_radius": 22.329000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "U": {
+          "part_center_radius": 21.599999999999994,
+          "brim_center_radius": 22.329000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        }
+      },
+      "J2": {
+        "L": {
+          "part_center_radius": 13.699999999999989,
+          "brim_center_radius": 14.429000000000002,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "R": {
+          "part_center_radius": 13.699999999999989,
+          "brim_center_radius": 14.429000000000002,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "D": {
+          "part_center_radius": 18.200000000000003,
+          "brim_center_radius": 18.929000000000002,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        },
+        "U": {
+          "part_center_radius": 18.200000000000003,
+          "brim_center_radius": 18.929000000000002,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": 0.229
+        }
+      }
+    }
+  },
+  "P02": {
+    "gcode_archive_sha256": "f2e1a92fab2aa921ec8076c56de33f321c2a94d4ecf80c8ca518243910790df9",
+    "sides": {
+      "M306": {
+        "L": {
+          "part_center_radius": 17.25,
+          "brim_center_radius": 17.729000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "R": {
+          "part_center_radius": 17.25,
+          "brim_center_radius": 17.729000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "D": {
+          "part_center_radius": 21.75,
+          "brim_center_radius": 22.229000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "U": {
+          "part_center_radius": 21.75,
+          "brim_center_radius": 22.229000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        }
+      },
+      "T301": {
+        "L": {
+          "part_center_radius": 17.25,
+          "brim_center_radius": 17.729000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "R": {
+          "part_center_radius": 17.25,
+          "brim_center_radius": 17.729000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "D": {
+          "part_center_radius": 21.75,
+          "brim_center_radius": 22.229000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "U": {
+          "part_center_radius": 21.75,
+          "brim_center_radius": 22.229000000000013,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        }
+      },
+      "J2": {
+        "L": {
+          "part_center_radius": 13.849999999999994,
+          "brim_center_radius": 14.329000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "R": {
+          "part_center_radius": 13.849999999999994,
+          "brim_center_radius": 14.329000000000008,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "D": {
+          "part_center_radius": 18.35,
+          "brim_center_radius": 18.829,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        },
+        "U": {
+          "part_center_radius": 18.349999999999994,
+          "brim_center_radius": 18.828999999999994,
+          "nominal_line_widths": [
+            0.5,
+            0.5
+          ],
+          "unfilled_band_mm": -0.021
+        }
+      }
+    }
+  },
+  "method": "Straight roads crossing the centers on all four sides of M306, T301 and J2 in the final first layer. Closest brim and outer wall centerlines minus their half widths. A negative ideal band is a nominal overlap; real extrusion and adhesion unknown."
+}

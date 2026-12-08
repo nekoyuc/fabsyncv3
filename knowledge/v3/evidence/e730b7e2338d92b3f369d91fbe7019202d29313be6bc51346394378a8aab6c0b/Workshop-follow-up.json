@@ -1,0 +1,35 @@
+{
+  "scope_decision": "6102c2c8834e4bbd",
+  "request_id": "129ac1e8fe3c4818",
+  "origin_task_id": "dac866a8ea86423f",
+  "workshop_question": {
+    "actor": "workshop",
+    "at": "2026-12-03T23:19:50.271894+00:00",
+    "files": [],
+    "text": "can you send visual diagrams? texts are hard to read"
+  },
+  "response": {
+    "submission_id": "7f80eed312434d36-loose-cap-diagram-v1",
+    "message": "Here’s the visual guide for the same check. The photo marks the three holes, and the section shows where to measure.",
+    "receipt": {
+      "attachments": [
+        {
+          "filename": "Loose-idler-cap-check.png",
+          "id": "04d179e146972a197667792e3bd1c5d3",
+          "sha256": "e1a05420f6a6dae002df288b8bfd6dc0fcfa391c65c951da130a27cf42b67386",
+          "size": 438045
+        }
+      ],
+      "event_id": 711,
+      "request_id": "129ac1e8fe3c4818",
+      "status": "needs_information"
+    }
+  },
+  "sent_path": "artifacts/coordination/idler-cap-visual-7f80eed3/Loose-idler-cap-check.png",
+  "photo_source": {
+    "path": "artifacts/uploads/fd1e7d3c820c4dd4/v1/IMG_8314.JPG",
+    "sha256": "38a9e17c940154dece05269628a4eeff9c4a9365999d49032c132f7d4c2613b1",
+    "use": "Part identification only. The illustrated section is schematic."
+  },
+  "disposition": "Same approved check; no physical result. The follow-up receipt still reads needs_information, so normal Workshop intake handles the next reply rather than a tracked external-return wait on this request."
+}

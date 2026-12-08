@@ -1,0 +1,71 @@
+// Network failures preserve drafts/history; only explicit stale-token rejections retry writes.
+import {createRequire} from 'node:module';
+import {spawn} from 'node:child_process';
+import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url),{chromium}=require(process.env.PLAYWRIGHT_PATH || 'playwright');
+const fixture=spawn('python3',['tests/web_fixture.py'],{env:{...process.env,PYTHONPATH:'src'},stdio:['ignore','pipe','inherit']});
+let browser;
+try {
+  const url=await new Promise((resolve,reject)=>{let out='';fixture.stdout.on('data',c=>{out+=c;if(out.includes('\n'))resolve(out.split('\n')[0]);});fixture.on('exit',code=>reject(new Error(`Fixture exited ${code}`)));});
+  browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+  const page=await browser.newPage({viewport:{width:1440,height:1000}}), errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  let bootstrapReads=0, postAttempts=0;
+  page.on('request',req=>{if(req.method()==='POST'&&req.url().endsWith('/actions'))postAttempts++;});
+  // Model an open tab with a token from the server instance that has just shut down.
+  await page.route('**/api/bootstrap',async route=>{
+    bootstrapReads++;
+    if(bootstrapReads===1) {
+      const response=await route.fetch(),data=await response.json();
+      await route.fulfill({response,json:{...data,token:'previous-server-token'}});
+    } else await route.continue();
+  });
+  await page.goto(url+'/#planning');
+  await page.getByRole('button',{name:'Add milestone',exact:true}).click();
+  await page.getByLabel('Milestone',{exact:true}).fill('Recover the connection');
+  await page.locator('#modal').getByRole('button',{name:'Add milestone',exact:true}).click();
+  await page.locator('.milestone').getByRole('heading',{name:'Recover the connection',exact:true}).waitFor();
+  assert.equal(postAttempts,2,'The initial rejected write retries once with the fresh token.');
+  const snapshot=async()=> (await page.request.get(url+'/api/projects/studio-lamp')).json();
+  assert.equal((await snapshot()).milestones.filter(m=>m.title==='Recover the connection').length,1);
+  await page.getByRole('button',{name:'Designing',exact:true}).click();
+  await page.getByLabel('View',{exact:true}).selectOption('all');
+  await page.locator('#chat-input').fill('Keep this draft through an outage.');
+  await page.getByRole('button',{name:'Preview guide.md',exact:true}).click();
+  await page.locator('#modal .document-body h1').waitFor();
+  const block=route=>route.abort('connectionrefused');
+  await page.route('**/api/**',block);
+  await page.getByRole('link',{name:'Read supporting details',exact:true}).click();
+  await page.getByRole('heading',{name:'Connection lost',exact:true}).waitFor();
+  await page.getByText('The local FabSync app is unreachable. Retry when the connection returns.',{exact:true}).waitFor();
+  await page.getByRole('button',{name:'Retry preview',exact:true}).click();
+  await page.getByRole('heading',{name:'Connection lost',exact:true}).waitFor();
+  await page.screenshot({path:'/tmp/fabsync-web-qa/connection-lost.png'});
+  const readsBeforeReconnect=bootstrapReads;
+  await page.unroute('**/api/**',block);
+  await page.locator('#connection').filter({hasText:'Connected'}).waitFor();
+  assert.ok(bootstrapReads>readsBeforeReconnect,'Reconnection refreshes bootstrap without reloading the page.');
+  await page.getByRole('button',{name:'Retry preview',exact:true}).click();
+  await page.locator('#modal .document-body').getByRole('heading',{name:'Supporting details',exact:true}).waitFor();
+  await page.getByRole('button',{name:'← Back',exact:true}).click();
+  await page.locator('#modal .document-body').getByRole('heading',{name:'Assembly guide',exact:true}).waitFor();
+  assert.equal(await page.getByRole('button',{name:'← Back',exact:true}).count(),0,'Retry did not add duplicate context history.');
+  await page.keyboard.press('Escape');
+  assert.equal(await page.locator('#chat-input').inputValue(),'Keep this draft through an outage.');
+  await page.getByRole('button',{name:'Planning',exact:true}).click();
+  await page.getByRole('button',{name:'Add milestone',exact:true}).click();
+  await page.getByLabel('Milestone',{exact:true}).fill('Only submit once');
+  const beforeFailure=postAttempts;
+  await page.route('**/actions',block);
+  await page.locator('#modal').getByRole('button',{name:'Add milestone',exact:true}).click();
+  await page.locator('#modal .form-error').filter({hasText:'unreachable'}).waitFor();
+  assert.equal(postAttempts,beforeFailure+1,'An ambiguous network failure is not automatically retried.');
+  assert.equal(await page.getByLabel('Milestone',{exact:true}).inputValue(),'Only submit once');
+  assert.equal((await snapshot()).milestones.filter(m=>m.title==='Only submit once').length,0);
+  await page.unroute('**/actions',block);
+  await page.locator('#modal').getByRole('button',{name:'Add milestone',exact:true}).click();
+  await page.locator('.milestone').getByRole('heading',{name:'Only submit once',exact:true}).waitFor();
+  assert.equal((await snapshot()).milestones.filter(m=>m.title==='Only submit once').length,1);
+  assert.deepEqual(errors,[]);
+  console.log('Connection recovery passed: explicit preview error, retry/back history, drafts, token refresh, and no replay of failed network writes.');
+} finally {await browser?.close();fixture.kill('SIGINT');}

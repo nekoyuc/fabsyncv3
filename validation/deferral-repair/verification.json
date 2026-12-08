@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "as_of": "2026-11-02T21:50:52.817733+00:00",
+  "backend": {
+    "tests": 507,
+    "passed": 467,
+    "skipped": 40
+  },
+  "focused_tests": 69,
+  "changed_files": [
+    "src/fab_sync/web/communications.py",
+    "src/fab_sync/web/v3_protocol.py",
+    "tests/test_deferral_contract.py",
+    "tests/test_communication_contract.py",
+    "tests/test_v3_stage1.py",
+    "tests/test_effort_scope.py",
+    "tests/test_native_knowledge.py",
+    "tests/test_physical_resources.py",
+    "tests/test_effort_policy.py",
+    "scripts/native_reconciliation_smoke.py",
+    "docs/DEFERRAL_CONTRACT_REPAIR.md"
+  ],
+  "production_patch": "application.patch",
+  "rollout": {
+    "service": "fabsync-v3-3a81d8705803.service",
+    "workspace_hashes_preserved_before_intake": {
+      "auto-photo-booth-8": true,
+      "auto-photo-booth-9": true
+    },
+    "http_available": true
+  },
+  "submission_id": "booth9-authorized-digital-resume-20261102",
+  "coordinator_task_id": "e32e1ea69ae94645",
+  "current_project_state": "working",
+  "started_owner_tasks": [
+    {
+      "id": "404d40b54d9e4570",
+      "outcome_key": "physical-booth",
+      "started_at": "2026-11-02T21:49:58.294191+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.669634+00:00"
+    },
+    {
+      "id": "d3971b7559014afa",
+      "outcome_key": "capture-control",
+      "started_at": "2026-11-02T21:49:58.257391+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.702483+00:00"
+    },
+    {
+      "id": "e52931d64e874dd3",
+      "outcome_key": "image-delivery",
+      "started_at": "2026-11-02T21:49:58.382916+00:00",
+      "turn_started_at": "2026-11-02T21:49:59.735165+00:00"
+    }
+  ],
+  "supported_scheduler_only": true,
+  "no_new_grants_or_account_resets": true,
+  "no_hardware_or_external_authority_added": true,
+  "booth8_unchanged_and_paused": true,
+  "booth6_and_twin_not_accessed": true,
+  "denied_actions": [],
+  "details": "live-verification.json"
+}

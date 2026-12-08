@@ -1,0 +1,1 @@
+Capability check: do we already have small-electronics soldering equipment and wire-cutting/stripping tools, and can the workshop make a few insulated small-board joints? A brief yes/no/unknown is enough. If readily visible, also tell us the gauge and insulation markings on the existing red/black Adafruit2976/3068 wire.

@@ -1,0 +1,17 @@
+# Plywood fallback: one cut-to-size panel, shipped to the Bay Area
+
+**Candidate: Cherokee Wood Products, Upland, California.** Its selected [unfinished B/BB Baltic birch variant](https://www.cherokeewood.com/store/baltic-birch-plywood-sheets/) (BALP1855BBB; 5′ × 5′, 18 mm, B/BB) displayed **$54.00** and “In stock” on 23 November 2026 UTC. This is a web listing, not confirmed availability. The supplier publishes [60 × 60 in (1,524 × 1,524 mm)](https://www.cherokeewood.com/baltic-birch-plywood/) for this sheet format and **18 mm** rather than a literal 3/4 in thickness. The requested **950 × 620 mm** rectangle (37.402 × 24.409 in) fits in one piece with 574 and 904 mm of stock to spare along the respective axes before kerf and trimming. Flatness and thickness of the delivered piece are not verified.
+
+| Cost line | What the supplier publishes / what remains unknown |
+|---|---|
+| Blank | **$54.00** for the selected bare sheet. Do not prorate the sheet by area. |
+| Cutting | The [18 mm cut-to-size page](https://www.cherokeewood.com/store/3-4-baltic-birch-plywood-cut-to-size/) advertises cutting a whole sheet, invites nonstandard sizes, and lists **±1/8 in (±3.175 mm)** for its preset cuts. The displayed **$90.00** covers the sheet with a preset cut pattern, not a quote for this rectangle or a separate cutting charge. Nonstandard cut price, tolerance and squareness are **unknown**. |
+| Drilling | The [published mill services](https://www.cherokeewood.com/milling/) do not list template drilling for panel hardpoints. Service and charge are **unknown**. If not offered, the project still needs a separately confirmed template-drilling route; do not assume Workshop machining. |
+| Hardware | Through-bolts, backing washers or plates, pads/feet and tray standoffs depend on the approved interfaces. Quantity, reuse and cost are **unknown**; not included in either posted price. |
+| Fulfillment | Supplier publishes [service to Northern California](https://www.cherokeewood.com/plywood/) and calculated shipping on the cut-sheet product. Actual shipping, handling, tax and lead time for this custom piece are **unknown**. No cart or checkout used. |
+
+**Preparation condition.** Keep the [950 × 620 mm layout](decision.md) with separate supported tray, rear mast/guide hardpoints and clear loading edge. At 620 mm nominal width the retained ±306.5 mm rear pad envelope leaves just **3.5 mm** to each edge; if the delivered width were 3.175 mm undersize and centered, that would fall to **~1.9 mm** (pad envelope, not fastener edge distance). Verify the actual panel is flat and square, register the mounting holes from one datum, and check real hole edge distances. The solid panel must not consume the required motor, cable-bend, connector or tool space under the tray; verify that stack before drilling or setting standoff heights.
+
+**One question if this fallback becomes relevant:** What is the itemized delivered price and achievable size/squareness tolerance for one flat 950 × 620 × 18 mm panel, including whether the supplier can drill the hardpoints from the final template?
+
+The [registered wood-source directory](https://docs.google.com/document/d/1hsOSfxT90sfjXJu5oSjE0uCSsCAPnDoZ_J23Y6BnRSM/edit?tab=t.0) returned HTTP 401 on its public edit and reading views; no login attempted. This fallback was verified from independent first-party supplier pages, not claimed as a directory entry. No supplier contact, purchase, preparation, or changes to the splice request.

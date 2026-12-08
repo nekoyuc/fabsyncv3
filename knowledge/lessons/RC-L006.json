@@ -1,0 +1,208 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "record_status": "populated",
+  "lesson_id": "RC-L006",
+  "version": 2,
+  "title": "Track prototype and reserve allocations to prevent double counting",
+  "lesson_type": "documentary_or_design_review_lesson",
+  "status": "reviewed_for_documentary_scope",
+  "claim": "An evidence obligation or sample-review task does not automatically imply another full material purchase when its physical stock is already allocated.",
+  "future_action": "Give production parts, physical trials, reserves and proposed rework distinct allocation identities. Map every trial to its included stock and subtract compatible offcuts only when their dimensions and disposition are recorded.",
+  "retrieval_tags": [
+    "bom",
+    "cost",
+    "prototypes",
+    "reserves",
+    "offcuts",
+    "quantities",
+    "spares",
+    "alternatives"
+  ],
+  "applies_when": [
+    "Budgets combining production BOMs, samples, prototypes, spare stock and contingency.",
+    "Estimates combine production items, prototypes, spares, services or alternate materials"
+  ],
+  "does_not_establish": [
+    "An allocation must not be removed when an actual extra sample or failed-trial remake requires more stock.",
+    "No actual consumption, savings or scrap rate has been measured here.",
+    "A test obligation does not automatically require another complete material set",
+    "Purchased material is not automatically consumed material"
+  ],
+  "known_exceptions": [],
+  "supporting_observation_ids": [
+    "RC-OBS-006"
+  ],
+  "source_references": [
+    {
+      "source_id": "RC-S09"
+    },
+    {
+      "source_id": "RC-S09",
+      "locator": "Structural plywood; Oak appearance and veneer/backer coverage gap; Adhesive, samples and double counting"
+    },
+    {
+      "source_id": "RC-S10",
+      "locator": "Cost basis and principal finding; Slides: priced candidates and clear substitutions"
+    }
+  ],
+  "contradicting_evidence_ids": [],
+  "evidence_basis": [
+    "documentary_review"
+  ],
+  "sample_count": 0,
+  "sample_unit": "Physical fabrication trials; none in this seed",
+  "independent_setup_count": null,
+  "independent_project_count": 1,
+  "uncertainty_and_limitations": "An allocation must not be removed when an actual extra sample or failed-trial remake requires more stock. No actual consumption, savings or scrap rate has been measured here.",
+  "core_learning_session_references": [],
+  "unresolved_disagreements": [],
+  "quality_statement": "The audit explicitly traces overlapping trial allowances and mutually exclusive supply routes. No invoice/consumption reconciliation or measured saving has yet tested the corrected estimate.",
+  "quality_assessments": [
+    {
+      "dimension": "provenance",
+      "assessment": "documented",
+      "reason": "Finding traceable to the cited local files and source snapshots.",
+      "evidence": [
+        "RC-S09"
+      ],
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "physical_repeatability",
+      "assessment": "not_evaluated",
+      "reason": "No physical observations or independent setup trials are seeded.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "cross_project_benefit",
+      "assessment": "not_evaluated",
+      "reason": "Replay and transfer cases are authored but have not been run.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "provenance",
+      "assessment": "traceable",
+      "basis": "Version-bound local source snapshots and explicit documentary case IDs.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "conditions",
+      "assessment": "stated_for_planning_use",
+      "basis": [
+        "Estimates combine production items, prototypes, spares, services or alternate materials"
+      ],
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "causal_support",
+      "assessment": "limited",
+      "basis": "Retrospective records; no controlled physical comparison.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "repeatability",
+      "assessment": "not_measured",
+      "basis": "No physical trials in this seed; related review reports are not independent runs.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "transfer",
+      "assessment": "untested",
+      "basis": "One source project; example check has not been run on another project.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "actionability",
+      "assessment": "specified",
+      "basis": "Tag every quantity by purpose; reconcile included trial stock and bundled hardware; choose among alternatives explicitly; charge remakes as rework.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "demonstrated_benefit",
+      "assessment": "unmeasured",
+      "basis": "No before/after labor, waste or outcome experiment has been performed.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    }
+  ],
+  "revalidation_triggers": [
+    "A controlling source changes.",
+    "A new application falls outside the listed conditions.",
+    "New evidence contradicts or materially narrows the claim.",
+    "New source revision or contradicting observation",
+    "Proposed use outside stated scope",
+    "Human core-session review"
+  ],
+  "reviewer": "assistant: documentary review only",
+  "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+  "review_again_by_or_trigger": "Before a consequential new application, check scope and any changed source.",
+  "applied_in_project_ids": [],
+  "supersedes_lesson_version": 1,
+  "human_review": {
+    "status": "not_recorded",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "source_project_id": "rob-closet",
+  "aliases": [
+    "FS-L-RC-010"
+  ],
+  "supporting_case_ids": [
+    "RC-C07",
+    "RC-C08"
+  ],
+  "detailed_checks": [
+    {
+      "origin_lesson_id": "FS-L-RC-010",
+      "title": "Separate production, trials, spares and alternative procurement routes",
+      "applies_when": [
+        "Estimates combine production items, prototypes, spares, services or alternate materials"
+      ],
+      "action": "Tag every quantity by purpose; reconcile included trial stock and bundled hardware; choose among alternatives explicitly; charge remakes as rework.",
+      "limitations": [
+        "A test obligation does not automatically require another complete material set",
+        "Purchased material is not automatically consumed material"
+      ],
+      "source_references": [
+        {
+          "source_id": "RC-S09",
+          "locator": "Structural plywood; Oak appearance and veneer/backer coverage gap; Adhesive, samples and double counting"
+        },
+        {
+          "source_id": "RC-S10",
+          "locator": "Cost basis and principal finding; Slides: priced candidates and clear substitutions"
+        }
+      ]
+    }
+  ],
+  "evaluation_references": [
+    "evaluations/RC-EVAL-REPLAY-006.json",
+    "evaluations/RC-EVAL-CHECK-010.json"
+  ],
+  "physical_sample_count": 0,
+  "evidence_counting_rule": "Observations, cases, source copies and detailed checks may describe the same event. Do not sum them as independent trials.",
+  "revision_history": [
+    {
+      "version": 1,
+      "record_reference": "evidence/history/rob-closet-records-v1.json",
+      "record_key": "rob_closet/build_learning/knowledge/lessons/RC-L006.json"
+    },
+    {
+      "version": 2,
+      "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+      "reason": "Consolidated authority and merged detailed checks; no new physical trial or human lesson approval."
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/",
+  "updated_at": "2026-09-15T20:36:48.525839+00:00"
+}

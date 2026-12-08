@@ -1,0 +1,12 @@
+[
+  {
+    "host": "download.lulzbot.com",
+    "port": 443,
+    "class_default_port": 80,
+    "status": 301,
+    "location": "https://download.lulzbot.com/AO-101/hardware/mechanical/spec_sheets/A_6Z51M036DF0605.PDF"
+  },
+  {
+    "surface_error": "Public page retrieval failed or timed out."
+  }
+]

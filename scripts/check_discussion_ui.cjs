@@ -1,0 +1,133 @@
+const {chromium}=require('../runtime/browser/node_modules/playwright-core');
+const {spawn}=require('node:child_process');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),out=process.env.FABSYNC_DISCUSSION_TEST_OUTPUT||path.join(root,process.argv.includes('--revision')?'validation/discussion-revision':'validation/discussion-channel');fs.mkdirSync(out,{recursive:true});
+const server=spawn('python3',[path.join(__dirname,'discussion_ui_fixture.py')],{cwd:root,stdio:['ignore','pipe','pipe']});
+const ready=new Promise((resolve,reject)=>{let text='';server.stdout.on('data',b=>{text+=b;try{resolve(JSON.parse(text.split('\n')[0]));}catch{}});server.on('exit',c=>reject(new Error('Fixture exited '+c)));server.stderr.on('data',b=>process.stderr.write(b));});
+let browser;
+(async()=>{
+ const f=await ready;browser=await chromium.launch({executablePath:'/opt/google/chrome/chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+ const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ const state=async()=>await(await context.request.get(f.url+'/api/projects/discussion-proof')).json();
+ const before=await state();
+ await page.goto(f.url+'/#discussion');await page.getByRole('heading',{name:'Discussion',exact:true}).waitFor();
+ await page.getByRole('button',{name:'Start a discussion',exact:true}).click();
+ await page.getByRole('textbox',{name:'Title',exact:true}).fill('Mounting exploration');
+ await page.locator('#discussion-create-form').getByRole('button',{name:'Start discussion',exact:true}).click();
+ await page.getByRole('textbox',{name:'Message the discussion'}).waitFor();
+ await page.getByRole('textbox',{name:'Message the discussion'}).fill('Let us explore mounting.');await page.getByRole('button',{name:'Send message',exact:true}).click();
+ await page.getByText('We can explore a removable bracket. This is a suggestion, with no project decision recorded.',{exact:true}).waitFor();
+ assert.equal(await page.locator('.discussion-participants .badge').count(),1);
+ const pickDocuments=async files=>{
+   const picker=page.waitForEvent('filechooser');
+   await page.getByRole('button',{name:'Attach documents',exact:true}).click();
+   await (await picker).setFiles(files);
+ };
+ const attachment=Buffer.from('The chosen test bracket has a 26 mm offset.');
+ await pickDocuments([{name:'mounting-notes.txt',mimeType:'text/plain',buffer:attachment},
+   {name:'spare.md',mimeType:'text/markdown',buffer:Buffer.from('Remove this draft.')}]);
+ await page.getByRole('button',{name:'Remove spare.md'}).click();
+ assert.equal(await page.getByRole('list',{name:'Documents to attach'}).getByRole('listitem').count(),1);
+ // A lost POST acknowledgment keeps the exact files and retry identifier.
+ let dropped=false;const sent=[];
+ await page.route('**/discussions/*/messages',async route=>{
+   sent.push(route.request().postDataJSON());
+   if(dropped)return route.continue();dropped=true;await route.fetch();await route.abort('failed');
+ });
+ const input=page.getByRole('textbox',{name:'Message the discussion'});await input.fill('Please invite the camera owner.');await page.getByRole('button',{name:'Send message',exact:true}).click();
+ await page.getByText(/Workspace request failed|Failed to fetch|NetworkError|unreachable|network/i).first().waitFor({timeout:10000}).catch(()=>{});
+ await page.getByRole('list',{name:'Documents to attach'}).getByText('mounting-notes.txt',{exact:true}).waitFor();
+ await page.getByRole('button',{name:/^(Send message|Queue message)$/}).click();
+ await page.getByText('Camera owner insight.',{exact:true}).waitFor();await page.getByText('The owner contribution helps compare the alternatives.',{exact:true}).waitFor();
+ assert.equal(sent.length,2);assert.deepEqual(sent[0],sent[1]);
+ assert.deepEqual(sent[1].attachments,[{filename:'mounting-notes.txt',content_base64:attachment.toString('base64')}]);
+ const attachmentLink=page.locator('.message.human').getByRole('link',{name:'mounting-notes.txt',exact:true});
+ const attachmentReply=await context.request.get(new URL(await attachmentLink.getAttribute('href'),f.url).href);
+ assert.equal(attachmentReply.status(),200);assert.deepEqual(await attachmentReply.body(),attachment);
+ assert.equal(await page.getByRole('list',{name:'Documents to attach'}).count(),0);
+ await page.unroute('**/discussions/*/messages');
+ assert.equal(await page.locator('.discussion-participants .badge').count(),2);
+ await page.locator('.discussion-sources summary').first().click();await page.locator('.discussion-sources img').first().waitFor();
+ await page.locator('.discussion-sources img').first().scrollIntoViewIfNeeded();
+ await page.locator('.discussion-sources img').first().evaluate(img=>img.decode());
+ assert(await page.locator('.discussion-sources img').first().evaluate(img=>img.naturalWidth>0));
+ const afterDiscussion=await state();for(const key of ['jobs','outcomes','decisions','requirements','project_control','chats'])assert.deepEqual(afterDiscussion[key],before[key],key+' changed during discussion');
+ await page.getByRole('button',{name:'Prepare instruction report',exact:true}).click();await page.getByRole('button',{name:'Review report',exact:true}).waitFor();
+ const draftState=await state();assert.equal(draftState.jobs.length,before.jobs.length);
+ await page.getByRole('button',{name:'Revise draft',exact:true}).click();
+ await page.getByRole('textbox',{name:'Revision instructions (optional)',exact:true}).fill('Include the reasoning about cheap replaceable prints.');
+ await page.screenshot({path:path.join(out,'revision-instructions.png'),fullPage:true});
+ await page.locator('#discussion-revision-form').getByRole('button',{name:'Revise draft',exact:true}).click();
+ await page.locator('.discussion-report').getByText(/Version 2/).first().waitFor();
+ const revisionListing=await(await context.request.get(f.url+'/api/projects/discussion-proof/discussions')).json();
+ const revised=await(await context.request.get(f.url+'/api/projects/discussion-proof/discussions/'+revisionListing.discussions[0].id)).json();
+ assert(revised.reports.at(-1).report.summary.includes('cheap replaceable prints'));
+ assert.equal(revised.reports.at(-1).based_on_version,1);assert.equal(revised.reports[0].version,1);
+ assert.equal(revised.messages.filter(m=>m.role==='human').length,2);
+ await page.getByRole('button',{name:'Review report',exact:true}).click();
+ await page.getByRole('button',{name:'Edit text directly',exact:true}).click();
+ await page.getByRole('textbox',{name:'Requested outcomes and changes',exact:true}).fill('Compare the maintenance outcomes before selecting a mounting design.');
+ await page.getByRole('button',{name:'Save draft',exact:true}).click();
+ await page.getByRole('button',{name:'Send this version to team',exact:true}).waitFor();
+ await page.screenshot({path:path.join(out,'report-desktop.png'),fullPage:true});
+ let sendLost=false;
+ await page.route('**/discussions/*/reports/send',async route=>{if(sendLost)return route.continue();sendLost=true;await route.fetch();await route.abort('failed');});
+ await page.getByRole('button',{name:'Send this version to team',exact:true}).click();await page.waitForTimeout(300);
+ await page.unroute('**/discussions/*/reports/send');await page.getByRole('button',{name:'Send this version to team',exact:true}).click();
+ await page.getByText('Sent to team',{exact:true}).waitFor();
+ const delivered=await state();assert.equal(Object.keys(delivered.message_submissions||{}).length,1);assert.equal(delivered.project_control.last_action,'pause');
+ assert.equal(delivered.jobs.length,before.jobs.length+1);assert.equal(delivered.jobs.at(-1).status,'held');
+ const listing=await(await context.request.get(f.url+'/api/projects/discussion-proof/discussions')).json();
+ const detail=await(await context.request.get(f.url+'/api/projects/discussion-proof/discussions/'+listing.discussions[0].id)).json();
+ assert.equal(detail.messages.filter(m=>m.role==='human').length,2);assert.equal(detail.jobs.filter(j=>j.phase==='host').length,2);assert.equal(detail.pool.limit,3);
+ await page.getByText('Project paused',{exact:true}).first().waitFor();
+ await page.locator('#main').evaluate(el=>el.scrollTop=0);
+ await page.screenshot({path:path.join(out,'desktop.png'),fullPage:true});
+ await page.setViewportSize({width:390,height:844});await page.keyboard.press('Escape');await page.waitForTimeout(350);
+ await page.locator('#main').evaluate(el=>el.scrollTop=0);await page.screenshot({path:path.join(out,'mobile.png'),fullPage:true});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+ const draft=page.getByRole('textbox',{name:'Message the discussion'});await draft.fill('Keep this unsent draft.');await page.waitForTimeout(3500);assert.equal(await draft.inputValue(),'Keep this unsent draft.');
+ await page.reload();await page.getByText('Sent to team',{exact:true}).waitFor();assert.equal(await page.locator('.discussion-participants .badge').count(),2);
+ await attachmentLink.waitFor();
+ const mobileFilename=`${'bracket-detail-'.repeat(9)}.md`;
+ await pickDocuments([{name:mobileFilename,mimeType:'text/markdown',buffer:Buffer.from('Compare the bracket mounting faces.')}]);
+ await page.getByRole('button',{name:`Remove ${mobileFilename}`}).waitFor();
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+ const attachmentOnly=page.waitForRequest(req=>req.method()==='POST'&&req.url().endsWith('/messages'));
+ await page.getByRole('button',{name:'Send message',exact:true}).click();
+ assert.equal((await attachmentOnly).postDataJSON().message,'');
+ await page.locator('.message.human').getByRole('link',{name:mobileFilename,exact:true}).waitFor();
+ const rows=Array.from({length:45},(_,i)=>`| Plate ${i+1} | ${'Reply detail. '.repeat(10)} |`).join('\n');
+ await page.route(/\/discussions\/[^/]+$/,async route=>{
+   const response=await route.fetch(),data=await response.json();
+   data.messages.push({id:'long-reply',role:'assistant',at:'2026-11-03T20:00:00Z',text:`| Plate | Evidence |\n| --- | --- |\n${rows}`});
+   await route.fulfill({response,json:data});
+ });
+ await page.reload();await page.locator('[data-discussion-message="long-reply"] table').waitFor();
+ for(const viewport of [{width:390,height:844},{width:1440,height:900},{width:1440,height:535}]){
+   await page.setViewportSize(viewport);
+   const [pageOverflow,mainOverflow,transcriptOverflow]=await page.evaluate(()=>
+     [document.scrollingElement,document.querySelector('#main'),document.querySelector('.discussion-messages')]
+       .map(el=>el.scrollHeight-el.clientHeight));
+   assert.equal(pageOverflow,0,'Discussion must not scroll the whole document');
+   assert(mainOverflow>0,'Discussion scrolls in the main panel');
+   assert.equal(transcriptOverflow,0,'History grows with the main panel');
+ }
+ await page.unroute(/\/discussions\/[^/]+$/);
+ let advertisedUploads={max_files:1,max_bytes:2*1024**2};
+ await page.route('**/api/bootstrap',async route=>{
+   const response=await route.fetch(),data=await response.json();
+   if(advertisedUploads)data.discussion_uploads=advertisedUploads;
+   else delete data.discussion_uploads;
+   await route.fulfill({response,json:data});
+ });
+ await page.reload();await page.getByText(/1 file, 2 MiB total/).waitFor();
+ advertisedUploads=null;
+ await page.reload();await page.getByRole('textbox',{name:'Message the discussion'}).waitFor();
+ assert.equal(await page.getByRole('button',{name:'Attach documents',exact:true}).count(),0);
+ assert.deepEqual(errors,[]);
+ fs.writeFileSync(path.join(out,'browser.json'),JSON.stringify({passed:true,desktop_mobile:true,orchestrator_default:true,owner_participation:true,images:true,
+   read_only_until_explicit_send:true,pause_preserved:true,document_attachment:true,lost_message_ack_idempotent:true,lost_send_ack_idempotent:true,explicit_draft_revision:true,optional_revision_instructions:true,editable_versioned_report:true,reload_preserved:true,uncaught_errors:errors},null,2)+'\n');
+ console.log('Discussion browser checks passed.');
+})().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{if(browser)await browser.close();server.kill('SIGINT');});

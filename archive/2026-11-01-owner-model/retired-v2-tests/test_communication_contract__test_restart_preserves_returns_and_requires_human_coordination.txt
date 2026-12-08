@@ -1,0 +1,13 @@
+V2 required a human restart approval. V3 Stage 1 tests autonomous confirmed-exit reconciliation and custody holds.
+
+    def test_restart_preserves_returns_and_requires_human_coordination(self):
+        def seed(s):
+            s['jobs'].append({'id':'interrupted','channel':'owner','outcome_key':'a','status':'running',
+                'communication_version':1,'created_at':'2026-10-29T00:00:00+00:00','started_at':'2026-10-29T00:00:00+00:00',
+                'on_completion':{'action':'record_only','reason':''}})
+        self.workspace.mutate('lamp',seed)
+        r=self.runtime(lambda *a:self.fail('Restart must not execute a model or replay work.'));r.recover()
+        s=self.workspace.snapshot('lamp');self.assertEqual(s['jobs'][0]['status'],'interrupted')
+        self.assertTrue(s['communication_control']['resume_required']);self.assertTrue(s['decisions'])
+        self.assertEqual(len(s['owner_returns']),1);self.assertEqual(len(s['jobs']),1)
+

@@ -1,0 +1,48 @@
+{
+  "schema_version": "fabsync-source-catalog-1",
+  "purpose": "Historical evidence only. Entries are not executable projects.",
+  "sources": [
+    {
+      "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+      "slug": "bauhaus-desk-lamp",
+      "source_register": "sources/bauhaus-desk-lamp.json",
+      "kind": "historical_evidence"
+    },
+    {
+      "project_id": "132c5d5f-9d78-4533-a8c2-b693771c7a9a",
+      "slug": "chickadee-nesting-box",
+      "source_register": "sources/chickadee-nesting-box.json",
+      "kind": "historical_evidence"
+    },
+    {
+      "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+      "slug": "desk-lamp",
+      "source_register": "sources/desk-lamp.json",
+      "kind": "historical_evidence"
+    },
+    {
+      "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+      "slug": "magsafe-bonsai",
+      "source_register": "sources/magsafe-bonsai.json",
+      "kind": "historical_evidence"
+    },
+    {
+      "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+      "slug": "painted-q-board",
+      "source_register": "sources/painted-q-board.json",
+      "kind": "historical_evidence"
+    },
+    {
+      "project_id": "274683f1-51c6-4bf5-ad48-ae4cc7d18e45",
+      "slug": "rob-closet",
+      "source_register": "sources/rob-closet.json",
+      "kind": "historical_evidence"
+    },
+    {
+      "project_id": "dd5ec463-8537-48ce-810d-b8afaf3db8b8",
+      "slug": "snowman",
+      "source_register": "sources/snowman.json",
+      "kind": "historical_evidence"
+    }
+  ]
+}

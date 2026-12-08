@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "blank_project_access": true,
+  "equipment_stock_external": true,
+  "uncertainty_visible": true,
+  "source_policy_visible": true,
+  "no_retired_knowledge_link": true,
+  "no_external_fetch": true,
+  "desktop_mobile": true,
+  "projects_created": 0,
+  "uncaught_errors": []
+}

@@ -1,0 +1,596 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "updated_at": "2026-09-18T22:38:02.805659+00:00",
+  "path_base": "knowledge/",
+  "retrieval_implementation": "External project resolution and explicit source import/check/refresh are implemented. Semantic learning extraction, lesson retrieval/application and human cross-check remain explicit review work; no automatic lesson injection.",
+  "ownership": "External projects own their builds; reusable learning is authoritative here.",
+  "alias_register": "aliases.json",
+  "evidence_register": "sources/rob-closet.json",
+  "lessons": [
+    {
+      "lesson_id": "RC-L001",
+      "version": 2,
+      "title": "Review drawing comprehension through concrete reader tasks",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "drawings",
+        "review",
+        "labels",
+        "sections",
+        "dimensions",
+        "communication",
+        "comprehension",
+        "leaders",
+        "handedness",
+        "assembly",
+        "service"
+      ],
+      "applies_when": [
+        "Furniture/casework drawings with coded parts, sections or detached dimensional schedules.",
+        "Communication review where model/file checks are already available.",
+        "A drawing package is intended to guide another person",
+        "Reviewer can inspect the final issued artifact",
+        "Parts or thin layers are identified by codes",
+        "A reader must transfer information from a detail to an assembly",
+        "Multiple projections describe a joint or removable component"
+      ],
+      "record_file": "lessons/RC-L001.json"
+    },
+    {
+      "lesson_id": "RC-L002",
+      "version": 2,
+      "title": "Match the full hardware interface before accepting a product",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "hardware",
+        "slides",
+        "procurement",
+        "compatibility",
+        "envelope",
+        "interlock",
+        "clearance"
+      ],
+      "applies_when": [
+        "Purchased components fitting a constrained designed envelope.",
+        "Drawer slides and other products where nominal size conceals additional clearances.",
+        "A purchased component controls geometry or required operation"
+      ],
+      "record_file": "lessons/RC-L002.json"
+    },
+    {
+      "lesson_id": "RC-L003",
+      "version": 2,
+      "title": "Derive joinery from a complete measured finished layup",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "materials",
+        "plywood",
+        "lamination",
+        "thickness",
+        "tolerances",
+        "finish",
+        "veneer",
+        "joinery"
+      ],
+      "applies_when": [
+        "Laminated or faced parts where completed thickness controls joints or hardware.",
+        "Substitutions between nominal metric stock and inch design sizes.",
+        "Bonded or faced stock must meet a controlled finished thickness"
+      ],
+      "record_file": "lessons/RC-L003.json"
+    },
+    {
+      "lesson_id": "RC-L004",
+      "version": 2,
+      "title": "Validate stock placement before reducing quantities from area totals",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "nesting",
+        "yield",
+        "stock",
+        "sheet-goods",
+        "kerf",
+        "grain",
+        "procurement"
+      ],
+      "applies_when": [
+        "Sheet goods, veneer sheets and other stock formats containing long or near-half-width parts.",
+        "Sheet or board quantities are estimated from finished part geometry"
+      ],
+      "record_file": "lessons/RC-L004.json"
+    },
+    {
+      "lesson_id": "RC-L005",
+      "version": 2,
+      "title": "Reconcile finish coverage against a surface map",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "veneer",
+        "finish",
+        "coverage",
+        "quantities",
+        "materials",
+        "bom",
+        "faces",
+        "edges"
+      ],
+      "applies_when": [
+        "Veneered, laminated, painted or coated assemblies with multiple exposure classes.",
+        "Appearance depends on applied veneer, skins, backers or edge treatments"
+      ],
+      "record_file": "lessons/RC-L005.json"
+    },
+    {
+      "lesson_id": "RC-L006",
+      "version": 2,
+      "title": "Track prototype and reserve allocations to prevent double counting",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "bom",
+        "cost",
+        "prototypes",
+        "reserves",
+        "offcuts",
+        "quantities",
+        "spares",
+        "alternatives"
+      ],
+      "applies_when": [
+        "Budgets combining production BOMs, samples, prototypes, spare stock and contingency.",
+        "Estimates combine production items, prototypes, spares, services or alternate materials"
+      ],
+      "record_file": "lessons/RC-L006.json"
+    },
+    {
+      "lesson_id": "RC-L007",
+      "version": 2,
+      "title": "Resolve source authority and revision before interpreting part IDs",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "revisions",
+        "source-control",
+        "part-ids",
+        "approvals",
+        "migration",
+        "handoff",
+        "provenance",
+        "part_ids",
+        "intake"
+      ],
+      "applies_when": [
+        "Projects with multiple design rounds, reused short part codes, migration or partial reviews.",
+        "An archive contains several design rounds or reused part codes"
+      ],
+      "record_file": "lessons/RC-L007.json"
+    },
+    {
+      "lesson_id": "RC-L008",
+      "version": 2,
+      "title": "Match each completion claim to the evidence that can support it",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "simulation",
+        "physical-evidence",
+        "inspection",
+        "release",
+        "provenance",
+        "testing",
+        "validation",
+        "holds"
+      ],
+      "applies_when": [
+        "Hybrid digital/physical workflows, simulated adapters and any review that combines model and workshop evidence.",
+        "A pass or completion is being used to justify a next stage"
+      ],
+      "record_file": "lessons/RC-L008.json"
+    },
+    {
+      "lesson_id": "RC-L009",
+      "version": 2,
+      "title": "Make knowledge retrieval and application explicit",
+      "status": "reviewed_for_documentary_scope",
+      "tags": [
+        "knowledge",
+        "memory",
+        "retrieval",
+        "orchestration",
+        "evaluation",
+        "timing-policy"
+      ],
+      "applies_when": [
+        "FabSync in the inspected implementation and other systems using external knowledge files."
+      ],
+      "record_file": "lessons/RC-L009.json"
+    },
+    {
+      "lesson_id": "FS-L-RC-006",
+      "version": 2,
+      "title": "Verify changes in saved geometry and dependent artifacts",
+      "status": "document_reviewed",
+      "tags": [
+        "cad",
+        "parameters",
+        "saved_model",
+        "regeneration"
+      ],
+      "applies_when": [
+        "A model combines authored geometry, parameters and generated documentation"
+      ],
+      "record_file": "lessons/FS-L-RC-006.json"
+    },
+    {
+      "lesson_id": "FS-L-RC-012",
+      "version": 2,
+      "title": "Separate display units from geometry and tolerances",
+      "status": "document_reviewed",
+      "tags": [
+        "units",
+        "inches",
+        "millimeters",
+        "coordinates",
+        "tolerances"
+      ],
+      "applies_when": [
+        "Geometry and drawings use different units or a display conversion is requested"
+      ],
+      "record_file": "lessons/FS-L-RC-012.json"
+    },
+    {
+      "lesson_id": "FS-L-RC-013",
+      "version": 2,
+      "title": "Use an early visual review when appearance is still unresolved",
+      "status": "candidate_workflow_heuristic",
+      "tags": [
+        "concept",
+        "appearance",
+        "review",
+        "design_iteration"
+      ],
+      "applies_when": [
+        "Visible design direction remains unselected",
+        "A lightweight view can answer the current appearance question"
+      ],
+      "record_file": "lessons/FS-L-RC-013.json"
+    },
+    {
+      "lesson_id": "FS-L-RC-014",
+      "version": 2,
+      "title": "Validate intermediate insertion and service states",
+      "status": "document_reviewed",
+      "tags": [
+        "assembly",
+        "collision",
+        "insertion",
+        "service",
+        "joinery"
+      ],
+      "applies_when": [
+        "A component captures or blocks another component during assembly"
+      ],
+      "record_file": "lessons/FS-L-RC-014.json"
+    },
+    {
+      "lesson_id": "FS-L-RC-015",
+      "version": 2,
+      "title": "Classify missing communication, open design and delegated development",
+      "status": "document_reviewed",
+      "tags": [
+        "handoff",
+        "rfi",
+        "requirements",
+        "supplier",
+        "review"
+      ],
+      "applies_when": [
+        "A design handoff has unresolved content"
+      ],
+      "record_file": "lessons/FS-L-RC-015.json"
+    },
+    {
+      "lesson_id": "FS-L-RC-016",
+      "version": 2,
+      "title": "Preserve quotation basis, order units and uncertainty",
+      "status": "document_reviewed",
+      "tags": [
+        "sourcing",
+        "prices",
+        "quotes",
+        "order_units",
+        "cost"
+      ],
+      "applies_when": [
+        "Purchasing depends on web listings, bundled items or price allowances"
+      ],
+      "record_file": "lessons/FS-L-RC-016.json"
+    },
+    {
+      "lesson_id": "FS-L-DL-001",
+      "version": 1,
+      "title": "Preserve approved visual relationships through technical revisions",
+      "status": "candidate_documentary_lesson",
+      "tags": [
+        "design",
+        "review",
+        "appearance"
+      ],
+      "applies_when": [
+        "Detailed design follows an approved concept",
+        "Client feedback identifies visible relationships that matter"
+      ],
+      "record_file": "lessons/FS-L-DL-001.json"
+    },
+    {
+      "lesson_id": "FS-L-MB-001",
+      "version": 1,
+      "title": "Inspect detailed diagnostics before releasing machine instructions",
+      "status": "candidate_documentary_lesson",
+      "tags": [
+        "workflow",
+        "verification",
+        "scope"
+      ],
+      "applies_when": [
+        "A tool generates instructions intended for a physical machine",
+        "Summary success is being used to justify execution"
+      ],
+      "record_file": "lessons/FS-L-MB-001.json"
+    },
+    {
+      "lesson_id": "FS-L-MB-002",
+      "version": 1,
+      "title": "Choose fulfillment stages from the approved project scope",
+      "status": "candidate_documentary_lesson",
+      "tags": [
+        "workflow",
+        "verification",
+        "scope"
+      ],
+      "applies_when": [
+        "One workflow supports both local and shipped outcomes",
+        "A downstream stage assumes a fulfillment requirement"
+      ],
+      "record_file": "lessons/FS-L-MB-002.json"
+    }
+  ],
+  "memory_files": [
+    {
+      "scope": "rob-closet",
+      "path": "memories/rob-closet.json"
+    },
+    {
+      "scope": "fabsync",
+      "path": "memories/fabsync.json"
+    },
+    {
+      "scope": "snowman",
+      "path": "memories/snowman.json"
+    },
+    {
+      "scope": "painted-q-board",
+      "path": "memories/painted-q-board.json"
+    },
+    {
+      "scope": "chickadee-nesting-box",
+      "path": "memories/chickadee-nesting-box.json"
+    },
+    {
+      "scope": "bauhaus-desk-lamp",
+      "path": "memories/bauhaus-desk-lamp.json"
+    },
+    {
+      "scope": "desk-lamp",
+      "path": "memories/desk-lamp.json"
+    },
+    {
+      "scope": "magsafe-bonsai",
+      "path": "memories/magsafe-bonsai.json"
+    }
+  ],
+  "observations": "observations/rob-closet.json",
+  "cases": "cases/rob-closet.json",
+  "practices": "practices.json",
+  "workflow": "LEARNING_WORKFLOW.md",
+  "session_preparation": "learning/sessions/rob-closet-initial-preparation.md",
+  "transfer_backlog": "evaluations/rob-closet-transfer-backlog.json",
+  "evaluations": [
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-001",
+      "lesson_id": "RC-L001",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-001.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-002",
+      "lesson_id": "RC-L002",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-002.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-003",
+      "lesson_id": "RC-L003",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-003.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-004",
+      "lesson_id": "RC-L004",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-004.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-005",
+      "lesson_id": "RC-L005",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-005.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-006",
+      "lesson_id": "RC-L006",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-006.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-007",
+      "lesson_id": "RC-L007",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-007.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-008",
+      "lesson_id": "RC-L008",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-008.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-REPLAY-009",
+      "lesson_id": "RC-L009",
+      "status": "not_run",
+      "path": "evaluations/RC-EVAL-REPLAY-009.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-001",
+      "lesson_id": "RC-L001",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-001.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-002",
+      "lesson_id": "RC-L001",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-002.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-003",
+      "lesson_id": "RC-L001",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-003.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-004",
+      "lesson_id": "RC-L008",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-004.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-005",
+      "lesson_id": "RC-L007",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-005.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-006",
+      "lesson_id": "FS-L-RC-006",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-006.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-007",
+      "lesson_id": "RC-L003",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-007.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-008",
+      "lesson_id": "RC-L004",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-008.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-009",
+      "lesson_id": "RC-L005",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-009.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-010",
+      "lesson_id": "RC-L006",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-010.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-011",
+      "lesson_id": "RC-L002",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-011.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-012",
+      "lesson_id": "FS-L-RC-012",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-012.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-013",
+      "lesson_id": "FS-L-RC-013",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-013.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-014",
+      "lesson_id": "FS-L-RC-014",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-014.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-015",
+      "lesson_id": "FS-L-RC-015",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-015.json"
+    },
+    {
+      "evaluation_id": "RC-EVAL-CHECK-016",
+      "lesson_id": "FS-L-RC-016",
+      "status": "specified_not_run",
+      "path": "evaluations/RC-EVAL-CHECK-016.json"
+    },
+    {
+      "evaluation_id": "FS-EVAL-DL-001",
+      "lesson_id": "FS-L-DL-001",
+      "status": "specified_not_run",
+      "path": "evaluations/FS-EVAL-DL-001.json"
+    },
+    {
+      "evaluation_id": "FS-EVAL-MB-001",
+      "lesson_id": "FS-L-MB-001",
+      "status": "specified_not_run",
+      "path": "evaluations/FS-EVAL-MB-001.json"
+    },
+    {
+      "evaluation_id": "FS-EVAL-MB-002",
+      "lesson_id": "FS-L-MB-002",
+      "status": "specified_not_run",
+      "path": "evaluations/FS-EVAL-MB-002.json"
+    }
+  ],
+  "templates": [
+    "templates/core_learning_session.md",
+    "templates/event.json",
+    "templates/lesson.json",
+    "templates/observation.json",
+    "templates/session.md"
+  ],
+  "history": "evidence/history/rob-closet-records-v1.json",
+  "consolidation_manifest": "validation/rob-closet-consolidation-manifest.json",
+  "project_register": "projects.json",
+  "observation_files": [
+    "observations/rob-closet.json",
+    "observations/snowman.json",
+    "observations/painted-q-board.json",
+    "observations/chickadee-nesting-box.json",
+    "observations/bauhaus-desk-lamp.json",
+    "observations/desk-lamp.json",
+    "observations/magsafe-bonsai.json"
+  ],
+  "case_files": [
+    "cases/rob-closet.json",
+    "cases/bauhaus-desk-lamp.json",
+    "cases/desk-lamp.json",
+    "cases/magsafe-bonsai.json"
+  ],
+  "event_files": [
+    "events/desk-lamp.jsonl",
+    "events/magsafe-bonsai.jsonl"
+  ],
+  "project_learning_guide": "external-projects.md",
+  "source_workflow": "PROJECT_SOURCES.md"
+}

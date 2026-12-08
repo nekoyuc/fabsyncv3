@@ -1,0 +1,170 @@
+{
+  "deployed_at": "2026-11-11T22:18:21.366980+00:00",
+  "service": "fabsync-v3-3a81d8705803.service",
+  "old_pid": "1311609",
+  "new_pid": "1335053",
+  "all_execution_guide_discussion_idle_before_restart": true,
+  "project_preservation": {
+    "auto-photo-booth-8": {
+      "changed_keys": [],
+      "project_control": {
+        "last_action": "pause",
+        "at": "2026-11-02T09:07:42.788973+00:00",
+        "paused_at": "2026-11-02T09:09:13.676981+00:00"
+      },
+      "existing_file_ids_preserved": 376,
+      "status": "Project paused",
+      "snapshot_http": {
+        "seconds": 0.013938246003817767,
+        "bytes": 591593
+      },
+      "updates_http": {
+        "seconds": 0.002042439009528607,
+        "bytes": 3189
+      },
+      "catalog_http": {
+        "seconds": 0.15257282595848665,
+        "bytes": 301312
+      },
+      "cached_catalog_http": {
+        "seconds": 0.029344890965148807,
+        "bytes": 301312
+      },
+      "catalog_files": 376
+    },
+    "auto-photo-booth-9": {
+      "changed_keys": [],
+      "project_control": {
+        "last_action": "pause",
+        "at": "2026-11-11T21:20:59.887847+00:00",
+        "paused_at": "2026-11-11T21:23:29.048881+00:00"
+      },
+      "existing_file_ids_preserved": 43408,
+      "status": "Project paused",
+      "snapshot_http": {
+        "seconds": 0.48798092402284965,
+        "bytes": 18750792
+      },
+      "updates_http": {
+        "seconds": 0.02215163694927469,
+        "bytes": 28627
+      },
+      "catalog_http": {
+        "seconds": 2.20106831099838,
+        "bytes": 5256312
+      },
+      "cached_catalog_http": {
+        "seconds": 0.07100794196594507,
+        "bytes": 5256312
+      },
+      "catalog_files": 6292
+    }
+  },
+  "backend_tests": {
+    "tests": 603,
+    "skipped": 58,
+    "passed": true
+  },
+  "focused_tests": {
+    "module": "test_execution_reads",
+    "tests": 16,
+    "passed": true
+  },
+  "source_sha256": {
+    "src/fab_sync/web/v3_policy.py": "838751594f6fdd092ca8316a2296b75d0cbf43ec97e24b2bb4e00b98154a70dc",
+    "src/fab_sync/web/knowledge_contract.py": "543a0b7ea045c0ac829f3321ed7cff330a0420970d2409686a6abffc8dd95743",
+    "src/fab_sync/web/sketchbook.py": "7f19d84ee4ebdcfb4ca847ee74acbafdf056cd184248e0b594e1338e75ae0bd6",
+    "src/fab_sync/web/skills.py": "d164727c629eb343723b7cf0a9a9d71b76251d95207bde0e6ecc0d0329d18616",
+    "src/fab_sync/web/outcome_contract.py": "232fa143744ef9802848a535b4f17c48d110558c9888bdd22d211b361d1fa29a",
+    "src/fab_sync/web/requirement_amendments.py": "10da8aaddd47ceec41b00d20f0047c1b01f4b6d753f1c720aa5ac13df0319dce",
+    "src/fab_sync/web/agents.py": "e213e2b137755d04d3fbe8b70adeaed74e5ab9707f1134a1b116214ea0450d1b",
+    "src/fab_sync/web/physical_resources.py": "e29d731f0d762f95f6e7859bc4f0c53db51d14c34393443116649de505f888fc",
+    "src/fab_sync/web/knowledge_actions.py": "692cb1b6040047e462bd6e7973524f50408c3623440f729a0089a245346f807d",
+    "src/fab_sync/web/ownership.py": "b24338d0631db3bc97c0e3853bac896803a5c9c6de4cba5ab4b53cb649ab7219",
+    "src/fab_sync/web/outcome_runtime.py": "d26e4ef4d894006e2c4cf84040ec8240026a618d670c3712c2878f8fda03ee58",
+    "src/fab_sync/web/scope.py": "59ae3a8988eb50c8d76de8ebfb24829d148e35368d224b4c34df9660a8a19b0c",
+    "src/fab_sync/web/connector_submission.py": "9f5ce17420ef13910f710501805eaf06ffa555ab9e1279d0c516435972341f11",
+    "src/fab_sync/web/discussion.py": "68ac296d21f467871d6c9d1c989d265d1542fce9f62f4529a0355f8cac9d65bd",
+    "src/fab_sync/web/outcomes.py": "fffb6c9868122859d8b583ed6cc646183e0afbf739ae5fe9146ba9eb258b94cf",
+    "src/fab_sync/web/__main__.py": "ddd60a1df996b2b744c45953165711e5afe2711f5f0249f4e98875e1342411df",
+    "src/fab_sync/web/agent_activity.py": "1b24ebe23428259f85239f2c5f997d7864c71a1f190cfb42b60c3ffc61c61eb2",
+    "src/fab_sync/web/v3_results.py": "09332f7995ef6647fa5a5e6a75503c5c786924b6f6eb09020fdd2fd37dc701fd",
+    "src/fab_sync/web/coordination_context.py": "b08e6959bb31c6e895c170a7c050c7c42161b8d6b035a16e935e4ceb6612e985",
+    "src/fab_sync/web/published_evidence.py": "8494748125c89857cb008ae520cc639aed6aece5e7074a16c6c007c48c36884c",
+    "src/fab_sync/web/design.py": "9b7638e9b7f502b48440896e496e30eaaf5e8bb7a86439e128771a7e9b1343b1",
+    "src/fab_sync/web/delegation.py": "a776de7bc3d7d57860027a8b4d9bf1b0e0e34e999b02e043f0f2e181cccf15f9",
+    "src/fab_sync/web/completion.py": "e7f4a7ce2dfd3643974134e58cccebbb965477fbfb8f619ea787975bf51af369",
+    "src/fab_sync/web/contracts.py": "2e0920d25dad5a3b0bd49ac2674a349f09eb0bc48384c3a83620269e82014b8f",
+    "src/fab_sync/web/motion_work_funding.py": "651e0f1655dbb46f32fe6e1414de00277b5ac9d560ebb6e53c4f1cc003876f10",
+    "src/fab_sync/web/effort.py": "91c7955f752fe37635c51b21e852453fbb6c473568c614b1690a3ecbc53911d3",
+    "src/fab_sync/web/records.py": "4fc512e91042e324a85c8df4c50e95c075056894f81908bb1221a971e8f2a26a",
+    "src/fab_sync/web/administrative_actions.py": "2b6c6652683db990dfa89f2f2c0acbe4dc95521401d17a9c6396867aded0a35d",
+    "src/fab_sync/web/runtime_wait.py": "eb39ea9adfb877f04c6541fad118b4f556fbbcd5fa391bc608964f0c16dc3974",
+    "src/fab_sync/web/live_store.py": "276c8060dcafe669a539451385099e5cf836a4b108f04e66f9b3e4d1077b0342",
+    "src/fab_sync/web/v3_reading.py": "8359acf748cc6891cac0438460e07a6b02ee3c569e660c28e0f4802383977517",
+    "src/fab_sync/web/execution_policy.py": "a28709937dd91758443cf877f80e945d97cf36ca21acb431605742c4af993550",
+    "src/fab_sync/web/server.py": "868e52f916e6694f6e759e643cde951f531ba3d35745f1894e3c06d3ce933eab",
+    "src/fab_sync/web/documents.py": "f4d05814d15e7a7a64e800f645a20b3dc076e643d0c14e0a86abe76e9be4233a",
+    "src/fab_sync/web/effort_scope.py": "a02195ec5a4dd5986a86d99c8f4a8267f01446e833fab4c9fad60151a262a233",
+    "src/fab_sync/web/state_reads.py": "15b4d463b838793fc55c47aa2a82d9e2c71435ff25a02485e009032147db4762",
+    "src/fab_sync/web/v3_protocol.py": "42fab207f04901846a48506ff6481e05258d24fb8ad3278696e768188f4e8ade",
+    "src/fab_sync/web/project_intake.py": "c7773c086fd9381cdffcd7830bff0d15c59554e177cec06830b7dcdb3ee4a818",
+    "src/fab_sync/web/guide.py": "9f732f409fc9292780d3ae8257219ccf407945c9d9982ca9dd2f311b97162609",
+    "src/fab_sync/web/v3_actions.py": "8c9575df3114296b9f25d51c00337edc6b454d727d3bc5ead97a009bd3a7082b",
+    "src/fab_sync/web/v3_runtime.py": "d362a66de177a6604ce06085785b9565887554f9c6672c68aaaac58ab57affed",
+    "src/fab_sync/web/learning.py": "770fdf73181c366a7ca5cc3dbaf6329147889ef8b7e6469752dc707bbfc4d57f",
+    "src/fab_sync/web/effort_context.py": "cc5a4e747d032a3963164718b8e255e68034118926de225d7e5b3d9f86cb10b8",
+    "src/fab_sync/web/platform_handoffs.py": "5385662647deb3b9a5d6221be39163b8096018365c178127a23093725fc2575a",
+    "src/fab_sync/web/__init__.py": "12ba73da6e9e2dd5b50bcfdb0faa3ccc64534ec705a4e795b3944442a2a5641a",
+    "src/fab_sync/web/v3_context.py": "dcfb622fd528b32cead7e869c9bccfa1916ed2f999966dabb6a5ccc465f4bdc1",
+    "src/fab_sync/web/communications.py": "7e832d57ca17c9ea5cb2cb8c14350d48a2d7420e0b211d246ef9a0980958cfe3",
+    "src/fab_sync/web/coordination.py": "459c43336933c0bca66cf2bcc0278236a893e939391d70c2129273974bcedd2b",
+    "src/fab_sync/web/catalog_cache.py": "42d9d0be7ad557b133149d56cd770a463489ff42f699d66417d70413ea2afbcf",
+    "src/fab_sync/web/isolation.py": "16a6e9bef4461240e0933a114988ed8f61c5453b542a77ce8610e8c7af2e6d03",
+    "src/fab_sync/web/requests.py": "67e8aa92c05e9b828fa383e791a2534a0ed3d403e16ccf1a37e953a0d678bcb2",
+    "src/fab_sync/web/coordination_inputs.py": "98254e5b1bdc348231e42a4f44c2e4f2cefbec09c8222463ad89d08b11c1bbaa",
+    "src/fab_sync/web/collections.py": "a2d3f67e3a7c720298de871b2daf37c714e166370d0833f0c95b469fb36f1158",
+    "src/fab_sync/web/project_maps.py": "cf3e9ac2186c5a67c0894bb2702ac0ef8a2e54563c949feee57c6bb4c816b92b",
+    "src/fab_sync/web/external.py": "795ada75693fefa23e656c7d6497e85825237158212df19eab25c9ee1d320eb3",
+    "src/fab_sync/web/workspace.py": "bc0581d79a9a7d94d068a910d1f3fc7014860be932178517647b82a56283cd70",
+    "src/fab_sync/web/knowledge.py": "4c7d4d404bcba0bbdb3f275737cb367840c699706b5378bf4b6178dfccf7f25c",
+    "src/fab_sync/web/method_revisions.py": "baa15afcf68089e17659cbf58508d253caeccdece576e047a754b361c3f63761",
+    "src/fab_sync/web/file_keys.py": "b296cab3309fda0569077029a26736d67ce9694e6ac284f1cbeaa22ef59237a8",
+    "src/fab_sync/web/framework.py": "21af243edcc90e799c6928b0c780dcdce49b9072843bb4b63b204dcb8f778dc6",
+    "src/fab_sync/web/context.py": "99022191a1eaf72042cd5ec710231e4a601f2842e8baf98bb072b589013a2af8",
+    "src/fab_sync/web/reviews.py": "dbfed91cc019ea20d384849734b73c0ff7a585a5b4ad4b2719a54be5b5ec829b",
+    "src/fab_sync/web/workshop_waits.py": "9d69b9c547a5c64f37c9b0329cdaa90234bdd8c4621657321e13dae1917de6c9",
+    "src/fab_sync/web/static/learning.js": "9891669dba4c95ac281a6f67fe2e55417472c46c74bc8b2cdfa6586449c3ec2b",
+    "src/fab_sync/web/static/v3.css": "7ff680e4caaae74e22443f299d2a15eccdf23372c967ce310c37d4644b842afa",
+    "src/fab_sync/web/static/v3.js": "ac26fd115bf832b106d6f3541bae55b5884b034c34e7d5d87d03a7af398b9f19",
+    "src/fab_sync/web/static/icon.svg": "2418bc32605c27fe1fff8d90c98978381fb57aca2423f6380e6ffab5eb391e78",
+    "src/fab_sync/web/static/appearance.css": "734629710ea85f2a43a41b72c3bea79b58e3315395f169594736844b83fc5fa4",
+    "src/fab_sync/web/static/index.html": "3c038e3b98f1cc8dfbfd9f9738436374a87592e7340b00528a8318fc6d468582",
+    "src/fab_sync/web/static/app.js": "738f79975f5b58ca5b1425c0b1868fe7864d7a52abc85d0a02a760b0a81601a9",
+    "src/fab_sync/web/static/markdown.js": "52b54d8982a0fa1622ba4c88c6688a53260471821099a4253241f4f103e7c3d2",
+    "src/fab_sync/web/static/requirement_amendments.js": "54e905b6f848b7bb766b783a45534ba3d2cc81ae11780fc24e482b09c0e4c11c",
+    "src/fab_sync/web/static/outcomes.js": "97349e42de23eb14768eca29b86d71c123a051eb26162ed246713005238115e8",
+    "src/fab_sync/web/static/coordination.js": "09b9cd233676bdc068e995bf1292e6e0beae13be3a353c28b1a25dad143dbec1",
+    "src/fab_sync/web/static/execution.js": "2892e3ba7fc34f264107e67d2cbd07adc2450ad8ff10c03a7e5ff016fc9f7df5",
+    "src/fab_sync/web/static/knowledge.js": "2b2310a0f3e72da0112fc88caabfd21d1368db15bc0031ec6d27ed9165f9a6ee",
+    "src/fab_sync/web/static/attention.js": "87fbdc9b0cf24a8b59dbed38a49bd797c9f3ddaf6ac7301753bdee55c50f25f7",
+    "src/fab_sync/web/static/framework.js": "7484de7c685ab789b03e74298fa5e3141d4397eebeef9dfebd946ea74245a06c",
+    "src/fab_sync/web/static/project_maps.js": "fc610d3b4571577ba61534a76656ad7db274dfe994826ec8d645b25cf33be7de",
+    "src/fab_sync/web/static/style.css": "1ef2ae841447779098a0afd846d1fdcf3d0fa45162ebb98d6346f11f07ef186c",
+    "src/fab_sync/web/static/external.js": "f9e968c730d6b188ab5ffb679a5d56b67d920728767b7ba3a72af219cc95d58d",
+    "src/fab_sync/web/static/outcomes.css": "d105563ac5236aa2abf201186a7f06d3358ae86a4217b55eb4f1b90ffd528e46",
+    "src/fab_sync/web/static/discussion.js": "4ae9cfb6e2dbb0d636b25621dd0cd91c5e862d0dd544b1c7f99ea1dbebc0969e",
+    "src/fab_sync/web/static/viewer.js": "316e31923f5dfe0c2777e5b7a5a3c23459cd557570ee51cadaa1bbd67867030d",
+    "src/fab_sync/web/static/project_maps.css": "1868a678fcc1fba34b9124829a32622068509c3a38b6a95d5c73db9ec91784d8",
+    "src/fab_sync/web/static/sketchbook.js": "ba70c22ea879301255eccdb55353620a78b890f992b9fa53d0ba886d4a1a4ff6",
+    "src/fab_sync/web/static/vendor/three.LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+    "src/fab_sync/web/static/vendor/anton.OFL.txt": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+    "src/fab_sync/web/static/vendor/fflate.LICENSE": "805f6cb28bb8b6d3a0badd83c93bccd9671fa01a3b4b92b7042b0743325ac243",
+    "src/fab_sync/web/static/vendor/model-viewer.min.js": "a16b18246c367c7b1147a48f4b947593223bdcd666660fdb141d881e3b47c505",
+    "src/fab_sync/web/static/vendor/markdown-it.min.js": "635972b985228e8af9f0143647c68616b7a3bb09f6946e7e4a52e43dcf5e7be5",
+    "src/fab_sync/web/static/vendor/markdown-it.LICENSE": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473",
+    "src/fab_sync/web/static/vendor/README.txt": "1b288040d2a1ab2c60f8d66fc7ad03ff87b29622e331af6a2301f7de91cdb9c6",
+    "src/fab_sync/web/static/vendor/highlight.LICENSE": "6c081431591d9df696c82dc598fe1423765b8a299b200ed00b281afd0f64c490",
+    "src/fab_sync/web/static/vendor/highlight.min.js": "8ab71eb09c51f501e5e25157d9cff100e46cc29bcbfc744d0b746d451fca7f53"
+  }
+}

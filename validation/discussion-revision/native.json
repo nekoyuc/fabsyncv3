@@ -1,0 +1,86 @@
+{
+  "passed": true,
+  "native": true,
+  "disposable_data_only": true,
+  "native_model_tasks": 2,
+  "explicit_revision_saved": true,
+  "original_version_preserved": true,
+  "chat_does_not_edit": true,
+  "project_state_unchanged": true,
+  "report_not_sent": true,
+  "usage": {
+    "agent_seconds": 10.4,
+    "recorded_tokens": 17762,
+    "turns_reported": 2,
+    "turns_started": 2,
+    "cost": null
+  },
+  "jobs": [
+    {
+      "phase": "report",
+      "report_operation": "revise",
+      "status": "complete",
+      "model": "gpt-6.1-sol",
+      "report_version": 2,
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 1
+      }
+    },
+    {
+      "phase": "host",
+      "report_operation": null,
+      "status": "complete",
+      "model": "gpt-6.1-sol",
+      "report_version": null,
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "fabsync_knowledge",
+            "tool_count": 2,
+            "tool_names": [
+              "read_knowledge",
+              "search_knowledge"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_resources",
+            "tool_count": 2,
+            "tool_names": [
+              "read_resource",
+              "search_resources"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_web",
+            "tool_count": 1,
+            "tool_names": [
+              "open_url"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 4
+      }
+    }
+  ]
+}

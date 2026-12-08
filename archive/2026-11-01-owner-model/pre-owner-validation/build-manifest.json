@@ -1,0 +1,36 @@
+{
+  "version": "3.0.0",
+  "stage": 1,
+  "built_at": "2026-11-01T07:48:05.876998+00:00",
+  "root": "/home/yucblob/src/fab_sync_v3",
+  "url": "http://127.0.0.1:8767",
+  "service": "fabsync-v3-3a81d8705803.service",
+  "supported_work": "Digital research, design, inspectable proposals and evidence-backed bookkeeping; no external execution commitment without delegation.",
+  "backend": {
+    "tests": 437,
+    "passed": true,
+    "conditional_skips": 40
+  },
+  "stage_1_acceptance_tests": 18,
+  "native": {
+    "passed": true,
+    "client_questions": 0,
+    "result_packages": 1,
+    "guide_document_verified": true,
+    "working_sessions": 3
+  },
+  "real_worker_tests": 5,
+  "browser_checks_passed": true,
+  "v2_source_files_unchanged": 127,
+  "v3_project_paths": {
+    "b6236c2d-220a-40db-94a9-371c3cc86573": {
+      "path": "/home/yucblob/src/fab_sync_v3_projects/example-stage-1",
+      "bound_at": "2026-11-01T07:14:59.181872+00:00"
+    }
+  },
+  "limits": [
+    "Stage 2 representative real-project evaluation remains to be done.",
+    "Billed cost and individual child-agent usage remain explicitly unknown.",
+    "Legacy snapshot-dependent tests are conditional and recorded in backend-tests.json."
+  ]
+}

@@ -1,0 +1,26 @@
+V2 external connector submission API is disabled in V3 Stage 1; internal causal receipts remain tested.
+
+    def test_external_owner_receipts_use_authenticated_idempotent_api(self):
+        self.server.runtime.provider=lambda *a:report(coordination_disposition={
+            'state':'deferred','reason':'The external return is assessed; the next stage needs a new project decision.',
+            'wake_on':'The project lead chooses the next stage.','wait_for':[],'references':[],'goal_ids':['g1']})
+        s=self.workspace.snapshot('lamp')
+        self.workspace.action('lamp','outcome.create',{'key':'external','title':'External result','purpose':'Deliver a saved result.',
+            'success_criteria':'An inspected result.','owner':'External owner','goal_ids':['g1'],
+            'requirement_ids':[s['requirements'][0]['id']]})
+        path='/api/projects/lamp/owner-communications'
+        body={'operation':'assign','task_id':'MAC-test','owner':'Mac owner','outcome_key':'external',
+            'expected_scope_revision':1,'instructions':'Inspect current saved outputs once.','references':[],'effort_limit_seconds':30}
+        with self.assertRaises(HTTPError) as denied:self.call(path,body,token=False)
+        self.assertEqual(denied.exception.code,403)
+        _,assignment=self.call(path,body)
+        receipt={'task_id':'MAC-test','assignment_token':assignment['assignment_token'],
+                 'event_id':'receipt','state':'received','summary':'Exact instructions accepted into the queue.'}
+        self.call(path,receipt);self.assertEqual(self.workspace.snapshot('lamp')['jobs'],[])
+        terminal={**receipt,'event_id':'returned','state':'failed','summary':'The external response failed.'}
+        self.call(path,terminal);self.call(path,terminal)
+        s=self.wait_for(lambda s:len(s['jobs'])==1 and s['jobs'][0]['status']=='complete')
+        self.assertEqual(len(s['owner_returns']),1)
+        self.assertEqual(next(iter(s['owner_returns'].values()))['status'],'assessed')
+        self.assertEqual(s['outcomes']['external']['status'],'ready')
+

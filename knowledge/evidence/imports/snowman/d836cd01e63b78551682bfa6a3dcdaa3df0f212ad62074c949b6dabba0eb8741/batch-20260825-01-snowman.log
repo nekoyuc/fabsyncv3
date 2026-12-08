@@ -1,0 +1,118 @@
+FabSync execution
+Request: Make a 3D printed snowman and ship it to Resident, 101 Prototype Way, Demo City, CA 00000 (fictional shipping address).
+
+Log file: /Users/racarr/src/fab_sync/logs/batch-20260825-01-snowman.log
+
+[1] CALL blender.create_model
+    arguments: {
+  "description": "A cheerful, one-piece, support-conscious classic snowman about 84 mm tall, with three fused snowballs, a flat stable base, top hat, raised carrot nose, eyes, smile, and three buttons. Watertight manifold geometry for PLA printing.",
+  "model_name": "classic_snowman",
+  "python_code": "\nimport bpy, math\n\n# Clean scene and set millimeter units.\nbpy.ops.object.select_all(action='SELECT')\nbpy.ops.object.delete(use_global=False)\nscene = bpy.context.scene\nscene.unit_settings.system = 'METRIC'\nscene.unit_settings.length_unit = 'MILLIMETERS'\nscene.unit_settings.scale_length = 0.001\n\nparts = []\n\ndef add_uv(name, loc, scale, seg=48, rings=24):\n    bpy.ops.mesh.primitive_uv_sphere_add(segments=seg, ring_count=rings, location=loc)\n    obj = bpy.context.object\n    obj.name = name\n    obj.scale = scale\n    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)\n    parts.append(obj)\n    return obj\n\ndef add_cyl(name, radius, depth, loc, vertices=64):\n    bpy.ops.mesh.primitive_cylinder_add(vertices=vertices, radius=radius, depth=depth, location=loc)\n    obj = bpy.context.object\n    obj.name = name\n    parts.append(obj)\n    return obj\n\n# Three overlapping snowballs, with a broad, flat integrated foot.\nadd_uv(\"Lower_Snowball\", (0, 0, 17), (18, 18, 17))\nadd_uv(\"Middle_Snowball\", (0, 0, 41), (14.5, 14.5, 15))\nadd_uv(\"Head\", (0, 0, 61), (11.5, 11.5, 11.5))\nadd_cyl(\"Flat_Foot\", 10.5, 3.0, (0, 0, 1.5))\n\n# Top hat: brim and crown overlap the head and one another.\nadd_cyl(\"Hat_Brim\", 13.0, 2.8, (0, 0, 71.8))\nadd_cyl(\"Hat_Crown\", 8.5, 12.0, (0, 0, 77.5))\n\n# Raised carrot nose, oriented toward the front (+Y), with its base embedded in the head.\nbpy.ops.mesh.primitive_cone_add(\n    vertices=48, radius1=3.0, radius2=0.35, depth=10.0,\n    location=(0, 12.2, 61.0), rotation=(math.radians(-90), 0, 0)\n)\nnose = bpy.context.object\nnose.name = \"Carrot_Nose\"\nparts.append(nose)\n\n# Raised eyes.\nadd_uv(\"Eye_L\", (-4.0, 10.3, 64.7), (1.65, 1.65, 1.65), 32, 16)\nadd_uv(\"Eye_R\", (4.0, 10.3, 64.7), (1.65, 1.65, 1.65), 32, 16)\n\n# Raised smile beads.\nfor i, (x, z) in enumerate([(-4.0,57.7),(-2.2,56.4),(0,56.0),(2.2,56.4),(4.0,57.7)]):\n    add_uv(f\"Smile_{i}\", (x, 10.25, z), (1.15,1.15,1.15), 24, 12)\n\n# Three large coal-style torso buttons.\nfor i, z in enumerate((35.0, 41.0, 47.0)):\n    add_uv(f\"Button_{i}\", (0, 13.25, z), (1.85,1.85,1.85), 32, 16)\n\n# Join all closed intersecting parts, then voxel-remesh to a single watertight printable shell.\nbpy.ops.object.select_all(action='DESELECT')\nfor obj in parts:\n    obj.select_set(True)\nbpy.context.view_layer.objects.active = parts[0]\nbpy.ops.object.join()\nsnowman = bpy.context.object\nsnowman.name = \"Snowman\"\n\nsnowman.data.remesh_voxel_size = 0.65\nsnowman.data.remesh_voxel_adaptivity = 0.0\nbpy.ops.object.voxel_remesh()\n\n# Smooth organic surfaces while retaining the hat edges and raised features.\nfor poly in snowman.data.polygons:\n    poly.use_smooth = True\n\n# Ensure the finished object rests exactly on Z=0 despite remeshing.\nmin_z = min(v.co.z for v in snowman.data.vertices)\nsnowman.location.z -= min_z\nbpy.ops.object.transform_apply(location=True, rotation=False, scale=False)\n\n# Recalculate outward normals.\nbpy.context.view_layer.objects.active = snowman\nsnowman.select_set(True)\nbpy.ops.object.mode_set(mode='EDIT')\nbpy.ops.mesh.select_all(action='SELECT')\nbpy.ops.mesh.normals_make_consistent(inside=False)\nbpy.ops.object.mode_set(mode='OBJECT')\n"
+}
+    COMPLETED: {
+  "blender": "Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:31:22)",
+  "description": "A cheerful, one-piece, support-conscious classic snowman about 84 mm tall, with three fused snowballs, a flat stable base, top hat, raised carrot nose, eyes, smile, and three buttons. Watertight manifold geometry for PLA printing.",
+  "file_bytes": 2955484,
+  "format": "STL",
+  "mode": "background",
+  "model_path": "/Users/racarr/src/fab_sync/artifacts/classic_snowman.stl",
+  "objects": [
+    "Snowman"
+  ],
+  "status": "completed",
+  "triangle_count": 59108
+}
+
+[2] CALL fabsync.slice_model
+    arguments: {
+  "material": "PLA",
+  "model_path": "/Users/racarr/src/fab_sync/artifacts/classic_snowman.stl",
+  "printer_profile": "Bambu H2D 0.4 mm nozzle, 0.20 mm Standard, tree supports for overhangs"
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:21:47.472754+00:00",
+  "gcode_path": "/Users/racarr/src/fab_sync/artifacts/classic_snowman.h2d.gcode",
+  "material": "PLA",
+  "model_path": "/Users/racarr/src/fab_sync/artifacts/classic_snowman.stl",
+  "printer_profile": "Bambu H2D 0.4 mm nozzle, 0.20 mm Standard, tree supports for overhangs",
+  "slice_id": "SLICE-E2A1CECD5CDF",
+  "status": "completed",
+  "validation": "printable"
+}
+
+[3] CALL fabsync.send_to_bambu_h2d
+    arguments: {
+  "gcode_path": "/Users/racarr/src/fab_sync/artifacts/classic_snowman.h2d.gcode",
+  "material": "white PLA"
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:21:50.689276+00:00",
+  "gcode_path": "/Users/racarr/src/fab_sync/artifacts/classic_snowman.h2d.gcode",
+  "material": "white PLA",
+  "outcome": "print_finished",
+  "print_job_id": "H2D-F3D863090858",
+  "printer": "Bambu H2D",
+  "status": "completed"
+}
+
+[4] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "Completed one-piece white PLA classic snowman, approximately 84 mm tall, print job H2D-F3D863090858.",
+  "task": "Remove all tree supports, especially around the carrot nose and hat brim; trim strings and burrs; lightly sand only rough contact points without erasing the raised eyes, smile, or buttons; inspect for cracks, sharp edges, and base stability; then wrap and pack the finished snowman securely in a small shipping box with cushioning so it cannot move. Mark it ready for shipment."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:21:56.829386+00:00",
+  "item_description": "Completed one-piece white PLA classic snowman, approximately 84 mm tall, print job H2D-F3D863090858.",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "Remove all tree supports, especially around the carrot nose and hat brim; trim strings and burrs; lightly sand only rough contact points without erasing the raised eyes, smile, or buttons; inspect for cracks, sharp edges, and base stability; then wrap and pack the finished snowman securely in a small shipping box with cushioning so it cannot move. Mark it ready for shipment.",
+  "work_order_id": "HUMAN-CE9004AB92D4"
+}
+
+[5] CALL fabsync.order_shipping_label
+    arguments: {
+  "address": "101 Prototype Way, Demo City, CA 00000",
+  "carrier": "USPS Ground Advantage",
+  "package_description": "Small cushioned box containing one finished white PLA 3D-printed snowman, approximately 84 mm tall.",
+  "recipient_name": "Resident"
+}
+    COMPLETED: {
+  "address": "101 Prototype Way, Demo City, CA 00000",
+  "carrier": "USPS Ground Advantage",
+  "completed_at": "2026-08-26T04:22:00.017231+00:00",
+  "label_id": "LABEL-8769573AFCEC",
+  "label_uri": "fabsync://shipping-labels/LABEL-8769573AFCEC.pdf",
+  "package_description": "Small cushioned box containing one finished white PLA 3D-printed snowman, approximately 84 mm tall.",
+  "recipient_name": "Resident",
+  "status": "completed",
+  "tracking_number": "TRACKA9DEE15A7628"
+}
+
+[6] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "Packed 84 mm white PLA snowman for Resident, shipping label LABEL-8769573AFCEC.",
+  "task": "Print and attach shipping label LABEL-8769573AFCEC squarely over the box seam-free label area; verify the recipient address and tracking barcode are unobstructed; seal the carton; and hand the package off to USPS Ground Advantage for shipment."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:07.029260+00:00",
+  "item_description": "Packed 84 mm white PLA snowman for Resident, shipping label LABEL-8769573AFCEC.",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "Print and attach shipping label LABEL-8769573AFCEC squarely over the box seam-free label area; verify the recipient address and tracking barcode are unobstructed; seal the carton; and hand the package off to USPS Ground Advantage for shipment.",
+  "work_order_id": "HUMAN-D81E7728AB5E"
+}
+
+FabSync result
+Completed and shipped the 3D-printed white PLA snowman.
+
+- **Print job:** `H2D-F3D863090858`
+- **Slice:** `SLICE-E2A1CECD5CDF`
+- **Post-processing:** `HUMAN-CE9004AB92D4`
+- **Shipment handoff:** `HUMAN-D81E7728AB5E`
+- **Carrier:** USPS Ground Advantage
+- **Label:** `LABEL-8769573AFCEC`
+- **Tracking:** `TRACKA9DEE15A7628`
+- **Destination:** Resident, 101 Prototype Way, Demo City, CA 00000
+- **Product purchases/invoices:** None
+- **Total recorded product spend:** **$0.00**
+Turn status: completed

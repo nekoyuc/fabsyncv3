@@ -1,0 +1,693 @@
+{
+  "passed": true,
+  "native": true,
+  "started_at": 1793593950.6825345,
+  "scope": "Disposable software integration probe; no physical or economic validation.",
+  "fresh_projects": 2,
+  "library_started_empty": true,
+  "meaningful_use_link": true,
+  "source": {
+    "title": "sentinel-fixture-v1 rejects a leading UTF-8 BOM",
+    "content": "In one synthetic trial, input EFBBBF464253330A31370A failed with the exact-sentinel ValueError (exit 1). Removing only EFBBBF produced input 464253330A31370A, which decoded to 17 (exit 0). The decoder and original input were unchanged.",
+    "physical_content": "",
+    "applies_when": "Diagnosing this sentinel-fixture-v1 decoder, SHA-256 b822afcc1190ab47e9ddd9dc3758bf74a402b189ba28557c7d6dce21390ce053, with the checked input bytes.",
+    "exclusions": "No evidence for other decoder versions or inputs; BOM removal is not established as a general repair.",
+    "kind": "observation",
+    "subjects": [
+      "software execution",
+      "sentinel decoder"
+    ],
+    "state": "active",
+    "conditions": [
+      {
+        "name": "fixture_version",
+        "value": "sentinel-fixture-v1"
+      },
+      {
+        "name": "synthetic_trials",
+        "value": "1"
+      }
+    ],
+    "quality": [
+      {
+        "dimension": "evidence",
+        "assessment": "Directly observed in this fixture only.",
+        "basis": "Saved subprocess commands, exit codes, stdout, stderr, input bytes and hashes."
+      }
+    ],
+    "evidence": [
+      {
+        "kind": "artifact",
+        "target": "artifacts/coordination/command_evidence.json",
+        "label": "Actual original and corrected decoder executions",
+        "physical": false,
+        "sha256": "c7618e56c967a149f1e676fff77512573afc6a39e9d668a8f63b79d6e703ea87",
+        "bytes": 2729,
+        "saved_path": "evidence/c7618e56c967a149f1e676fff77512573afc6a39e9d668a8f63b79d6e703ea87/command_evidence.json",
+        "original_path": "artifacts/coordination/command_evidence.json",
+        "reuse_reference": {
+          "kind": "evidence",
+          "target": "c7618e56c967a149f1e676fff77512573afc6a39e9d668a8f63b79d6e703ea87/command_evidence.json",
+          "label": "Actual original and corrected decoder executions",
+          "physical": false
+        }
+      }
+    ],
+    "format": "fabsync-knowledge-v3-1",
+    "id": "K-8b89723a01c5d6aa",
+    "version": 1,
+    "origin": {
+      "actor": "Agent",
+      "project_id": "ec6dca6b-94f6-440a-bc5f-a0957a13219c",
+      "project_slug": "discovery",
+      "task_id": "ee3822238f5945d4",
+      "outcome_key": null,
+      "app_version": "3",
+      "scope_revision": null
+    },
+    "updated_by": {
+      "actor": "Agent",
+      "project_id": "ec6dca6b-94f6-440a-bc5f-a0957a13219c",
+      "project_slug": "discovery",
+      "task_id": "ee3822238f5945d4",
+      "outcome_key": null,
+      "app_version": "3",
+      "scope_revision": null
+    },
+    "at": "2026-11-02T04:33:08.193136+00:00",
+    "physical_token": null,
+    "use_of": null,
+    "physical_review": {
+      "status": "not_applicable"
+    },
+    "versions": [
+      1
+    ],
+    "uses": [
+      {
+        "id": "K-1a8da852c0eda679",
+        "version": 1,
+        "title": "Use of sentinel-fixture-v1 rejects a leading UTF-8 BOM",
+        "origin": {
+          "actor": "Agent",
+          "project_id": "966f5287-4e25-4c99-9503-7105467af7c8",
+          "project_slug": "reuse",
+          "task_id": "402aa42370cf459d",
+          "outcome_key": null,
+          "app_version": "3",
+          "scope_revision": null
+        },
+        "at": "2026-11-02T04:33:57.983836+00:00",
+        "physical_review": {
+          "status": "not_applicable"
+        },
+        "use_of": {
+          "record_id": "K-8b89723a01c5d6aa",
+          "record_version": 1,
+          "mode": "adapted",
+          "decision": "Used the prior BOM-only repair as a candidate after confirming the exact decoder hash, current source and observed failure; preserved the current payload rather than copying the prior fixture.",
+          "outcome": "helpful"
+        },
+        "finding_excerpt": "The current payload is 23, not the prior 17. The original run exited 1 with the sentinel ValueError; the BOM-only corrected copy exited 0 and printed 23. No time or cost savings were measured."
+      }
+    ]
+  },
+  "application": {
+    "title": "Use of sentinel-fixture-v1 rejects a leading UTF-8 BOM",
+    "content": "The current payload is 23, not the prior 17. The original run exited 1 with the sentinel ValueError; the BOM-only corrected copy exited 0 and printed 23. No time or cost savings were measured.",
+    "physical_content": "",
+    "applies_when": "This recorded application; transfer remains to be judged.",
+    "exclusions": "",
+    "kind": "observation",
+    "subjects": [
+      "software execution",
+      "sentinel decoder"
+    ],
+    "state": "active",
+    "conditions": [],
+    "quality": [],
+    "evidence": [
+      {
+        "kind": "artifact",
+        "target": "artifacts/coordination/command_evidence.json",
+        "label": "Current fixture runs and applicability checks",
+        "physical": false,
+        "sha256": "363ce2f41cd2b6133e8536592a0650e7d0c70873ca78a24d9aec5587faa6345c",
+        "bytes": 3052,
+        "saved_path": "evidence/363ce2f41cd2b6133e8536592a0650e7d0c70873ca78a24d9aec5587faa6345c/command_evidence.json",
+        "original_path": "artifacts/coordination/command_evidence.json",
+        "reuse_reference": {
+          "kind": "evidence",
+          "target": "363ce2f41cd2b6133e8536592a0650e7d0c70873ca78a24d9aec5587faa6345c/command_evidence.json",
+          "label": "Current fixture runs and applicability checks",
+          "physical": false
+        }
+      }
+    ],
+    "format": "fabsync-knowledge-v3-1",
+    "id": "K-1a8da852c0eda679",
+    "version": 1,
+    "origin": {
+      "actor": "Agent",
+      "project_id": "966f5287-4e25-4c99-9503-7105467af7c8",
+      "project_slug": "reuse",
+      "task_id": "402aa42370cf459d",
+      "outcome_key": null,
+      "app_version": "3",
+      "scope_revision": null
+    },
+    "updated_by": {
+      "actor": "Agent",
+      "project_id": "966f5287-4e25-4c99-9503-7105467af7c8",
+      "project_slug": "reuse",
+      "task_id": "402aa42370cf459d",
+      "outcome_key": null,
+      "app_version": "3",
+      "scope_revision": null
+    },
+    "at": "2026-11-02T04:33:57.983836+00:00",
+    "physical_token": null,
+    "use_of": {
+      "record_id": "K-8b89723a01c5d6aa",
+      "record_version": 1,
+      "mode": "adapted",
+      "decision": "Used the prior BOM-only repair as a candidate after confirming the exact decoder hash, current source and observed failure; preserved the current payload rather than copying the prior fixture.",
+      "outcome": "helpful"
+    },
+    "physical_review": {
+      "status": "not_applicable"
+    },
+    "versions": [
+      1
+    ],
+    "uses": []
+  },
+  "client_questions": 0,
+  "jobs": {
+    "discovery": [
+      {
+        "id": "ee3822238f5945d4",
+        "status": "complete",
+        "context_stats": {
+          "sent_chars": 21010,
+          "max_chars": 64000,
+          "contract_version": 3
+        },
+        "usage": {
+          "total": {
+            "totalTokens": 111473,
+            "inputTokens": 109605,
+            "cachedInputTokens": 79616,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 1868,
+            "reasoningOutputTokens": 65
+          },
+          "last": {
+            "totalTokens": 30169,
+            "inputTokens": 29455,
+            "cachedInputTokens": 26752,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 714,
+            "reasoningOutputTokens": 0
+          },
+          "modelContextWindow": 475000
+        },
+        "turn_usage": {
+          "01a19a87-d0ea-7d11-bf5e-ee3e8bd56557": {
+            "total": {
+              "totalTokens": 111473,
+              "inputTokens": 109605,
+              "cachedInputTokens": 79616,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 1868,
+              "reasoningOutputTokens": 65
+            },
+            "last": {
+              "totalTokens": 30169,
+              "inputTokens": 29455,
+              "cachedInputTokens": 26752,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 714,
+              "reasoningOutputTokens": 0
+            },
+            "modelContextWindow": 475000
+          }
+        },
+        "runtime_release": {
+          "instance_id": "cbac2cbc9d7d42e6",
+          "at": "2026-11-02T04:33:07.949308+00:00",
+          "process_exit_confirmed": true,
+          "exit_code": 0,
+          "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+        },
+        "tool_isolation_diagnostic": {
+          "schema": "v2-mcp-inventory-1",
+          "servers": [
+            {
+              "name": "codex_apps",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "creative_production_mcp",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "fabsync_knowledge",
+              "tool_count": 2,
+              "tool_names": [
+                "read_knowledge",
+                "search_knowledge"
+              ],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "fabsync_web",
+              "tool_count": 2,
+              "tool_names": [
+                "assignment_status",
+                "open_url"
+              ],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "node_repl",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "unreal-mcp",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            }
+          ],
+          "has_next_cursor": false,
+          "server_count": 6
+        },
+        "knowledge_context": []
+      }
+    ],
+    "reuse": [
+      {
+        "id": "402aa42370cf459d",
+        "status": "complete",
+        "context_stats": {
+          "sent_chars": 23064,
+          "max_chars": 64000,
+          "contract_version": 3
+        },
+        "usage": {
+          "total": {
+            "totalTokens": 155198,
+            "inputTokens": 153231,
+            "cachedInputTokens": 117248,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 1967,
+            "reasoningOutputTokens": 47
+          },
+          "last": {
+            "totalTokens": 36178,
+            "inputTokens": 35427,
+            "cachedInputTokens": 33280,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 751,
+            "reasoningOutputTokens": 0
+          },
+          "modelContextWindow": 475000
+        },
+        "turn_usage": {
+          "01a19a88-69c6-7013-8a81-0e586ecc84ee": {
+            "total": {
+              "totalTokens": 155198,
+              "inputTokens": 153231,
+              "cachedInputTokens": 117248,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 1967,
+              "reasoningOutputTokens": 47
+            },
+            "last": {
+              "totalTokens": 36178,
+              "inputTokens": 35427,
+              "cachedInputTokens": 33280,
+              "cacheWriteInputTokens": 0,
+              "outputTokens": 751,
+              "reasoningOutputTokens": 0
+            },
+            "modelContextWindow": 475000
+          }
+        },
+        "runtime_release": {
+          "instance_id": "6962200694cd40d4",
+          "at": "2026-11-02T04:33:57.882295+00:00",
+          "process_exit_confirmed": true,
+          "exit_code": 0,
+          "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+        },
+        "tool_isolation_diagnostic": {
+          "schema": "v2-mcp-inventory-1",
+          "servers": [
+            {
+              "name": "codex_apps",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "creative_production_mcp",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "fabsync_knowledge",
+              "tool_count": 2,
+              "tool_names": [
+                "read_knowledge",
+                "search_knowledge"
+              ],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "fabsync_web",
+              "tool_count": 2,
+              "tool_names": [
+                "assignment_status",
+                "open_url"
+              ],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "node_repl",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            },
+            {
+              "name": "unreal-mcp",
+              "tool_count": 0,
+              "tool_names": [],
+              "tool_shape": "dict"
+            }
+          ],
+          "has_next_cursor": false,
+          "server_count": 6
+        },
+        "knowledge_context": [
+          {
+            "title": "sentinel-fixture-v1 rejects a leading UTF-8 BOM",
+            "content": "In one synthetic trial, input EFBBBF464253330A31370A failed with the exact-sentinel ValueError (exit 1). Removing only EFBBBF produced input 464253330A31370A, which decoded to 17 (exit 0). The decoder and original input were unchanged.",
+            "physical_content": "",
+            "applies_when": "Diagnosing this sentinel-fixture-v1 decoder, SHA-256 b822afcc1190ab47e9ddd9dc3758bf74a402b189ba28557c7d6dce21390ce053, with the checked input bytes.",
+            "exclusions": "No evidence for other decoder versions or inputs; BOM removal is not established as a general repair.",
+            "kind": "observation",
+            "subjects": [
+              "software execution",
+              "sentinel decoder"
+            ],
+            "state": "active",
+            "conditions": [
+              {
+                "name": "fixture_version",
+                "value": "sentinel-fixture-v1"
+              },
+              {
+                "name": "synthetic_trials",
+                "value": "1"
+              }
+            ],
+            "quality": [
+              {
+                "dimension": "evidence",
+                "assessment": "Directly observed in this fixture only.",
+                "basis": "Saved subprocess commands, exit codes, stdout, stderr, input bytes and hashes."
+              }
+            ],
+            "evidence": [
+              {
+                "kind": "artifact",
+                "target": "artifacts/coordination/command_evidence.json",
+                "label": "Actual original and corrected decoder executions",
+                "physical": false,
+                "sha256": "c7618e56c967a149f1e676fff77512573afc6a39e9d668a8f63b79d6e703ea87",
+                "bytes": 2729,
+                "saved_path": "evidence/c7618e56c967a149f1e676fff77512573afc6a39e9d668a8f63b79d6e703ea87/command_evidence.json",
+                "reuse_reference": {
+                  "kind": "evidence",
+                  "target": "c7618e56c967a149f1e676fff77512573afc6a39e9d668a8f63b79d6e703ea87/command_evidence.json",
+                  "label": "Actual original and corrected decoder executions",
+                  "physical": false
+                }
+              }
+            ],
+            "format": "fabsync-knowledge-v3-1",
+            "id": "K-8b89723a01c5d6aa",
+            "version": 1,
+            "at": "2026-11-02T04:33:08.193136+00:00",
+            "physical_token": null,
+            "use_of": null,
+            "physical_review": {
+              "status": "not_applicable"
+            },
+            "match": {
+              "matched": [],
+              "unknown": [
+                "fixture_version",
+                "synthetic_trials"
+              ],
+              "mismatched": []
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "reported_capability_events": [
+    {
+      "server": "fabsync_knowledge",
+      "tool": "search_knowledge",
+      "at": "2026-11-02T04:33:24.088599+00:00"
+    },
+    {
+      "server": "fabsync_knowledge",
+      "tool": "read_knowledge",
+      "at": "2026-11-02T04:33:26.104643+00:00"
+    }
+  ],
+  "reports": {
+    "discovery": {
+      "ee3822238f5945d4.json": {
+        "decisions": [],
+        "requirements": [],
+        "requirement_reviews": [],
+        "progress_notes": [],
+        "framework_proposals": [],
+        "framework_reviews": [],
+        "coordination_plans": [],
+        "request_updates": [],
+        "external_updates": [],
+        "artifact_descriptions": [],
+        "method_observations": [],
+        "method_revisions": [],
+        "sketchbook_notes": [],
+        "suggestions": [],
+        "assignments": [],
+        "information_reviews": [],
+        "requirement_amendments": [],
+        "external_owner_assignments": [],
+        "effort_revisions": [],
+        "effort_decisions": [],
+        "outcome_amendments": [],
+        "outcome_amendment_reviews": [],
+        "coordination_patches": [],
+        "dependency_acceptances": [],
+        "handoff_dispositions": [],
+        "outcome_update": null,
+        "coordination_issue": null,
+        "coordination_disposition": {
+          "state": "deferred",
+          "reason": "The bounded synthetic probe is finished; no accepted delivery mandate exists.",
+          "wake_on": "A new explicitly authorized software probe or accepted delivery mandate with concrete inputs.",
+          "wait_for": [],
+          "references": [
+            {
+              "kind": "artifact",
+              "target": "artifacts/coordination/command_evidence.json",
+              "label": "Commands, failure diagnosis and successful execution"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/coordination/original.raw.txt",
+              "label": "Preserved original bytes"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/coordination/corrected.txt",
+              "label": "BOM-only correction"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/coordination/numeric_output.txt",
+              "label": "Saved numeric output: 17"
+            }
+          ],
+          "goal_ids": []
+        },
+        "effort_request": null,
+        "workflow_update": null,
+        "status": "complete",
+        "headline": "Fixture decoded successfully: 17",
+        "summary": "The supplied input failed because of a leading UTF-8 BOM. Removing only those three bytes produced 17. Original input and decoder remain unchanged; corrected input, numeric output and command evidence are saved.",
+        "detail": "",
+        "continue_work": false,
+        "continuation_prompt": "",
+        "v3_results": [],
+        "v3_reopens": [],
+        "v3_knowledge_actions": [
+          {
+            "kind": "knowledge_update",
+            "value": {
+              "id": null,
+              "expected_version": 0,
+              "kind": "observation",
+              "title": "sentinel-fixture-v1 rejects a leading UTF-8 BOM",
+              "content": "In one synthetic trial, input EFBBBF464253330A31370A failed with the exact-sentinel ValueError (exit 1). Removing only EFBBBF produced input 464253330A31370A, which decoded to 17 (exit 0). The decoder and original input were unchanged.",
+              "physical_content": "",
+              "subjects": [
+                "software execution",
+                "sentinel decoder"
+              ],
+              "applies_when": "Diagnosing this sentinel-fixture-v1 decoder, SHA-256 b822afcc1190ab47e9ddd9dc3758bf74a402b189ba28557c7d6dce21390ce053, with the checked input bytes.",
+              "conditions": [
+                {
+                  "name": "fixture_version",
+                  "value": "sentinel-fixture-v1"
+                },
+                {
+                  "name": "synthetic_trials",
+                  "value": "1"
+                }
+              ],
+              "exclusions": "No evidence for other decoder versions or inputs; BOM removal is not established as a general repair.",
+              "quality": [
+                {
+                  "dimension": "evidence",
+                  "assessment": "Directly observed in this fixture only.",
+                  "basis": "Saved subprocess commands, exit codes, stdout, stderr, input bytes and hashes."
+                }
+              ],
+              "evidence": [
+                {
+                  "kind": "artifact",
+                  "target": "artifacts/coordination/command_evidence.json",
+                  "label": "Actual original and corrected decoder executions",
+                  "physical": false
+                }
+              ],
+              "state": "active"
+            }
+          }
+        ]
+      }
+    },
+    "reuse": {
+      "402aa42370cf459d.json": {
+        "decisions": [],
+        "requirements": [],
+        "requirement_reviews": [],
+        "progress_notes": [],
+        "framework_proposals": [],
+        "framework_reviews": [],
+        "coordination_plans": [],
+        "request_updates": [],
+        "external_updates": [],
+        "artifact_descriptions": [],
+        "method_observations": [],
+        "method_revisions": [],
+        "sketchbook_notes": [],
+        "suggestions": [],
+        "assignments": [],
+        "information_reviews": [],
+        "requirement_amendments": [],
+        "external_owner_assignments": [],
+        "effort_revisions": [],
+        "effort_decisions": [],
+        "outcome_amendments": [],
+        "outcome_amendment_reviews": [],
+        "coordination_patches": [],
+        "dependency_acceptances": [],
+        "handoff_dispositions": [],
+        "outcome_update": null,
+        "coordination_issue": null,
+        "coordination_disposition": {
+          "state": "deferred",
+          "reason": "The bounded probe is finished with saved evidence; no accepted delivery mandate or project goals were supplied.",
+          "wake_on": "A new accepted delivery mandate or an explicit request to test a changed decoder or input.",
+          "wait_for": [],
+          "references": [
+            {
+              "kind": "artifact",
+              "target": "artifacts/coordination/command_evidence.json",
+              "label": "Actual fixture evidence"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/coordination/numeric_output.txt",
+              "label": "Saved output: 23"
+            }
+          ],
+          "goal_ids": []
+        },
+        "effort_request": null,
+        "workflow_update": null,
+        "status": "complete",
+        "headline": "Fixture decoded to 23; project deferred",
+        "summary": "Original input failed because of a leading UTF-8 BOM. Removing only those three bytes in a separate copy succeeded with exit 0 and output 23. The decoder and original input remain unchanged. Findings cover only this fixture.",
+        "detail": "",
+        "continue_work": false,
+        "continuation_prompt": "",
+        "v3_results": [],
+        "v3_reopens": [],
+        "v3_knowledge_actions": [
+          {
+            "kind": "knowledge_use",
+            "value": {
+              "record_id": "K-8b89723a01c5d6aa",
+              "record_version": 1,
+              "mode": "adapted",
+              "decision": "Used the prior BOM-only repair as a candidate after confirming the exact decoder hash, current source and observed failure; preserved the current payload rather than copying the prior fixture.",
+              "outcome": "helpful",
+              "finding": "The current payload is 23, not the prior 17. The original run exited 1 with the sentinel ValueError; the BOM-only corrected copy exited 0 and printed 23. No time or cost savings were measured.",
+              "physical_content": "",
+              "evidence": [
+                {
+                  "kind": "artifact",
+                  "target": "artifacts/coordination/command_evidence.json",
+                  "label": "Current fixture runs and applicability checks",
+                  "physical": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "finished_at": 1793594038.4914384,
+  "verified_native_capability_events": [
+    {
+      "server": "fabsync_knowledge",
+      "tool": "search_knowledge",
+      "at": "2026-11-02T04:33:24.088599+00:00"
+    },
+    {
+      "server": "fabsync_knowledge",
+      "tool": "read_knowledge",
+      "at": "2026-11-02T04:33:26.104643+00:00"
+    }
+  ]
+}

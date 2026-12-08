@@ -1,0 +1,168 @@
+{
+  "old_package": {
+    "request_id": "da5be4235473455d",
+    "version": 1,
+    "attachments": [
+      {
+        "filename": "Witness-supported-v3.3mf",
+        "id": "91c5e76e4eac1a4f916e6dd510a7da82",
+        "sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+        "size": 81991
+      },
+      {
+        "filename": "Two-seat-off-camera-fit-card.pdf",
+        "id": "bddd0f9b9849de3ff89cd9cef7d9b706",
+        "sha256": "e602e29b923001f7f794ff3313f2c05c6cea609aefbae1fe2b26cee33958db6f",
+        "size": 48557
+      }
+    ]
+  },
+  "args": {
+    "request_id": "da5be4235473455d",
+    "submission_id": "booth9-two-seat-fit-card-r2-b21cea7e",
+    "replace_package_version": 1,
+    "message": "Please use the R2 fit card in place of the original. It labels the parts and fasteners and shows the M2 seat and M3 lock in separate sections. The print file is unchanged.",
+    "attachment_paths": [
+      "artifacts/outcomes/capture-control/tapless-witness-c52d0172/plate/Witness-supported-v3.3mf",
+      "artifacts/coordination/side-witness-drawing-b21cea7e/Two-seat-off-camera-fit-card-R2.pdf"
+    ],
+    "required_attachment_paths": [
+      "artifacts/outcomes/capture-control/tapless-witness-c52d0172/plate/Witness-supported-v3.3mf",
+      "artifacts/coordination/side-witness-drawing-b21cea7e/Two-seat-off-camera-fit-card-R2.pdf"
+    ],
+    "print_preflight": [
+      {
+        "attachment_sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+        "critical_settings": [
+          {
+            "key": "printer_model",
+            "require_preset_override": false,
+            "value": "Bambu Lab H2D"
+          },
+          {
+            "key": "printer_settings_id",
+            "require_preset_override": false,
+            "value": "Bambu Lab H2D 0.2 nozzle"
+          },
+          {
+            "key": "filament_type",
+            "require_preset_override": false,
+            "value": "PETG"
+          },
+          {
+            "key": "layer_height",
+            "require_preset_override": true,
+            "value": "0.1"
+          },
+          {
+            "key": "wall_loops",
+            "require_preset_override": true,
+            "value": "3"
+          },
+          {
+            "key": "enable_support",
+            "require_preset_override": true,
+            "value": "1"
+          },
+          {
+            "key": "support_type",
+            "require_preset_override": true,
+            "value": "normal(auto)"
+          }
+        ],
+        "slice_record_path": "artifacts/outcomes/capture-control/bambu/workspace/slices/eb35e22d803d451f937674298d302bb8/slice.json"
+      }
+    ],
+    "recipient_checks": [
+      {
+        "attachment_sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+        "observations": "Open as the H2D 0.2 mm Arachne project: no brim, 0 mm elephant-foot compensation. Hole +0.045 mm and contour −0.015 mm apply to the two ears only. In fresh Preview confirm an open ring on both ears at Z2.20–2.70 mm and reachable support under both webs at Z1.40 mm."
+      }
+    ]
+  },
+  "receipt": {
+    "attachments": [
+      {
+        "filename": "Witness-supported-v3.3mf",
+        "id": "91c5e76e4eac1a4f916e6dd510a7da82",
+        "sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+        "size": 81991
+      },
+      {
+        "filename": "Two-seat-off-camera-fit-card-R2.pdf",
+        "id": "d7d202fe97d891d74bcaea7a56f3e249",
+        "sha256": "eaf094e4fd4df2bde9c58d2cc912e4b46a2c7e3783c9a6489d104317f4e90696",
+        "size": 70393
+      }
+    ],
+    "event_id": 1089,
+    "print_package": {
+      "acceptance": "pending",
+      "attachments": [
+        {
+          "filename": "Witness-supported-v3.3mf",
+          "id": "91c5e76e4eac1a4f916e6dd510a7da82",
+          "sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+          "size": 81991
+        },
+        {
+          "filename": "Two-seat-off-camera-fit-card-R2.pdf",
+          "id": "d7d202fe97d891d74bcaea7a56f3e249",
+          "sha256": "eaf094e4fd4df2bde9c58d2cc912e4b46a2c7e3783c9a6489d104317f4e90696",
+          "size": 70393
+        }
+      ],
+      "preflight": [
+        {
+          "attachment_sha256": "e65a40d2f0248ea80a94ea29822861469fd562c693adc6fdcad44c52ce701036",
+          "critical_settings": [
+            {
+              "key": "printer_model",
+              "require_preset_override": false,
+              "value": "Bambu Lab H2D"
+            },
+            {
+              "key": "printer_settings_id",
+              "require_preset_override": false,
+              "value": "Bambu Lab H2D 0.2 nozzle"
+            },
+            {
+              "key": "filament_type",
+              "require_preset_override": false,
+              "value": "PETG"
+            },
+            {
+              "key": "layer_height",
+              "require_preset_override": true,
+              "value": "0.1"
+            },
+            {
+              "key": "wall_loops",
+              "require_preset_override": true,
+              "value": "3"
+            },
+            {
+              "key": "enable_support",
+              "require_preset_override": true,
+              "value": "1"
+            },
+            {
+              "key": "support_type",
+              "require_preset_override": true,
+              "value": "normal(auto)"
+            }
+          ],
+          "slice_record_path": "artifacts/outcomes/capture-control/bambu/workspace/slices/eb35e22d803d451f937674298d302bb8/slice.json"
+        }
+      ],
+      "supersedes_version": 1,
+      "version": 2
+    },
+    "request_id": "da5be4235473455d",
+    "status": "queued",
+    "recipient_check_status": "included_in_operator_instructions"
+  },
+  "geometry_check": "artifacts/coordination/side-witness-drawing-b21cea7e/geometry-check.json",
+  "exact_version_and_hashes_confirmed": true,
+  "isError": false
+}

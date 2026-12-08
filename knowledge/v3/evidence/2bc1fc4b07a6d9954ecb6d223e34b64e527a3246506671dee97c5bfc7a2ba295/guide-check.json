@@ -1,0 +1,134 @@
+{
+  "task": "62af9b739960418e",
+  "delivery_file": "Model-B-F2-bench-guide-one-step.pdf",
+  "pdf_sha256": "c8fdc1da5e85047a3b5b107bf6695b5244fc856916e3192967df73cba2d7994e",
+  "released_3mf_sha256": "c1e88175ec53923fb8cb8f5718f6ec7bb7eeaa154a1fabea61187bef3bdd670a",
+  "triangle_set_match": "All eleven, including face orientation after mapping rigidly from plate coordinates. See work/mesh-check.json. Release read only.",
+  "mesh_check": "work/mesh-check.json",
+  "asymmetric_landmark": {
+    "open_bay_long_brace": {
+      "assembly_xyz_mm": [
+        -30.2,
+        -5.81,
+        1.17
+      ],
+      "released_build_xyz_mm": [
+        111.8,
+        122.19,
+        1.17
+      ],
+      "inside_frame": true
+    },
+    "across_bay_centerline": {
+      "assembly_xyz_mm": [
+        -30.2,
+        5.81,
+        1.17
+      ],
+      "released_build_xyz_mm": [
+        111.8,
+        133.81,
+        1.17
+      ],
+      "inside_frame": false
+    },
+    "lens_aperture": {
+      "assembly_xyz_mm": [
+        28.17,
+        1.23,
+        1.17
+      ],
+      "released_build_xyz_mm": [
+        170.17,
+        129.23,
+        1.17
+      ],
+      "inside_frame": false
+    }
+  },
+  "lock_directions": [
+    {
+      "key": 5,
+      "pin": 7,
+      "key_assembly_motion": "+X from plug end",
+      "seated_head_before_first_support": true,
+      "top_groove_floor_z": 12.3,
+      "side_land_z": 12.7,
+      "far_receiver_x": 57.2,
+      "open_eye_sample_xy": [
+        59.57,
+        -15.463
+      ],
+      "pin_motion": "-Z at the eye",
+      "pin_z_span": [
+        8.1,
+        15.3
+      ],
+      "key_side_z_span": [
+        10.7,
+        12.7
+      ]
+    },
+    {
+      "key": 6,
+      "pin": 8,
+      "key_assembly_motion": "+X from plug end",
+      "seated_head_before_first_support": true,
+      "top_groove_floor_z": 8.4,
+      "side_land_z": 8.8,
+      "far_receiver_x": 53.2,
+      "open_eye_sample_xy": [
+        55.57,
+        16.037
+      ],
+      "pin_motion": "-Z at the eye",
+      "pin_z_span": [
+        4.2,
+        11.4
+      ],
+      "key_side_z_span": [
+        6.8,
+        8.8
+      ]
+    }
+  ],
+  "pin_centres_in_released_plate_xy_mm": {
+    "07": [
+      173.0,
+      220.0
+    ],
+    "08": [
+      188.0,
+      220.0
+    ]
+  },
+  "visual_review": {
+    "basis": "Each 3D view satisfies screen-right cross screen-up = toward observer (positive determinant). Top uses +X right and +Y up. Reversed on-screen key travel on pages 7 and 9 is explicitly labeled as opposite sides of the fixture; both are +X in assembly space.",
+    "proof": "Rendered all 20 final portrait pages to 390-pixel width at fit-to-page, no zoom. Inspected text, landmarks, labels, arrows and seated states, including key groove and cap underside insets.",
+    "pages": "01\u201303 handoff, identification and cleanup; 04\u201310 individual empty actions; 11 opening; 12\u201314 held dummy, then empty removal; 15\u201317 keeper only; 18 empty reset; 19\u201320 cable support and separate single presentation.",
+    "image_hashes": {
+      "p-01.png": "0864045f5b7c0e89310cc0ed3ae23c29c44cb5ec34e1b98ce9eb6fab0aecb272",
+      "p-02.png": "64d68b8400a86cb00d1827526f1af28593adec6b19f6ebd24b668a6901a0f196",
+      "p-03.png": "95912a141174ce9dea9f88e257eede8751034dd2c713a0f52313d25badb554de",
+      "p-04.png": "af257a6bf8c3c13d2d2e87bb4a393e5370cec90da8caf80847f191ef80824792",
+      "p-05.png": "fdfc0fbf4a1a7eabad6d2eda8bd941725004f92b2e9f6a57e6367a78c8e267ab",
+      "p-06.png": "d849e156d0b562aa983e9ea5cf380d18788a3998c9043fb88b066aad5db56ea7",
+      "p-07.png": "48d65c3c0d9a4088bf6d78a7ca2d6aa4bab3f7f27c99e155b98a000c1f918a8f",
+      "p-08.png": "a958e7b1c3533feba505716894ee9d94e1a52c4a7ad6e08bdaf6de39d2fedf32",
+      "p-09.png": "840162d0191c33b082d672fe76b40df0e87d0703e43d69792c88747de17c91db",
+      "p-10.png": "8365281b27257c04d8960b87a0518f5f137ded7d058c6b0e4728db069f811b86",
+      "p-11.png": "23120117ce9609ed36ce8fa76bea9dfefa13153ec7889ca3dbaa44822f8d7717",
+      "p-12.png": "00357ac622fee86d433f0e277fc722f2c4993b7050a0dd4eb71c39c0ecfa5a16",
+      "p-13.png": "179409dd4e7182cc7842e71bc1828fd32b3c42f0980e36bcbdc5537cd343c029",
+      "p-14.png": "848d1c0e8b6eb995f077002b47d562deeb6a289dc6ed55f15623b2de7b604299",
+      "p-15.png": "756c4652bf97ec8f634f619343a07982849680fb3021ffde88717bcf8f347de6",
+      "p-16.png": "772e61a6847ac4c3932f0dae865647d8e15662566e6e3b6480d0b29af470d6ae",
+      "p-17.png": "0121afd80a872d818e0e2bd8df19521b6bbbb61366bdf62aec166ad4dd25f67b",
+      "p-18.png": "565b28f12c88b77e27f5f3192876fb2e7ff55f7a5794b0d7396aafa86c1615a6",
+      "p-19.png": "9ab4820d7c75c8aeb62f7329267c731e847e2d40b5e35af8ff352de2b1b62dcc",
+      "p-20.png": "7fffabc0f8c8dcd4cbad721640fc4b47dfadc92a3e8ac784009a81a45c2c1987"
+    },
+    "photo": "Retained non-reflected frame-plane rectification from assessment b965629d1ad3458b; not proof of kit identity or completeness."
+  },
+  "limits": "Documentation and digital checks only. No release of fabrication or assembly work; the cleanup, handoff and all prior physical stops remain."
+}

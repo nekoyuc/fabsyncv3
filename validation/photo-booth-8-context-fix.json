@@ -1,0 +1,47 @@
+{
+  "project": "auto-photo-booth-8",
+  "root_cause": "V3 wrote mutable flat context files while the evidence reader required immutable manifest-listed snapshots. Proposal references failed and dependent delivery was blocked.",
+  "related_faults": [
+    "Correction prompts incorrectly claimed independent actions had committed even when rejected before partition.",
+    "Framework/plan and delegation semantics were not fully preflighted before completing reports."
+  ],
+  "changes": [
+    "Publish v3 context and record history with existing immutable manifests and SHA-256 validation.",
+    "Include the client brief and authority in readable record snapshots.",
+    "Use actual action receipts during report correction.",
+    "Preflight dependent framework, plan, question and delegation delivery on a candidate state for bounded local correction."
+  ],
+  "recovery": {
+    "original_reports_preserved": true,
+    "sqlite_backup": "validation/photo-booth-8-before-context-recovery.sqlite3",
+    "immutable_old_context_published": true,
+    "recovery_job_id": "9b4a879ce82a45ad",
+    "framework_delivery": "delivered",
+    "requirements": 4,
+    "client_questions": 2,
+    "client_acceptance_inferred": false,
+    "owners": [
+      {
+        "id": "82b8652d25974d6c",
+        "outcome_key": "capture-system",
+        "status": "running",
+        "turn_started_at": "2026-11-02T08:47:51.734764+00:00",
+        "context_manifest": "artifacts/webui/.context/82b8652d25974d6c-633ab2c9337c/context.json"
+      },
+      {
+        "id": "2422b51f46604af0",
+        "outcome_key": "photo-pipeline",
+        "status": "running",
+        "turn_started_at": "2026-11-02T08:47:51.718798+00:00",
+        "context_manifest": "artifacts/webui/.context/2422b51f46604af0-0150f5275d50/context.json"
+      }
+    ]
+  },
+  "verification": {
+    "tests": 461,
+    "passed": true,
+    "skipped": 40,
+    "live_snapshot_paths_readable": 6
+  },
+  "deployment": "Snapshot fix, receipt guidance and framework preflight are live. The later delegation preflight extension is saved and tested and loads on the next normal restart; active owner sessions were retained."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Furniture Shop Drawings"
+  short_description: "Create fabrication-ready furniture shop drawings"
+  default_prompt: "Use $create-furniture-shop-drawings to translate this approved furniture or casework design package into coordinated fabrication and installation shop drawings."

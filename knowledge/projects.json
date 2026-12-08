@@ -1,0 +1,30 @@
+{
+  "schema_version": "fabsync-projects-1",
+  "projects": [
+    {
+      "project_id": "66af036e-0db1-4059-b7b7-c7f92c65174e",
+      "slug": "auto-photo-booth-8",
+      "name": "auto-photo-booth-8",
+      "registered_at": "2026-11-02T08:13:57.287809+00:00",
+      "identity_manifest": ".fabsync-project.json",
+      "source_register": "sources/auto-photo-booth-8.json"
+    },
+    {
+      "project_id": "312ed434-0f8f-466b-9e3b-4bf2b9b77618",
+      "slug": "auto-photo-booth-9",
+      "name": "auto-photo-booth-9",
+      "registered_at": "2026-11-02T18:31:48.159268+00:00",
+      "identity_manifest": ".fabsync-project.json",
+      "source_register": "sources/auto-photo-booth-9.json"
+    },
+    {
+      "project_id": "5203caf7-76ba-4f65-bdb1-ab3206dacedc",
+      "slug": "controller-rack",
+      "name": "controller-rack",
+      "registered_at": "2026-12-05T19:49:41.138136+00:00",
+      "identity_manifest": ".fabsync-project.json",
+      "source_register": "sources/controller-rack.json"
+    }
+  ],
+  "updated_at": "2026-12-05T19:49:41.138142+00:00"
+}

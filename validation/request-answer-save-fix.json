@@ -1,0 +1,17 @@
+{
+  "project": "auto-photo-booth-9",
+  "symptom": "POST /answers returned 400 with error 'request_id'",
+  "cause": "Answer saving and explicit coordination restart accessed request_id on v3 operational communication alerts, which intentionally do not link to client requests. The resulting KeyError rolled back answer saving.",
+  "fix": "Treat the client request link as optional in both alert lookups. Preserve linked-request recovery, answer submission idempotency, and pause/control behavior.",
+  "deployed": true,
+  "failed_answers_replayed": false,
+  "reason_not_replayed": "The failed batch rolled back; its answer text is only available in the user browser draft. No accessible user tab was available for recovery.",
+  "verification": {
+    "tests": 479,
+    "passed": true,
+    "skipped": 40,
+    "http_save_and_retry_status": 202,
+    "duplicate_responses": false,
+    "targeted_tests": 27
+  }
+}

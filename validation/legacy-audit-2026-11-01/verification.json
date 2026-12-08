@@ -1,0 +1,14 @@
+{
+  "verified_at": "2026-11-01T21:43:38.180105+00:00",
+  "fingerprinted_files": 356,
+  "changed_app_skill_knowledge_script_doc_files": [],
+  "backend_probe_observations": 13,
+  "ui_rendering_probe_observations": 1,
+  "source_locations_verified": 58,
+  "live_app_version": 3,
+  "live_projects": [],
+  "native_model_calls": 0,
+  "live_project_writes": 0,
+  "application_code_changes": 0,
+  "note": "Application/knowledge integrity findings are intentionally recorded as issues; probes reproduced behavior rather than claiming a passing product qualification."
+}

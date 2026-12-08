@@ -1,0 +1,268 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "scope": "rob-closet",
+  "path_base": "knowledge/",
+  "evidence_register": "sources/rob-closet.json",
+  "memories": [
+    {
+      "memory_id": "RC-M01",
+      "version": 2,
+      "title": "Design basis inspected for the closet learning seed",
+      "memory_type": "project_state",
+      "statement": "At the September 2026 extraction, R26 was the inspected design-intent basis, preserving the selected Prism geometry. It was not a fabrication release. The root Rev A README described an older design.",
+      "scope": "Only the rob-closet project; recheck when a new issue arrives.",
+      "source_references": [
+        {
+          "source_id": "RC-S01",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S02",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S25",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S01"
+        },
+        {
+          "source_id": "RC-S02"
+        },
+        {
+          "source_id": "RC-S22"
+        }
+      ],
+      "recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "status": "documented_context",
+      "physical_result": false,
+      "review_trigger": "New user instruction, design issue, source change or contradictory evidence",
+      "aliases": [
+        "RC-M002"
+      ],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "use": "Dated context for interpreting the closet cases, not a global default or an active project brief. Consult the closet BUILD_PLAN.md and governing issue before work.",
+      "context_recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "additional_context": [
+        "R26 preserves the selected R23 D / Prism design through R25 and remains design intent, NOT FOR FABRICATION. D-118 lists hardware, stock/tooling, joint, movement, sample, load and site evidence that remains open."
+      ],
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    },
+    {
+      "memory_id": "RC-M02",
+      "version": 2,
+      "title": "Selected appearance and retained interfaces",
+      "memory_type": "project_design",
+      "statement": "The brief records selection of R23 D / Prism on 2026-09-09: five separate walnut fields, horizontal grain, oak borders, six base joint pairs and three lift ties. This is design intent, not proven construction.",
+      "scope": "Preserve for this project unless changed by an explicit design decision; do not impose this style on others.",
+      "source_references": [
+        {
+          "source_id": "RC-S03",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S02",
+          "locator": "See source role and complete document"
+        }
+      ],
+      "recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "status": "documented_context",
+      "physical_result": false,
+      "review_trigger": "New user instruction, design issue, source change or contradictory evidence",
+      "aliases": [],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "use": "Dated context for interpreting the closet cases, not a global default or an active project brief. Consult the closet BUILD_PLAN.md and governing issue before work.",
+      "context_recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    },
+    {
+      "memory_id": "RC-M03",
+      "version": 2,
+      "title": "Drawing communication and unit preference",
+      "memory_type": "user_preference",
+      "statement": "The user requested inch dimensions, dimensions attached to drawings, understandable component names and whole-to-detail wayfinding; D-110 provided a positively cited local-label pattern.",
+      "scope": "Confirmed for the closet drawings. Consider for future work with this user, but recheck units and format per project.",
+      "source_references": [
+        {
+          "source_id": "RC-S06",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S18",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S19",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S06"
+        }
+      ],
+      "recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "status": "documented_context",
+      "physical_result": false,
+      "review_trigger": "New user instruction, design issue, source change or contradictory evidence",
+      "aliases": [
+        "RC-M003"
+      ],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "use": "Dated context for interpreting the closet cases, not a global default or an active project brief. Consult the closet BUILD_PLAN.md and governing issue before work.",
+      "context_recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "additional_context": [
+        "The markup response records a request for inch dimensions, named parts beside local drawings, visible dimension endpoints and clear whole-to-part/section references. It records positive feedback on the labeled support view."
+      ],
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    },
+    {
+      "memory_id": "RC-M04",
+      "version": 2,
+      "title": "DIY makerspace build route",
+      "memory_type": "project_constraint",
+      "statement": "The user confirmed DIY with a shared woodshop or makerspace. Specific shop, machine access, storage, inductions, budget and builder experience remain unknown.",
+      "scope": "This build only; no provider, membership or machine capability is confirmed.",
+      "source_references": [
+        {
+          "source_id": "RC-S24",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S26"
+        }
+      ],
+      "recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "status": "documented_context",
+      "physical_result": false,
+      "review_trigger": "New user instruction, design issue, source change or contradictory evidence",
+      "aliases": [
+        "RC-M001"
+      ],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "use": "Dated context for interpreting the closet cases, not a global default or an active project brief. Consult the closet BUILD_PLAN.md and governing issue before work.",
+      "context_recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "additional_context": [
+        "The user wants to physically build this closet and make it a learning opportunity for FabSync."
+      ],
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    },
+    {
+      "memory_id": "RC-M05",
+      "version": 2,
+      "title": "Open physical and product evidence",
+      "memory_type": "project_open_work",
+      "statement": "Hardware selection/templates, finished layups, joint coupons, walnut retention/movement, load criteria, capacity/stability, samples and site/anchorage remain open in the inspected issue.",
+      "scope": "Current holds; digital checks and illustrative calculations cannot supply missing measurements.",
+      "source_references": [
+        {
+          "source_id": "RC-S22",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S07",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S23",
+          "locator": "See source role and complete document"
+        }
+      ],
+      "recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "status": "documented_context",
+      "physical_result": false,
+      "review_trigger": "New user instruction, design issue, source change or contradictory evidence",
+      "aliases": [],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "use": "Dated context for interpreting the closet cases, not a global default or an active project brief. Consult the closet BUILD_PLAN.md and governing issue before work.",
+      "context_recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    },
+    {
+      "memory_id": "RC-M06",
+      "version": 2,
+      "title": "Inherited procurement is provisional",
+      "memory_type": "project_risk",
+      "statement": "The quantity audit reports incomplete whole-case facing coverage, nominal/finished-thickness issues, layout constraints and overlapping sample allowances. Hardware research reports no verified drop-in slide selection.",
+      "scope": "Treat as an audit backlog for this issue; quantities, prices and availability are not reusable defaults.",
+      "source_references": [
+        {
+          "source_id": "RC-S09",
+          "locator": "See source role and complete document"
+        },
+        {
+          "source_id": "RC-S10",
+          "locator": "See source role and complete document"
+        }
+      ],
+      "recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "status": "documented_context",
+      "physical_result": false,
+      "review_trigger": "New user instruction, design issue, source change or contradictory evidence",
+      "aliases": [],
+      "revision_history": [
+        {
+          "version": 1,
+          "record_reference": "evidence/history/rob-closet-records-v1.json"
+        },
+        {
+          "version": 2,
+          "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+          "reason": "Merged source context and separated build ownership from knowledge ownership."
+        }
+      ],
+      "use": "Dated context for interpreting the closet cases, not a global default or an active project brief. Consult the closet BUILD_PLAN.md and governing issue before work.",
+      "context_recorded_at": "2026-09-15T04:55:48.599172+00:00",
+      "updated_at": "2026-09-15T20:36:48.525839+00:00"
+    }
+  ]
+}

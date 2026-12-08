@@ -1,0 +1,151 @@
+FabSync execution
+Request: paint the letter Q on a two-by-four and send it to 30 Brown Drive
+
+Log file: /Users/racarr/src/fab_sync/logs/20260825-211710-paint-the-letter-q-on-a-two-by-four-and.log
+
+[1] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com 2 in. x 4 in. x 8 ft. prime stud price",
+    "site:walmart.com Apple Barrel Acrylic Paint Black 2 oz current price"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[2] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "type": "other"
+}
+
+[3] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "type": "other"
+}
+
+[4] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "type": "other"
+}
+
+[5] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "2 in. x 4 in. x 96 in. #2 Premium Grade KD-HT Stud",
+  "product_url": "https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776",
+  "quantity": 1,
+  "specification": "One straight, dry, paintable untreated wood stud; nominal 2x4, actual approximately 1.5 x 3.5 x 96 inches.",
+  "unit_price": 4.25
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:17:41.306396+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-3D032065393A",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-3D032065393A.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-3D032065393A.json",
+  "line_total": 4.25,
+  "order_id": "PURCHASE-AD387438BF1F",
+  "product": "2 in. x 4 in. x 96 in. #2 Premium Grade KD-HT Stud",
+  "product_url": "https://www.homedepot.com/p/2-in-x-4-in-x-96-in-2-Premium-Grade-KD-HT-Stud-058449/312528776",
+  "quantity": 1,
+  "specification": "One straight, dry, paintable untreated wood stud; nominal 2x4, actual approximately 1.5 x 3.5 x 96 inches.",
+  "status": "completed",
+  "unit_price": 4.25
+}
+
+[6] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "Apple Barrel Acrylic Craft Paint, Gloss Finish, Black, 2 fl oz",
+  "product_url": "https://www.walmart.com/ip/Apple-Barrel-Gloss-2-oz-Paint/20897608",
+  "quantity": 1,
+  "specification": "Black gloss acrylic paint suitable for wood; 2 fl oz bottle.",
+  "unit_price": 1.17
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:17:43.932456+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-5761DC56B3B0",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-5761DC56B3B0.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-5761DC56B3B0.json",
+  "line_total": 1.17,
+  "order_id": "PURCHASE-FD373546FF5D",
+  "product": "Apple Barrel Acrylic Craft Paint, Gloss Finish, Black, 2 fl oz",
+  "product_url": "https://www.walmart.com/ip/Apple-Barrel-Gloss-2-oz-Paint/20897608",
+  "quantity": 1,
+  "specification": "Black gloss acrylic paint suitable for wood; 2 fl oz bottle.",
+  "status": "completed",
+  "unit_price": 1.17
+}
+
+[7] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "A nominal two-by-four wooden board segment bearing a painted letter Q",
+  "task": "From the purchased 2x4 stud, select a straight defect-free section and cut one 12-inch-long piece. Sand the cut ends, edges, and broad presentation face smooth and remove all dust. On the center of one 3.5-by-12-inch broad face, neatly paint one large, upright, clearly legible capital letter Q in black gloss acrylic, approximately 3 inches wide by 8 inches tall, with even opaque coverage, crisp edges, a closed round bowl, and a distinct lower-right tail. Leave the surrounding wood natural and clean. Allow the paint to cure fully, inspect for smears/splinters, then wrap and pack the finished piece securely in a fitted shipping carton with corner/face protection; it must be ready for a carrier label."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:17:50.387606+00:00",
+  "item_description": "A nominal two-by-four wooden board segment bearing a painted letter Q",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "From the purchased 2x4 stud, select a straight defect-free section and cut one 12-inch-long piece. Sand the cut ends, edges, and broad presentation face smooth and remove all dust. On the center of one 3.5-by-12-inch broad face, neatly paint one large, upright, clearly legible capital letter Q in black gloss acrylic, approximately 3 inches wide by 8 inches tall, with even opaque coverage, crisp edges, a closed round bowl, and a distinct lower-right tail. Leave the surrounding wood natural and clean. Allow the paint to cure fully, inspect for smears/splinters, then wrap and pack the finished piece securely in a fitted shipping carton with corner/face protection; it must be ready for a carrier label.",
+  "work_order_id": "HUMAN-04F32C663083"
+}
+
+[8] CALL fabsync.order_shipping_label
+    arguments: {
+  "address": "30 Brown Drive",
+  "carrier": "UPS",
+  "package_description": "One packed 12-inch nominal 2x4 wood segment with a black painted capital letter Q",
+  "recipient_name": "Resident"
+}
+    COMPLETED: {
+  "address": "30 Brown Drive",
+  "carrier": "UPS",
+  "completed_at": "2026-08-26T04:17:54.575307+00:00",
+  "label_id": "LABEL-D959668C78FA",
+  "label_uri": "fabsync://shipping-labels/LABEL-D959668C78FA.pdf",
+  "package_description": "One packed 12-inch nominal 2x4 wood segment with a black painted capital letter Q",
+  "recipient_name": "Resident",
+  "status": "completed",
+  "tracking_number": "TRACK7AAEEB0940CE"
+}
+
+[9] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "Packed 12-inch painted-Q two-by-four package with UPS label LABEL-D959668C78FA",
+  "task": "Print and securely affix shipping label LABEL-D959668C78FA to the prepared carton, verify the recipient is Resident at 30 Brown Drive and that tracking number TRACK7AAEEB0940CE is readable, then tender the sealed package to UPS for shipment."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:18:01.283965+00:00",
+  "item_description": "Packed 12-inch painted-Q two-by-four package with UPS label LABEL-D959668C78FA",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "Print and securely affix shipping label LABEL-D959668C78FA to the prepared carton, verify the recipient is Resident at 30 Brown Drive and that tracking number TRACK7AAEEB0940CE is readable, then tender the sealed package to UPS for shipment.",
+  "work_order_id": "HUMAN-16ACD9E8EFA7"
+}
+
+FabSync result
+Completed and shipped:
+
+- **Item:** 12-inch two-by-four with a large black capital **Q**
+- **Fabrication work order:** `HUMAN-04F32C663083`
+- **UPS label:** `LABEL-D959668C78FA`
+- **Tracking:** `TRACK7AAEEB0940CE`
+- **Destination:** Resident, 30 Brown Drive
+- **Dispatch work order:** `HUMAN-16ACD9E8EFA7`
+Turn status: completed

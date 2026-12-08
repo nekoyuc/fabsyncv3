@@ -1,0 +1,38 @@
+{
+  "task_id": "e73933bba8664ecb",
+  "outcome_key": "integrated-rack-purchase-review",
+  "activity": "d5-prepared-parts-pricing",
+  "request_id": "efcf892ab6b6434f",
+  "originating_task_id": "a8bfa1a40ea244e1",
+  "incoming": {
+    "event_id": 923,
+    "actor": "workshop",
+    "at": "2026-12-06T05:06:21.168422+00:00",
+    "files": [],
+    "text": "Can you provide a spec? If the team can provide a full-detailed rendering of the controller rack on top of the shelf, with parts / spec labeled, that would be great."
+  },
+  "attachment": "artifacts/coordination/controller-rack-D5P1-labeled-quote-render.pdf",
+  "checked_sha256": "130bf30cd0c1adae5a44a2eb6bf2e63299614f96d258cd2a347f77ee390ef393",
+  "original_brief": {
+    "path": "artifacts/outcomes/integrated-rack-purchase-review/controller-rack-D5P1-prepared-parts-brief.pdf",
+    "sha256": "35172335ea431a4d8192947b3ab9963b5663e2184e90738ca3f0a2b319badebe"
+  },
+  "verification": "Visually inspected both rendered pages of the final PDF. Labels and counts follow the D5-P1 brief and no-strip price list. The isometric drawing is schematic, not a new CAD model, fabrication drawing, or verification of actual fit. Upper boxes are envelopes and hold-down ends are pending. The queue receipt hash matches the inspected file bytes.",
+  "outgoing": {
+    "message": "Here are the labeled full-rack view and close-ups. Page 2 shows the three welded T4 supports to price. Use it with page 1 of the original D5-P1 brief for the hole, locator and end-guard dimensions.",
+    "receipt": {
+      "attachments": [
+        {
+          "filename": "controller-rack-D5P1-labeled-quote-render.pdf",
+          "id": "a01e90a2b2dff915f3cfd655cb86d19c",
+          "sha256": "130bf30cd0c1adae5a44a2eb6bf2e63299614f96d258cd2a347f77ee390ef393",
+          "size": 68704
+        }
+      ],
+      "event_id": 926,
+      "request_id": "efcf892ab6b6434f",
+      "status": "needs_information"
+    }
+  },
+  "next": "Check for the outside quote on three finished T4 supports and the shop’s remaining finish/fit-up coverage December 6. Escalate any remaining purchase blocker by noon Pacific December 7; December 9 remains a target, not a forecast. No change to geometry, pricing estimate, or quote scope."
+}

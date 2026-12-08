@@ -1,0 +1,24 @@
+{
+  "task_id": "b965629d1ad3458b",
+  "origin_task": "0f3f2dba271e494a",
+  "owner": "physical-booth",
+  "photo": "b8d56b6ddb294948@1",
+  "photo_sha256": "517b38634f1b758ac69535b0aca89cb379d51a9509e790ac10a4aab5fd312f7d",
+  "observed": "The operator reports a printed frame. A non-reflected perspective rectification of the visible frame plane puts its long cross brace on the same side of the open bay and central floor opening as F2's top-down plate map. No whole-kit inventory, underside or physical fit was witnessed. Printed filename and cleanup status are not established.",
+  "digital_diagnosis": "In the original view script the determinant of screen-right, screen-up, toward-observer is -1; the corrected basis is +1. The exact released 3MF has 11 build and 11 component transforms with determinant +1 each, and has not been edited. Rebuilt assembly, fork, and locks panels from the retained F2 source and visually checked both PDF pages including leader placement. Use the updated guide in place of the earlier one.",
+  "replacement_guide_sha256": "ba146efaf09147d8fb86c6699547752bcd63cde3b8c1e514a68905becdab148e",
+  "submission": {
+    "request_id": "44dfc3ae880248f0",
+    "submission_id": "model-b-f2-corrected-views-b965629d1ad3458b",
+    "message": "You’re right: our assembly drawings were mirrored. The frame in your photo matches the F2 plate map—the long brace is on the same side of the opening. Please use the corrected guide attached. Don’t reprint. Was this printed from Model-B-bench-F2-normal-preset.3mf, and are all 11 pieces ready for pickup?",
+    "attachment_paths": [
+      "artifacts/coordination/f2-print-photo-b965629d/Model-B-F2-assembly-guide-corrected-views.pdf"
+    ]
+  },
+  "receipt": {
+    "event_id": 444,
+    "request_id": "44dfc3ae880248f0",
+    "status": "needs_information"
+  },
+  "next": "On substantive intake on the same request, establish file identity, completeness and pickup readiness or the first blocker. No reprint. Only after agreed pickup, empty fit and hand-supported dummy, permit the single attended host-disconnected presentation under the existing scope."
+}

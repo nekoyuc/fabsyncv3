@@ -1,0 +1,9 @@
+{
+  "service": "fabsync-v3-3a81d8705803.service",
+  "url": "http://127.0.0.1:8767",
+  "restarted": true,
+  "projects_before": 0,
+  "projects_after": 0,
+  "v2_still_serving": true,
+  "v2_project_count": 4
+}

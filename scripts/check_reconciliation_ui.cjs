@@ -1,0 +1,37 @@
+const {chromium}=require('../runtime/browser/node_modules/playwright-core');
+const {spawn}=require('node:child_process');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'validation/version-reconciliation-2026-11-02');
+const server=spawn('python3',[path.join(__dirname,'ui_fixture.py'),'--reconciliation'],{cwd:root,stdio:['ignore','pipe','pipe']});
+const ready=new Promise((resolve,reject)=>{let text='';server.stdout.on('data',b=>{text+=b;try{resolve(JSON.parse(text.split('\n')[0]));}catch{}});server.on('exit',c=>reject(new Error('Fixture exited '+c)));server.stderr.on('data',b=>process.stderr.write(b));});
+let browser;
+(async()=>{
+ const fixture=await ready;browser=await chromium.launch({executablePath:'/opt/google/chrome/chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+ const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.goto(fixture.url+'/#results');
+ await page.getByRole('heading',{name:'Evaluate what the team made.'}).waitFor();
+ await page.getByRole('button',{name:/Native knowledge citation/}).click();
+ await page.locator('#modal[open]').getByText('The cited knowledge version one.',{exact:true}).waitFor();
+ assert.equal(await page.locator('#modal[open]').getByText('A later uncited revision.',{exact:true}).count(),0);
+ assert.equal(await page.locator('#modal[open] [data-knowledge-form]').count(),0,'Opening an exact citation is read-only');
+ await page.screenshot({path:path.join(out,'native-knowledge-citation.png')});await page.keyboard.press('Escape');
+ await page.goto(fixture.url+'/#coordination');
+ await page.locator('.prerequisite-card').getByText(/integrate \(later activity\)/).waitFor();
+ assert.equal(await page.locator('.workstream-card[data-workstream-status="blocked"]').count(),0,'A future gate cannot mark current work blocked');
+ await page.locator('.prerequisite-card').scrollIntoViewIfNeeded();
+ await page.screenshot({path:path.join(out,'future-activity-desktop.png'),animations:'disabled'});
+ await page.setViewportSize({width:390,height:844});
+ await page.keyboard.press('Escape');
+ await page.locator('.prerequisite-card').scrollIntoViewIfNeeded();
+ await page.waitForFunction(()=>document.querySelector('.sidebar').getBoundingClientRect().right<=0);
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+ await page.screenshot({path:path.join(out,'future-activity-mobile.png'),animations:'disabled'});
+ const state=await (await context.request.get(fixture.url+'/api/projects/ui-proof')).json();
+ assert.equal(state.project_control.last_action,'pause');assert.equal(state.jobs.length,0);
+ assert.equal(state.decisions[0].request_kind,'observation');assert.equal(state.decisions[0].authority_area,undefined);
+ assert.deepEqual(errors,[]);
+ fs.writeFileSync(path.join(out,'browser.json'),JSON.stringify({passed:true,exact_knowledge_version:true,read_only_citation:true,
+  future_activity_visible:true,current_work_unblocked:true,desktop_mobile:true,pause_preserved:true,execution_jobs:0,uncaught_errors:errors},null,2)+'\n');
+ console.log('Reconciliation browser checks passed.');
+})().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{if(browser)await browser.close();server.kill('SIGINT');});

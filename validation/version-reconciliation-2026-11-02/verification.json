@@ -1,0 +1,112 @@
+{
+  "as_of": "2026-11-02T09:45:31.634976+00:00",
+  "passed": true,
+  "backend": {
+    "tests": 470,
+    "passed": true,
+    "skipped": 40,
+    "failures": [],
+    "errors": []
+  },
+  "final_focused_tests": {
+    "tests": 82,
+    "passed": true,
+    "log": "focused-tests.log"
+  },
+  "native_coordination": {
+    "passed": true,
+    "native_orchestrator": true,
+    "synthetic_owners": true,
+    "native_turns": 3,
+    "owner_runs": [
+      "alpha",
+      "beta"
+    ],
+    "extra_recovery_turns": 0,
+    "future_gate_preserved": true,
+    "checkpoint_handoffs_closed_once": true,
+    "client_decision_approvals": 0
+  },
+  "native_real_owner": {
+    "passed": true,
+    "fresh_project": true,
+    "output_verified": true,
+    "execution_questions": 0,
+    "visual_reading_verified": true,
+    "result_packages": 1
+  },
+  "reconciliation_browser": {
+    "passed": true,
+    "exact_knowledge_version": true,
+    "read_only_citation": true,
+    "future_activity_visible": true,
+    "current_work_unblocked": true,
+    "desktop_mobile": true,
+    "pause_preserved": true,
+    "execution_jobs": 0,
+    "uncaught_errors": []
+  },
+  "results_and_guide_browser": {
+    "passed": true,
+    "checks": [
+      "desktop and mobile UI",
+      "exact evidence preview",
+      "feedback retry idempotency after lost response",
+      "feedback respects pause",
+      "Guide reading leaves execution unchanged",
+      "captured image survives source change",
+      "client authority control",
+      "department-free owner creation with no tags",
+      "fresh-store blank startup"
+    ],
+    "uncaught_errors": []
+  },
+  "deployment": {
+    "as_of": "2026-11-02T09:43:22.566185+00:00",
+    "project_control": {
+      "last_action": "pause",
+      "at": "2026-11-02T09:07:42.788973+00:00",
+      "paused_at": "2026-11-02T09:09:13.676981+00:00"
+    },
+    "fully_paused": true,
+    "active_jobs": [],
+    "held_jobs": [
+      "8a6730782f5f430b"
+    ],
+    "state_sha256": "d2dc24c6029b7ea8bd655e1566156dee0fd9204a269248cb91af72102ec6777f",
+    "unchanged_project_state": true,
+    "changed_fields": [],
+    "added_fields": [],
+    "unchanged_owner_files": true,
+    "owner_file_count": 610,
+    "v2_project_count": 4,
+    "final_verified_at": "2026-11-02T09:45:31.634816+00:00",
+    "service": "fabsync-v3-3a81d8705803.service",
+    "service_restart_at": "2026-11-02T09:43:02+00:00",
+    "service_pid": 190124,
+    "port": 8767
+  },
+  "code_changes": 27,
+  "real_project_used_as_fixture": false,
+  "real_project_resumed": false,
+  "limits": [
+    "Native coordination owners are synthetic; the separate native-owner smoke uses a real owner.",
+    "No representative design-quality, physical-performance or billed-cost benchmark.",
+    "Historical/opt-in backend skips and exclusion are documented in REPORT.md."
+  ],
+  "knowledge_browser": {
+    "passed": true,
+    "blank_library": true,
+    "receipt_retry": true,
+    "quality_preserved": true,
+    "physical_content_review": true,
+    "software_revision_preserves_review": true,
+    "physical_revision_resets_review": true,
+    "stale_review_rejected": true,
+    "immutable_evidence": true,
+    "execution_unchanged": true,
+    "desktop_mobile": true,
+    "uncaught_errors": []
+  },
+  "source_manifest_sha256": "12b544846d32f7ddfd34d8b8b3ed98ddc274a2cd446ad7e7dba8d2aff21ff960"
+}

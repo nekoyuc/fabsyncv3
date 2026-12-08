@@ -1,0 +1,57 @@
+[2026-09-12 23:11:27.617150] [0x0000705779a45540] [trace]   Initializing StaticPrintConfigs
+[2026-09-12 23:11:27.623073] [0x0000705779a45540] [warning] cli mode, Current BambuStudio Version 02.08.02.61
+[2026-09-12 23:11:30.223124] [0x0000705779a45540] [warning] run:2873, can not find system preset file: /home/yucblob/src/fab_sync/projects/magsafe-bonsai/artifacts/runs/20260912-221840-157389-magsafe-bonsai/tools/squashfs-root/resources/profiles/BBL/machine_full/Bambu Lab H2D 0.4 nozzle.json 
+[2026-09-12 23:11:30.223140] [0x0000705779a45540] [warning] run:2895, can not find system preset file: /home/yucblob/src/fab_sync/projects/magsafe-bonsai/artifacts/runs/20260912-221840-157389-magsafe-bonsai/tools/squashfs-root/resources/profiles/BBL/process_full/0.20mm Standard @BBL H2D.json 
+[2026-09-12 23:11:30.224607] [0x0000705779a45540] [warning] 4191: disable_wipe_tower_after_mapping: disable prime tower for only one filament!
+[2026-09-12 23:11:30.224743] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:30.224761] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:30.224775] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:30.224788] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:30.224803] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:30.224815] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:30.224827] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:30.224839] [0x0000705779a45540] [warning] load_nozzle_infos_with_compatibility: building nozzle list from filament map and volume types
+[2026-09-12 23:11:32.415352] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:33.266271] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:35.764605] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:35.764615] [0x0000705779a45540] [error]   Invalid T command (T65279).
+[2026-09-12 23:11:43.495904] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:43.495934] [0x00007057737fd6c0] [warning] tree support default to organic support
+[2026-09-12 23:11:45.767038] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:48.961753] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:48.961764] [0x0000705779a45540] [error]   Invalid T command (T65279).
+[2026-09-12 23:11:49.732226] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:49.886259] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:50.384467] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:51.294219] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:51.294227] [0x0000705779a45540] [error]   Invalid T command (T65279).
+[2026-09-12 23:11:51.954092] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:51.954124] [0x00007057733fc6c0] [warning] tree support default to organic support
+[2026-09-12 23:11:52.132042] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:52.923429] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:52.923437] [0x0000705779a45540] [error]   Invalid T command (T65279).
+[2026-09-12 23:11:54.874770] [0x00007057737fd6c0] [error]   ZFiller: encounter idx from clip: 200
+[2026-09-12 23:11:54.876851] [0x00007057727f96c0] [error]   ZFiller: encounter idx from clip: 4
+[2026-09-12 23:11:55.034406] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:55.274111] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:55.963526] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:55.963537] [0x0000705779a45540] [error]   Invalid T command (T65279).
+[2026-09-12 23:11:56.536966] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:56.536992] [0x0000705771ff76c0] [warning] tree support default to organic support
+[2026-09-12 23:11:56.537004] [0x00007057792fc6c0] [warning] tree support default to organic support
+[2026-09-12 23:11:56.537012] [0x0000705773fff6c0] [warning] tree support default to organic support
+[2026-09-12 23:11:56.537023] [0x00007057727f96c0] [warning] tree support default to organic support
+[2026-09-12 23:11:56.537035] [0x00007057723f86c0] [warning] tree support default to organic support
+[2026-09-12 23:11:56.537883] [0x0000705771bf66c0] [warning] tree support default to organic support
+[2026-09-12 23:11:56.626716] [0x00007057792fc6c0] [warning] tree support default to organic support
+[2026-09-12 23:11:57.087869] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:58.266809] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:58.266818] [0x0000705779a45540] [error]   Invalid T command (T65279).
+[2026-09-12 23:11:58.449246] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:58.469592] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:58.523156] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:58.523166] [0x0000705779a45540] [error]   Invalid T command (T65279).
+[2026-09-12 23:11:59.025562] [0x0000705779a45540] [warning] tree support default to organic support
+[2026-09-12 23:11:59.059310] [0x0000705779a45540] [error]   Invalid T command (T1001).
+[2026-09-12 23:11:59.284792] [0x0000705779a45540] [error]   Invalid T command (T65535).
+[2026-09-12 23:11:59.284801] [0x0000705779a45540] [error]   Invalid T command (T65279).

@@ -1,0 +1,123 @@
+{
+  "lesson_id": "FS-L-RC-006",
+  "version": 2,
+  "title": "Verify changes in saved geometry and dependent artifacts",
+  "lesson_type": "model_provenance",
+  "status": "document_reviewed",
+  "claim": "The R25 package explicitly states that its parameter record does not automatically reshape the saved geometry seed.",
+  "future_action": "Identify which source actually creates geometry; after a change inspect saved geometry, drawings and quantities against the changed requirement.",
+  "retrieval_tags": [
+    "cad",
+    "parameters",
+    "saved_model",
+    "regeneration"
+  ],
+  "applies_when": [
+    "A model combines authored geometry, parameters and generated documentation"
+  ],
+  "does_not_establish": [
+    "This is a package-specific architecture example, not a claim about every parametric model",
+    "Changing a configuration file alone is not proof of a geometry change"
+  ],
+  "known_exceptions": [],
+  "supporting_case_ids": [
+    "RC-C06",
+    "RC-C03"
+  ],
+  "source_references": [
+    {
+      "source_id": "RC-S16",
+      "locator": "R1-02 through R1-09"
+    },
+    {
+      "source_id": "RC-S17",
+      "locator": "Confirmed design strengths and focused geometry checks"
+    },
+    {
+      "source_id": "RC-S01",
+      "locator": "Package files and Review and handoff limits"
+    },
+    {
+      "source_id": "RC-S04",
+      "locator": "Editing and rebuilding"
+    },
+    {
+      "source_id": "RC-S08",
+      "locator": "Coordinate conversion and preservation paragraphs"
+    }
+  ],
+  "contradicting_evidence_ids": [],
+  "contradiction_search_scope": "Selected closet records only; absence of a listed counterexample is not universal confirmation.",
+  "evidence_case_count": 2,
+  "physical_sample_count": 0,
+  "independent_setup_count": null,
+  "independent_project_count": 1,
+  "core_learning_session_references": [],
+  "human_review_status": "pending_core_learning_session",
+  "reviewer": "Codex: documentary extraction and source checks",
+  "reviewed_at": "2026-09-15T04:55:48.599172+00:00",
+  "quality_statement": "The R25 README explicitly describes the non-driving parameter record. This supports the package-specific warning and a general verification check; the model generator was not rerun here.",
+  "quality_assessments": {
+    "provenance": {
+      "assessment": "traceable",
+      "basis": "Version-bound local source snapshots and explicit documentary case IDs."
+    },
+    "conditions": {
+      "assessment": "stated_for_planning_use",
+      "basis": [
+        "A model combines authored geometry, parameters and generated documentation"
+      ]
+    },
+    "causal_support": {
+      "assessment": "limited",
+      "basis": "Retrospective records; no controlled physical comparison."
+    },
+    "repeatability": {
+      "assessment": "not_measured",
+      "basis": "No physical trials in this seed; related review reports are not independent runs."
+    },
+    "transfer": {
+      "assessment": "untested",
+      "basis": "One source project; example check has not been run on another project."
+    },
+    "actionability": {
+      "assessment": "specified",
+      "basis": "Identify which source actually creates geometry; after a change inspect saved geometry, drawings and quantities against the changed requirement."
+    },
+    "demonstrated_benefit": {
+      "assessment": "unmeasured",
+      "basis": "No before/after labor, waste or outcome experiment has been performed."
+    }
+  },
+  "revalidation_triggers": [
+    "New source revision or contradicting observation",
+    "Proposed use outside stated scope",
+    "Human core-session review"
+  ],
+  "allowed_use": "Advisory planning and review check; never a physical calibration, load rating, machine-start instruction or approval.",
+  "applied_in_project_ids": [],
+  "supersedes_lesson_version": 1,
+  "schema_version": "fabsync-learning-2",
+  "source_project_id": "rob-closet",
+  "aliases": [],
+  "supporting_observation_ids": [],
+  "evaluation_references": [
+    "evaluations/RC-EVAL-CHECK-006.json"
+  ],
+  "revision_history": [
+    {
+      "version": 1,
+      "record_reference": "evidence/history/rob-closet-records-v1.json",
+      "record_key": "fab_sync/knowledge/lessons/rob-closet.json",
+      "lesson_id": "FS-L-RC-006"
+    },
+    {
+      "version": 2,
+      "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+      "reason": "Moved to one canonical file and linked separate evaluation definition; claim and evidence unchanged."
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/",
+  "updated_at": "2026-09-15T20:36:48.525839+00:00"
+}

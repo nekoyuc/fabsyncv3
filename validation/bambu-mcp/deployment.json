@@ -1,0 +1,19 @@
+{
+  "unit": "fabsync-v3-3a81d8705803.service",
+  "started_at": 1793863542.5055854,
+  "checks": {
+    "auto-photo-booth-8": {
+      "active_jobs": 0
+    },
+    "auto-photo-booth-9": {
+      "active_jobs": 0
+    },
+    "discussion": {
+      "active_jobs": 0
+    }
+  },
+  "previous_pid": 868785,
+  "new_pid": 887069,
+  "http_status": 200,
+  "finished_at": 1793863543.6680825
+}

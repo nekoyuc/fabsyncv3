@@ -1,0 +1,198 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "record_status": "populated",
+  "lesson_id": "RC-L004",
+  "version": 2,
+  "title": "Validate stock placement before reducing quantities from area totals",
+  "lesson_type": "documentary_or_design_review_lesson",
+  "status": "reviewed_for_documentary_scope",
+  "claim": "Material area is a lower-bound planning input; actual stock quantity depends on feasible placements, grain, margins, kerf and defects.",
+  "future_action": "Use actual stock dimensions and an explicit placement check with grain/rotation permissions, cut separation, trim and defect exclusions. Distinguish conceptual layouts from approved production nests and record usable offcuts.",
+  "retrieval_tags": [
+    "nesting",
+    "yield",
+    "stock",
+    "sheet-goods",
+    "kerf",
+    "grain",
+    "procurement"
+  ],
+  "applies_when": [
+    "Sheet goods, veneer sheets and other stock formats containing long or near-half-width parts.",
+    "Sheet or board quantities are estimated from finished part geometry"
+  ],
+  "does_not_establish": [
+    "The closet audit provides conceptual placements, not a released CAM nest or measured yield.",
+    "The twelve-sheet planning allowance is project-specific and must not become a universal default.",
+    "The closet sheet allowances are not a transferable yield factor",
+    "A conceptual rectangle layout is not released CAM or measured shop yield"
+  ],
+  "known_exceptions": [],
+  "supporting_observation_ids": [
+    "RC-OBS-004"
+  ],
+  "source_references": [
+    {
+      "source_id": "RC-S09"
+    },
+    {
+      "source_id": "RC-S09",
+      "locator": "Structural plywood; Oak appearance and veneer/backer coverage gap; Adhesive, samples and double counting"
+    }
+  ],
+  "contradicting_evidence_ids": [],
+  "evidence_basis": [
+    "documentary_review"
+  ],
+  "sample_count": 0,
+  "sample_unit": "Physical fabrication trials; none in this seed",
+  "independent_setup_count": null,
+  "independent_project_count": 1,
+  "uncertainty_and_limitations": "The closet audit provides conceptual placements, not a released CAM nest or measured yield. The twelve-sheet planning allowance is project-specific and must not become a universal default.",
+  "core_learning_session_references": [],
+  "unresolved_disagreements": [],
+  "quality_statement": "The documented geometric layout constraints support this planning check. Kerf/trim and grain conditions remain stock-specific; the proposed layouts were not cut or measured in the shop.",
+  "quality_assessments": [
+    {
+      "dimension": "provenance",
+      "assessment": "documented",
+      "reason": "Finding traceable to the cited local files and source snapshots.",
+      "evidence": [
+        "RC-S09"
+      ],
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "physical_repeatability",
+      "assessment": "not_evaluated",
+      "reason": "No physical observations or independent setup trials are seeded.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "cross_project_benefit",
+      "assessment": "not_evaluated",
+      "reason": "Replay and transfer cases are authored but have not been run.",
+      "assessed_at": "2026-09-15T04:53:37.624303+00:00",
+      "reviewer": "assistant: documentary review only"
+    },
+    {
+      "dimension": "provenance",
+      "assessment": "traceable",
+      "basis": "Version-bound local source snapshots and explicit documentary case IDs.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "conditions",
+      "assessment": "stated_for_planning_use",
+      "basis": [
+        "Sheet or board quantities are estimated from finished part geometry"
+      ],
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "causal_support",
+      "assessment": "limited",
+      "basis": "Retrospective records; no controlled physical comparison.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "repeatability",
+      "assessment": "not_measured",
+      "basis": "No physical trials in this seed; related review reports are not independent runs.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "transfer",
+      "assessment": "untested",
+      "basis": "One source project; example check has not been run on another project.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "actionability",
+      "assessment": "specified",
+      "basis": "Check actual stock dimensions, kerf, trim, grain, defects and part-sized remnants in a cutting layout; state conditions on rotated parts and alternate sheet formats.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    },
+    {
+      "dimension": "demonstrated_benefit",
+      "assessment": "unmeasured",
+      "basis": "No before/after labor, waste or outcome experiment has been performed.",
+      "reviewer": "Codex: documentary extraction and source checks",
+      "assessed_at": "2026-09-15T04:55:48.599172+00:00"
+    }
+  ],
+  "revalidation_triggers": [
+    "A controlling source changes.",
+    "A new application falls outside the listed conditions.",
+    "New evidence contradicts or materially narrows the claim.",
+    "New source revision or contradicting observation",
+    "Proposed use outside stated scope",
+    "Human core-session review"
+  ],
+  "reviewer": "assistant: documentary review only",
+  "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+  "review_again_by_or_trigger": "Before a consequential new application, check scope and any changed source.",
+  "applied_in_project_ids": [],
+  "supersedes_lesson_version": 1,
+  "human_review": {
+    "status": "not_recorded",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "source_project_id": "rob-closet",
+  "aliases": [
+    "FS-L-RC-008"
+  ],
+  "supporting_case_ids": [
+    "RC-C07"
+  ],
+  "detailed_checks": [
+    {
+      "origin_lesson_id": "FS-L-RC-008",
+      "title": "Prove stock layouts geometrically rather than by area alone",
+      "applies_when": [
+        "Sheet or board quantities are estimated from finished part geometry"
+      ],
+      "action": "Check actual stock dimensions, kerf, trim, grain, defects and part-sized remnants in a cutting layout; state conditions on rotated parts and alternate sheet formats.",
+      "limitations": [
+        "The closet sheet allowances are not a transferable yield factor",
+        "A conceptual rectangle layout is not released CAM or measured shop yield"
+      ],
+      "source_references": [
+        {
+          "source_id": "RC-S09",
+          "locator": "Structural plywood; Oak appearance and veneer/backer coverage gap; Adhesive, samples and double counting"
+        }
+      ]
+    }
+  ],
+  "evaluation_references": [
+    "evaluations/RC-EVAL-REPLAY-004.json",
+    "evaluations/RC-EVAL-CHECK-008.json"
+  ],
+  "physical_sample_count": 0,
+  "evidence_counting_rule": "Observations, cases, source copies and detailed checks may describe the same event. Do not sum them as independent trials.",
+  "revision_history": [
+    {
+      "version": 1,
+      "record_reference": "evidence/history/rob-closet-records-v1.json",
+      "record_key": "rob_closet/build_learning/knowledge/lessons/RC-L004.json"
+    },
+    {
+      "version": 2,
+      "recorded_at": "2026-09-15T20:36:48.525839+00:00",
+      "reason": "Consolidated authority and merged detailed checks; no new physical trial or human lesson approval."
+    }
+  ],
+  "evidence_register": "sources/rob-closet.json",
+  "path_base": "knowledge/",
+  "updated_at": "2026-09-15T20:36:48.525839+00:00"
+}

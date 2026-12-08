@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bambu Studio GUI Painting"
+  short_description: "Smooth color edges with native GUI brush painting"
+  default_prompt: "Use $bambu-studio-gui-paint to refine color boundaries in Bambu Studio and verify the saved 3MF."

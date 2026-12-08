@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-11-05T02:05:41.532319+00:00",
+  "delivery": [],
+  "id": "f04ab445c6cf4d94",
+  "kind": "inquiry",
+  "messages": [
+    {
+      "actor": "requester",
+      "at": "2026-11-05T02:05:41.532330+00:00",
+      "files": [
+        {
+          "filename": "workshop-readiness-job-v1.md",
+          "id": "97b4d153165423d301e54b8ff60ac292",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/97b4d153165423d301e54b8ff60ac292/workshop-readiness-job-v1.md",
+          "sha256": "8b697fd727e053cb88df669540e806eceeaccda4d7a8b0d81b32d0761b51c367",
+          "size": 4926,
+          "url": "/api/files/97b4d153165423d301e54b8ff60ac292"
+        },
+        {
+          "filename": "plain-petg-review.md",
+          "id": "3097e88027e3ac50007989a3b2c11bed",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/3097e88027e3ac50007989a3b2c11bed/plain-petg-review.md",
+          "sha256": "1ded3de73e5bc009465f61998890a7815eea804f00c49289214a3beb79fbc6a2",
+          "size": 9270,
+          "url": "/api/files/3097e88027e3ac50007989a3b2c11bed"
+        },
+        {
+          "filename": "material-ledger.json",
+          "id": "713b13fa001fd8922c4caf02e9ab01f3",
+          "mime": "application/json",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/713b13fa001fd8922c4caf02e9ab01f3/material-ledger.json",
+          "sha256": "0f6dc07d5e19e822b730460d434fa876012337f53b0abe61ba2d9f432376c49e",
+          "size": 3906,
+          "url": "/api/files/713b13fa001fd8922c4caf02e9ab01f3"
+        },
+        {
+          "filename": "operator-handoff.md",
+          "id": "7e4079d676ef975aa79ef1d8efabc14f",
+          "mime": "text/markdown",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/7e4079d676ef975aa79ef1d8efabc14f/operator-handoff.md",
+          "sha256": "2e90dc70a412c5928bb8c777fc9eb4ab7f7b5082d738640a94c5c590ddf3f9b2",
+          "size": 7633,
+          "url": "/api/files/7e4079d676ef975aa79ef1d8efabc14f"
+        }
+      ],
+      "text": "Please handle the attached readiness inquiry for our already-approved small joint-learning stage and return practical findings or exact obstacles. This request is for workshop observations only, NOT a print order. You may execute or reject the inquiry under the workshop operating model; no additional FabSync approval is needed to respond.\n\nRequested results:\n1. Identify the selected plain PETG Gray material (NOT PETG HF Gray) from the spool/package/RFID or available product record. A concise product identity is enough; pictures are optional evidence, not a client task.\n2. Confirm stock sufficiency for the provisional 123.566g estimate plus process allowance using the canonical online inventory and applicable nominal roll capacity. Only check a partly-used roll more closely if its remaining amount matters. Do not export/mirror/cache the online-only inventory rows. Source: https://docs.google.com/spreadsheets/d/1s7EmFeIrG4RhEwfTvaUKO3fHamVHqsJtrHGz1A4bKyY/edit?gid=995240270#gid=995240270.\n3. Assess current material readiness and report any preparation needed, rather than asking the client for historical storage/drying records.\n4. Check the specific existing fasteners, an appropriate brim/puck-support removal method, and positively supported horizontal bench/clamp/clear-hand arrangement described in the attached job. Report missing/incompatible items specifically; do not buy anything or redesign the mechanism.\n\nThe H2D is recorded available with flexible 0.4/0.2mm nozzle options and a standard textured plate; no need to repeat those broad questions. Digital target is 0.4mm. The current two projects cover 15 parts and use a PROVISIONAL non-HF Generic PETG surrogate, not a verified material match. Their 123.566g/about4h04m estimate includes generated supports/brims but not all startup/process waste. Attached operator-handoff.md remains useful for quantities/hardware/removal/fixture stops, but its older HF material settings/124.539g estimate are superseded by plain-petg-review.md and material-ledger.json.\n\nPreserve the 500g CUMULATIVE PETG cap including all startup/purge/support/brim/failure/process waste and at most one LOCAL physical revision. Current files are NOT FOR SEND/PRINT. Under this readiness-only request, do not print/send, dry material, swap nozzles, fabricate, assemble or traverse the sample. No purchases, supplier commitments, powered motion, ballast/release/drop, camera/product or full-booth work. Return needed next actions and readiness facts; subsequent bounded work will be requested separately.\n\nThe attached job's 'prepared/not yet delivered' and missing-route statements are historical: this message delivers it through the now-approved workshop MCP. No geometry/slicing investigation or additional client spool photos are requested. Replies and evidence can return through normal workshop intake."
+    }
+  ],
+  "origin": {
+    "project_slug": "auto-photo-booth-9",
+    "task_id": "9159486e5ce04946"
+  },
+  "project_slug": "auto-photo-booth-9",
+  "status": "queued",
+  "title": "Auto Photo Booth 9 \u2014 readiness check for the 15-piece plain-PETG joint sample",
+  "updated_at": "2026-11-05T02:05:41.532328+00:00"
+}

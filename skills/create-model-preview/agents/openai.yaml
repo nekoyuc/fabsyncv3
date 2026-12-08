@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Preview"
+  short_description: "Create polished all-angle model preview documents"
+  default_prompt: "Use $create-model-preview to make an all-angle preview document from this 3D model."

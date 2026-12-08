@@ -1,0 +1,161 @@
+{
+  "schema_version": "fabsync-learning-2",
+  "practices": [
+    {
+      "practice_id": "RC-P001",
+      "version": 2,
+      "title": "Accept messy evidence and assist its structuring",
+      "status": "proposed_not_field_validated",
+      "retrieval_tags": [
+        "capture",
+        "inbox",
+        "provenance"
+      ],
+      "proposal": "Let people capture originals with part/operation, approximate time, outcome and changes; let an agent propose structure and focused follow-ups. Preserve originals and verify consequential extracted facts.",
+      "applies_when": "People recording physical work outside the orchestrator.",
+      "limitations": "This minimizes required transcription in principle; its actual burden and completeness have not been measured.",
+      "source_references": [
+        "RC-S26",
+        "RC-S20"
+      ],
+      "validation_next_step": "Pilot the session note and compare capture effort, missing fields and corrected transcription errors.",
+      "physical_trials": 0,
+      "reviewer": "assistant: discussion synthesis",
+      "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+      "human_approval_of_implementation": "not_recorded",
+      "guidance_reference": "LEARNING_WORKFLOW.md",
+      "revision_note": "Consolidated location and source IDs; remains proposed, with no added field-validation claim."
+    },
+    {
+      "practice_id": "RC-P002",
+      "version": 2,
+      "title": "Preserve attributed predictions before work",
+      "status": "proposed_not_field_validated",
+      "retrieval_tags": [
+        "predictions",
+        "acceptance",
+        "planning",
+        "hindsight"
+      ],
+      "proposal": "Have the planner propose a prediction, the orchestrator store its pre-work version, and the human agree acceptance criteria and contribute any differing expectation. Preserve changes as new versions and unknown predictions as missing.",
+      "applies_when": "Operations whose outcomes, time or materials will be compared with a forecast.",
+      "limitations": "No prospective forecast dataset or prediction-accuracy result is present.",
+      "source_references": [
+        "RC-S26",
+        "RC-S20"
+      ],
+      "validation_next_step": "Check that a real operation retains requirement, AI forecast, builder forecast and actual evidence with their original times.",
+      "physical_trials": 0,
+      "reviewer": "assistant: discussion synthesis",
+      "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+      "human_approval_of_implementation": "not_recorded",
+      "guidance_reference": "LEARNING_WORKFLOW.md",
+      "revision_note": "Consolidated location and source IDs; remains proposed, with no added field-validation claim."
+    },
+    {
+      "practice_id": "RC-P003",
+      "version": 2,
+      "title": "Capture physical events, uncertainty and overlapping resources",
+      "status": "proposed_not_field_validated",
+      "retrieval_tags": [
+        "timing",
+        "events",
+        "sequence",
+        "resources"
+      ],
+      "proposal": "Record occurrence and reporting times separately, along with start/pause/resume/finish, attempt/setup IDs, actor/resources and dependency reasons. Preserve approximations. Derive labor, machine and elapsed time from intervals without double-counting overlap.",
+      "applies_when": "Offline fabrication reports, batch work, makerspace sessions and rework.",
+      "limitations": "The illustrative timeline in the workflow is not a physical observation. Current timing policy must change alongside an implemented collector.",
+      "source_references": [
+        "RC-S26",
+        "RC-S20"
+      ],
+      "validation_next_step": "Reconstruct one real session with the builder and compare derived intervals to machine logs or contemporaneous notes.",
+      "physical_trials": 0,
+      "reviewer": "assistant: discussion synthesis",
+      "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+      "human_approval_of_implementation": "not_recorded",
+      "guidance_reference": "LEARNING_WORKFLOW.md",
+      "revision_note": "Consolidated location and source IDs; remains proposed, with no added field-validation claim."
+    },
+    {
+      "practice_id": "RC-P004",
+      "version": 2,
+      "title": "Hold a core learning session with the builder",
+      "status": "proposed_not_field_validated",
+      "retrieval_tags": [
+        "core-learning",
+        "human-review",
+        "causality"
+      ],
+      "proposal": "Review the original prediction, actual sequence, setup and outcome together; discuss successful work and failures, alternative explanations and disagreement. Produce a conditional claim and a specific next action or trial.",
+      "applies_when": "After a meaningful trial, surprise or milestone while evidence and recollection remain available.",
+      "limitations": "The prior conversation was workflow design; no formal physical core learning session is recorded.",
+      "source_references": [
+        "RC-S26",
+        "RC-S20"
+      ],
+      "validation_next_step": "Use the session template on a real case and check that the builder agrees with the factual account and can explain the lesson boundaries.",
+      "physical_trials": 0,
+      "reviewer": "assistant: discussion synthesis",
+      "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+      "human_approval_of_implementation": "not_recorded",
+      "guidance_reference": "LEARNING_WORKFLOW.md",
+      "revision_note": "Consolidated location and source IDs; remains proposed, with no added field-validation claim."
+    },
+    {
+      "practice_id": "RC-P005",
+      "version": 2,
+      "title": "Version setups and distinguish actual conditions from claimed prerequisites",
+      "status": "proposed_not_field_validated",
+      "retrieval_tags": [
+        "conditions",
+        "setups",
+        "versioning",
+        "transfer"
+      ],
+      "proposal": "Reference reusable shop/setup versions, record actual run deviations, and separately identify conditions believed necessary for a lesson. Missing conditions restrict the claim; a procedural default is not evidence it occurred.",
+      "applies_when": "Any proposed machine/material/process lesson and reuse across setups.",
+      "limitations": "No closet setup has yet been physically recorded in this library.",
+      "source_references": [
+        "RC-S26",
+        "RC-S20"
+      ],
+      "validation_next_step": "Try a repeated operation after a setup change and check that the two cases retain the correct historical conditions.",
+      "physical_trials": 0,
+      "reviewer": "assistant: discussion synthesis",
+      "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+      "human_approval_of_implementation": "not_recorded",
+      "guidance_reference": "LEARNING_WORKFLOW.md",
+      "revision_note": "Consolidated location and source IDs; remains proposed, with no added field-validation claim."
+    },
+    {
+      "practice_id": "RC-P006",
+      "version": 2,
+      "title": "Assess quality, applicability and repeated evidence separately",
+      "status": "proposed_not_field_validated",
+      "retrieval_tags": [
+        "quality",
+        "repeatability",
+        "deduplication",
+        "retrieval"
+      ],
+      "proposal": "Record evidence-linked quality judgments, scope match and expected practical value separately. Attach supporting or contradicting independent cases to persistent lesson IDs; multiple files or summaries from one event do not increase trial counts.",
+      "applies_when": "Reviewing, retrieving, updating or retracting reusable lessons.",
+      "limitations": "Quality labels in this seed are explained documentary judgments, not calibrated probabilities or physical reliability estimates.",
+      "source_references": [
+        "RC-S26",
+        "RC-S20"
+      ],
+      "validation_next_step": "Review a repeated case and an out-of-scope case, checking that counts, scope decisions and any contradiction remain explicit.",
+      "physical_trials": 0,
+      "reviewer": "assistant: discussion synthesis",
+      "reviewed_at": "2026-09-15T04:53:37.624303+00:00",
+      "human_approval_of_implementation": "not_recorded",
+      "guidance_reference": "LEARNING_WORKFLOW.md",
+      "revision_note": "Consolidated location and source IDs; remains proposed, with no added field-validation claim."
+    }
+  ],
+  "path_base": "knowledge/",
+  "evidence_register": "sources/rob-closet.json"
+}

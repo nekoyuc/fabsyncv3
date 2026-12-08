@@ -1,0 +1,7 @@
+{
+  "status": "active",
+  "updated_at": "2026-11-05T19:09:36.291761+00:00",
+  "service": "fabsync-v3-3a81d8705803.service",
+  "tool": "workshop.submit_assembly_request",
+  "active_work_interrupted": false
+}

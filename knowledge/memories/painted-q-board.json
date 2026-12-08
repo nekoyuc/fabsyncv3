@@ -1,0 +1,32 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+  "path_base": "knowledge/",
+  "memories": [
+    {
+      "memory_id": "PQ-M001",
+      "version": 1,
+      "title": "Two recorded board-painting attempts",
+      "statement": "Two saved logs describe a painted-letter board workflow. Keep their attempts separate and treat costs, invoice IDs and shipment claims as historical prototype records until corroborated.",
+      "scope": "painted-q-board",
+      "memory_type": "dated_project_context",
+      "recorded_at": "2026-09-18T22:38:02.805659+00:00",
+      "status": "documentary_extraction",
+      "source_references": [
+        {
+          "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+          "source_id": "PQ-S001",
+          "sha256": "1dce347394c79946f64d5fafd5a39dc2c741ea83875b478fad2084b4cf4d264f"
+        },
+        {
+          "project_id": "67011f67-88c4-4847-a2a4-e36d52274d3a",
+          "source_id": "PQ-S002",
+          "sha256": "a7d3ba9d3f052284cad1f19273712fe8b19368d56f079887662aa6a979c6e57c"
+        }
+      ],
+      "physical_result": false,
+      "use": "Interpret related evidence and match future cases; obtain the current project brief before acting.",
+      "review_trigger": "New project issue, changed source, contradictory evidence or proposed use outside this scope."
+    }
+  ]
+}

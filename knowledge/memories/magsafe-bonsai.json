@@ -1,0 +1,47 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+  "path_base": "knowledge/",
+  "memories": [
+    {
+      "memory_id": "MB-M001",
+      "version": 1,
+      "title": "Local-only bonsai and physical handoff",
+      "statement": "The recorded human answer selects local-only fulfillment. The completed run combines local digital slicing with simulated fabrication. Device-fit, charging, temperatures and actual printer setup remain physical checks; the handoff is prospective.",
+      "scope": "magsafe-bonsai",
+      "memory_type": "dated_project_context",
+      "recorded_at": "2026-09-18T22:38:02.805659+00:00",
+      "status": "documentary_extraction",
+      "source_references": [
+        {
+          "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+          "source_id": "MB-S002",
+          "sha256": "f8fcd6e6ffefce98d0333ddf0642131c6d4482e16393f2711946e65f07383042"
+        },
+        {
+          "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+          "source_id": "MB-S004",
+          "sha256": "4fec1658c72639502c177ec9c6d01c5bfcb0bfa0d9e4d4ae07c7e0189ddcf6e8"
+        },
+        {
+          "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+          "source_id": "MB-S008",
+          "sha256": "9daa57a2d1e3e85e7557682b88a4123ea55d96d1868b948c73cf743f1f6e5273"
+        },
+        {
+          "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+          "source_id": "MB-S009",
+          "sha256": "fbeede68c4a8cf40af3c56c26cec4ea95a4b2008f48f4a1a9200b6ef1e1bd18e"
+        },
+        {
+          "project_id": "da82f50c-5134-491d-806d-4682883bfc3a",
+          "source_id": "MB-S010",
+          "sha256": "91c65fa43fed7e6ed278a35c546fe5e9a9a4e1752f2a41bfe9f0b7cc04961e38"
+        }
+      ],
+      "physical_result": false,
+      "use": "Interpret related evidence and match future cases; obtain the current project brief before acting.",
+      "review_trigger": "New project issue, changed source, contradictory evidence or proposed use outside this scope."
+    }
+  ]
+}

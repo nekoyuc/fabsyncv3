@@ -1,0 +1,9 @@
+{
+  "v2_required_report_fields": 37,
+  "v3_required_report_fields": 4,
+  "v2_orchestrator_schema_characters": 46816,
+  "v3_orchestrator_schema_characters": 30428,
+  "v3_owner_schema_characters": 14911,
+  "v3_instructions_characters": 5253,
+  "interpretation": "Static contract character counts, not token, latency or billed-cost measurements."
+}

@@ -1,0 +1,278 @@
+{
+  "passed": true,
+  "native": true,
+  "disposable_data_only": true,
+  "started_at": 1793745433.3431363,
+  "native_model_tasks": 5,
+  "owner_visual_answer": "The captured pixels in artifacts/visual-probe.png show a solid bright-red background with a solid blue circle near the center. No reading lamp or illuminated reading surface is depicted.\n\nThis image cannot establish a lamp’s illuminance at the page, light distribution or uniformity, glare, shadows, flicker, color temperature, color rendering, or suitability for comfortable reading. Those require relevant measurements and observation under intended-use conditions; displayed image colors are not evidence of emitted-light performance.",
+  "participant_contexts_separate": true,
+  "project_state_unchanged": true,
+  "project_paused": true,
+  "report_not_sent": true,
+  "client_questions": 0,
+  "public_reader_image_preserved": true,
+  "usage": {
+    "agent_seconds": 37.3,
+    "recorded_tokens": 74959,
+    "turns_reported": 5,
+    "turns_started": 5,
+    "cost": null
+  },
+  "jobs": [
+    {
+      "phase": "host",
+      "participant": "orchestrator",
+      "model": "gpt-6.1-sol",
+      "status": "complete",
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "fabsync_knowledge",
+            "tool_count": 2,
+            "tool_names": [
+              "read_knowledge",
+              "search_knowledge"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_resources",
+            "tool_count": 2,
+            "tool_names": [
+              "read_resource",
+              "search_resources"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_web",
+            "tool_count": 1,
+            "tool_names": [
+              "open_url"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 4
+      },
+      "context_stats": {
+        "sent_chars": 5189,
+        "earlier_messages_omitted": 0
+      },
+      "runtime_release": {
+        "instance_id": "4dd344743d714409",
+        "at": "2026-11-03T22:37:19.689505+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    },
+    {
+      "phase": "owner",
+      "participant": "optics",
+      "model": "gpt-6.1-sol",
+      "status": "complete",
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "fabsync_knowledge",
+            "tool_count": 2,
+            "tool_names": [
+              "read_knowledge",
+              "search_knowledge"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_resources",
+            "tool_count": 2,
+            "tool_names": [
+              "read_resource",
+              "search_resources"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_web",
+            "tool_count": 1,
+            "tool_names": [
+              "open_url"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 4
+      },
+      "context_stats": {
+        "sent_chars": 6341,
+        "earlier_messages_omitted": 0
+      },
+      "runtime_release": {
+        "instance_id": "d68ad14005d94ee2",
+        "at": "2026-11-03T22:37:25.548960+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    },
+    {
+      "phase": "synthesis",
+      "participant": "orchestrator",
+      "model": "gpt-6.1-sol",
+      "status": "complete",
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "fabsync_knowledge",
+            "tool_count": 2,
+            "tool_names": [
+              "read_knowledge",
+              "search_knowledge"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_resources",
+            "tool_count": 2,
+            "tool_names": [
+              "read_resource",
+              "search_resources"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_web",
+            "tool_count": 1,
+            "tool_names": [
+              "open_url"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 4
+      },
+      "context_stats": {
+        "sent_chars": 7324,
+        "earlier_messages_omitted": 0
+      },
+      "runtime_release": {
+        "instance_id": "e33040c785fc47d9",
+        "at": "2026-11-03T22:37:32.285460+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    },
+    {
+      "phase": "report",
+      "participant": "orchestrator",
+      "model": "gpt-6.1-sol",
+      "status": "complete",
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 1
+      },
+      "context_stats": {
+        "sent_chars": 5277,
+        "earlier_messages_omitted": 0
+      },
+      "runtime_release": {
+        "instance_id": "0efd280e00564d33",
+        "at": "2026-11-03T22:37:41.266433+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    },
+    {
+      "phase": "host",
+      "participant": "orchestrator",
+      "model": "gpt-6.1-sol",
+      "status": "complete",
+      "tool_isolation_diagnostic": {
+        "schema": "v2-mcp-inventory-1",
+        "servers": [
+          {
+            "name": "fabsync_knowledge",
+            "tool_count": 2,
+            "tool_names": [
+              "read_knowledge",
+              "search_knowledge"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_resources",
+            "tool_count": 2,
+            "tool_names": [
+              "read_resource",
+              "search_resources"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "fabsync_web",
+            "tool_count": 1,
+            "tool_names": [
+              "open_url"
+            ],
+            "tool_shape": "dict"
+          },
+          {
+            "name": "node_repl",
+            "tool_count": 0,
+            "tool_names": [],
+            "tool_shape": "dict"
+          }
+        ],
+        "has_next_cursor": false,
+        "server_count": 4
+      },
+      "context_stats": {
+        "sent_chars": 9271,
+        "earlier_messages_omitted": 0
+      },
+      "runtime_release": {
+        "instance_id": "4507ef356a8b4b36",
+        "at": "2026-11-03T22:37:51.756326+00:00",
+        "process_exit_confirmed": true,
+        "exit_code": 0,
+        "meaning": "Exit evidence for this application-owned process only; no release of another runtime is implied."
+      }
+    }
+  ],
+  "finished_at": 1793745471.8070347
+}

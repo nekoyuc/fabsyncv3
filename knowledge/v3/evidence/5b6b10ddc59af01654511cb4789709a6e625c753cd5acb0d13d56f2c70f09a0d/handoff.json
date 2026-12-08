@@ -1,0 +1,32 @@
+{
+  "task_id": "ae818588d5e2471a",
+  "origin_task": "0f3f2dba271e494a",
+  "owner": "physical-booth",
+  "latest_plate": {
+    "filename": "Model-B-bench-F2-normal-preset.3mf",
+    "sha256": "c1e88175ec53923fb8cb8f5718f6ec7bb7eeaa154a1fabea61187bef3bdd670a"
+  },
+  "guide": {
+    "path": "artifacts/coordination/f2-assembly-ae818588/Model-B-F2-assembly-guide.pdf",
+    "sha256": "9a82d204219cb908dc5820b6949d090d231030282c2acbaf1aaf14afa825bd34",
+    "check": "Inspected both rendered PDF pages. Numbered steps and plate map keyed to the eleven names in the exact plate. Reused the checked F2 assembly views. No geometry or slicing changes."
+  },
+  "feedback": {
+    "text": "Can you give a more readable assembly instruction for the latest slicer file you sent",
+    "at": "2026-11-24T18:19:16.874658+00:00"
+  },
+  "submission": {
+    "request_id": "44dfc3ae880248f0",
+    "submission_id": "model-b-f2-assembly-guide-ae818588d5e2471a",
+    "message": "Attached is the illustrated assembly guide for the latest F2 plate. The numbers match Bambu Studio. Please keep all 11 cleaned pieces together for pickup, with the two small pins identified using the plate map. The assembly and fit checks will be done at the camera bench.",
+    "attachment_paths": [
+      "artifacts/coordination/f2-assembly-ae818588/Model-B-F2-assembly-guide.pdf"
+    ]
+  },
+  "receipt": {
+    "event_id": 442,
+    "request_id": "44dfc3ae880248f0",
+    "status": "needs_information"
+  },
+  "limits": "Documentation only. Workshop still prints/cleans and makes the loose pieces available for the agreed no-cost pickup; assembly and dummy-first fit stay at the attended camera bench. One attempt, at most 50g including waste, $0, no reprint. No print start or fit is confirmed."
+}

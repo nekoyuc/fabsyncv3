@@ -1,0 +1,71 @@
+--- before/src/fab_sync/url_render.mjs
++++ src/fab_sync/url_render.mjs
+@@ -6,8 +6,8 @@
+ const lines=readline.createInterface({input:process.stdin});
+ lines.on('line',line=>{const v=JSON.parse(line);if(v.op==='open_url'){commands.push(v);if(wake){wake();wake=null;}return;}const cb=pending.get(v.id);if(cb){pending.delete(v.id);v.error?cb.reject(new Error(v.error)):cb.resolve(v.response);}});
+ lines.on('close',()=>process.exit());
+-function send(v){process.stdout.write(JSON.stringify(v)+'\n');}
+-function fetchPublic(url,method='GET',extra={}){const id=++nextId;return new Promise((resolve,reject)=>{pending.set(id,{resolve,reject});send({op:'fetch',id,url,method,redirects:true,...extra});});}
++function send(v){return new Promise((resolve,reject)=>{process.stdout.write(JSON.stringify(v)+'\n',error=>error?reject(error):resolve());});}
++function fetchPublic(url,method='GET',extra={}){const id=++nextId;return new Promise((resolve,reject)=>{pending.set(id,{resolve,reject});send({op:'fetch',id,url,method,redirects:true,...extra}).catch(error=>{pending.delete(id);reject(error);});});}
+ function python(script,input,timeout=60000){const r=spawnSync('/usr/bin/python3',['-I',script],{input:JSON.stringify(input),encoding:'utf8',maxBuffer:24*1024*1024,timeout});let result;try{result=JSON.parse(r.stdout);}catch{throw new Error('Document decoder failed or exceeded its limits.');}if(r.status!==0)throw new Error(result.error||'Document inspection failed.');return result;}
+ const browsing=new ReadingBrowser(fetchPublic);let document=null,zoom=1;
+ async function read(o){
+@@ -74,7 +74,9 @@
+  while(true){
+   if(!commands.length)await new Promise(resolve=>{wake=resolve;});
+   const o=commands.shift();
+-  try{send({op:'result',result:await read(o)});}catch(error){send({op:'error',error:error.message});}
++  // Closing readline exits this worker. Large image results must finish
++  // writing to the pipe first, or their JSON is truncated at shutdown.
++  try{await send({op:'result',result:await read(o)});}catch(error){await send({op:'error',error:error.message});}
+   finally{browsing.active=false;browsing.redirectResponses.clear();browsing.redirects=[];}
+   if(!o.keep_open&&!o.session_id)break;
+  }
+--- before/tests/test_visual_reader.py
++++ tests/test_visual_reader.py
+@@ -4,6 +4,7 @@
+ import base64
+ import json
+ import os
++import random
+ import subprocess
+ import tempfile
+ import unittest
+@@ -73,8 +74,16 @@
+         subprocess.run(['/usr/bin/ffmpeg','-v','error','-f','lavfi','-i','color=c=red:s=320x180:d=1',
+             '-f','lavfi','-i','color=c=blue:s=320x180:d=1','-filter_complex','[0:v][1:v]concat=n=2:v=1:a=0[v]',
+             '-map','[v]','-c:v','libx264','-threads','2','-y',str(video)],check=True,timeout=20)
++        # Unlike a tiny vector fixture, raster-heavy pages exceed the stdout
++        # pipe buffer and expose premature worker exit before its result drains.
++        raster=Image.frombytes('RGB',(256,256),random.Random(41).randbytes(256*256*3))
++        second=raster.copy()
++        ImageDraw.Draw(raster).rectangle((0,0,63,63),fill='red')
++        ImageDraw.Draw(second).rectangle((0,0,63,63),fill='blue')
++        large_pdf=BytesIO();raster.save(large_pdf,format='PDF',resolution=72,save_all=True,append_images=[second])
+         assets={'/figure.png':('image/png',png.getvalue()),'/animation.gif':('image/gif',gif.getvalue()),
+             '/drawing.pdf':('application/pdf',pdf_fixture()),'/demo.mp4':('video/mp4',video.read_bytes()),
++            '/large.pdf':('application/pdf',large_pdf.getvalue()),
+             '/shape.svg':('image/svg+xml',b'<svg xmlns="http://www.w3.org/2000/svg" width="200" height="100"><rect width="200" height="100" fill="blue"/></svg>')}
+         html=b'''<html><head><title>Visual fixture</title></head><body style="margin:0"><h1>Fixture page</h1>
+ <div style="height:1600px">Scroll to inspect the drawing</div><img id="drawing" src="/figure.png" width="800" height="500" alt="42 mm mounting drawing">
+@@ -111,6 +120,19 @@
+         self.assertIn('SECOND PAGE',result['text']);self.assertNotIn('FIRST PAGE',result['text'])
+         self.assertEqual(self.pixels(result).size,(600,400))
+         with self.assertRaises(WebAccessError):self.read('/drawing.pdf',pages=[3])
++
++    def test_large_pdf_page_images_finish_sending_before_worker_shutdown(self):
++        result=self.read('/large.pdf',pages=[1,2])
++        self.assertEqual(result['status'],'ok')
++        self.assertEqual(result['pages_inspected'],[1,2])
++        self.assertEqual([v['page'] for v in result['visuals']],[1,2])
++        self.assertGreater(sum(len(v['image_base64']) for v in result['visuals']),256*1024)
++        first,second=self.pixels(result,0),self.pixels(result,1)
++        self.assertEqual(first.size,(512,512));self.assertEqual(second.size,(512,512))
++        self.assertGreater(first.getpixel((20,20))[0],245)
++        self.assertLess(first.getpixel((20,20))[2],10)
++        self.assertGreater(second.getpixel((20,20))[2],245)
++        self.assertLess(second.getpixel((20,20))[0],10)
+ 
+     def test_animation_and_video_return_distinct_sampled_frames(self):
+         for path,times in [('/animation.gif',[0,.6]),('/demo.mp4',[0,1.2])]:

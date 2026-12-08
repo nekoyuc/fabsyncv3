@@ -1,0 +1,125 @@
+{
+  "assignment": "3dbe802171504792",
+  "request_id": "be507758a33c4255",
+  "origination": "6aa84b644bf94f98",
+  "evidence": {
+    "workshop": {
+      "at": "2026-12-04T00:39:51.693426+00:00",
+      "files": [
+        {
+          "filename": "image.png",
+          "id": "ce1d18d62abebd39730b163a4075e877",
+          "mime": "image/png",
+          "path": "/home/yucblob/src/fabsync_physical_workshop/files/ce1d18d62abebd39730b163a4075e877/image.png",
+          "sha256": "2219a4bb22c01b6c9074dc3af29a98939e0b0c80b67490f05e55befdcd0af66f",
+          "size": 258366,
+          "url": "/api/files/ce1d18d62abebd39730b163a4075e877"
+        }
+      ],
+      "kind": "workshop_reply",
+      "message": "your designs are extremely delicate. even with 0.2mm nozzles, they are very hard to print. are you able to refine / simply your design so it is not so sensitive to precision?",
+      "origin": {
+        "project_slug": "auto-photo-booth-9",
+        "task_id": "6aa84b644bf94f98"
+      },
+      "package_acceptance": "operator_accepted",
+      "package_version": 1,
+      "project_slug": "auto-photo-booth-9",
+      "request_id": "be507758a33c4255",
+      "seq": 722,
+      "status": "needs_information",
+      "title": "Print one B04-R220 bench insert set"
+    },
+    "image": {
+      "document": "55b49fe818fb4917@1",
+      "path": "artifacts/uploads/55b49fe818fb4917/v1/image.png",
+      "sha256": "2219a4bb22c01b6c9074dc3af29a98939e0b0c80b67490f05e55befdcd0af66f",
+      "interpretation": "1198 × 826 slicer/toolpath view: a perforated round boss on a small base, with narrow surrounding paths and support-like columns. Crop lacks object label, profile and layer context. No physical print or failed part is visible. No proof of an exact feature failure or actual 0.2 mm settings."
+    },
+    "package": {
+      "version": 1,
+      "sha256": "30c7db3ee5125f37ab3331253ca9a9827ef250652cbb96aacc76537c243c04ae",
+      "acceptance": "operator_accepted",
+      "reported_start": "2026-12-04T00:18:29.604209+00:00",
+      "print_authority": "c9a382169d7b4819: one on-hand set, 30 g all-in, $0 and no retry."
+    }
+  },
+  "diagnosis": "Workshop reports the design is hard to print even with the small nozzle. Actual finish, first unusable feature and material consumed remain unknown. Treat the first attempt as used for release purposes, unless the record is later reconciled; never start another run on this evidence.",
+  "follow_up": {
+    "args": {
+      "request_id": "be507758a33c4255",
+      "submission_id": "3dbe802171504792-b04-run-result-v1",
+      "message": "Yes—we’ll look at removing the tiny features rather than tuning them again. Did the run you started finish, stop, or is it still going? If any parts came out unusable, which part failed first and what happened? If you know the material used, please include it. Leave the parts as they are; don’t start another run."
+    },
+    "receipt": {
+      "attachments": [],
+      "event_id": 723,
+      "print_package": {
+        "acceptance": "operator_accepted",
+        "attachments": [
+          {
+            "filename": "Model-B-Bench-Insert-H2D-020-PETG-B04-R220.3mf",
+            "id": "e2d8e3947d35b0d2429e77f16f9b86f3",
+            "sha256": "30c7db3ee5125f37ab3331253ca9a9827ef250652cbb96aacc76537c243c04ae",
+            "size": 618713
+          }
+        ],
+        "preflight": [
+          {
+            "attachment_sha256": "30c7db3ee5125f37ab3331253ca9a9827ef250652cbb96aacc76537c243c04ae",
+            "critical_settings": [
+              {
+                "key": "printer_model",
+                "require_preset_override": false,
+                "value": "Bambu Lab H2D"
+              },
+              {
+                "key": "printer_settings_id",
+                "require_preset_override": false,
+                "value": "Bambu Lab H2D 0.2 nozzle"
+              },
+              {
+                "key": "layer_height",
+                "require_preset_override": true,
+                "value": "0.1"
+              },
+              {
+                "key": "wall_loops",
+                "require_preset_override": true,
+                "value": "3"
+              },
+              {
+                "key": "sparse_infill_density",
+                "require_preset_override": true,
+                "value": "18%"
+              },
+              {
+                "key": "enable_support",
+                "require_preset_override": true,
+                "value": "1"
+              },
+              {
+                "key": "support_type",
+                "require_preset_override": true,
+                "value": "normal(auto)"
+              },
+              {
+                "key": "filament_type",
+                "require_preset_override": false,
+                "value": "PETG"
+              }
+            ],
+            "slice_record_path": "artifacts/outcomes/physical-booth/bambu/workspace/slices/e51c054405224acd89a5b5da6c2a587d/slice.json"
+          }
+        ],
+        "version": 1
+      },
+      "request_id": "be507758a33c4255",
+      "status": "needs_information"
+    },
+    "owner": "Coordination on B04 Workshop intake; Physical Booth evaluates the existing hardware before considering a design route.",
+    "status_note": "The same request remains needs_information and is not an outstanding external_return."
+  },
+  "independent": "S04 clarification is a separate assignment and does not gate B04. Do not replay it as part of this assessment.",
+  "next": "Use the run result to choose an empty-fixture check on a complete usable set, or a simpler digital alternative if consequential features are unusable. Review by December 7 absent a usable return. No new print, physical preparation, camera contact or purchase requested."
+}

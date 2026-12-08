@@ -1,0 +1,11 @@
+{
+  "src/fab_sync/web/effort_scope.py": "a02195ec5a4dd5986a86d99c8f4a8267f01446e833fab4c9fad60151a262a233",
+  "src/fab_sync/web/effort.py": "91c7955f752fe37635c51b21e852453fbb6c473568c614b1690a3ecbc53911d3",
+  "src/fab_sync/web/effort_context.py": "cc5a4e747d032a3963164718b8e255e68034118926de225d7e5b3d9f86cb10b8",
+  "src/fab_sync/web/v3_protocol.py": "aecfb5ef4645a82c7e848a6d302c31284984befacf99039ac180c10ab856a8ca",
+  "src/fab_sync/web/v3_runtime.py": "3987d1e966998dd405d4d4114fbc3763bc66ecaf6ee1bf9345a9582d52d7f8ea",
+  "src/fab_sync/web/communications.py": "b5cbb077ab3a63c43788d4df8f4d120f37a00370e0985148ce83ff450e398b02",
+  "tests/test_effort_scope.py": "bf67d7fce52801fedd82948d5bb2b884cef6fe6b3466f2c7fec5264c5b3bfed7",
+  "tests/test_effort_context.py": "7b8b4f7ccb96b586dae2ecafae39bdadc24ec404906517351ffbe16543b0259b",
+  "docs/EFFORT_SCOPE_REPAIR.md": "59baa1d275d9a3f8542203884ac512be5daeea8e95d02fdd6a0d1ea5a24e5f7f"
+}

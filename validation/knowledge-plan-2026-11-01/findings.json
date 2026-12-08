@@ -1,0 +1,128 @@
+[
+  {
+    "id": "K01",
+    "priority": "retain",
+    "finding": "The existing conceptual model already supports the agreed unified system.",
+    "evidence": [
+      "knowledge/README.md:5",
+      "knowledge/README.md:52",
+      "knowledge/LEARNING_WORKFLOW.md:93"
+    ],
+    "implication": "Reuse memories, observations, optional cases and conditional lessons; remove the separate Method concept."
+  },
+  {
+    "id": "K02",
+    "priority": "P0",
+    "finding": "The live agent contract has no purpose-built knowledge capture, search or application-feedback actions.",
+    "evidence": [
+      "src/fab_sync/web/v3_protocol.py:223",
+      "src/fab_sync/web/isolation.py:16"
+    ],
+    "implication": "A knowledge_root path and manual file reading are not a closed learning loop. Add relevant context plus app-mediated search and writes."
+  },
+  {
+    "id": "K03",
+    "priority": "P0",
+    "finding": "The current Learning writer is a human completion workflow.",
+    "evidence": [
+      "src/fab_sync/web/learning.py:190",
+      "src/fab_sync/web/learning.py:251",
+      "src/fab_sync/web/learning.py:274"
+    ],
+    "implication": "Decouple ordinary agent knowledge updates from human review completion; preserve genuine human reviews as optional attributed evidence."
+  },
+  {
+    "id": "K04",
+    "priority": "P0",
+    "finding": "Six real lessons fail review preparation because quality_assessments is a mapping, while _seed assumes a list.",
+    "evidence": [
+      "src/fab_sync/web/learning.py:163",
+      "validation/knowledge-plan-2026-11-01/inventory.json"
+    ],
+    "implication": "Normalize existing profile shapes without losing attribution; exercise every actual lesson, not only synthetic fixtures."
+  },
+  {
+    "id": "K05",
+    "priority": "P0",
+    "finding": "Observation templates and some counters assume physical manufacturing.",
+    "evidence": [
+      "knowledge/templates/observation.json:1",
+      "knowledge/templates/lesson.json:1"
+    ],
+    "implication": "Make context and sample units appropriate to the claim. Digital claims can have strong digital evidence without physical trials."
+  },
+  {
+    "id": "K06",
+    "priority": "P0",
+    "finding": "No recorded cross-project application links or executed evaluation definitions were found.",
+    "evidence": [
+      "knowledge/index.json:1",
+      "knowledge/learning/README.md:103",
+      "validation/knowledge-plan-2026-11-01/inventory.json"
+    ],
+    "implication": "Prioritize useful retrieval and outcome feedback. File counts, review status and repeated summaries cannot establish learning benefit."
+  },
+  {
+    "id": "K07",
+    "priority": "P0",
+    "finding": "Methods retain a parallel identity, publication, revision, outbox and UI stack tied to executable projects.",
+    "evidence": [
+      "src/fab_sync/web/design.py:225",
+      "src/fab_sync/web/method_revisions.py:45",
+      "src/fab_sync/web/workspace.py:651",
+      "src/fab_sync/web/static/app.js:59"
+    ],
+    "implication": "Retire that active lifecycle; preserve valuable evidence through the historical source catalog without importing v2 projects."
+  },
+  {
+    "id": "K08",
+    "priority": "P1",
+    "finding": "Method summaries contain generic procedure prose and identity drift; concrete findings are often in individual uses.",
+    "evidence": [
+      "validation/knowledge-plan-2026-11-01/method-records.json"
+    ],
+    "implication": "Extract selected observations and useful tools from episodes. Do not convert 58 method rows into 58 lessons or count reported uses as independent trials."
+  },
+  {
+    "id": "K09",
+    "priority": "retain",
+    "finding": "Source versioning, independent historical discovery, aliases, locks and recovery journals are useful existing foundations.",
+    "evidence": [
+      "src/fab_sync/knowledge_sources.py:26",
+      "src/fab_sync/knowledge_sources.py:75",
+      "src/fab_sync/web/learning.py:42",
+      "knowledge/validate.py:166"
+    ],
+    "implication": "Reuse these integrity mechanisms. Passing them establishes custody and structure, not truth, applicability or benefit."
+  },
+  {
+    "id": "K10",
+    "priority": "P0",
+    "finding": "Resource records expose elapsed-session time and observed token counters, with child usage and billed cost unknown.",
+    "evidence": [
+      "src/fab_sync/web/v3_policy.py:71",
+      "src/fab_sync/web/delegation.py:274"
+    ],
+    "implication": "Preserve measurement definitions and coverage. Qualify token-counter attribution before economic learning; make no inferred dollar or causal savings claims."
+  },
+  {
+    "id": "K11",
+    "priority": "P1",
+    "finding": "The generic resource browser lists Markdown, while substantive canonical records are JSON.",
+    "evidence": [
+      "src/fab_sync/web/workspace.py:636"
+    ],
+    "implication": "Use one searchable knowledge index for all record roles and optional readable views, independent of file format and human-review state."
+  },
+  {
+    "id": "K12",
+    "priority": "P0",
+    "finding": "Existing tests miss the real profile-shape failure; one old portability test still assumes historical execution projects exist.",
+    "evidence": [
+      "tests_v1/test_web_learning.py:17",
+      "tests_v1/test_knowledge_validation.py:36",
+      "validation/knowledge-plan-2026-11-01/portability-probe.json"
+    ],
+    "implication": "Keep useful tests, update the obsolete fixture to the source catalog, and add actual-data and end-to-end reuse coverage."
+  }
+]

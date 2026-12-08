@@ -1,0 +1,520 @@
+{
+  "as_of": "2026-11-03T07:00:01.398190+00:00",
+  "timezone": "America/Los_Angeles",
+  "project_id": "312ed434-0f8f-466b-9e3b-4bf2b9b77618",
+  "classification": "FabSync starting-context character cap, before native model turn/start",
+  "context_cap_chars": 200000,
+  "failed_jobs": [
+    {
+      "id": "1df82474976f485a",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T19:17:39.234705-08:00",
+      "prompt_chars": 55367,
+      "serialized_prompt_chars": 58127,
+      "long_base64_run_chars": 0,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 1,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 116254
+    },
+    {
+      "id": "75d776facf174f2c",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:21:05.240365-08:00",
+      "prompt_chars": 60810,
+      "serialized_prompt_chars": 60863,
+      "long_base64_run_chars": 60000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 1,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 121726
+    },
+    {
+      "id": "7f90b53576ad4d67",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:21:08.155770-08:00",
+      "prompt_chars": 60814,
+      "serialized_prompt_chars": 60867,
+      "long_base64_run_chars": 60000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 5,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 304878
+    },
+    {
+      "id": "814faf034bdf493a",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:21:11.134515-08:00",
+      "prompt_chars": 60814,
+      "serialized_prompt_chars": 60867,
+      "long_base64_run_chars": 60000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 7,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 366288
+    },
+    {
+      "id": "963707436f7b4e60",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:21:13.347436-08:00",
+      "prompt_chars": 60815,
+      "serialized_prompt_chars": 60868,
+      "long_base64_run_chars": 60000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 7,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 351290
+    },
+    {
+      "id": "107531e0a7534bcd",
+      "trigger": "coordination_recovery",
+      "started_local": "2026-11-02T22:21:15.653628-08:00",
+      "prompt_chars": 538,
+      "serialized_prompt_chars": 541,
+      "long_base64_run_chars": 0,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 7,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 230636
+    },
+    {
+      "id": "50b5a1dd4db8433f",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:21:18.070406-08:00",
+      "prompt_chars": 60815,
+      "serialized_prompt_chars": 60868,
+      "long_base64_run_chars": 60000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 7,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 290963
+    },
+    {
+      "id": "922b567a86b94810",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:21:20.513492-08:00",
+      "prompt_chars": 60815,
+      "serialized_prompt_chars": 60868,
+      "long_base64_run_chars": 60000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 7,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 230636
+    },
+    {
+      "id": "97b5bde9767c409c",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:21:22.938408-08:00",
+      "prompt_chars": 60815,
+      "serialized_prompt_chars": 60868,
+      "long_base64_run_chars": 60000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 7,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 170309
+    },
+    {
+      "id": "1119587cac894a14",
+      "trigger": "project_intake",
+      "started_local": "2026-11-02T22:26:54.905705-08:00",
+      "prompt_chars": 45815,
+      "serialized_prompt_chars": 45868,
+      "long_base64_run_chars": 45000,
+      "native_turn_started": false,
+      "snapshot_published": false,
+      "pending_message_count_from_recorded_task_times": 7,
+      "prompt_only_size_lower_bound_including_assignment_duplicate": 96429
+    }
+  ],
+  "failure_counts_by_trigger": {
+    "project_intake": 9,
+    "coordination_recovery": 1
+  },
+  "base64_chunks": 8,
+  "base64_chars": 465000,
+  "recovery_jobs": [
+    {
+      "id": "c157865297f04d5b",
+      "parent": "1df82474976f485a",
+      "status": "complete",
+      "headline": "Bounded recovery complete; committed work preserved",
+      "context_chars": 120941
+    },
+    {
+      "id": "107531e0a7534bcd",
+      "parent": "75d776facf174f2c",
+      "status": "failed",
+      "headline": null,
+      "context_chars": null
+    },
+    {
+      "id": "6a6da35d8d504537",
+      "parent": "7f90b53576ad4d67",
+      "status": "complete",
+      "headline": "All eight saved inputs recovered; resume image inspection once",
+      "context_chars": 170090
+    },
+    {
+      "id": "559bf102243343c0",
+      "parent": "814faf034bdf493a",
+      "status": "complete",
+      "headline": "This submission is already covered by the consolidated recovery",
+      "context_chars": 125556
+    },
+    {
+      "id": "86ec29d9d2924bcb",
+      "parent": "963707436f7b4e60",
+      "status": "complete",
+      "headline": "Chunk 4 is already included in the recovery",
+      "context_chars": 125226
+    },
+    {
+      "id": "60bd0e74e24b40df",
+      "parent": "50b5a1dd4db8433f",
+      "status": "complete",
+      "headline": "Chunk 5 is already covered by the recovery",
+      "context_chars": 124848
+    },
+    {
+      "id": "0af95f78dbef4ca2",
+      "parent": "922b567a86b94810",
+      "status": "complete",
+      "headline": "Chunk 6 is already covered by the recovery",
+      "context_chars": 124464
+    },
+    {
+      "id": "dd0db8442cba4031",
+      "parent": "97b5bde9767c409c",
+      "status": "complete",
+      "headline": "Chunk 7 is already covered by the recovery",
+      "context_chars": 124088
+    },
+    {
+      "id": "f27442016c164bd9",
+      "parent": "1119587cac894a14",
+      "status": "complete",
+      "headline": "Chunk 8 is already covered by the recovery",
+      "context_chars": 123703
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "d5ddf087b409421a",
+      "source": "artifacts/webui/.context/d5ddf087b409421a-1366682b5be9/context.json",
+      "total_chars": 123345,
+      "section_sizes": {
+        "project": 20,
+        "as_of": 34,
+        "path": 59,
+        "assignment": 1080,
+        "framework": 9726,
+        "authority": 370,
+        "requirements": 2,
+        "documents": 5767,
+        "knowledge": 223,
+        "knowledge_notes": 2,
+        "physical_resources": 2445,
+        "parts": 7950,
+        "selection": 175,
+        "recorded_exchanges": 7077,
+        "outcomes": 12380,
+        "plan": 19733,
+        "dependencies": 17883,
+        "effort": 2235,
+        "resources": 3683,
+        "communications": 4068,
+        "requests": 2,
+        "record_history_source": 69,
+        "action_conflicts": 2,
+        "action_receipts": 7862,
+        "skill_policy": 179,
+        "client_feedback": 2,
+        "recent_work": 4263,
+        "pending_work": 845,
+        "available_models": 921,
+        "local_skills": 13778
+      },
+      "pending_metadata": [
+        {
+          "id": "d5ddf087b409421a",
+          "status": "running",
+          "prompt_chars": 694
+        }
+      ],
+      "current_prompt_also_present_in_pending_work": true
+    },
+    {
+      "id": "6a6da35d8d504537",
+      "source": "artifacts/webui/.context/6a6da35d8d504537-34b5003c4c8b/context.json",
+      "total_chars": 170090,
+      "section_sizes": {
+        "project": 20,
+        "as_of": 34,
+        "path": 59,
+        "assignment": 884,
+        "framework": 9726,
+        "authority": 370,
+        "requirements": 2,
+        "documents": 5767,
+        "knowledge": 223,
+        "knowledge_notes": 2,
+        "physical_resources": 2445,
+        "parts": 7950,
+        "selection": 175,
+        "recorded_exchanges": 7077,
+        "outcomes": 12623,
+        "plan": 21763,
+        "dependencies": 17601,
+        "effort": 2235,
+        "resources": 3695,
+        "communications": 2523,
+        "requests": 2,
+        "record_history_source": 69,
+        "action_conflicts": 2,
+        "action_receipts": 7818,
+        "skill_policy": 179,
+        "client_feedback": 2,
+        "recent_work": 2251,
+        "pending_work": 49384,
+        "available_models": 921,
+        "local_skills": 13778
+      },
+      "pending_metadata": [
+        {
+          "id": "6a6da35d8d504537",
+          "status": "running",
+          "prompt_chars": 538
+        },
+        {
+          "id": "1119587cac894a14",
+          "status": "queued",
+          "prompt_chars": 45815
+        },
+        {
+          "id": "559bf102243343c0",
+          "status": "queued",
+          "prompt_chars": 538
+        },
+        {
+          "id": "86ec29d9d2924bcb",
+          "status": "queued",
+          "prompt_chars": 538
+        },
+        {
+          "id": "60bd0e74e24b40df",
+          "status": "queued",
+          "prompt_chars": 538
+        },
+        {
+          "id": "0af95f78dbef4ca2",
+          "status": "queued",
+          "prompt_chars": 538
+        }
+      ],
+      "current_prompt_also_present_in_pending_work": true
+    },
+    {
+      "id": "559bf102243343c0",
+      "source": "artifacts/webui/.context/559bf102243343c0-6b3f7cfbebad/context.json",
+      "total_chars": 125556,
+      "section_sizes": {
+        "project": 20,
+        "as_of": 34,
+        "path": 59,
+        "assignment": 884,
+        "framework": 9726,
+        "authority": 370,
+        "requirements": 2,
+        "documents": 5767,
+        "knowledge": 223,
+        "knowledge_notes": 2,
+        "physical_resources": 2445,
+        "parts": 7950,
+        "selection": 175,
+        "recorded_exchanges": 7077,
+        "outcomes": 12455,
+        "plan": 21441,
+        "dependencies": 17468,
+        "effort": 2322,
+        "resources": 3704,
+        "communications": 1679,
+        "requests": 2,
+        "record_history_source": 69,
+        "action_conflicts": 2,
+        "action_receipts": 7805,
+        "skill_policy": 179,
+        "client_feedback": 2,
+        "recent_work": 2294,
+        "pending_work": 6191,
+        "available_models": 921,
+        "local_skills": 13778
+      },
+      "pending_metadata": [
+        {
+          "id": "559bf102243343c0",
+          "status": "running",
+          "prompt_chars": 538
+        },
+        {
+          "id": "86ec29d9d2924bcb",
+          "status": "queued",
+          "prompt_chars": 538
+        },
+        {
+          "id": "60bd0e74e24b40df",
+          "status": "queued",
+          "prompt_chars": 538
+        },
+        {
+          "id": "0af95f78dbef4ca2",
+          "status": "queued",
+          "prompt_chars": 538
+        },
+        {
+          "id": "dd0db8442cba4031",
+          "status": "queued",
+          "prompt_chars": 538
+        },
+        {
+          "id": "3389a909c7be4cbe",
+          "status": "running",
+          "prompt_chars": 1986
+        },
+        {
+          "id": "f27442016c164bd9",
+          "status": "queued",
+          "prompt_chars": 538
+        }
+      ],
+      "current_prompt_also_present_in_pending_work": true
+    },
+    {
+      "id": "9b247093f9f74f2c",
+      "source": "artifacts/webui/.context/9b247093f9f74f2c-066972a3bbb6/context.json",
+      "total_chars": 122261,
+      "section_sizes": {
+        "project": 20,
+        "as_of": 34,
+        "path": 59,
+        "assignment": 740,
+        "framework": 9328,
+        "authority": 370,
+        "requirements": 2,
+        "documents": 6036,
+        "knowledge": 223,
+        "knowledge_notes": 2,
+        "physical_resources": 2445,
+        "parts": 7950,
+        "selection": 175,
+        "recorded_exchanges": 7026,
+        "outcomes": 12002,
+        "plan": 23330,
+        "dependencies": 17548,
+        "effort": 2235,
+        "resources": 3707,
+        "communications": 896,
+        "requests": 2,
+        "record_history_source": 69,
+        "action_conflicts": 2,
+        "action_receipts": 7701,
+        "skill_policy": 179,
+        "client_feedback": 2,
+        "recent_work": 4429,
+        "pending_work": 540,
+        "available_models": 921,
+        "local_skills": 13778
+      },
+      "pending_metadata": [
+        {
+          "id": "9b247093f9f74f2c",
+          "status": "running",
+          "prompt_chars": 402
+        }
+      ],
+      "current_prompt_also_present_in_pending_work": true
+    },
+    {
+      "id": "70734a8d581f498a",
+      "source": "artifacts/webui/.context/70734a8d581f498a-d43e7b8f0a6a/context.json",
+      "total_chars": 127713,
+      "section_sizes": {
+        "project": 20,
+        "as_of": 34,
+        "path": 59,
+        "assignment": 2848,
+        "framework": 9328,
+        "authority": 370,
+        "requirements": 2,
+        "documents": 6036,
+        "knowledge": 223,
+        "knowledge_notes": 2,
+        "physical_resources": 2445,
+        "parts": 7950,
+        "selection": 175,
+        "recorded_exchanges": 7026,
+        "outcomes": 11798,
+        "plan": 22921,
+        "dependencies": 17325,
+        "effort": 2235,
+        "resources": 3701,
+        "communications": 3367,
+        "requests": 2,
+        "record_history_source": 69,
+        "action_conflicts": 2,
+        "action_receipts": 7642,
+        "skill_policy": 179,
+        "client_feedback": 2,
+        "recent_work": 4534,
+        "pending_work": 2209,
+        "available_models": 921,
+        "local_skills": 13778
+      },
+      "pending_metadata": [
+        {
+          "id": "70734a8d581f498a",
+          "status": "running",
+          "prompt_chars": 1978
+        }
+      ],
+      "current_prompt_also_present_in_pending_work": true
+    }
+  ],
+  "synthetic_reproduction": [
+    {
+      "message_count": 1,
+      "message_chars": 100,
+      "assembled_chars": 109070,
+      "limit_chars": 200000,
+      "counterfactual_chars_after_removing_self_duplicate_and_pending_prompt_bodies": 108839,
+      "scope": "in-memory synthetic tasks on current canonical state; no export or live mutation"
+    },
+    {
+      "message_count": 1,
+      "message_chars": 60000,
+      "assembled_chars": 228870,
+      "limit_chars": 200000,
+      "counterfactual_chars_after_removing_self_duplicate_and_pending_prompt_bodies": 168739,
+      "scope": "in-memory synthetic tasks on current canonical state; no export or live mutation"
+    },
+    {
+      "message_count": 8,
+      "message_chars": 60000,
+      "assembled_chars": 647663,
+      "limit_chars": 200000,
+      "counterfactual_chars_after_removing_self_duplicate_and_pending_prompt_bodies": 167432,
+      "scope": "in-memory synthetic tasks on current canonical state; no export or live mutation"
+    }
+  ],
+  "native_context_pressure": {
+    "session_id": "01a19d88-3a9b-7191-99b2-f0205eb5d247",
+    "orchestrator_job_count": 67,
+    "reported_model_context_window_tokens": 475000,
+    "last_successful_job": "70734a8d581f498a",
+    "last_reported_input_tokens": 128900,
+    "limit_is_distinct_from_character_cap": true
+  },
+  "live_state_hash_unchanged": true,
+  "app_or_project_changes": false,
+  "native_model_calls": 0,
+  "actual_client_answers_or_twin_predictions_in_report": false
+}

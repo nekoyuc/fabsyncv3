@@ -1,0 +1,12 @@
+[
+  {
+    "line_bytes": 230,
+    "newline_terminated": true,
+    "prefix": "{\"op\":\"fetch\",\"id\":1,\"url\":\"https://assets.ctfassets.net/oxcgtdo88e20/3YVmVieE6V"
+  },
+  {
+    "line_bytes": 69632,
+    "newline_terminated": false,
+    "prefix": "{\"op\":\"result\",\"result\":{\"title\":\"\",\"text\":\"\\figus\u00ae Datenblatt\\nrobolink\u00ae D Ro"
+  }
+]

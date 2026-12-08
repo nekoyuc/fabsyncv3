@@ -1,0 +1,12 @@
+test_actual_client_hold_is_preserved_without_inventing_an_economic_reason (test_deferral_contract.DeferralContractTests.test_actual_client_hold_is_preserved_without_inventing_an_economic_reason) ... ok
+test_economic_stop_requires_explicit_judgment_and_saved_evidence (test_deferral_contract.DeferralContractTests.test_economic_stop_requires_explicit_judgment_and_saved_evidence) ... ok
+test_existing_unbound_deferral_is_visible_as_needing_correction_without_rewriting_it (test_deferral_contract.DeferralContractTests.test_existing_unbound_deferral_is_visible_as_needing_correction_without_rewriting_it) ... ok
+test_generic_permission_deferral_is_rejected_even_with_saved_evidence (test_deferral_contract.DeferralContractTests.test_generic_permission_deferral_is_rejected_even_with_saved_evidence) ... ok
+test_readiness_intake_corrects_invalid_deferral_in_same_task_and_starts_authorized_owner (test_deferral_contract.DeferralContractTests.test_readiness_intake_corrects_invalid_deferral_in_same_task_and_starts_authorized_owner) ... ok
+test_typed_contract_and_instructions_distinguish_economics_from_authority (test_deferral_contract.DeferralContractTests.test_typed_contract_and_instructions_distinguish_economics_from_authority) ... ok
+test_waits_require_live_exact_dependencies_and_preserve_specific_authority_gate (test_deferral_contract.DeferralContractTests.test_waits_require_live_exact_dependencies_and_preserve_specific_authority_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.861s
+
+OK

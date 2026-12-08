@@ -1,0 +1,18 @@
+{
+  "http_status": 200,
+  "url": "https://download.lulzbot.com/AO-101/hardware/mechanical/spec_sheets/A_6Z51M036DF0605.PDF",
+  "bytes": 255808,
+  "prefix": "%PDF-1.6\r%",
+  "sha256": "cbed25edf8d755fbbd273e38fe7ad7284a116b58c3e5932013fcda342977a42e",
+  "visits": [
+    {
+      "url": "https://download.lulzbot.com/AO-101/hardware/mechanical/spec_sheets/A_6Z51M036DF0605.PDF",
+      "method": "GET",
+      "status": 200,
+      "bytes": 255808,
+      "sha256": "cbed25edf8d755fbbd273e38fe7ad7284a116b58c3e5932013fcda342977a42e",
+      "retrieved_at": "2026-11-15T04:52:48.620409+00:00"
+    }
+  ],
+  "seconds": 0.176
+}

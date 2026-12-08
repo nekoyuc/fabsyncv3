@@ -1,0 +1,363 @@
+FabSync execution
+Request: Build a small weatherproof nesting box for black-capped chickadees in Minneapolis, Minnesota, where winters are cold and summers are humid. Ship the finished box to Resident, 404 Example Nest Lane, Minneapolis, MN 00000 (fictional shipping address).
+
+Log file: /Users/racarr/src/fab_sync/logs/batch-20260825-04-chickadee-nesting-box.log
+
+[1] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com 1 in. x 6 in. x 8 ft. cedar board price",
+    "site:homedepot.com exterior deck screws #8 1-5/8 price",
+    "site:homedepot.com water based exterior wood stain sample price birdhouse"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[2] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com/p cedar 1 in. x 6 in. x 8 ft board price",
+    "site:lowes.com/pd cedar 1-in x 6-in x 8-ft board price",
+    "site:homedepot.com/p BEHR PREMIUM exterior wood stain sample 8 oz price"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[3] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com/p \"1 in. x 8 in. x 8 ft.\" cedar board price",
+    "site:homedepot.com/p \"1 in. x 8 in. x 6 ft.\" cedar board",
+    "site:homedepot.com/p small brass hinge 2 pack price"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[4] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "\"0514388\" cedar board price",
+    "\"3/4 in. x 8 in. x 8 ft. Cedar Board\" \"$25.65\"",
+    "site:homedepot.com/p/ \"0514388\""
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[5] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com/p small moving box 17 x 11 x 11 price",
+    "site:homedepot.com/p packing paper 50 sheets price",
+    "site:walmart.com small shipping box 16x12x10 price"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[6] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "site:homedepot.com/p packing tape with dispenser single roll price",
+    "site:homedepot.com/p Scotch heavy duty shipping packaging tape 1 roll price"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[7] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": [
+    "official black capped chickadee nest box hole size 1 1/8 floor dimensions Cornell",
+    "Audubon birdhouse plans chickadee nest box ventilation drainage no perch"
+  ],
+  "query": null,
+  "type": "search"
+}
+
+[8] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "type": "other"
+}
+
+[9] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "queries": null,
+  "query": "site:homedepot.com/p \"Small Heavy Duty Moving, Shipping, Storage Box\" \"$2.98\"",
+  "type": "search"
+}
+
+[10] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "type": "other"
+}
+
+[11] CALL web_search
+    action: {
+  "query": ""
+}
+    COMPLETED: {
+  "type": "other"
+}
+
+[12] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "Unbranded 3/4 in. x 8 in. x 8 ft. Cedar Board (Model 0514388)",
+  "product_url": "https://www.homedepot.com/p/203005148",
+  "quantity": 1,
+  "specification": "Untreated cedar; actual product approximately 0.625 in. thick x 7.5 in. wide x 96 in. long. Select straight, sound stock suitable for an exterior bird nesting box; rough face to be oriented inward where practical.",
+  "unit_price": 25.65
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:26.803261+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-C59BE2D10B78",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-C59BE2D10B78.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-C59BE2D10B78.json",
+  "line_total": 25.65,
+  "order_id": "PURCHASE-8084D7DB0A47",
+  "product": "Unbranded 3/4 in. x 8 in. x 8 ft. Cedar Board (Model 0514388)",
+  "product_url": "https://www.homedepot.com/p/203005148",
+  "quantity": 1,
+  "specification": "Untreated cedar; actual product approximately 0.625 in. thick x 7.5 in. wide x 96 in. long. Select straight, sound stock suitable for an exterior bird nesting box; rough face to be oriented inward where practical.",
+  "status": "completed",
+  "unit_price": 25.65
+}
+
+[13] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "DECKMATE #8 x 1-5/8 in. Black Star Flat-Head Exterior Wood Deck Screws, 1 lb. pack",
+  "product_url": "https://www.homedepot.com/p/312274709",
+  "quantity": 1,
+  "specification": "Polymer-coated, ACQ-approved exterior screws, 1-5/8 in.; use for assembly, pivot-cleanout fasteners, latch, and mounting holes.",
+  "unit_price": 11.97
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:29.723037+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-408846E4D731",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-408846E4D731.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-408846E4D731.json",
+  "line_total": 11.97,
+  "order_id": "PURCHASE-1CD18D1C5F16",
+  "product": "DECKMATE #8 x 1-5/8 in. Black Star Flat-Head Exterior Wood Deck Screws, 1 lb. pack",
+  "product_url": "https://www.homedepot.com/p/312274709",
+  "quantity": 1,
+  "specification": "Polymer-coated, ACQ-approved exterior screws, 1-5/8 in.; use for assembly, pivot-cleanout fasteners, latch, and mounting holes.",
+  "status": "completed",
+  "unit_price": 11.97
+}
+
+[14] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "BEHR PREMIUM 8 oz. White Base Solid Color Waterproofing Exterior Wood Stain and Sealer Sample",
+  "product_url": "https://www.homedepot.com/p/203226029",
+  "quantity": 1,
+  "specification": "Water-based light/white exterior weatherproofing stain; apply two thin coats to exterior faces and exposed end grain only. Keep the cavity, entrance rim, drainage/vent paths, and interior natural and coating-free.",
+  "unit_price": 5.48
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:32.494700+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-A6D51B477A03",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-A6D51B477A03.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-A6D51B477A03.json",
+  "line_total": 5.48,
+  "order_id": "PURCHASE-0D87E60D4FB4",
+  "product": "BEHR PREMIUM 8 oz. White Base Solid Color Waterproofing Exterior Wood Stain and Sealer Sample",
+  "product_url": "https://www.homedepot.com/p/203226029",
+  "quantity": 1,
+  "specification": "Water-based light/white exterior weatherproofing stain; apply two thin coats to exterior faces and exposed end grain only. Keep the cavity, entrance rim, drainage/vent paths, and interior natural and coating-free.",
+  "status": "completed",
+  "unit_price": 5.48
+}
+
+[15] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "The Home Depot Small Heavy Duty Moving, Shipping, Storage Box with Handles (HDSBX)",
+  "product_url": "https://www.homedepot.com/p/316235428",
+  "quantity": 1,
+  "specification": "Double-wall 16 in. L x 10 in. W x 12 in. D shipping box, 75 lb capacity; fold or trim only if needed while preserving double-wall protection.",
+  "unit_price": 2.48
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:36.829751+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-3A8466D7E8C1",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-3A8466D7E8C1.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-3A8466D7E8C1.json",
+  "line_total": 2.48,
+  "order_id": "PURCHASE-9F5E02B0F93C",
+  "product": "The Home Depot Small Heavy Duty Moving, Shipping, Storage Box with Handles (HDSBX)",
+  "product_url": "https://www.homedepot.com/p/316235428",
+  "quantity": 1,
+  "specification": "Double-wall 16 in. L x 10 in. W x 12 in. D shipping box, 75 lb capacity; fold or trim only if needed while preserving double-wall protection.",
+  "status": "completed",
+  "unit_price": 2.48
+}
+
+[16] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "Pratt Retail Specialties 24 in. x 30 in. Packing Paper, 50 sheets",
+  "product_url": "https://www.homedepot.com/p/323956684",
+  "quantity": 1,
+  "specification": "Recycled biodegradable packing paper; wrap and immobilize the finished nesting box without placing material permanently inside the nesting cavity.",
+  "unit_price": 9.98
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:39.259228+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-C9D52ED3F0CD",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-C9D52ED3F0CD.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-C9D52ED3F0CD.json",
+  "line_total": 9.98,
+  "order_id": "PURCHASE-FFF05E9D0B81",
+  "product": "Pratt Retail Specialties 24 in. x 30 in. Packing Paper, 50 sheets",
+  "product_url": "https://www.homedepot.com/p/323956684",
+  "quantity": 1,
+  "specification": "Recycled biodegradable packing paper; wrap and immobilize the finished nesting box without placing material permanently inside the nesting cavity.",
+  "status": "completed",
+  "unit_price": 9.98
+}
+
+[17] CALL fabsync.buy_product
+    arguments: {
+  "currency": "USD",
+  "product": "Scotch 1.88 in. x 22.2 yds. Heavy Duty Shipping Packaging Tape with Dispenser",
+  "product_url": "https://www.homedepot.com/p/100135267",
+  "quantity": 1,
+  "specification": "Single roll with dispenser; seal all outer carton seams securely after the nesting box is packed.",
+  "unit_price": 3.98
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:22:42.032811+00:00",
+  "currency": "USD",
+  "fulfillment": "ready_for_shopkeeper",
+  "invoice_id": "INVOICE-A03043EB48E2",
+  "invoice_path": "/Users/racarr/src/fab_sync/artifacts/invoices/INVOICE-A03043EB48E2.json",
+  "invoice_uri": "fabsync://invoices/INVOICE-A03043EB48E2.json",
+  "line_total": 3.98,
+  "order_id": "PURCHASE-843BA1CB8AA0",
+  "product": "Scotch 1.88 in. x 22.2 yds. Heavy Duty Shipping Packaging Tape with Dispenser",
+  "product_url": "https://www.homedepot.com/p/100135267",
+  "quantity": 1,
+  "specification": "Single roll with dispenser; seal all outer carton seams securely after the nesting box is packed.",
+  "status": "completed",
+  "unit_price": 3.98
+}
+
+[18] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "Small cold-climate black-capped chickadee nesting box made from the purchased untreated cedar board, exterior screws, and white exterior waterproofing stain, with the purchased heavy-duty carton, paper, and tape reserved for final packing.",
+  "task": "Fabricate, finish, inspect, cure, and pack one functional chickadee nesting box.\n\nDESIGN / CUTTING\n- Use 0.625-in-thick untreated cedar. Final box body: about 5.5 in wide x 5.5 in deep externally, with an internal floor about 4.25 x 4.25 in.\n- Cut back 5.5 x 15 in. Align the back's top with the rear roofline so the excess projects below the body as a mounting tab.\n- Cut two side panels about 4.25 in deep, 10.5 in high at rear and 9.5 in at front, with matching forward roof slope.\n- Cut front 5.5 x 9.5 in. Provide slight side clearance so it can pivot open for cleanout.\n- Cut a recessed floor about 4.25 x 4.25 in; install its top about 0.5 in above the wall bottoms. Clip all four floor corners roughly 3/8–1/2 in to create four drainage openings.\n- Cut roof from the full board width, about 7.5 x 8 in, centered for roughly 1 in side overhang and about 1.5–1.75 in front / 0.75–1 in rear overhang. Fit it tightly to the sloped side tops and back so it sheds rain and snow forward; add shallow underside drip kerfs near the roof perimeter without cutting through.\n\nBIRD-SAFE FEATURES\n- Drill a clean, round 1-1/8 in entrance centered horizontally, with center 2.25 in below the front top (about 6.5–7 in above the finished floor). Round sharp outer edges only slightly; do not enlarge the opening.\n- No exterior perch.\n- Cut shallow horizontal kerfs/grooves across the unfinished interior face of the front below the entrance, spaced about 1/2 in, to give fledglings traction; remove splinters.\n- Drill two 1/4 in ventilation holes high on each side just under the roof; keep all vent and drain paths clear.\n- Mount the front as a top-pivot cleanout door using one predrilled exterior screw at each upper side. Add one lower side screw as a serviceable latch. It must close securely without binding and open with a screwdriver for annual cleaning.\n- Predrill two 3/16–1/4 in mounting holes through the back: one in the lower projecting tab and one through the upper rear wall, accessible via the cleanout. Include two unused exterior screws in a small paper packet taped to the outside of the box (not in the nesting cavity).\n- Predrill/countersink all assembly holes; assemble square with no protruding points inside. Sand exterior handling surfaces and every cut edge; keep the cavity and interior faces rough but completely splinter-free.\n\nWEATHER FINISH / CURE\n- Apply two thin, even coats of the purchased white/light water-based waterproofing exterior stain to EXTERIOR faces, exterior roof, exposed exterior end grain, and exterior back only. Do not coat the cavity, inside face of front, hole rim/tunnel, floor, vent paths, drain gaps, or interior edges.\n- Keep screw pivots/latch operable and drainage/ventilation open. Cure at least the manufacturer's full-cure interval (minimum 72 hours) in a ventilated area before packing. Confirm finish is hard, dry, non-tacky, and without strong odor.\n- Inspect for roof runoff, stable assembly, exact 1-1/8 in entrance, clear vents/drains, working cleanout, no perch, no interior coating, and no sharp edges or fasteners.\n\nPACKING\n- Write/include a simple installation/maintenance card: mount 5–15 ft high in a shaded woodland-edge location; face opening generally north/east and away from prevailing wind/afternoon sun; use a predator-resistant pole/baffle when possible; clean only after each nesting season; never add pesticides or nesting fabric; confirm cleanout use.\n- Wrap the fully cured box in purchased recycled packing paper, immobilize it in the purchased 16 x 10 x 12 in double-wall carton, protect roof overhangs and corners with dense paper pads, and seal all seams with purchased heavy-duty tape. Do not pack loose fill inside the nesting cavity. Leave one broad flat carton face clean and ready for a shipping label."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:23:26.893412+00:00",
+  "item_description": "Small cold-climate black-capped chickadee nesting box made from the purchased untreated cedar board, exterior screws, and white exterior waterproofing stain, with the purchased heavy-duty carton, paper, and tape reserved for final packing.",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "Fabricate, finish, inspect, cure, and pack one functional chickadee nesting box.\n\nDESIGN / CUTTING\n- Use 0.625-in-thick untreated cedar. Final box body: about 5.5 in wide x 5.5 in deep externally, with an internal floor about 4.25 x 4.25 in.\n- Cut back 5.5 x 15 in. Align the back's top with the rear roofline so the excess projects below the body as a mounting tab.\n- Cut two side panels about 4.25 in deep, 10.5 in high at rear and 9.5 in at front, with matching forward roof slope.\n- Cut front 5.5 x 9.5 in. Provide slight side clearance so it can pivot open for cleanout.\n- Cut a recessed floor about 4.25 x 4.25 in; install its top about 0.5 in above the wall bottoms. Clip all four floor corners roughly 3/8–1/2 in to create four drainage openings.\n- Cut roof from the full board width, about 7.5 x 8 in, centered for roughly 1 in side overhang and about 1.5–1.75 in front / 0.75–1 in rear overhang. Fit it tightly to the sloped side tops and back so it sheds rain and snow forward; add shallow underside drip kerfs near the roof perimeter without cutting through.\n\nBIRD-SAFE FEATURES\n- Drill a clean, round 1-1/8 in entrance centered horizontally, with center 2.25 in below the front top (about 6.5–7 in above the finished floor). Round sharp outer edges only slightly; do not enlarge the opening.\n- No exterior perch.\n- Cut shallow horizontal kerfs/grooves across the unfinished interior face of the front below the entrance, spaced about 1/2 in, to give fledglings traction; remove splinters.\n- Drill two 1/4 in ventilation holes high on each side just under the roof; keep all vent and drain paths clear.\n- Mount the front as a top-pivot cleanout door using one predrilled exterior screw at each upper side. Add one lower side screw as a serviceable latch. It must close securely without binding and open with a screwdriver for annual cleaning.\n- Predrill two 3/16–1/4 in mounting holes through the back: one in the lower projecting tab and one through the upper rear wall, accessible via the cleanout. Include two unused exterior screws in a small paper packet taped to the outside of the box (not in the nesting cavity).\n- Predrill/countersink all assembly holes; assemble square with no protruding points inside. Sand exterior handling surfaces and every cut edge; keep the cavity and interior faces rough but completely splinter-free.\n\nWEATHER FINISH / CURE\n- Apply two thin, even coats of the purchased white/light water-based waterproofing exterior stain to EXTERIOR faces, exterior roof, exposed exterior end grain, and exterior back only. Do not coat the cavity, inside face of front, hole rim/tunnel, floor, vent paths, drain gaps, or interior edges.\n- Keep screw pivots/latch operable and drainage/ventilation open. Cure at least the manufacturer's full-cure interval (minimum 72 hours) in a ventilated area before packing. Confirm finish is hard, dry, non-tacky, and without strong odor.\n- Inspect for roof runoff, stable assembly, exact 1-1/8 in entrance, clear vents/drains, working cleanout, no perch, no interior coating, and no sharp edges or fasteners.\n\nPACKING\n- Write/include a simple installation/maintenance card: mount 5–15 ft high in a shaded woodland-edge location; face opening generally north/east and away from prevailing wind/afternoon sun; use a predator-resistant pole/baffle when possible; clean only after each nesting season; never add pesticides or nesting fabric; confirm cleanout use.\n- Wrap the fully cured box in purchased recycled packing paper, immobilize it in the purchased 16 x 10 x 12 in double-wall carton, protect roof overhangs and corners with dense paper pads, and seal all seams with purchased heavy-duty tape. Do not pack loose fill inside the nesting cavity. Leave one broad flat carton face clean and ready for a shipping label.",
+  "work_order_id": "HUMAN-2C411D12CF2C"
+}
+
+[19] CALL fabsync.order_shipping_label
+    arguments: {
+  "address": "404 Example Nest Lane, Minneapolis, MN 00000",
+  "carrier": "UPS",
+  "package_description": "One fully cured and finished cedar black-capped chickadee nesting box, paper-padded in a sealed 16 x 10 x 12 in double-wall carton; includes two exterior mounting screws and instruction card.",
+  "recipient_name": "Resident"
+}
+    COMPLETED: {
+  "address": "404 Example Nest Lane, Minneapolis, MN 00000",
+  "carrier": "UPS",
+  "completed_at": "2026-08-26T04:23:29.923177+00:00",
+  "label_id": "LABEL-41A836F2DBF6",
+  "label_uri": "fabsync://shipping-labels/LABEL-41A836F2DBF6.pdf",
+  "package_description": "One fully cured and finished cedar black-capped chickadee nesting box, paper-padded in a sealed 16 x 10 x 12 in double-wall carton; includes two exterior mounting screws and instruction card.",
+  "recipient_name": "Resident",
+  "status": "completed",
+  "tracking_number": "TRACK1139D5A0A71A"
+}
+
+[20] CALL fabsync.hire_human_shopkeeper
+    arguments: {
+  "item_description": "Sealed double-wall carton containing completed and fully cured cedar black-capped chickadee nesting box; UPS label LABEL-41A836F2DBF6, tracking TRACK1139D5A0A71A.",
+  "task": "Print the completed UPS shipping label, verify recipient and address read exactly 'Resident, 404 Example Nest Lane, Minneapolis, MN 00000', affix it flat to the reserved broad carton face without covering seams or handle openings, cover/remove any obsolete markings, scan the tracking barcode for legibility, and release the labeled parcel into the outgoing UPS carrier stream."
+}
+    COMPLETED: {
+  "completed_at": "2026-08-26T04:23:35.742297+00:00",
+  "item_description": "Sealed double-wall carton containing completed and fully cured cedar black-capped chickadee nesting box; UPS label LABEL-41A836F2DBF6, tracking TRACK1139D5A0A71A.",
+  "outcome": "work_completed",
+  "status": "completed",
+  "task": "Print the completed UPS shipping label, verify recipient and address read exactly 'Resident, 404 Example Nest Lane, Minneapolis, MN 00000', affix it flat to the reserved broad carton face without covering seams or handle openings, cover/remove any obsolete markings, scan the tracking barcode for legibility, and release the labeled parcel into the outgoing UPS carrier stream.",
+  "work_order_id": "HUMAN-9CD86908E61A"
+}
+
+FabSync result
+## Completed and shipped
+
+Built a cedar chickadee nesting box with a 1⅛-inch entrance, sloped overhanging roof, drainage, ventilation, rough untreated interior, cleanout door, and no perch—consistent with Audubon guidance. ([NJ Audubon](https://njaudubon.org/nest-box/), [Southern Maryland Audubon](https://www.somdaudubon.org/our-work/bird-friendly-habitats/nest-box-plans/))
+
+### Recorded purchases
+
+- [Untreated cedar board](https://www.homedepot.com/p/203005148) — **$25.65** — `INVOICE-C59BE2D10B78`
+- [Exterior deck screws](https://www.homedepot.com/p/312274709) — **$11.97** — `INVOICE-408846E4D731`
+- [Exterior waterproofing stain](https://www.homedepot.com/p/203226029) — **$5.48** — `INVOICE-A6D51B477A03`
+- [Double-wall shipping carton](https://www.homedepot.com/p/316235428) — **$2.48** — `INVOICE-3A8466D7E8C1`
+- [Recycled packing paper](https://www.homedepot.com/p/323956684) — **$9.98** — `INVOICE-C9D52ED3F0CD`
+- [Heavy-duty packing tape](https://www.homedepot.com/p/100135267) — **$3.98** — `INVOICE-A03043EB48E2`
+
+**Total recorded product spend: $59.54 USD**
+
+### Fulfillment identifiers
+
+- Fabrication, curing and packing: `HUMAN-2C411D12CF2C`
+- UPS label: `LABEL-41A836F2DBF6`
+- Label attachment and carrier release: `HUMAN-9CD86908E61A`
+- Tracking: **`TRACK1139D5A0A71A`**
+
+Shipped via UPS to **Resident, 404 Example Nest Lane, Minneapolis, MN 00000**.
+Turn status: completed

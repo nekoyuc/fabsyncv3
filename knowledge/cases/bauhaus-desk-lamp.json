@@ -1,0 +1,46 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+  "path_base": "knowledge/",
+  "cases": [
+    {
+      "case_id": "BH-C01",
+      "version": 1,
+      "title": "Review challenges production/render agreement",
+      "source_references": [
+        {
+          "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+          "source_id": "BH-S003",
+          "sha256": "5774dd4f6a3c12585a4ae6caa5b78eb60dbcd6ad3a47b3b53f1904d913a827ec"
+        },
+        {
+          "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+          "source_id": "BH-S004",
+          "sha256": "d60d11c8c364e3278e697d8abb199956977e8095c58a55bce3dbab4df6de9b77"
+        },
+        {
+          "project_id": "f663a46a-b40a-454d-8198-76ccbccf552b",
+          "source_id": "BH-S005",
+          "sha256": "9633e44b112b0e5b4c2aaf319b079060b3ab84d2626a9fc236cf01d5cb447b8c"
+        }
+      ],
+      "related_observation_ids": [
+        "BH-OBS-001"
+      ],
+      "observation": "R1 asks for geometry, render and fabrication evidence revisions. R2 reports persistent discrepancies and withholds approval.",
+      "interpretation": "Adds documentary support to the saved-artifact and evidence-boundary lessons; it is not a new independent physical test.",
+      "physical_work_observed": false,
+      "chronology_precision": "saved revision/stage order; not workshop timing",
+      "related_lesson_ids": [
+        "FS-L-RC-006",
+        "RC-L008"
+      ],
+      "assessed_by": "assistant: documentary review",
+      "assessed_at": "2026-09-18T22:38:02.805659+00:00",
+      "limitations": [
+        "Original checks were not rerun in this extraction. A saved reviewer report remains attributed to its author.",
+        "No completed human core learning session or measured transfer benefit."
+      ]
+    }
+  ]
+}

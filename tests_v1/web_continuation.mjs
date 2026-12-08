@@ -1,0 +1,45 @@
+import {createRequire} from 'node:module';
+import {spawn} from 'node:child_process';
+import {mkdir} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const require=createRequire(import.meta.url),{chromium}=require(process.env.PLAYWRIGHT_PATH || 'playwright');
+const fixture=spawn('python3',['tests/web_fixture.py'],{env:{...process.env,PYTHONPATH:'src',FABSYNC_CONTINUATION_FIXTURE:'1'},stdio:['ignore','pipe','inherit']});
+let browser;
+try {
+  const url=await new Promise((resolve,reject)=>{let out='';fixture.stdout.on('data',c=>{out+=c;if(out.includes('\n'))resolve(out.split('\n')[0]);});fixture.on('exit',code=>reject(new Error(`Fixture exited ${code}`)));});
+  browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+  const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  const snapshot=async()=>(await page.request.get(url+'/api/projects/studio-lamp')).json();
+  const until=async(predicate)=>{const end=Date.now()+15000;while(Date.now()<end){const s=await snapshot();if(predicate(s))return s;await new Promise(r=>setTimeout(r,100));}throw Error('State wait timed out');};
+  await page.goto(url+'/#overview');
+  await page.getByRole('button',{name:'Start project',exact:true}).click();
+  const during=await until(s=>s.jobs.some(j=>j.component==='procuring'));
+  assert.equal(during.jobs.find(j=>j.component==='discovery').status,'running');
+  assert.ok(during.jobs.some(j=>j.trigger==='manager_results'));
+  await page.locator('#project-status').getByText('Waiting on a prerequisite',{exact:true}).waitFor();
+  await page.locator('#project-status').getByText('Waiting for the physical camera sample before hardware tests.',{exact:true}).waitFor();
+  const first=await snapshot();
+  assert.equal(first.jobs.filter(j=>j.trigger==='project_start').length,1);
+  assert.ok(first.jobs.every(j=>j.status==='complete'));
+  assert.equal(first.jobs.filter(j=>j.trigger==='manager_results').length,3);
+  await mkdir('/tmp/fabsync-web-qa',{recursive:true});
+  await page.screenshot({path:'/tmp/fabsync-web-qa/continuation-blocker.png'});
+  // Explicit pause holds automatic follow-ups; Resume returns the saved results once.
+  await page.getByRole('button',{name:'Start project',exact:true}).click();
+  await until(s=>s.jobs.slice(first.jobs.length).filter(j=>j.component!=='orchestrator' && j.status==='running').length===2);
+  await page.getByRole('button',{name:'Pause after current tasks finish',exact:true}).click();
+  await page.locator('#project-status').getByText('Project paused',{exact:true}).waitFor();
+  const paused=await snapshot(),held=paused.jobs.filter(j=>j.status==='held');
+  assert.equal(held.filter(j=>j.trigger==='manager_results').length,1);
+  assert.equal(paused.project_status.running,0);
+  await page.getByRole('button',{name:'Resume project',exact:true}).click();
+  await page.locator('#project-status').getByText('Waiting on a prerequisite',{exact:true}).waitFor();
+  const done=await snapshot();
+  assert.ok(done.jobs.every(j=>j.status==='complete'));
+  assert.equal(done.jobs.filter(j=>j.trigger==='project_start').length,2);
+  const results=done.jobs.filter(j=>j.trigger==='manager_results').flatMap(j=>j.review_result_ids);
+  assert.equal(new Set(results).size,results.length);
+  assert.equal(errors.length,0,errors.join('\n'));
+  console.log('Continuation UI passed: Procuring starts while Discovery runs; automatic handoff, explicit blocker, pause/held/resume, no duplicate results.');
+} finally {await browser?.close();fixture.kill('SIGINT');}

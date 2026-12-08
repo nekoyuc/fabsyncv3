@@ -1,0 +1,9 @@
+# Model B stand: clarification of the bench result
+
+Workshop request `cd633cc2b1af475c`, origin `d90ac5fa792643bd`, remained completed. In event 471 (operator reply at 2026-11-29 00:33:21 UTC), the Workshop said: “yes of course it is the actual model B. yes the stand sit flat and the strip rest on the shelf with both ties in place (both are visible and can be inferred from the photos)”. No new photo was attached.
+
+The [front](../uploads/f4c5740999fb4be0/v1/image.jpg) and [side](../uploads/ad1c480448714b8a/v1/image.jpg) photos corroborate a fabricated stand and rough seating of the actual Model B. The pictured board has a lens, connector and third bore; it is not the two-hole inert strip. The Workshop reports flat footing and tied strip seating, but its reference to these same photos leaves unclear whether a separate inert-strip check occurred. Mark that result **operator-reported, not confirmed as a separate dummy check**. The photos do not establish safe contact, stable footing on the intended table, independent keeper engagement, or mated lead clearance and strain relief.
+
+The confirmed real-board placement was outside the [one-print, inert-strip-only release](model-b-stand-print-receipt-d90ac5fa.json). It is not a camera-use release. Do not repeat the print or bench test, or request camera movement, fitting, power or capture under this release.
+
+The Physical Booth owner retains the evidence. Jamie’s existing location observation `227876a9521e4c90` is still the next input for the [stationary SIDE handoff](../outcomes/physical-booth/stationary-side-handoff-6887ece9/handoff.md). The passive kit can be laid out unplugged where available, with the camera untouched. Review any no-cost handoff and the narrow unpowered fit decision once access and attendance are established. No change to capture authority or session limits.

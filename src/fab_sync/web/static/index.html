@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233c32">
+  <meta name="description" content="FabSync — a shared workspace for people, agents, and things worth making.">
+  <title>FabSync 3 · Project workspace</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/appearance.css">
+  <link rel="stylesheet" href="/outcomes.css">
+  <link rel="stylesheet" href="/project_maps.css">
+  <script src="/vendor/markdown-it.min.js"></script>
+  <script src="/vendor/highlight.min.js"></script>
+  <link rel="stylesheet" href="/v3.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to workspace</a>
+  <div id="app"><div class="loading workspace-loading" role="status"><span class="loading-spinner" aria-hidden="true"></span><span>Opening your workspace…</span></div></div>
+  <div id="project-loading" class="project-loading" role="status" aria-live="polite" hidden>
+    <div class="project-loading-card"><span class="loading-spinner" aria-hidden="true"></span><strong id="project-loading-label"></strong><p>Opening your workspace…</p></div>
+  </div>
+  <dialog id="modal" aria-label="Workspace dialog"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

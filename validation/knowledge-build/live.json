@@ -1,0 +1,20 @@
+{
+  "8767": {
+    "projects": 0,
+    "native_knowledge": true,
+    "human_learning": false,
+    "method_workshop": false
+  },
+  "8766": {
+    "projects": 4,
+    "native_knowledge": null,
+    "human_learning": true,
+    "method_workshop": true
+  },
+  "native_records": {
+    "records": [],
+    "format": "fabsync-knowledge-v3-1",
+    "legacy_imported": false
+  },
+  "native_store_created": false
+}

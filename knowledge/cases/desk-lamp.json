@@ -1,0 +1,45 @@
+{
+  "schema_version": "fabsync-learning-3",
+  "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+  "path_base": "knowledge/",
+  "cases": [
+    {
+      "case_id": "DL-C01",
+      "version": 1,
+      "title": "Client restores a visual relationship during detailed development",
+      "source_references": [
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S002",
+          "sha256": "af0e5f64a00858cbbcd0df49c1f6fe838e6e5c779a37799ada3822c15f339d47"
+        },
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S003",
+          "sha256": "86915a6e00caf75361ccade11815d7f6127591254305810a6d9326f50f358ce1"
+        },
+        {
+          "project_id": "da3f5787-6bdb-4ee3-88a2-64632e824b49",
+          "source_id": "DL-S004",
+          "sha256": "fe311c4daf0932edd202da01645ce6221f98948da6edf4fc1e8cff91a1ef421c"
+        }
+      ],
+      "related_observation_ids": [
+        "DL-OBS-001"
+      ],
+      "observation": "The saved review sequence is revise, revise, approved. The second revision feedback names a specific integrated light/circle relationship.",
+      "interpretation": "A preservation check against the approved visual baseline could make the review more targeted; its effect has not been measured.",
+      "physical_work_observed": false,
+      "chronology_precision": "saved revision/stage order; not workshop timing",
+      "related_lesson_ids": [
+        "FS-L-DL-001"
+      ],
+      "assessed_by": "assistant: documentary review",
+      "assessed_at": "2026-09-18T22:38:02.805659+00:00",
+      "limitations": [
+        "Original checks were not rerun in this extraction. A saved reviewer report remains attributed to its author.",
+        "No completed human core learning session or measured transfer benefit."
+      ]
+    }
+  ]
+}

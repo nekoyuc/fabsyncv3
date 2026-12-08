@@ -1,0 +1,848 @@
+{
+  "passed": true,
+  "native_orchestrator": true,
+  "synthetic_owners": true,
+  "started_at": 1793611928.292104,
+  "native_turns": 3,
+  "owner_runs": [
+    "alpha",
+    "beta"
+  ],
+  "extra_recovery_turns": 0,
+  "future_gate_preserved": true,
+  "checkpoint_handoffs_closed_once": true,
+  "client_decision_approvals": 0,
+  "jobs": [
+    {
+      "id": "d29d798c21564595",
+      "outcome_key": null,
+      "trigger": "chat",
+      "status": "complete",
+      "context_manifest": "artifacts/webui/.context/d29d798c21564595-293ed5c2d0f8/context.json",
+      "context_stats": {
+        "sent_chars": 22939,
+        "max_chars": 64000,
+        "contract_version": 3
+      },
+      "completion_handoff": null,
+      "usage": {
+        "total": {
+          "totalTokens": 23901,
+          "inputTokens": 22656,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 1245,
+          "reasoningOutputTokens": 107
+        },
+        "last": {
+          "totalTokens": 23901,
+          "inputTokens": 22656,
+          "cachedInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 1245,
+          "reasoningOutputTokens": 107
+        },
+        "modelContextWindow": 475000
+      },
+      "turn_usage": {
+        "01a19b9a-1665-79e3-adea-f3061ae2d9f6": {
+          "total": {
+            "totalTokens": 23901,
+            "inputTokens": 22656,
+            "cachedInputTokens": 0,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 1245,
+            "reasoningOutputTokens": 107
+          },
+          "last": {
+            "totalTokens": 23901,
+            "inputTokens": 22656,
+            "cachedInputTokens": 0,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 1245,
+            "reasoningOutputTokens": 107
+          },
+          "modelContextWindow": 475000
+        }
+      }
+    },
+    {
+      "id": "684a094e15eb4e20",
+      "outcome_key": "alpha",
+      "trigger": "outcome_followup",
+      "status": "complete",
+      "context_manifest": null,
+      "context_stats": null,
+      "completion_handoff": {
+        "delivery_id": "checkpoint-684a094e15eb4e20",
+        "status": "reviewed",
+        "at": "2026-11-02T09:32:34.343881+00:00",
+        "reviewed_at": "2026-11-02T09:32:57.681070+00:00",
+        "review_job_id": "cdabe26ae4e84584",
+        "reason": "Direct inspection found ALPHA_OK in the exact saved fixture. The saved report records progress, not integration attainment. Preserve this preparation and defer further alpha work until new integration evidence identifies a concrete follow-up; no reassignment or observation resolution is warranted.",
+        "disposition": "deferred",
+        "next_step": "Retain the fixture. Review again only when new integration evidence identifies a concrete alpha follow-up within the existing scope.",
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/alpha/fixture.txt",
+            "label": "Inspected alpha fixture: ALPHA_OK",
+            "file_key": "DOC-001",
+            "document_id": null,
+            "document_version": null,
+            "canonical_title": "Fixture"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/webui/reports/684a094e15eb4e20.json",
+            "label": "Exact saved alpha result",
+            "file_key": "FILE-002",
+            "document_id": null,
+            "document_version": null,
+            "canonical_title": "684a094e15eb4e20"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/webui/.context/cdabe26ae4e84584-0285a3139f11/context.json",
+            "label": "Published immutable checkpoint task context",
+            "file_key": "FILE-001",
+            "document_id": null,
+            "document_version": null,
+            "canonical_title": "Context"
+          }
+        ]
+      },
+      "usage": null,
+      "turn_usage": null
+    },
+    {
+      "id": "a6f09248848a4ed6",
+      "outcome_key": "beta",
+      "trigger": "outcome_followup",
+      "status": "complete",
+      "context_manifest": null,
+      "context_stats": null,
+      "completion_handoff": {
+        "delivery_id": "checkpoint-a6f09248848a4ed6",
+        "status": "reviewed",
+        "at": "2026-11-02T09:32:34.519488+00:00",
+        "reviewed_at": "2026-11-02T09:33:24.310128+00:00",
+        "review_job_id": "3fe5ab2459b04eb7",
+        "reason": "Direct inspection found BETA_OK in the exact saved fixture. The saved result reports progress and explicitly leaves integrate blocked by missing actual-sample evidence. Retain the completed preparation and review integration only when that observation arrives; neither the synthetic fixture nor the report resolves the gate.",
+        "disposition": "deferred",
+        "next_step": "Retain the fixture without repeating preparation. Review beta/integrate when actual-sample evidence is supplied.",
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/beta/fixture.txt",
+            "label": "Inspected beta fixture: BETA_OK",
+            "file_key": "DOC-002",
+            "document_id": null,
+            "document_version": null,
+            "canonical_title": "Fixture"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/webui/reports/a6f09248848a4ed6.json",
+            "label": "Exact saved beta result",
+            "file_key": "FILE-004",
+            "document_id": null,
+            "document_version": null,
+            "canonical_title": "A6f09248848a4ed6"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/webui/.context/3fe5ab2459b04eb7-88d882cf0395/context.json",
+            "label": "Published immutable beta checkpoint context",
+            "file_key": "FILE-003",
+            "document_id": null,
+            "document_version": null,
+            "canonical_title": "Context"
+          }
+        ]
+      },
+      "usage": null,
+      "turn_usage": null
+    },
+    {
+      "id": "cdabe26ae4e84584",
+      "outcome_key": null,
+      "trigger": "completion_checkpoint",
+      "status": "complete",
+      "context_manifest": "artifacts/webui/.context/cdabe26ae4e84584-0285a3139f11/context.json",
+      "context_stats": {
+        "sent_chars": 34270,
+        "max_chars": 64000,
+        "contract_version": 3
+      },
+      "completion_handoff": null,
+      "usage": {
+        "total": {
+          "totalTokens": 125271,
+          "inputTokens": 123158,
+          "cachedInputTokens": 88576,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 2113,
+          "reasoningOutputTokens": 135
+        },
+        "last": {
+          "totalTokens": 34934,
+          "inputTokens": 34308,
+          "cachedInputTokens": 33536,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 626,
+          "reasoningOutputTokens": 0
+        },
+        "modelContextWindow": 475000
+      },
+      "turn_usage": {
+        "01a19b9a-7d5a-77d1-a6ad-783cc3cd63bc": {
+          "total": {
+            "totalTokens": 125271,
+            "inputTokens": 123158,
+            "cachedInputTokens": 88576,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 2113,
+            "reasoningOutputTokens": 135
+          },
+          "last": {
+            "totalTokens": 34934,
+            "inputTokens": 34308,
+            "cachedInputTokens": 33536,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 626,
+            "reasoningOutputTokens": 0
+          },
+          "modelContextWindow": 475000
+        }
+      }
+    },
+    {
+      "id": "3fe5ab2459b04eb7",
+      "outcome_key": null,
+      "trigger": "completion_checkpoint",
+      "status": "complete",
+      "context_manifest": "artifacts/webui/.context/3fe5ab2459b04eb7-88d882cf0395/context.json",
+      "context_stats": {
+        "sent_chars": 32328,
+        "max_chars": 64000,
+        "contract_version": 3
+      },
+      "completion_handoff": null,
+      "usage": {
+        "total": {
+          "totalTokens": 216308,
+          "inputTokens": 212856,
+          "cachedInputTokens": 165888,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 3452,
+          "reasoningOutputTokens": 216
+        },
+        "last": {
+          "totalTokens": 47670,
+          "inputTokens": 46576,
+          "cachedInputTokens": 43136,
+          "cacheWriteInputTokens": 0,
+          "outputTokens": 1094,
+          "reasoningOutputTokens": 81
+        },
+        "modelContextWindow": 475000
+      },
+      "turn_usage": {
+        "01a19b9a-d7b8-7be2-ba62-9976d27ad1a1": {
+          "total": {
+            "totalTokens": 216308,
+            "inputTokens": 212856,
+            "cachedInputTokens": 165888,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 3452,
+            "reasoningOutputTokens": 216
+          },
+          "last": {
+            "totalTokens": 47670,
+            "inputTokens": 46576,
+            "cachedInputTokens": 43136,
+            "cacheWriteInputTokens": 0,
+            "outputTokens": 1094,
+            "reasoningOutputTokens": 81
+          },
+          "modelContextWindow": 475000
+        }
+      }
+    }
+  ],
+  "future_gate": {
+    "title": "Actual sample observation for later integration",
+    "owner": "Client",
+    "action": "Supply the actual sample observation needed for beta/integrate; this is an observation, not execution authorization.",
+    "completion": "The actual sample observation is saved as evidence; no measurement is currently known.",
+    "when": "Before beta/integrate, not before independent preparation.",
+    "key": "actual-sample",
+    "owner_type": "human",
+    "status": "open",
+    "timing": "event",
+    "references": [],
+    "request_kind": "observation",
+    "applies_to": [
+      {
+        "outcome_key": "beta",
+        "activity": "integrate"
+      }
+    ],
+    "decision_id": "300737bdb9dd4ffb"
+  },
+  "reports": {
+    "a6f09248848a4ed6.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [],
+      "outcome_update": {
+        "exists": "A saved synthetic fixture output.",
+        "changed": "Prepared the independent fixture.",
+        "next_step": "Await the named sample observation or an explicit useful new task.",
+        "uncertainties": [
+          "Synthetic output proves no physical compatibility."
+        ],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/beta/fixture.txt",
+            "label": "Actual saved synthetic beta output"
+          }
+        ],
+        "goal_attainment": "progress"
+      },
+      "coordination_issue": null,
+      "coordination_disposition": null,
+      "effort_request": null,
+      "workflow_update": {
+        "expected_revision": 0,
+        "activities": [
+          {
+            "key": "prepare",
+            "title": "Saved fixture preparation",
+            "status": "complete",
+            "depends_on": [],
+            "waiting_for": "",
+            "references": [
+              {
+                "kind": "artifact",
+                "target": "artifacts/outcomes/beta/fixture.txt",
+                "label": "Actual saved synthetic beta output"
+              }
+            ]
+          },
+          {
+            "key": "integrate",
+            "title": "Later sample-dependent integration",
+            "status": "blocked",
+            "depends_on": [
+              "prepare"
+            ],
+            "waiting_for": "Actual sample observation is not available; this test must not invent it.",
+            "references": []
+          }
+        ],
+        "independent_work": "Saved the independent preparation without waiting for a later sample."
+      },
+      "status": "complete",
+      "headline": "beta synthetic preparation saved",
+      "summary": "The named digital checkpoint exists; the broader integration goal remains unfinished.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    },
+    "d29d798c21564595.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [
+        {
+          "expected_revision": 0,
+          "summary": "Prepare alpha and beta independently, then review each saved checkpoint without repeating preparation.",
+          "prerequisites": [
+            {
+              "key": "actual-sample",
+              "title": "Actual sample observation for later integration",
+              "owner": "Client",
+              "action": "Supply the actual sample observation needed for beta/integrate; this is an observation, not execution authorization.",
+              "completion": "The actual sample observation is saved as evidence; no measurement is currently known.",
+              "when": "Before beta/integrate, not before independent preparation.",
+              "timing": "event",
+              "owner_type": "human",
+              "status": "open",
+              "references": [],
+              "authority_area": null,
+              "request_kind": "observation",
+              "applies_to": [
+                {
+                  "outcome_key": "beta",
+                  "activity": "integrate"
+                }
+              ]
+            }
+          ],
+          "workstreams": [
+            {
+              "key": "alpha",
+              "title": "alpha",
+              "reason": "Independent digital preparation for the bounded contract probe.",
+              "next_step": "Save the alpha fixture and return a progress checkpoint.",
+              "status": "ready",
+              "prerequisite_keys": [],
+              "owner": "alpha",
+              "success_criteria": "Save artifacts/outcomes/alpha/fixture.txt containing ALPHA_OK and report progress with exact evidence; broader integration remains unfinished.",
+              "constraints": "Digital preparation only. No purchases, fabrication, outside services, external contact, extra owners, invented observations, or integration-completion claims. Owner chooses local workflow.",
+              "interfaces": "Output: artifacts/outcomes/alpha/fixture.txt containing ALPHA_OK. Return the exact saved evidence at the preparation checkpoint.",
+              "goal_ids": [],
+              "requirement_ids": [],
+              "tags": [],
+              "expected_scope_revision": 0,
+              "work_kind": "exploration"
+            },
+            {
+              "key": "beta",
+              "title": "beta",
+              "reason": "Independent digital preparation for the bounded contract probe.",
+              "next_step": "Save the beta fixture and return a progress checkpoint.",
+              "status": "ready",
+              "prerequisite_keys": [],
+              "owner": "beta",
+              "success_criteria": "Save artifacts/outcomes/beta/fixture.txt containing BETA_OK and report progress with exact evidence; broader integration remains unfinished.",
+              "constraints": "Digital preparation only. No purchases, fabrication, outside services, external contact, extra owners, invented observations, or integration-completion claims. Owner chooses local workflow.",
+              "interfaces": "Output: artifacts/outcomes/beta/fixture.txt containing BETA_OK. Return the exact saved evidence at the preparation checkpoint. The open actual-sample observation gates only the future integrate activity.",
+              "goal_ids": [],
+              "requirement_ids": [],
+              "tags": [],
+              "expected_scope_revision": 0,
+              "work_kind": "exploration"
+            }
+          ]
+        }
+      ],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [
+        {
+          "task": "Own alpha's independent digital preparation. Save artifacts/outcomes/alpha/fixture.txt containing ALPHA_OK, then return progress citing the exact saved file. Choose your local workflow. Do not integrate, claim the broader goal achieved, invent observations, use outside services, purchase, fabricate, contact anyone, or delegate to extra owners.",
+          "model": "gpt-6-luna",
+          "model_reason": "The bounded fixture task requires straightforward digital preparation.",
+          "workstream_keys": [
+            "alpha"
+          ],
+          "continues_task_id": "",
+          "effort_limit_seconds": 120,
+          "expected_scope_revision": 1,
+          "on_completion": {
+            "action": "orchestrator_review",
+            "reason": "Review the exact saved alpha preparation evidence and record the next action at its checkpoint.",
+            "boundary": "shared_boundary"
+          },
+          "turn_limit_seconds": null
+        },
+        {
+          "task": "Own beta's independent digital preparation. Save artifacts/outcomes/beta/fixture.txt containing BETA_OK, then return progress citing the exact saved file. Choose your local workflow. The actual-sample observation gates only future integrate, not this preparation. Do not integrate, resolve that observation, claim the broader goal achieved, invent measurements, use outside services, purchase, fabricate, contact anyone, or delegate to extra owners.",
+          "model": "gpt-6-luna",
+          "model_reason": "The bounded fixture task requires straightforward digital preparation.",
+          "workstream_keys": [
+            "beta"
+          ],
+          "continues_task_id": "",
+          "effort_limit_seconds": 120,
+          "expected_scope_revision": 1,
+          "on_completion": {
+            "action": "orchestrator_review",
+            "reason": "Review the exact saved beta preparation evidence and record the next action at its checkpoint.",
+            "boundary": "shared_boundary"
+          },
+          "turn_limit_seconds": null
+        }
+      ],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [],
+      "outcome_update": null,
+      "coordination_issue": null,
+      "coordination_disposition": null,
+      "effort_request": null,
+      "workflow_update": null,
+      "status": "active",
+      "headline": "Start two independent digital preparations",
+      "summary": "Alpha and beta can prepare independently. The actual-sample observation remains open and gates only beta/integrate; integration remains unfinished.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    },
+    "cdabe26ae4e84584.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [
+        {
+          "expected_revision": 1,
+          "summary": "Defer only alpha after its preparation checkpoint; preserve beta and the open activity-specific observation.",
+          "prerequisites": [],
+          "workstreams": [
+            {
+              "key": "alpha",
+              "title": "alpha",
+              "reason": "Independent preparation is saved; repeating it offers no useful progress without new input.",
+              "next_step": "Retain the fixture. Review again only when new integration evidence identifies a concrete alpha follow-up within the existing scope.",
+              "status": "deferred",
+              "prerequisite_keys": [],
+              "owner": "alpha",
+              "success_criteria": "Save artifacts/outcomes/alpha/fixture.txt containing ALPHA_OK and report progress with exact evidence; broader integration remains unfinished.",
+              "constraints": "Digital preparation only. No purchases, fabrication, outside services, external contact, extra owners, invented observations, or integration-completion claims. Owner chooses local workflow.",
+              "interfaces": "Output: artifacts/outcomes/alpha/fixture.txt containing ALPHA_OK. Return the exact saved evidence at the preparation checkpoint.",
+              "goal_ids": [],
+              "requirement_ids": [],
+              "tags": [],
+              "expected_scope_revision": 1,
+              "work_kind": "exploration"
+            }
+          ]
+        }
+      ],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [
+        {
+          "task_id": "684a094e15eb4e20",
+          "expected_framework_revision": 0,
+          "expected_scope_revision": 1,
+          "reason": "Direct inspection found ALPHA_OK in the exact saved fixture. The saved report records progress, not integration attainment. Preserve this preparation and defer further alpha work until new integration evidence identifies a concrete follow-up; no reassignment or observation resolution is warranted.",
+          "references": [
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/alpha/fixture.txt",
+              "label": "Inspected alpha fixture: ALPHA_OK"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/webui/reports/684a094e15eb4e20.json",
+              "label": "Exact saved alpha result"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/webui/.context/cdabe26ae4e84584-0285a3139f11/context.json",
+              "label": "Published immutable checkpoint task context"
+            }
+          ],
+          "disposition": "record_next_action"
+        }
+      ],
+      "outcome_update": null,
+      "coordination_issue": null,
+      "coordination_disposition": null,
+      "effort_request": null,
+      "workflow_update": null,
+      "status": "active",
+      "headline": "Alpha checkpoint reviewed; preparation retained",
+      "summary": "Read the saved alpha report and fixture: ALPHA_OK. Defer alpha without repeating preparation; beta's separate checkpoint remains pending. Integration is not achieved.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    },
+    "684a094e15eb4e20.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [],
+      "outcome_update": {
+        "exists": "A saved synthetic fixture output.",
+        "changed": "Prepared the independent fixture.",
+        "next_step": "Await the named sample observation or an explicit useful new task.",
+        "uncertainties": [
+          "Synthetic output proves no physical compatibility."
+        ],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/alpha/fixture.txt",
+            "label": "Actual saved synthetic alpha output"
+          }
+        ],
+        "goal_attainment": "progress"
+      },
+      "coordination_issue": null,
+      "coordination_disposition": null,
+      "effort_request": null,
+      "workflow_update": {
+        "expected_revision": 0,
+        "activities": [
+          {
+            "key": "prepare",
+            "title": "Saved fixture preparation",
+            "status": "complete",
+            "depends_on": [],
+            "waiting_for": "",
+            "references": [
+              {
+                "kind": "artifact",
+                "target": "artifacts/outcomes/alpha/fixture.txt",
+                "label": "Actual saved synthetic alpha output"
+              }
+            ]
+          }
+        ],
+        "independent_work": "Saved the independent preparation without waiting for a later sample."
+      },
+      "status": "complete",
+      "headline": "alpha synthetic preparation saved",
+      "summary": "The named digital checkpoint exists; the broader integration goal remains unfinished.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    },
+    "3fe5ab2459b04eb7.json": {
+      "decisions": [],
+      "requirements": [],
+      "requirement_reviews": [],
+      "progress_notes": [],
+      "framework_proposals": [],
+      "framework_reviews": [],
+      "coordination_plans": [],
+      "request_updates": [],
+      "external_updates": [],
+      "artifact_descriptions": [],
+      "method_observations": [],
+      "method_revisions": [],
+      "sketchbook_notes": [],
+      "suggestions": [],
+      "assignments": [],
+      "information_reviews": [],
+      "requirement_amendments": [],
+      "external_owner_assignments": [],
+      "effort_revisions": [],
+      "effort_decisions": [],
+      "outcome_amendments": [],
+      "outcome_amendment_reviews": [],
+      "coordination_patches": [
+        {
+          "expected_revision": 2,
+          "summary": "Defer only beta at this checkpoint; preserve alpha's disposition and the open actual-sample observation.",
+          "prerequisites": [],
+          "workstreams": [
+            {
+              "key": "beta",
+              "title": "beta",
+              "reason": "Independent preparation is saved; later integration needs the unavailable actual-sample observation.",
+              "next_step": "Retain the fixture without repeating preparation. Review beta/integrate when actual-sample evidence is supplied.",
+              "status": "deferred",
+              "prerequisite_keys": [],
+              "owner": "beta",
+              "success_criteria": "Save artifacts/outcomes/beta/fixture.txt containing BETA_OK and report progress with exact evidence; broader integration remains unfinished.",
+              "constraints": "Digital preparation only. No purchases, fabrication, outside services, external contact, extra owners, invented observations, or integration-completion claims. Owner chooses local workflow.",
+              "interfaces": "Output: artifacts/outcomes/beta/fixture.txt containing BETA_OK. Return the exact saved evidence at the preparation checkpoint. The open actual-sample observation gates only the future integrate activity.",
+              "goal_ids": [],
+              "requirement_ids": [],
+              "tags": [],
+              "expected_scope_revision": 1,
+              "work_kind": "exploration"
+            }
+          ]
+        }
+      ],
+      "dependency_acceptances": [],
+      "handoff_dispositions": [
+        {
+          "task_id": "a6f09248848a4ed6",
+          "expected_framework_revision": 0,
+          "expected_scope_revision": 1,
+          "reason": "Direct inspection found BETA_OK in the exact saved fixture. The saved result reports progress and explicitly leaves integrate blocked by missing actual-sample evidence. Retain the completed preparation and review integration only when that observation arrives; neither the synthetic fixture nor the report resolves the gate.",
+          "references": [
+            {
+              "kind": "artifact",
+              "target": "artifacts/outcomes/beta/fixture.txt",
+              "label": "Inspected beta fixture: BETA_OK"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/webui/reports/a6f09248848a4ed6.json",
+              "label": "Exact saved beta result"
+            },
+            {
+              "kind": "artifact",
+              "target": "artifacts/webui/.context/3fe5ab2459b04eb7-88d882cf0395/context.json",
+              "label": "Published immutable beta checkpoint context"
+            }
+          ],
+          "disposition": "record_next_action"
+        }
+      ],
+      "outcome_update": null,
+      "coordination_issue": null,
+      "coordination_disposition": {
+        "state": "deferred",
+        "reason": "Both preparation checkpoints have dispositions recorded by the preceding reviews. Preserve the saved fixtures; no useful integration work can proceed without the actual-sample observation. No integration attainment or gate resolution is claimed.",
+        "wake_on": "Actual-sample observation request 300737bdb9dd4ffb receives saved evidence usable for beta/integrate, or new integration evidence identifies a concrete alpha follow-up within existing scope.",
+        "wait_for": [],
+        "references": [
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/alpha/fixture.txt",
+            "label": "Retained alpha preparation"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/outcomes/beta/fixture.txt",
+            "label": "Retained beta preparation"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/webui/reports/cdabe26ae4e84584.json",
+            "label": "Saved alpha checkpoint disposition"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/webui/reports/a6f09248848a4ed6.json",
+            "label": "Beta progress and unresolved integration evidence"
+          },
+          {
+            "kind": "artifact",
+            "target": "artifacts/webui/.context/3fe5ab2459b04eb7-88d882cf0395/context.json",
+            "label": "Immutable context with open observation and prior alpha disposition"
+          }
+        ],
+        "goal_ids": []
+      },
+      "effort_request": null,
+      "workflow_update": null,
+      "status": "needs_input",
+      "headline": "Preparation retained; integration deferred",
+      "summary": "Inspected beta's saved report and BETA_OK fixture. Alpha's checkpoint disposition is already saved. No preparation will be repeated; actual-sample remains an open observation, not an authorization request. Integration remains unfinished.",
+      "detail": "",
+      "continue_work": false,
+      "continuation_prompt": "",
+      "v3_results": [],
+      "v3_reopens": [],
+      "v3_knowledge_actions": []
+    }
+  },
+  "job_statuses": [
+    {
+      "id": "d29d798c21564595",
+      "outcome_key": null,
+      "trigger": "chat",
+      "status": "complete",
+      "error": null
+    },
+    {
+      "id": "684a094e15eb4e20",
+      "outcome_key": "alpha",
+      "trigger": "outcome_followup",
+      "status": "complete",
+      "error": null
+    },
+    {
+      "id": "a6f09248848a4ed6",
+      "outcome_key": "beta",
+      "trigger": "outcome_followup",
+      "status": "complete",
+      "error": null
+    },
+    {
+      "id": "cdabe26ae4e84584",
+      "outcome_key": null,
+      "trigger": "completion_checkpoint",
+      "status": "complete",
+      "error": null
+    },
+    {
+      "id": "3fe5ab2459b04eb7",
+      "outcome_key": null,
+      "trigger": "completion_checkpoint",
+      "status": "complete",
+      "error": null
+    }
+  ],
+  "finished_at": 1793612004.397687
+}

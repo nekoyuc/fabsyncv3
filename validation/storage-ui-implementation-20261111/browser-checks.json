@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "fixture": "Disposable projects and blocked/failing catalog responses; no real project writes or model calls",
+  "checks": [
+    "Project status usable before catalog completes",
+    "Project switch rejects earlier project catalog response",
+    "Chat draft preserved after delayed catalog",
+    "Unsaved note title and body preserved after delayed/failing catalog",
+    "Catalog errors keep project status connected",
+    "Manual Refresh files recovers catalog"
+  ],
+  "live": {
+    "connection": "Connected",
+    "fileCount": "6291 files · Page 1 of 252",
+    "project": "auto-photo-booth-9",
+    "status": "Project paused\n\nNo agents running · 2 held tasks. Saved work continues when you resume.\n\nNext actions & owners\nResume project\nPause after current tasks finish\nStop project"
+  },
+  "errors": []
+}

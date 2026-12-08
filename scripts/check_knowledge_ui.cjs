@@ -1,0 +1,91 @@
+const {chromium}=require('../runtime/browser/node_modules/playwright-core');
+const {spawn}=require('node:child_process');
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),out=path.join(root,'validation/knowledge-build');fs.mkdirSync(out,{recursive:true});
+const server=spawn('python3',[path.join(__dirname,'knowledge_ui_fixture.py')],{cwd:root,stdio:['ignore','pipe','pipe']});
+const ready=new Promise((resolve,reject)=>{let text='';server.stdout.on('data',b=>{text+=b;try{resolve(JSON.parse(text.split('\n')[0]));}catch{}});server.on('exit',c=>reject(new Error('Fixture exited '+c)));server.stderr.on('data',b=>process.stderr.write(b));});
+let browser;
+(async()=>{
+  const fixture=await ready;
+  browser=await chromium.launch({executablePath:'/opt/google/chrome/chrome',headless:true,args:['--no-sandbox','--disable-dev-shm-usage']});
+  const context=await browser.newContext({viewport:{width:1440,height:1000}}),page=await context.newPage();
+  const errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const get=async p=>(await context.request.get(fixture.url+p)).json();
+  const bootstrap=await get('/api/bootstrap');assert.equal(bootstrap.projects.length,0);
+  const post=async(p,data)=>{const r=await context.request.post(fixture.url+p,{headers:{'X-FabSync-Token':bootstrap.token},data});assert(r.ok(),await r.text());return r.json();};
+  await page.goto(fixture.url+'/#resources/knowledge');
+  await page.getByRole('heading',{name:'No matching knowledge yet'}).waitFor();
+  assert(!fs.existsSync(path.join(fixture.root,'knowledge/v3/library.sqlite3')),'Empty reads must not create a library');
+  assert.equal(await page.getByRole('button',{name:/Method|Learning/}).count(),0);
+  await page.getByRole('button',{name:'Retain knowledge',exact:true}).click();
+  const form=page.locator('[data-knowledge-form="record"]');
+  await form.getByLabel('Title',{exact:true}).fill('Sentinel decoder observation');
+  await form.getByLabel('Useful finding, context or claim').fill('A fresh digital observation; no physical claim.');
+  await form.getByLabel('Subjects (comma separated)').fill('software execution, resource use');
+  await form.locator('summary').click();
+  const quality=[{dimension:'support',assessment:'tentative',basis:'Synthetic trial only.'},{dimension:'transfer',assessment:'unknown',basis:''}];
+  await form.getByLabel('Quality assessments').fill(JSON.stringify(quality));
+  let dropped=false;
+  await page.route('**/api/knowledge/v3/records',async route=>{
+    if(route.request().method()==='POST'&&!dropped){dropped=true;await route.fetch();await route.abort('failed');}else await route.continue();
+  });
+  await form.getByRole('button',{name:'Save knowledge',exact:true}).click();
+  await page.locator('#toast.error').waitFor();
+  assert.equal(await form.getByLabel('Title',{exact:true}).inputValue(),'Sentinel decoder observation','A failed response preserves the draft');
+  await form.getByRole('button',{name:'Save knowledge',exact:true}).click();
+  await page.locator('[data-knowledge-record]').waitFor();
+  let records=(await get('/api/knowledge/v3/records')).records;assert.equal(records.length,1,'Retry has one record');
+  const digital=records[0];assert.equal(digital.version,1);
+  assert.equal(await page.locator('[data-knowledge-form="review"]').count(),0);
+  await page.getByRole('button',{name:'Revise record',exact:true}).click();
+  await form.getByLabel('Useful finding, context or claim').fill('A revised explanation with both quality assessments retained.');
+  await form.getByRole('button',{name:'Save knowledge',exact:true}).click();
+  await page.locator('[data-knowledge-record]').getByText('A revised explanation with both quality assessments retained.',{exact:true}).waitFor();
+  assert.deepEqual((await get('/api/knowledge/v3/records/'+digital.id)).quality,quality);
+  await post('/api/projects',{slug:'knowledge-evidence-fixture',brief:'Disposable browser evidence check.'});
+  const project=(await get('/api/bootstrap')).projects[0];
+  // A synthetic image checks immutable evidence delivery; it proves no physical performance.
+  const locations=JSON.parse(fs.readFileSync(path.join(fixture.root,'state/project-locations.json')));
+  const projectPath=typeof locations.projects[project.project_id]==='string'?locations.projects[project.project_id]:locations.projects[project.project_id].path;
+  const artifact=path.join(projectPath,'artifacts/preview.png');fs.mkdirSync(path.dirname(artifact),{recursive:true});
+  fs.writeFileSync(artifact,Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=','base64'));
+  const mixedValue={kind:'case',title:'Mixed physical and digital test case',content:'Digital analysis is provisional.',subjects:['coordination','physical fit'],
+    physical_content:'A reported workshop measurement; no real physical trial in this UI test.',applies_when:'Only this synthetic test.',conditions:[],exclusions:'No validated physical performance.',quality:[],state:'active',
+    evidence:[{kind:'artifact',target:'artifacts/preview.png',label:'Synthetic evidence preview',physical:false}]};
+  const mixed=await post('/api/knowledge/v3/records',{request_id:'mixed',project_slug:project.slug,value:mixedValue});
+  await page.getByRole('button',{name:'Search knowledge',exact:true}).click();
+  await page.getByRole('button',{name:mixedValue.title,exact:true}).click();
+  await page.locator('[data-knowledge-form="review"]').waitFor();
+  assert(await page.locator('.v3-result-image').evaluate(e=>e.complete&&e.naturalWidth>0));
+  fs.writeFileSync(artifact,'Changed original evidence');
+  const imageURL=await page.locator('.v3-result-image').getAttribute('src');
+  assert.equal((await context.request.get(fixture.url+imageURL)).status(),200);
+  const before=await get('/api/projects/'+project.slug);
+  await page.getByLabel('Physical content review notes').fill('Content checked only for the synthetic review test.');
+  await page.getByRole('button',{name:'Save physical content review',exact:true}).click();
+  await page.getByText('Content review: confirmed',{exact:true}).waitFor();
+  let current=await get('/api/knowledge/v3/records/'+mixed.id);
+  const savedValue=r=>Object.fromEntries(['kind','title','content','physical_content','subjects','applies_when','conditions','exclusions','quality','state'].map(k=>[k,r[k]]));
+  const nonphysical={...savedValue(current),id:current.id,expected_version:current.version,content:'Updated software explanation.',evidence:current.evidence.map(e=>e.reuse_reference)};
+  await post('/api/knowledge/v3/records',{request_id:'nonphysical',project_slug:project.slug,value:nonphysical});
+  current=await get('/api/knowledge/v3/records/'+mixed.id);assert.equal(current.physical_review.status,'confirmed');
+  await post('/api/knowledge/v3/records',{request_id:'physical',project_slug:project.slug,value:{...nonphysical,expected_version:2,physical_content:'Corrected physical statement.'}});
+  current=await get('/api/knowledge/v3/records/'+mixed.id);assert.equal(current.physical_review.status,'pending');
+  // The open v1 form cannot accidentally review v3.
+  await page.getByLabel('Physical content review notes').fill('A new stale review attempt must be rejected.');
+  await page.getByRole('button',{name:'Save physical content review',exact:true}).click();
+  await page.locator('#toast.error').waitFor();
+  const after=await get('/api/projects/'+project.slug);
+  for(const k of ['jobs','outcomes','framework','authority','decisions'])assert.deepEqual(after[k],before[k],'Review/search must not change '+k);
+  await page.getByRole('button',{name:mixedValue.title,exact:true}).click();
+  await page.getByText('Corrected physical statement.',{exact:true}).waitFor();
+  await page.screenshot({path:path.join(out,'knowledge-desktop.png'),fullPage:true});
+  await page.setViewportSize({width:390,height:844});
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Knowledge must fit mobile width');
+  await page.screenshot({path:path.join(out,'knowledge-mobile.png'),fullPage:true});
+  assert.deepEqual(errors,[]);
+  fs.writeFileSync(path.join(out,'browser.json'),JSON.stringify({passed:true,blank_library:true,receipt_retry:true,quality_preserved:true,
+    physical_content_review:true,software_revision_preserves_review:true,physical_revision_resets_review:true,stale_review_rejected:true,
+    immutable_evidence:true,execution_unchanged:true,desktop_mobile:true,uncaught_errors:errors},null,2)+'\n');
+  console.log('Native Knowledge browser checks passed.');
+})().catch(e=>{console.error(e);process.exitCode=1;}).finally(async()=>{if(browser)await browser.close();server.kill('SIGINT');});

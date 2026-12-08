@@ -1,0 +1,43 @@
+{
+  "observed_at": 1793734305.9576745,
+  "jobs": [
+    {
+      "id": "5994cdcc6906418f",
+      "role": "orchestrator",
+      "status": "complete",
+      "error": null,
+      "started_at": "2026-11-03T19:29:40.383930+00:00",
+      "finished_at": "2026-11-03T19:31:32.483176+00:00"
+    },
+    {
+      "id": "45ff15c4d9ca47d8",
+      "role": "owner",
+      "status": "running",
+      "error": null,
+      "started_at": "2026-11-03T19:31:33.832195+00:00",
+      "finished_at": null
+    }
+  ],
+  "activity": [
+    {
+      "at": "2026-11-03T19:31:32.517673+00:00",
+      "title": "Resume visual drawing inspection and narrow the inquiry"
+    },
+    {
+      "at": "2026-11-03T19:31:32.976342+00:00",
+      "title": "Outcome work assigned"
+    },
+    {
+      "at": "2026-11-03T19:31:33.832220+00:00",
+      "title": "Agent session started"
+    },
+    {
+      "at": "2026-11-03T19:31:35.006248+00:00",
+      "title": "Project file access verified"
+    },
+    {
+      "at": "2026-11-03T19:31:36.408020+00:00",
+      "title": "Task context prepared"
+    }
+  ]
+}

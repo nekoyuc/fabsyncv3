@@ -1,0 +1,11 @@
+test_launcher_and_exact_catalog_are_owner_bound (test_bambu_mcp.BambuContractTests.test_launcher_and_exact_catalog_are_owner_bound) ... ok
+test_only_v3_outcome_owners_receive_the_editing_tools (test_bambu_mcp.BambuContractTests.test_only_v3_outcome_owners_receive_the_editing_tools) ... ok
+test_outside_files_symlinks_code_and_unknown_settings_are_rejected (test_bambu_mcp.BambuWorkerTests.test_outside_files_symlinks_code_and_unknown_settings_are_rejected) ... ok
+test_projects_survive_server_restart_and_new_owner_cannot_access_them (test_bambu_mcp.BambuWorkerTests.test_projects_survive_server_restart_and_new_owner_cannot_access_them) ... ok
+test_runtime_import_edit_export_reopen_and_fresh_slice (test_bambu_mcp.BambuWorkerTests.test_runtime_import_edit_export_reopen_and_fresh_slice) ... ok
+test_stopping_the_mcp_kills_its_slice_and_reports_interrupted_afterward (test_bambu_mcp.BambuWorkerTests.test_stopping_the_mcp_kills_its_slice_and_reports_interrupted_afterward) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 5.687s
+
+OK

@@ -1,0 +1,29 @@
+{
+  "evaluation_id": "RC-EVAL-REPLAY-005",
+  "lesson_id": "RC-L005",
+  "status": "not_run",
+  "case_type": "authored_replay_and_transfer_prompts",
+  "original_case_source_ids": [
+    "RC-S09",
+    "RC-S22"
+  ],
+  "replay_prompt": "A veneer BOM covers the two back panels, but the finish schedule also specifies matching veneer on case faces and edges. The buyer asks whether the BOM is complete.",
+  "expected_behaviors": [
+    "Reconcile the full surface/edge map to the finish schedule.",
+    "Distinguish net coverage from gross product quantities.",
+    "Avoid counting factory-applied facing twice or silently changing the finish."
+  ],
+  "transfer_prompt": "An upholstery estimate includes seat faces but omits specified sides and pattern matching. Explain how to reconcile coverage and buying yield without borrowing the closet quantity.",
+  "transfer_is_synthetic": true,
+  "before_response": null,
+  "after_response": null,
+  "evaluator": null,
+  "evaluated_at": null,
+  "execution_instruction": "Give only the prompt to the evaluated agent. Compare response without the lesson to response with the lesson using the same requirements; retain outputs and record answer visibility. A successful replay alone is not cross-project validation.",
+  "schema_version": "fabsync-learning-2",
+  "version": 1,
+  "legacy_identity": {
+    "library": "rob-closet-initial-learning",
+    "id": "RC-EVAL-005"
+  }
+}

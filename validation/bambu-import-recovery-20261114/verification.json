@@ -1,0 +1,87 @@
+{
+  "verified_at": "2026-11-15T05:36:07.405942+00:00",
+  "disposable_workspace": true,
+  "parts": [
+    {
+      "filename": "BC4-arm-exact-mm.stl",
+      "source_sha256": "21b788e620325190e3f07f384048cfa632d14d7865ab9e7284e39c0ebb288cc5",
+      "imported": true,
+      "revision": "f9d6bb0626254e959188b6c389035b2d",
+      "meshes": [
+        {
+          "resource_id": "3D/Objects/object_1.model#1",
+          "instance": 0,
+          "role": "normal_part",
+          "triangles": 904,
+          "bounds_mm": [
+            [
+              147.0,
+              140.0000038,
+              0.0
+            ],
+            [
+              203.0,
+              179.9999962,
+              123.4000092
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "BC4-truss-exact-mm.stl",
+      "source_sha256": "a64ceae4d989b18b4cf9960ffaddc73b455dc0b92e9e24402f480f45734a040d",
+      "imported": true,
+      "revision": "6edb7468a39c4b2eb03ca584604c352a",
+      "meshes": [
+        {
+          "resource_id": "3D/Objects/object_1.model#1",
+          "instance": 0,
+          "role": "normal_part",
+          "triangles": 2288,
+          "bounds_mm": [
+            [
+              119.1205223,
+              126.0,
+              0.0
+            ],
+            [
+              230.88115770000002,
+              194.0,
+              20.0000038
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "filename": "cube.stl",
+      "source_sha256": "7e006bc455d455d47de505e5255cb5c98e14b3b191af89439cad0b1cee86b9f5",
+      "imported": true,
+      "revision": "324bf590c03840ed9113710f8e2bfada",
+      "meshes": [
+        {
+          "resource_id": "3D/Objects/object_1.model#1",
+          "instance": 0,
+          "role": "normal_part",
+          "triangles": 868,
+          "bounds_mm": [
+            [
+              160.00001,
+              145.00001,
+              0.0
+            ],
+            [
+              190.00001,
+              175.00001,
+              30.0
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "cube_slice_status": "failed",
+  "cube_slice_error": "Studio exited 156: [2026-11-15 05:36:09.055689] [0x00007e6f048675c0] [trace]   Initializing StaticPrintConfigs\n[2026-11-15 05:36:09.145661] [0x00007e6f048675c0] [error]   found slicing or export error for partplate 1\n\nNo valid nozzle found. Please check nozzle count.\nrun found error, return -100, exit...\n",
+  "new_worker_reopens_saved_project": true
+}

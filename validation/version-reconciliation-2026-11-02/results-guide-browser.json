@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": [
+    "desktop and mobile UI",
+    "exact evidence preview",
+    "feedback retry idempotency after lost response",
+    "feedback respects pause",
+    "Guide reading leaves execution unchanged",
+    "captured image survives source change",
+    "client authority control",
+    "department-free owner creation with no tags",
+    "fresh-store blank startup"
+  ],
+  "uncaught_errors": []
+}

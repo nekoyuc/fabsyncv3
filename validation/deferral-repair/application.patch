@@ -1,0 +1,90 @@
+--- a/src/fab_sync/web/communications.py
++++ b/src/fab_sync/web/communications.py
+@@ -246,7 +246,9 @@
+ 
+ def validate_disposition(state,value,result):
+     from .reviews import validate_references
+-    if not isinstance(value,dict) or set(value)!={'state','reason','wake_on','wait_for','references','goal_ids'}:
++    fields={'state','reason','wake_on','wait_for','references','goal_ids'}
++    optional={'economic_stop'} if state.get('app_version')==3 else set()
++    if not isinstance(value,dict) or not fields<=set(value) or set(value)-fields-optional:
+         raise ValueError('A project disposition needs state, reason, wake_on, wait_for, references and goal_ids.')
+     if value['state'] not in {'working','waiting','deferred','complete'}:raise ValueError('Invalid coordination disposition.')
+     text(value['reason'],'Project next disposition',6000);validate_references(value['references'])
+@@ -266,11 +268,33 @@
+         else:available=False
+         if not available:raise ValueError('A wait must name an outstanding owner assignment or human request, not a completed or missing item.')
+     if value['state']=='waiting' and not waits:raise ValueError('Waiting needs an actual outstanding wake-up record.')
++    if state.get('app_version')==3:
++        validate_deferral(state,value)
+     if value['state']=='complete' and (not working_baseline(state) or not goals or set(value['goal_ids'])!=goals or not value['references']):
+         raise ValueError('Project completion needs evidence covering the current project goals.')
+     if value['state']=='working' and not (result.get('assignments') or any(j.get('outcome_key') and j['status'] in {'queued','running','stopping'} for j in state['jobs'])
+             or any(j['status'] in {'received','running'} for j in state.get('external_owner_jobs',{}).values())):
+         raise ValueError('Working needs an actual local assignment or received external-owner assignment.')
++
++
++def validate_deferral(state,value):
++    """Dependencies are recorded waits; an economic stop is the team's explicit judgment."""
++    economic=value.get('economic_stop')
++    if economic is not None:
++        if (value['state']!='deferred' or not isinstance(economic,dict)
++                or set(economic)!={'independent_work_considered','why_not_worthwhile'}):
++            raise ValueError('An economic stop belongs only to a deferred project and needs independent work considered and its value judgment.')
++        text(economic['independent_work_considered'],'Independent authorized work considered',6000)
++        text(economic['why_not_worthwhile'],'Why further authorized work is not worthwhile',6000)
++        if not value.get('references'):
++            raise ValueError('An economic stop needs saved evidence; it is not a generic permission gate.')
++        from .ownership import evidence
++        evidence(state,value['references'],None)
++    if (value['state']=='deferred' and not value.get('wait_for') and economic is None
++            and state.get('project_control',{}).get('last_action') not in {'pause','stop'}):
++        raise ValueError('Do not defer on generic permission to continue. Assign useful already-authorized work, '
++            'name a real outstanding wait_for request/dependency, or record an evidence-backed economic_stop. '
++            'Keep genuine authority gates specific to the affected activity.')
+ 
+ 
+ def external_assignment(state,data,project):
+@@ -379,6 +403,12 @@
+     from .requirement_amendments import token
+     if (disposition and disposition.get('job_id')==latest.get('id') and disposition.get('framework_revision')==state['framework']['revision']
+             and disposition.get('requirement_tokens')=={r['id']:token(r) for r in state['requirements']}):
++        if state.get('app_version')==3 and disposition['state'] in {'waiting','deferred'}:
++            try:
++                validate_disposition(state,{k:v for k,v in disposition.items() if k in
++                    {'state','reason','wake_on','wait_for','references','goal_ids','economic_stop'}},{'assignments':[]})
++            except (ValueError,KeyError) as exc:
++                return {'state':'coordination_needed','label':'Project next action needs correction','detail':str(exc)}
+         labels={'working':('active','Work assigned'),'waiting':('waiting','Waiting on the named next action'),
+                 'deferred':('deferred','Project deferred'),'complete':('complete','Project goals assessed complete')}
+         status,label=labels[disposition['state']]
+--- a/src/fab_sync/web/v3_protocol.py
++++ b/src/fab_sync/web/v3_protocol.py
+@@ -99,6 +99,10 @@
+         if kind=='describe_output':
+             from .collections import ROLES
+             payload['properties']['role']['enum']=list(ROLES)
++        if kind=='dispose_project':
++            payload['properties']['economic_stop']={'anyOf':[obj({
++                'independent_work_considered':STRING,'why_not_worthwhile':STRING}),{'type':'null'}]}
++            payload['required'].append('economic_stop')
+         if kind in {'plan','patch_plan'}:
+             prerequisite=payload['properties']['prerequisites']['items']
+             prerequisite['properties'].update(request_kind={'type':'string','enum':['decision','observation']},
+@@ -208,6 +212,16 @@
+ explain compatibility with the accepted scope and exclusions, and cite saved evidence. This preserves funding, consumed
+ effort and all old reports; it neither dispatches work nor grants physical authority. Continue or revise effort separately.
+ Respect client hard bounds, stops and precise accepted scope. Technical turn watchdogs are recovery points, not client authority.
++An operator result or bounded maintenance task establishes only its own contribution and limits. A statement that this
++contribution grants no additional authority does not revoke standing delegation for other already-authorized project work.
++After a meaningful readiness change, assess retained outputs and remaining useful work. Assign authorized independent work
++without repeating passing checks, or raise an exact activity-specific client decision/observation at a real boundary.
++Never defer the project merely to await permission to continue, an execution plan, internal funding or routine acknowledgment.
++dispose_project waiting/deferred must name outstanding wait_for records or an actual client pause/stop. For a justified
++economic deferral without a dependency, supply economic_stop with concise independent_work_considered and why_not_worthwhile,
++saved evidence in references, and a concrete reconsideration condition in wake_on. Use null economic_stop otherwise.
++Economic stopping is your value judgment, not a substitute for a missing authority request. Do not manufacture work to stay busy.
++An assessment-only turn preserves project delegation; its local restriction must not become a new project-wide permission gate.
+ Framework working_baseline and accepted requirements bind delivery; proposals never accept themselves. Propose scope changes for
+ the exact client decision when needed. Preserve verification methods and uncertainty. Do not weaken goals after one failed method.
+ Outcome owners are defined by their assigned results, not departments or fixed disciplines. They choose/adapt their workflow. Carry routine corrections locally, continue
